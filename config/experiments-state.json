@@ -1,24 +1,24 @@
 {
- "updated": "2026-11-27",
+ "updated": "2026-11-28",
  "n_shorts": 45,
  "formats": {
   "other": {
    "n": 20,
-   "wins": 7.17,
-   "losses": 4.05,
+   "wins": 6.88,
+   "losses": 3.95,
    "mean": 1.49,
    "decision": "vince"
   },
   "scale_zoom": {
    "n": 10,
    "wins": 1.92,
-   "losses": 3.45,
+   "losses": 3.29,
    "mean": 1.4,
    "decision": "vince"
   },
   "news_angle": {
    "n": 4,
-   "wins": 1.92,
+   "wins": 1.84,
    "losses": 0.64,
    "mean": 1.29,
    "decision": "esplora"
@@ -32,7 +32,7 @@
   },
   "audience_question": {
    "n": 6,
-   "wins": 1.95,
+   "wins": 1.79,
    "losses": 1.93,
    "mean": 0.97,
    "decision": "esplora"
@@ -55,7 +55,7 @@
  "hooks": {
   "other": {
    "n": 10,
-   "wins": 3.79,
+   "wins": 3.42,
    "losses": 2.26,
    "mean": 1.58,
    "decision": "vince"
@@ -63,7 +63,7 @@
   "extreme_number": {
    "n": 17,
    "wins": 5.63,
-   "losses": 3.41,
+   "losses": 3.31,
    "mean": 1.48,
    "decision": "vince"
   },
@@ -83,7 +83,7 @@
   },
   "question": {
    "n": 9,
-   "wins": 2.46,
+   "wins": 2.3,
    "losses": 3.84,
    "mean": 0.87,
    "decision": "esplora"
@@ -91,7 +91,7 @@
   "paradox": {
    "n": 3,
    "wins": 0.41,
-   "losses": 1.21,
+   "losses": 1.05,
    "mean": 0.81,
    "decision": "esplora"
   }
@@ -99,7 +99,7 @@
  "themes": {
   "telescope": {
    "n": 3,
-   "wins": 0.74,
+   "wins": 0.66,
    "losses": 0.41,
    "mean": 2.15,
    "decision": "esplora"
@@ -120,14 +120,14 @@
   },
   "jupiter": {
    "n": 9,
-   "wins": 3.33,
+   "wins": 3.13,
    "losses": 3.84,
    "mean": 1.42,
    "decision": "vince"
   },
   "other": {
    "n": 5,
-   "wins": 1.74,
+   "wins": 1.66,
    "losses": 0.41,
    "mean": 1.37,
    "decision": "vince"
@@ -155,15 +155,15 @@
   },
   "sun": {
    "n": 8,
-   "wins": 2.59,
+   "wins": 2.43,
    "losses": 2.49,
-   "mean": 0.99,
+   "mean": 1.0,
    "decision": "esplora"
   },
   "light_speed": {
    "n": 5,
    "wins": 0.92,
-   "losses": 1.85,
+   "losses": 1.69,
    "mean": 0.95,
    "decision": "esplora"
   },
@@ -177,7 +177,7 @@
   "iss": {
    "n": 1,
    "wins": 0.0,
-   "losses": 0.51,
+   "losses": 0.41,
    "mean": 0.86,
    "decision": "esplora"
   },

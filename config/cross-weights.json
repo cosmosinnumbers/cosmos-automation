@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-27",
- "items": 55,
- "posts": 132,
+ "updated": "2026-11-28",
+ "items": 57,
+ "posts": 134,
  "channels": {
   "youtube:short": {
-   "posts": 46,
-   "median_views": 127.0
+   "posts": 48,
+   "median_views": 133.0
   },
   "youtube:long": {
    "posts": 8,
@@ -62,10 +62,10 @@
   },
   {
    "title": "The Moon Swings 295 °C in One Day. Here's Why",
-   "score": 3.371,
+   "score": 3.237,
    "views": 751,
    "channels": {
-    "youtube": 3.37
+    "youtube": 3.24
    },
    "themes": [
     "Estremi (temperatura, velocità)",
@@ -80,11 +80,11 @@
   },
   {
    "title": "The Sun you see is 8 minutes old",
-   "score": 3.005,
+   "score": 2.981,
    "views": 378,
    "channels": {
     "threads": 6.0,
-    "youtube": 1.51
+    "youtube": 1.47
    },
    "themes": [
     "Luce, distanze e anni luce"
@@ -94,6 +94,24 @@
    ],
    "published": "2026-11-06",
    "hour": 21
+  },
+  {
+   "title": "The Sun will swell 200 times wider",
+   "score": 2.554,
+   "views": 254,
+   "channels": {
+    "youtube": 1.52,
+    "facebook": 0.5,
+    "threads": 6.0
+   },
+   "themes": [
+    "Scala e dimensioni"
+   ],
+   "themes_en": [
+    "scale and size comparisons"
+   ],
+   "published": "2026-11-07",
+   "hour": 16
   },
   {
    "title": "2028: NASA now plans to put astronauts back on the Moon, and two landers (SpaceX Starship",
@@ -110,33 +128,15 @@
    ],
    "published": "2026-10-26",
    "hour": null
-  },
-  {
-   "title": "The Sun will swell 200 times wider",
-   "score": 2.497,
-   "views": 254,
-   "channels": {
-    "youtube": 1.41,
-    "facebook": 0.5,
-    "threads": 6.0
-   },
-   "themes": [
-    "Scala e dimensioni"
-   ],
-   "themes_en": [
-    "scale and size comparisons"
-   ],
-   "published": "2026-11-07",
-   "hour": 16
   }
  ],
  "bottom": [
   {
    "title": "Has anyone actually seen Europa's ocean?",
-   "score": 0.468,
+   "score": 0.466,
    "views": 156,
    "channels": {
-    "youtube": 0.22,
+    "youtube": 0.21,
     "threads": 0.31,
     "instagram": 0.78,
     "facebook": 0.5
@@ -154,10 +154,10 @@
   },
   {
    "title": "The Nearest Star to the Sun Is Invisible to the Naked Eye",
-   "score": 0.498,
+   "score": 0.494,
    "views": 25,
    "channels": {
-    "youtube": 0.5
+    "youtube": 0.49
    },
    "themes": [
     "Luce, distanze e anni luce",
@@ -188,11 +188,11 @@
   },
   {
    "title": "How do we know Europa hides an ocean?",
-   "score": 0.546,
+   "score": 0.544,
    "views": 134,
    "channels": {
     "threads": 0.27,
-    "youtube": 0.57,
+    "youtube": 0.56,
     "instagram": 0.68,
     "facebook": 0.5
    },
@@ -213,215 +213,231 @@
  "features": {
   "theme": {
    "extremes": {
-    "mean": 1.696,
+    "mean": 1.663,
     "n": 4,
-    "lift": 0.23
+    "lift": 0.208
    },
    "telescopes": {
-    "mean": 1.571,
+    "mean": 1.563,
     "n": 7,
-    "lift": 0.136
+    "lift": 0.135
    },
    "news": {
-    "mean": 1.5,
+    "mean": 1.487,
     "n": 7,
-    "lift": 0.075
+    "lift": 0.07
    },
    "light_distance": {
-    "mean": 1.448,
+    "mean": 1.439,
     "n": 12,
-    "lift": 0.035
+    "lift": 0.032
    },
    "explainer": {
-    "mean": 1.413,
+    "mean": 1.411,
     "n": 8,
-    "lift": 0.002
+    "lift": 0.005
    },
    "scale_size": {
-    "mean": 1.412,
+    "mean": 1.411,
     "n": 8,
-    "lift": 0.001
+    "lift": 0.006
    },
    "planets": {
-    "mean": 1.31,
-    "n": 28,
-    "lift": -0.136
+    "mean": 1.3,
+    "n": 29,
+    "lift": -0.141
    },
    "deep_sky": {
-    "mean": 1.172,
+    "mean": 1.161,
     "n": 10,
-    "lift": -0.204
+    "lift": -0.207
    },
    "records_missions": {
-    "mean": 1.044,
+    "mean": 1.081,
     "n": 14,
-    "lift": -0.326
+    "lift": -0.289
    }
   },
   "format": {
    "scale_zoom": {
-    "mean": 1.521,
+    "mean": 1.511,
     "n": 12,
-    "lift": 0.105
+    "lift": 0.101
    },
    "quiz_guess": {
-    "mean": 1.386,
+    "mean": 1.376,
     "n": 3,
-    "lift": -0.02
+    "lift": -0.022
    },
    "news_angle": {
-    "mean": 1.367,
+    "mean": 1.366,
     "n": 4,
-    "lift": -0.035
+    "lift": -0.03
    },
    "mission_glitch": {
-    "mean": 1.227,
+    "mean": 1.216,
     "n": 5,
-    "lift": -0.145
+    "lift": -0.149
+   },
+   "survive_x": {
+    "mean": 1.147,
+    "n": 1,
+    "lift": -0.191
    },
    "countdown_top": {
     "mean": 1.136,
     "n": 2,
-    "lift": -0.206
+    "lift": -0.202
    },
    "myth_number": {
     "mean": 1.111,
     "n": 2,
-    "lift": -0.225
+    "lift": -0.221
    },
    "audience_question": {
-    "mean": 1.029,
+    "mean": 1.022,
     "n": 4,
-    "lift": -0.293
-   },
-   "survive_x": {
-    "mean": 0.958,
-    "n": 1,
-    "lift": -0.333
+    "lift": -0.294
    },
    "sky_tonight": {
-    "mean": 0.754,
-    "n": 2,
-    "lift": -0.483
+    "mean": 0.748,
+    "n": 3,
+    "lift": -0.489
    }
   },
   "hook": {
    "extreme_number": {
-    "mean": 1.476,
-    "n": 31,
-    "lift": 0.111
+    "mean": 1.464,
+    "n": 33,
+    "lift": 0.106
    },
    "question": {
-    "mean": 1.187,
+    "mean": 1.184,
     "n": 8,
-    "lift": -0.185
+    "lift": -0.182
    },
    "comparison": {
-    "mean": 1.18,
+    "mean": 1.173,
     "n": 3,
-    "lift": -0.176
+    "lift": -0.177
    },
    "you": {
-    "mean": 1.178,
+    "mean": 1.172,
     "n": 2,
     "lift": -0.175
    },
    "paradox": {
-    "mean": 1.117,
+    "mean": 1.109,
     "n": 3,
-    "lift": -0.223
+    "lift": -0.225
    }
   },
   "hour": {
    "13": {
-    "mean": 1.61,
+    "mean": 1.579,
     "n": 5,
-    "lift": 0.163
+    "lift": 0.142
    },
    "20": {
-    "mean": 1.541,
+    "mean": 1.537,
     "n": 13,
-    "lift": 0.128
+    "lift": 0.129
    },
    "17": {
     "mean": 1.335,
     "n": 2,
-    "lift": -0.058
+    "lift": -0.053
    },
    "12": {
-    "mean": 1.335,
+    "mean": 1.329,
     "n": 1,
     "lift": -0.056
    },
    "21": {
-    "mean": 1.282,
-    "n": 19,
-    "lift": -0.135
+    "mean": 1.273,
+    "n": 20,
+    "lift": -0.139
    },
    "16": {
-    "mean": 1.16,
+    "mean": 1.182,
     "n": 4,
-    "lift": -0.194
+    "lift": -0.173
    },
    "18": {
     "mean": 1.152,
     "n": 1,
-    "lift": -0.191
+    "lift": -0.187
    },
    "22": {
-    "mean": 1.105,
+    "mean": 1.087,
     "n": 3,
-    "lift": -0.232
+    "lift": -0.241
    },
    "15": {
-    "mean": 0.95,
-    "n": 5,
-    "lift": -0.355
+    "mean": 1.03,
+    "n": 6,
+    "lift": -0.295
    }
   },
   "short_headline": {
    "no": {
-    "mean": 1.453,
-    "n": 32,
-    "lift": 0.074
+    "mean": 1.461,
+    "n": 33,
+    "lift": 0.099
    },
    "yes": {
-    "mean": 1.353,
-    "n": 23,
-    "lift": -0.069
+    "mean": 1.329,
+    "n": 24,
+    "lift": -0.09
    }
   }
  },
  "rules": [
   {
-   "dim": "hour",
-   "value": "15",
-   "label": "ore 15",
-   "lift": -0.355,
-   "n": 5,
+   "dim": "format",
+   "value": "sky_tonight",
+   "label": "Cielo stasera",
+   "lift": -0.489,
+   "n": 3,
    "do": false
   },
   {
-   "dim": "theme",
-   "value": "records_missions",
-   "label": "Record e missioni",
-   "lift": -0.326,
-   "n": 14,
+   "dim": "hour",
+   "value": "15",
+   "label": "ore 15",
+   "lift": -0.295,
+   "n": 6,
    "do": false
   },
   {
    "dim": "format",
    "value": "audience_question",
    "label": "Risposta a una domanda vera",
-   "lift": -0.293,
+   "lift": -0.294,
    "n": 4,
+   "do": false
+  },
+  {
+   "dim": "theme",
+   "value": "records_missions",
+   "label": "Record e missioni",
+   "lift": -0.289,
+   "n": 14,
    "do": false
   },
   {
    "dim": "hour",
    "value": "22",
    "label": "ore 22",
-   "lift": -0.232,
+   "lift": -0.241,
+   "n": 3,
+   "do": false
+  },
+  {
+   "dim": "hook",
+   "value": "paradox",
+   "label": "Paradosso",
+   "lift": -0.225,
    "n": 3,
    "do": false
   },
@@ -429,23 +445,15 @@
    "dim": "theme",
    "value": "extremes",
    "label": "Estremi (temperatura, velocità)",
-   "lift": 0.23,
+   "lift": 0.208,
    "n": 4,
    "do": true
-  },
-  {
-   "dim": "hook",
-   "value": "paradox",
-   "label": "Paradosso",
-   "lift": -0.223,
-   "n": 3,
-   "do": false
   },
   {
    "dim": "theme",
    "value": "deep_sky",
    "label": "Galassie, nebulose, stelle",
-   "lift": -0.204,
+   "lift": -0.207,
    "n": 10,
    "do": false
   }
@@ -474,14 +482,14 @@
  "avoid_en": [],
  "next_long": {
   "from": "Earth runs out of time before the Sun does",
-  "score": 1.755,
+  "score": 1.753,
   "channels": {
    "instagram": 1.23,
    "facebook": 0.5,
-   "youtube": 0.58,
+   "youtube": 0.57,
    "threads": 6.0
   },
   "themes": [],
-  "hint": "Our clip 'Earth runs out of time before the Sun does' was a hit (1.755x our median across channels: instagram 1.23x, facebook 0.5x, youtube 0.58x, threads 6.0x). Make the next long video in the same vein (same angle): a question with a surprising, measurable answer, explained step by step with animated numbers, built so every chapter works as a 30-50 s clip on its own. New topic and NEW measured numbers, never the same facts."
+  "hint": "Our clip 'Earth runs out of time before the Sun does' was a hit (1.753x our median across channels: instagram 1.23x, facebook 0.5x, youtube 0.57x, threads 6.0x). Make the next long video in the same vein (same angle): a question with a surprising, measurable answer, explained step by step with animated numbers, built so every chapter works as a 30-50 s clip on its own. New topic and NEW measured numbers, never the same facts."
  }
 }

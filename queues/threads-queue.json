@@ -1125,5 +1125,41 @@
    "Source: APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph: https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/"
   ],
   "short": "a1128-apollo-17-moon-rocks"
+ },
+ {
+  "ref": "th-news-1129-apod-eye-sky-milky",
+  "at": "2026-11-29 12:00",
+  "tag": "NASA",
+  "text": "Eye in the Sky: The Milky Way over Lençóis (NASA Astronomy Picture of the Day)\n\nBeauty is in the eye of the beholder. And there is much to behold in today's featured image.\n\nSource: NASA APOD (26 Nov 2026).\nhttps://science.nasa.gov/image-article/apod-2026-november-26-eye-in-the-sky-the-milky-way-over-lencois/",
+  "replies": [
+   "The Milky Way shines bright in the sky of Brazil, over the white sand dunes and dark lagoons of Lençóis Maranhenses National Park. We can see different parts of the Milky Way as it apparently rotates in the sky every night and throughout the year."
+  ],
+  "news_title": "APOD: 2026 November 26 – Eye in the Sky: The Milky Way over Lençóis"
+ },
+ {
+  "ref": "th-quiz-1129-gravity-min",
+  "at": "2026-11-29 16:00",
+  "tag": "Science",
+  "poll": [
+   "Jupiter",
+   "Saturn",
+   "Mars"
+  ],
+  "text": "Yesterday's answer: Venus, 12,104 km across (NASA Planetary Fact Sheet).\n\nToday's quiz 🏋️ Which of these planets has the weakest surface gravity?\n\nAnswer tomorrow.",
+  "replies": [
+   "Data: NASA Planetary Fact Sheet, https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+  ],
+  "quiz": "Gravity-1",
+  "answer": "Mars, 3.7 m/s² at the surface (NASA Planetary Fact Sheet)"
+ },
+ {
+  "ref": "th-a1129-barnard-68-dark-cloud",
+  "at": "2026-11-29 21:00",
+  "tag": "Astronomy",
+  "text": "This Dark Cloud Is 500 Light-Years Away (NASA data)\n\nBarnard 68 lies 500 light-years away. This dark cosmic cloud blocks every star behind it. It stretches across half a light-year of open space. Dense molecular gas and dust absorb all visible starlight. That absorption creates one of the coldest spots around.\n\nSource: NASA.\nNarration: synthetic voice; script AI-assisted, checked by a human. Full videos on YouTube: @CosmosinNumbers",
+  "replies": [
+   "Source: APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud: https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/"
+  ],
+  "short": "a1129-barnard-68-dark-cloud"
  }
 ]

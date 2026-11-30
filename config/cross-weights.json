@@ -1,37 +1,53 @@
 {
- "updated": "2026-11-29",
- "items": 58,
- "posts": 137,
+ "updated": "2026-11-30",
+ "items": 56,
+ "posts": 131,
  "channels": {
   "youtube:short": {
-   "posts": 50,
-   "median_views": 156.0
+   "posts": 51,
+   "median_views": 150
   },
   "youtube:long": {
    "posts": 7,
    "median_views": 22
   },
   "instagram:reel": {
-   "posts": 27,
+   "posts": 23,
    "median_views": 130
   },
   "facebook:reel": {
-   "posts": 30,
-   "median_views": 1.5
+   "posts": 26,
+   "median_views": 1.0
   },
   "threads:video": {
-   "posts": 23,
-   "median_views": 19
+   "posts": 24,
+   "median_views": 18.5
   }
  },
  "top": [
   {
+   "title": "2028: NASA now plans to put astronauts back on the Moon, and two landers (SpaceX Starship",
+   "score": 5.0,
+   "views": 5,
+   "channels": {
+    "facebook": 5.0
+   },
+   "themes": [
+    "Pianeti e lune"
+   ],
+   "themes_en": [
+    "planets and moons"
+   ],
+   "published": "2026-10-26",
+   "hour": null
+  },
+  {
    "title": "What a light-year really is",
-   "score": 4.149,
+   "score": 4.387,
    "views": 1187,
    "channels": {
-    "instagram": 4.87,
-    "facebook": 2.0
+    "instagram": 4.85,
+    "facebook": 3.0
    },
    "themes": [
     "Luce, distanze e anni luce",
@@ -46,7 +62,7 @@
   },
   {
    "title": "NASA's Roman Telescope Got Sharper by Moving a Mirror",
-   "score": 3.441,
+   "score": 3.445,
    "views": 938,
    "channels": {
     "youtube": 3.44
@@ -61,28 +77,30 @@
    "hour": 20
   },
   {
-   "title": "2028: NASA now plans to put astronauts back on the Moon, and two landers (SpaceX Starship",
-   "score": 3.333,
-   "views": 5,
+   "title": "NASA's Perseverance rover has now driven 45.22 km on Mars: the longest drive ever on anoth",
+   "score": 3.0,
+   "views": 3,
    "channels": {
-    "facebook": 3.33
+    "facebook": 3.0
    },
    "themes": [
+    "Record e missioni",
     "Pianeti e lune"
    ],
    "themes_en": [
+    "records and missions",
     "planets and moons"
    ],
-   "published": "2026-10-26",
+   "published": "2026-10-24",
    "hour": null
   },
   {
    "title": "The Sun you see is 8 minutes old",
-   "score": 2.906,
+   "score": 2.927,
    "views": 378,
    "channels": {
     "threads": 6.0,
-    "youtube": 1.36
+    "youtube": 1.39
    },
    "themes": [
     "Luce, distanze e anni luce"
@@ -94,23 +112,11 @@
    "hour": 21
   },
   {
-   "title": "The Milky Way Holds 13 Billion Years of Dust",
-   "score": 2.865,
-   "views": 447,
-   "channels": {
-    "youtube": 2.87
-   },
-   "themes": [],
-   "themes_en": [],
-   "published": "2026-11-27",
-   "hour": 15
-  },
-  {
    "title": "The Moon Swings 295 °C in One Day. Here's Why",
-   "score": 2.822,
-   "views": 751,
+   "score": 2.925,
+   "views": 752,
    "channels": {
-    "youtube": 2.82
+    "youtube": 2.92
    },
    "themes": [
     "Estremi (temperatura, velocità)",
@@ -127,10 +133,10 @@
  "bottom": [
   {
    "title": "The Nearest Star to the Sun Is Invisible to the Naked Eye",
-   "score": 0.481,
+   "score": 0.487,
    "views": 25,
    "channels": {
-    "youtube": 0.48
+    "youtube": 0.49
    },
    "themes": [
     "Luce, distanze e anni luce",
@@ -141,27 +147,6 @@
     "galaxies, nebulae, stars"
    ],
    "published": "2026-10-28",
-   "hour": 21
-  },
-  {
-   "title": "Has anyone actually seen Europa's ocean?",
-   "score": 0.49,
-   "views": 156,
-   "channels": {
-    "youtube": 0.2,
-    "threads": 0.37,
-    "instagram": 0.78,
-    "facebook": 0.67
-   },
-   "themes": [
-    "Record e missioni",
-    "Pianeti e lune"
-   ],
-   "themes_en": [
-    "records and missions",
-    "planets and moons"
-   ],
-   "published": "2026-11-18",
    "hour": 21
   },
   {
@@ -181,208 +166,222 @@
    "hour": 16
   },
   {
-   "title": "How do we know Europa hides an ocean?",
-   "score": 0.566,
-   "views": 134,
+   "title": "Has anyone actually seen Europa's ocean?",
+   "score": 0.553,
+   "views": 156,
    "channels": {
-    "threads": 0.32,
-    "youtube": 0.54,
-    "instagram": 0.68,
-    "facebook": 0.67
+    "youtube": 0.2,
+    "threads": 0.38,
+    "instagram": 0.84,
+    "facebook": 1.0
    },
    "themes": [
     "Record e missioni",
-    "Pianeti e lune",
-    "Spiegone di un concetto"
+    "Pianeti e lune"
    ],
    "themes_en": [
     "records and missions",
-    "planets and moons",
-    "explaining a familiar concept for real"
+    "planets and moons"
    ],
-   "published": "2026-11-17",
+   "published": "2026-11-18",
+   "hour": 21
+  },
+  {
+   "title": "What Europa Clipper will measure",
+   "score": 0.592,
+   "views": 165,
+   "channels": {
+    "youtube": 0.83,
+    "threads": 0.38,
+    "instagram": 0.66,
+    "facebook": 0.0
+   },
+   "themes": [
+    "Record e missioni",
+    "Pianeti e lune"
+   ],
+   "themes_en": [
+    "records and missions",
+    "planets and moons"
+   ],
+   "published": "2026-11-19",
    "hour": 21
   }
  ],
  "features": {
   "theme": {
-   "telescopes": {
-    "mean": 1.649,
-    "n": 7,
-    "lift": 0.159
-   },
    "extremes": {
-    "mean": 1.636,
+    "mean": 1.676,
     "n": 4,
-    "lift": 0.139
+    "lift": 0.096
    },
-   "news": {
-    "mean": 1.501,
-    "n": 8,
-    "lift": 0.037
-   },
-   "scale_size": {
-    "mean": 1.467,
-    "n": 8,
-    "lift": 0.009
+   "telescopes": {
+    "mean": 1.621,
+    "n": 5,
+    "lift": 0.057
    },
    "light_distance": {
-    "mean": 1.463,
+    "mean": 1.543,
     "n": 12,
-    "lift": 0.007
+    "lift": -0.001
    },
-   "explainer": {
-    "mean": 1.437,
+   "scale_size": {
+    "mean": 1.522,
     "n": 8,
-    "lift": -0.016
+    "lift": -0.017
    },
    "planets": {
-    "mean": 1.33,
+    "mean": 1.498,
     "n": 29,
-    "lift": -0.159
+    "lift": -0.06
+   },
+   "news": {
+    "mean": 1.497,
+    "n": 7,
+    "lift": -0.036
+   },
+   "explainer": {
+    "mean": 1.483,
+    "n": 8,
+    "lift": -0.047
    },
    "deep_sky": {
-    "mean": 1.188,
+    "mean": 1.246,
     "n": 10,
-    "lift": -0.219
+    "lift": -0.23
    },
    "records_missions": {
-    "mean": 1.108,
+    "mean": 1.217,
     "n": 14,
-    "lift": -0.297
+    "lift": -0.268
    }
   },
   "format": {
    "scale_zoom": {
-    "mean": 1.539,
+    "mean": 1.601,
     "n": 12,
-    "lift": 0.075
+    "lift": 0.048
    },
    "quiz_guess": {
-    "mean": 1.444,
+    "mean": 1.469,
     "n": 3,
-    "lift": -0.009
+    "lift": -0.053
    },
    "news_angle": {
-    "mean": 1.433,
-    "n": 4,
-    "lift": -0.018
+    "mean": 1.444,
+    "n": 3,
+    "lift": -0.07
+   },
+   "survive_x": {
+    "mean": 1.42,
+    "n": 2,
+    "lift": -0.086
    },
    "countdown_top": {
     "mean": 1.237,
     "n": 2,
-    "lift": -0.159
+    "lift": -0.21
    },
    "mission_glitch": {
-    "mean": 1.198,
+    "mean": 1.237,
     "n": 5,
-    "lift": -0.195
-   },
-   "survive_x": {
-    "mean": 1.135,
-    "n": 2,
-    "lift": -0.232
+    "lift": -0.219
    },
    "audience_question": {
-    "mean": 1.035,
+    "mean": 1.073,
     "n": 4,
-    "lift": -0.311
+    "lift": -0.328
    },
    "myth_number": {
-    "mean": 0.83,
+    "mean": 0.851,
     "n": 1,
-    "lift": -0.442
+    "lift": -0.462
    },
    "sky_tonight": {
-    "mean": 0.794,
+    "mean": 0.786,
     "n": 3,
-    "lift": -0.476
+    "lift": -0.513
    }
   },
   "hook": {
    "extreme_number": {
-    "mean": 1.54,
-    "n": 35,
-    "lift": 0.156
-   },
-   "question": {
-    "mean": 1.227,
-    "n": 8,
-    "lift": -0.182
-   },
-   "comparison": {
-    "mean": 1.206,
-    "n": 3,
-    "lift": -0.184
+    "mean": 1.651,
+    "n": 32,
+    "lift": 0.176
    },
    "you": {
-    "mean": 1.193,
+    "mean": 1.284,
     "n": 2,
-    "lift": -0.191
+    "lift": -0.178
+   },
+   "question": {
+    "mean": 1.283,
+    "n": 8,
+    "lift": -0.196
    },
    "paradox": {
-    "mean": 1.119,
+    "mean": 1.243,
+    "n": 4,
+    "lift": -0.212
+   },
+   "comparison": {
+    "mean": 1.232,
     "n": 3,
-    "lift": -0.246
+    "lift": -0.217
    }
   },
   "hour": {
    "20": {
-    "mean": 1.573,
-    "n": 12,
-    "lift": 0.107
+    "mean": 1.681,
+    "n": 13,
+    "lift": 0.122
    },
    "13": {
-    "mean": 1.548,
-    "n": 5,
-    "lift": 0.072
-   },
-   "17": {
-    "mean": 1.47,
-    "n": 2,
-    "lift": 0.01
+    "mean": 1.508,
+    "n": 4,
+    "lift": -0.026
    },
    "12": {
-    "mean": 1.402,
+    "mean": 1.499,
     "n": 1,
-    "lift": -0.039
+    "lift": -0.031
    },
    "21": {
-    "mean": 1.27,
+    "mean": 1.38,
     "n": 21,
-    "lift": -0.189
+    "lift": -0.162
    },
    "18": {
     "mean": 1.235,
     "n": 1,
-    "lift": -0.158
+    "lift": -0.209
    },
    "16": {
-    "mean": 1.202,
+    "mean": 1.207,
     "n": 4,
-    "lift": -0.189
+    "lift": -0.237
    },
    "15": {
-    "mean": 1.183,
+    "mean": 1.1,
     "n": 7,
-    "lift": -0.213
+    "lift": -0.322
    },
    "22": {
-    "mean": 1.044,
+    "mean": 1.063,
     "n": 3,
-    "lift": -0.301
+    "lift": -0.33
    }
   },
   "short_headline": {
    "no": {
-    "mean": 1.516,
-    "n": 34,
-    "lift": 0.105
+    "mean": 1.628,
+    "n": 32,
+    "lift": 0.135
    },
    "yes": {
-    "mean": 1.372,
+    "mean": 1.434,
     "n": 24,
-    "lift": -0.095
+    "lift": -0.119
    }
   }
  },
@@ -391,7 +390,15 @@
    "dim": "format",
    "value": "sky_tonight",
    "label": "Cielo stasera",
-   "lift": -0.476,
+   "lift": -0.513,
+   "n": 3,
+   "do": false
+  },
+  {
+   "dim": "hour",
+   "value": "22",
+   "label": "ore 22",
+   "lift": -0.33,
    "n": 3,
    "do": false
   },
@@ -399,82 +406,101 @@
    "dim": "format",
    "value": "audience_question",
    "label": "Risposta a una domanda vera",
-   "lift": -0.311,
+   "lift": -0.328,
    "n": 4,
-   "do": false
-  },
-  {
-   "dim": "hour",
-   "value": "22",
-   "label": "ore 22",
-   "lift": -0.301,
-   "n": 3,
-   "do": false
-  },
-  {
-   "dim": "theme",
-   "value": "records_missions",
-   "label": "Record e missioni",
-   "lift": -0.297,
-   "n": 14,
-   "do": false
-  },
-  {
-   "dim": "hook",
-   "value": "paradox",
-   "label": "Paradosso",
-   "lift": -0.246,
-   "n": 3,
-   "do": false
-  },
-  {
-   "dim": "theme",
-   "value": "deep_sky",
-   "label": "Galassie, nebulose, stelle",
-   "lift": -0.219,
-   "n": 10,
    "do": false
   },
   {
    "dim": "hour",
    "value": "15",
    "label": "ore 15",
-   "lift": -0.213,
+   "lift": -0.322,
    "n": 7,
+   "do": false
+  },
+  {
+   "dim": "theme",
+   "value": "records_missions",
+   "label": "Record e missioni",
+   "lift": -0.268,
+   "n": 14,
+   "do": false
+  },
+  {
+   "dim": "hour",
+   "value": "16",
+   "label": "ore 16",
+   "lift": -0.237,
+   "n": 4,
+   "do": false
+  },
+  {
+   "dim": "theme",
+   "value": "deep_sky",
+   "label": "Galassie, nebulose, stelle",
+   "lift": -0.23,
+   "n": 10,
+   "do": false
+  },
+  {
+   "dim": "format",
+   "value": "mission_glitch",
+   "label": "Missione + intoppo concreto",
+   "lift": -0.219,
+   "n": 5,
+   "do": false
+  },
+  {
+   "dim": "hook",
+   "value": "comparison",
+   "label": "Confronto",
+   "lift": -0.217,
+   "n": 3,
+   "do": false
+  },
+  {
+   "dim": "hook",
+   "value": "paradox",
+   "label": "Paradosso",
+   "lift": -0.212,
+   "n": 4,
    "do": false
   }
  ],
  "prefer": [
-  "Telescopi",
   "Estremi (temperatura, velocità)",
-  "Notizia del giorno",
-  "Scala e dimensioni",
+  "Telescopi",
   "Luce, distanze e anni luce",
-  "Spiegone di un concetto",
+  "Scala e dimensioni",
   "Pianeti e lune",
+  "Notizia del giorno",
+  "Spiegone di un concetto",
   "Galassie, nebulose, stelle",
   "Record e missioni"
  ],
  "avoid": [],
  "prefer_en": [
-  "telescopes",
   "extremes (temperature, speed)",
-  "news of the day",
-  "scale and size comparisons",
+  "telescopes",
   "light, distances and light-years",
-  "explaining a familiar concept for real",
+  "scale and size comparisons",
   "planets and moons",
+  "news of the day",
+  "explaining a familiar concept for real",
   "galaxies, nebulae, stars",
   "records and missions"
  ],
  "avoid_en": [],
  "next_long": {
-  "from": "The Milky Way Holds 13 Billion Years of Dust",
-  "score": 2.865,
+  "from": "Apollo 17 Returned 110 Kilograms of Moon Rocks",
+  "score": 2.559,
   "channels": {
-   "youtube": 2.87
+   "youtube": 3.46,
+   "threads": 0.76
   },
-  "themes": [],
-  "hint": "Our clip 'The Milky Way Holds 13 Billion Years of Dust' was a hit (2.865x our median across channels: youtube 2.87x). Make the next long video in the same vein (same angle): a question with a surprising, measurable answer, explained step by step with animated numbers, built so every chapter works as a 30-50 s clip on its own. New topic and NEW measured numbers, never the same facts."
+  "themes": [
+   "planets"
+  ],
+  "hint": "Our clip 'Apollo 17 Returned 110 Kilograms of Moon Rocks' was a hit (2.559x our median across channels: youtube 3.46x, threads 0.76x). Make the next long video in the same vein (planets and moons): a question with a surprising, measurable answer, explained step by step with animated numbers, built so every chapter works as a 30-50 s clip on its own. New topic and NEW measured numbers, never the same facts."
  }
 }

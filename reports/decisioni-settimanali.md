@@ -1,5 +1,24 @@
 # Decisioni settimanali (GitHub Actions)
 
+## 30/11/2026: scorecard `reports/scorecard-2026-11-30.md`
+### Interpretazione
+- Tra il 2026-11-23 e il 2026-11-30, i click sui link registrati su Threads (acct_link_clicks_7d) e su Instagram (acct_website_clicks) sono stati pari a 0. Le visite e le vendite su Gumroad non sono misurate dall'API.
+- Gli YouTube Short rappresentano il formato con la maggior crescita di attenzione con +2.383 visualizzazioni nella settimana (7 nuovi post, mediana 124 visualizzazioni) e gli iscritti al canale YouTube sono passati da 11 a 13.
+- Gli Instagram Reel hanno registrato una mediana di 130 visualizzazioni e un tempo di visione mediano di 6,6 secondi, ma con 0 nuovi post pubblicati nella settimana.
+- Alcuni formati hanno campioni molto piccoli che non permettono valutazioni stabili: Facebook photo ha solo 1 post totale e YouTube long ne ha 5 totali (0 nuovi nella settimana, +1 visualizzazione).
+- Nonostante l'interazione sociale (54 commenti sui post di testo Threads e 50 commenti su YouTube Short), non ci sono conversioni tracciate verso il prodotto LOOK UP.
+
+### Decisioni (ipotesi da testare)
+- **Pubblicare i post di testo su Threads nella fascia oraria 19:00-22:00 genererà i primi click verso il link del prodotto LOOK UP.** Variabile: Orario di pubblicazione dei post su Threads (fascia 19:00-22:00 rispetto agli altri orari).. Risultato atteso: Ottenere almeno 1 click sul link registrato nei dati di Threads.. Metrica: acct_link_clicks_7d su Threads.. Durata: 7 giorni (dal 2026-12-01 al 2026-12-07).. Criterio: acct_link_clicks_7d maggiore di 0 (rispetto allo 0 registrato il 2026-11-30)..
+- **Inserire un invito all'azione diretto verso LOOK UP nella descrizione di tutti i nuovi YouTube Short aumenterà le visite al canale e i potenziali clienti.** Variabile: Presenza dell'invito all'azione con link a LOOK UP nella descrizione degli Short.. Risultato atteso: Aumentare gli iscritti a YouTube oltre la crescita attuale di +2 iscritti a settimana.. Metrica: subscribers del canale YouTube.. Durata: 7 giorni (dal 2026-12-01 al 2026-12-07).. Criterio: Aumento degli iscritti maggiore di 2 nuovi iscritti in 7 giorni (partendo dalla base di 13 del 2026-11-30)..
+
+### Prossimo test utile
+- 
+
+### Idee dai competitor
+- Creare uno YouTube Short sulle comparazioni numeriche di grandezza dei pianeti (ispirato al video di Dark Explain del 2026-11-27 con 1.410.271 visualizzazioni), usando dati astronomici essenziali per attirare l'attenzione su LOOK UP.
+- Realizzare un post di testo su Threads incentrato sulla distanza e le comunicazioni di Voyager 1 (ispirato al video di FactTechz del 2026-11-22 con 8.456.738 visualizzazioni), rispondendo con dati numerici precisi alle domande degli utenti.
+
 ## 23/11/2026: scorecard `reports/scorecard-2026-11-23.md`
 ### Interpretazione
 - Dal 2026-11-16 al 2026-11-23, gli acct_website_clicks su Instagram sono stati 0 e gli acct_link_clicks_7d su Threads sono scesi da 6 a 0. Le visite e le vendite su Gumroad non sono misurate dalle API, quindi l'impatto reale sul business resta ignoto.

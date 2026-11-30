@@ -100,3 +100,5 @@
 {"stage": "build", "p": "threads", "ref": "th-news-1130-apod-supermoon-before-star", "ok": true, "score": 68, "errors": []}
 {"stage": "build", "p": "threads", "ref": "th-quiz-1130-mean-temperature-max", "ok": true, "score": 80, "errors": []}
 {"stage": "build", "p": "threads", "ref": "th-a1130-europa-clipper-mars-flyby-gravity", "ok": true, "score": 100, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-news-1201-hubble-studies-galaxy", "ok": false, "score": 73, "errors": ["near duplicate of a recent post ('NASA Hubble’s New View of NGC 4394 Raises the Bar\\n')"]}
+{"stage": "build", "p": "threads", "ref": "th-quiz-1201-orbital-velocity-min", "ok": true, "score": 84, "errors": []}

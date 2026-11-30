@@ -916,6 +916,17 @@ def main():
     slug = re.sub(r"[^a-z0-9-]", "", spec["slug"].lower())[:40] or "news"
     if HOT:
         dup = same_story(slug)
+        if dup and "--spec" not in a:
+            # 29-30/11/2026: the writer picked yesterday's story twice and the 15:00 Short was lost both days.
+            # One more draft that is told which story is taken, then give up as before.
+            print(f"HOT slot: the story '{slug}' is already out as {dup}: one more draft on another story")
+            hint2 = (hint + f"\nThe story '{slug}' ({spec.get('title', '')}) is ALREADY OUT as {dup}: write about a"
+                     " DIFFERENT story, not the same object, mission or event.").strip()
+            spec2, missing2, problems2, report2 = write_checked(a, today, hint2)
+            slug2 = re.sub(r"[^a-z0-9-]", "", str(spec2.get("slug", "")).lower())[:40]
+            if slug2 and not spec2.get("skip") and not (missing2 or problems2) and not same_story(slug2):
+                spec, missing, problems, report, slug, dup = spec2, missing2, problems2, report2, slug2, None
+                print(report)
         if dup:
             sys.exit(f"HOT slot: the story '{slug}' is already out as {dup}: no second Short today.")
     prefix = a[a.index("--prefix") + 1] if "--prefix" in a else ("r" if "--reserve" in a else "a")

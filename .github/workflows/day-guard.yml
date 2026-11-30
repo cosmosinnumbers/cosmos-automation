@@ -50,6 +50,7 @@ jobs:
           NASA_API_KEY: ${{ secrets.NASA_API_KEY }}
           IN_DATE: ${{ inputs.date }}
           NEWS_TO_META: ${{ vars.SHORT_REEL_ENABLED || 'true' }}
+          META_NEWS_FALLBACK: ${{ vars.META_NEWS_FALLBACK || 'true' }}
           SHORT_META_KINDS: ${{ vars.SHORT_META_KINDS || 'ig-reel,fb-reel,ig-story,fb-story' }}
           TIKTOK_ENABLED: ${{ vars.TIKTOK_ENABLED || 'false' }}
         run: |

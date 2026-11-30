@@ -31,6 +31,7 @@ import cross_learn  # noqa: E402
 
 MOTION = {"counter", "kinetic", "scale", "compare", "timer", "bars", "chart", "orbit", "headlines", "typewriter"}
 MIN_S, MAX_S, GAP_S = 25.0, 55.0, 8.0
+LONG_WORDS = 80   # ~30 s of narration
 BAD = re.compile(r"\$|\bcode\b|discount|COSMOS9|LAUNCH9|subscribe|link in bio", re.I)
 
 
@@ -71,6 +72,23 @@ def locate(stream, words: list[str], guess: int, window: int = 80) -> int | None
     return best
 
 
+def units(p: str, max_words: int = LONG_WORDS, min_words: int = 12) -> list[str]:
+    """A paragraph longer than ~30 s of narration is split into runs of whole sentences (>= min_words each), so a
+    chapter written as one block (261117-five-things: 7 chapters, 7 paragraphs of 64-78 s, 0 clips) still gives
+    25-55 s candidates that start and end on a sentence."""
+    if len(norm(p)) <= max_words:
+        return [p]
+    out: list[str] = []
+    for sent in re.split(r"(?<=[.!?])\s+", p):
+        if out and len(norm(out[-1])) < min_words:
+            out[-1] = f"{out[-1]} {sent}"
+        else:
+            out.append(sent)
+    if len(out) > 1 and len(norm(out[-1])) < min_words:
+        out[-2] = f"{out[-2]} {out.pop()}"
+    return out
+
+
 def paragraphs(spec: dict) -> list[dict]:
     """[{seg, chapter, text, motion}] in narration order."""
     out = []
@@ -79,7 +97,7 @@ def paragraphs(spec: dict) -> list[dict]:
             continue   # the call to action is not a clip: every clip already ends on the YouTube + LOOK UP card
         kinds = [str(v.get("type", "")) for v in s.get("visuals", []) or []]
         motion = sum(k in MOTION for k in kinds) / max(1, len(kinds))
-        for p in [p.strip() for p in str(s.get("narration", "")).split("\n\n") if p.strip()]:
+        for p in [u for p in str(s.get("narration", "")).split("\n\n") if p.strip() for u in units(p.strip())]:
             out.append({"seg": s.get("id"), "chapter": str(s.get("chapter") or s.get("id") or ""), "text": p,
                         "motion": motion})
     return out

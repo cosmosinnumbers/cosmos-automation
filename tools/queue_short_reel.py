@@ -197,8 +197,13 @@ def main():
     rel = release(now)
     tag = rel["tag_name"]
     if not tag.startswith("c") and os.environ.get("NEWS_TO_META") == "false" and "--tag" not in sys.argv:
-        print(f"{tag}: news Short, not a clip of a long video: Meta takes only clips (owner 03/11/2026).")
-        return
+        # day_short.pick gives a news Short only when there is no clip c<MMDD> today. With clips only, Instagram
+        # stayed silent from 23/11 to 30/11/2026 (clips finished, owner 30/11: "Su Instagram non esce niente da giorni"):
+        # the news Short goes to Meta instead. META_NEWS_FALLBACK=false restores the old "clips only" rule.
+        if os.environ.get("META_NEWS_FALLBACK", "true") == "false":
+            print(f"{tag}: news Short, not a clip of a long video: Meta takes only clips (owner 03/11/2026).")
+            return
+        print(f"{tag}: no clip of a long video today: the news Short goes to Meta (fallback, owner 30/11/2026).")
     queue = json.loads(QUEUE.read_text("utf-8")) if QUEUE.exists() else []
     kinds = [k for k in os.environ.get("SHORT_META_KINDS", ",".join(KINDS)).split(",") if k in KINDS]
     todo = [k for k in kinds if not any(i.get("ref") == f"{KINDS[k][2]}-{tag}" for i in queue)]

@@ -1161,5 +1161,41 @@
    "Source: APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud: https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/"
   ],
   "short": "a1129-barnard-68-dark-cloud"
+ },
+ {
+  "ref": "th-news-1130-apod-supermoon-before-star",
+  "at": "2026-11-30 12:00",
+  "tag": "Moon",
+  "text": "Supermoon Before Star Cluster (NASA Astronomy Picture of the Day)\n\nSometimes, the Moon visits the Pleiades. Technically, this means that the orbit of our Moon takes it nearly in front of the famous Pleiades star cluster, which is far in the distance.\n\nSource: NASA APOD (30 Nov 2026).\nhttps://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/",
+  "replies": [
+   "The technical term for the event is a conjunction, and the Moon is famous for its passings near all planets and several well-known bright stars. The Moon's tilted and precessing orbit makes occultations – when it passes directly in front of part of the Seven Sisters star cluster – bunchy, with the current epoch starting in 2023 and continuing monthly until 2029.\n\nImage: Zubuyer Kaolin."
+  ],
+  "news_title": "APOD: 2026 November 30 – Supermoon Before Star Cluster"
+ },
+ {
+  "ref": "th-quiz-1130-mean-temperature-max",
+  "at": "2026-11-30 16:00",
+  "tag": "Science",
+  "poll": [
+   "Earth",
+   "Uranus",
+   "Saturn"
+  ],
+  "text": "Yesterday's answer: Mars, 3.7 m/s² at the surface (NASA Planetary Fact Sheet).\n\nToday's quiz 🌡️ Which of these planets is the hottest on average?\n\nAnswer tomorrow.",
+  "replies": [
+   "Data: NASA Planetary Fact Sheet, https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+  ],
+  "quiz": "Mean Temperature-0",
+  "answer": "Earth, 15 °C on average (NASA Planetary Fact Sheet)"
+ },
+ {
+  "ref": "th-a1130-europa-clipper-mars-flyby-gravity",
+  "at": "2026-11-30 21:00",
+  "tag": "Mars",
+  "text": "How a 12,800-Pound Spacecraft Flew 550 Miles Over Mars (NASA data)\n\nA 12,800-pound spacecraft skimmed 550 miles above Mars to reach Jupiter. And the reason for this planetary dive is stranger than the distance. NASA launched this giant probe to explore Jupiter's icy moon. To cross deep space, it needed extra speed without extra fuel.\n\nSource: NASA/JPL.\nNarration: synthetic voice; script AI-assisted, checked by a human. Full videos on YouTube: @CosmosinNumbers",
+  "replies": [
+   "Source: NASA’s Europa Clipper Zooming by Earth on Way to Jupiter’s Icy Moon: https://www.jpl.nasa.gov/news/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon"
+  ],
+  "short": "a1130-europa-clipper-mars-flyby-gravity"
  }
 ]

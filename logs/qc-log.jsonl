@@ -97,3 +97,6 @@
 {"stage": "build", "p": "threads", "ref": "th-news-1129-apod-eye-sky-milky", "ok": true, "score": 61, "errors": []}
 {"stage": "build", "p": "threads", "ref": "th-quiz-1129-gravity-min", "ok": true, "score": 75, "errors": []}
 {"stage": "build", "p": "threads", "ref": "th-a1129-barnard-68-dark-cloud", "ok": true, "score": 81, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-news-1130-apod-supermoon-before-star", "ok": true, "score": 68, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-quiz-1130-mean-temperature-max", "ok": true, "score": 80, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-a1130-europa-clipper-mars-flyby-gravity", "ok": true, "score": 100, "errors": []}

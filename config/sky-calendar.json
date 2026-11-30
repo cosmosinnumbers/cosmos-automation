@@ -6,12 +6,6 @@
  ],
  "events": [
   {
-   "date": "2026-11-24",
-   "name": "Full Moon (supermoon)",
-   "hint": "the full Moon of 24 November 2026, a supermoon: how much closer and bigger it really is",
-   "computed": true
-  },
-  {
    "date": "2026-11-30",
    "name": "Moon near Jupiter",
    "hint": "the Moon passing close to Jupiter around 30 November 2026: how to use the Moon to find the planet with your own eyes, and Jupiter's real numbers",

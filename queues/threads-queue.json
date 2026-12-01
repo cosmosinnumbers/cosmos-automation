@@ -1199,6 +1199,16 @@
   "short": "a1130-europa-clipper-mars-flyby-gravity"
  },
  {
+  "ref": "th-news-1201-apod-asteroids-didymos-dimorphos",
+  "at": "2026-12-01 12:00",
+  "tag": "Asteroids",
+  "text": "What happens to a small asteroid if you crash something into it?\n\nThat is what NASA's DART mission found out in 2022 when visiting the asteroid pair of Didymos and its target moonlet Dimorphos.\n\nSource: NASA Astronomy Picture of the Day, \"Asteroids Didymos and Dimorphos After Impact\" (1 Dec 2026).\nhttps://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/",
+  "replies": [
+   "The goal was planetary defense – to see if a potentially hazardous asteroid could be effectively deflected. Humanity learned that, indeed, sometimes it can."
+  ],
+  "news_title": "APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact"
+ },
+ {
   "ref": "th-quiz-1201-orbital-velocity-min",
   "at": "2026-12-01 16:00",
   "tag": "Science",
@@ -1213,5 +1223,15 @@
   ],
   "quiz": "Orbital Velocity-1",
   "answer": "Uranus, 6.8 km/s around the Sun (NASA Planetary Fact Sheet)"
+ },
+ {
+  "ref": "th-a1201-barnard-68-cloud-size",
+  "at": "2026-12-01 21:00",
+  "tag": "Astronomy",
+  "text": "This Dark Cloud Is 500 Light-Years Away (NASA data)\n\nThis dark cloud is about 500 light-years away. And the scale inside it is stranger than the number. Barnard 68 stretches half a light-year across in the constellation Ophiuchus. High concentrations of dust and molecular gas block all visible starlight here.\n\nSource: NASA.\nNarration: synthetic voice; script AI-assisted, checked by a human. Full videos on YouTube: @CosmosinNumbers",
+  "replies": [
+   "Source: APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud: https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/"
+  ],
+  "short": "a1201-barnard-68-cloud-size"
  }
 ]

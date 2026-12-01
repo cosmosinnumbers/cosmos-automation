@@ -560,5 +560,31 @@
   "action": "fb-reel",
   "video_url": "media/shorts/b1128-cygnus-11000-pounds-cargo-launch.mp4",
   "caption": "A Rocket Launches 11,000 Pounds of Cargo to Orbit (NASA data)\n\nFull video on YouTube: @CosmosinNumbers\n📘 LOOK UP stargazing guide: https://gum.co/u/5lo91i50 · code COSMOS9\n\nSources in the YouTube description. Synthetic voice; script drafted with AI assistance and fact-checked.\n#space #astronomy #science"
+ },
+ {
+  "ref": "sr-a1201-barnard-68-cloud-size",
+  "at": "2026-12-01 20:48",
+  "action": "ig-reel",
+  "video_url": "media/shorts/a1201-barnard-68-cloud-size.mp4",
+  "caption": "This Dark Cloud Is 500 Light-Years Away (NASA data)\n\nFull video on YouTube: @CosmosinNumbers (link in bio)\n📘 LOOK UP stargazing guide: link in bio\n\nSources in the YouTube description. Synthetic voice; script drafted with AI assistance and fact-checked.\n#space #astronomy #science"
+ },
+ {
+  "ref": "fr-a1201-barnard-68-cloud-size",
+  "at": "2026-12-01 20:48",
+  "action": "fb-reel",
+  "video_url": "media/shorts/a1201-barnard-68-cloud-size.mp4",
+  "caption": "This Dark Cloud Is 500 Light-Years Away (NASA data)\n\nFull video on YouTube: @CosmosinNumbers\n📘 LOOK UP stargazing guide: https://gum.co/u/5lo91i50\n\nSources in the YouTube description. Synthetic voice; script drafted with AI assistance and fact-checked.\n#space #astronomy #science"
+ },
+ {
+  "ref": "si-a1201-barnard-68-cloud-size",
+  "at": "2026-12-01 20:48",
+  "action": "ig-story",
+  "video_url": "media/shorts/a1201-barnard-68-cloud-size_story.mp4"
+ },
+ {
+  "ref": "sf-a1201-barnard-68-cloud-size",
+  "at": "2026-12-01 20:48",
+  "action": "fb-story",
+  "video_url": "media/shorts/a1201-barnard-68-cloud-size_story.mp4"
  }
 ]

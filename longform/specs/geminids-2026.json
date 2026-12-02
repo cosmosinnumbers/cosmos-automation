@@ -5,7 +5,7 @@
   "The Meteor Shower That Comes From a 5 km Rock",
   "Geminids 2026: When, Where and How Many You Will See"
  ],
- "description_intro": "The Geminids peak overnight between December 13 and 14, 2026, and this year the crescent Moon sets early. Up to 120 meteors an hour under perfect conditions, from an unusual parent: asteroid 3200 Phaethon, only 5.1 km across. When to go out, where to look, how long to wait, and why Geminid debris is up to 10 times denser than comet dust. Every number comes from NASA pages.",
+ "description_intro": "The Geminids peak overnight between December 13 and 14, 2026, and this year the crescent Moon sets early. Up to 120 meteors an hour under perfect conditions, from an unusual parent: asteroid 3200 Phaethon, only 5.1 km across. When to go out, where to look, how long to wait, and why Geminid debris is several times denser than comet dust. Every number comes from NASA pages.",
  "tags": [
   "geminids 2026",
   "geminid meteor shower",
@@ -81,7 +81,7 @@
    ],
    "beats": [
     {
-     "say": "What if this year's best meteor shower comes from a rock, not a comet? That is the Geminids, and the numbers behind it are strange.",
+     "say": "What if one of the year's best meteor showers comes from a rock, not a comet? That is the Geminids, and the numbers behind it are strange.",
      "show": {
       "type": "image",
       "query": "Geminid meteor shower"
@@ -397,15 +397,14 @@
      }
     },
     {
-     "say": "That makes Geminid debris up to 10 times denser than the fluffy flakes that comets leave behind.",
+     "say": "In other words, Geminid debris is several times denser than the fluffy dust flakes that comets leave behind.",
      "show": {
       "type": "kinetic",
-      "text": "UP TO 10× DENSER",
+      "text": "SEVERAL TIMES DENSER",
       "accent": [
-       "10×"
+       "DENSER"
       ]
-     },
-     "calc": "3 / 0.3 = 10"
+     }
     },
     {
      "say": "And the meteors match their reputation. The Geminids are bright and fast meteors, and they tend to be yellow in color.",
@@ -473,10 +472,10 @@
      }
     },
     {
-     "say": "So far: a rock about 5.1 kilometers wide, debris up to 10 times denser than comet dust, and up to 120 meteors an hour. But how does that compare with summer?",
+     "say": "So far: a rock about 5.1 kilometers wide, debris several times denser than comet dust, and up to 120 meteors an hour. But how does that compare with summer?",
      "show": {
       "type": "kinetic",
-      "text": "5.1 KM · 10× DENSER · 120/HOUR",
+      "text": "5.1 KM · DENSE DEBRIS · 120/HOUR",
       "accent": [
        "120/HOUR"
       ]
@@ -738,7 +737,7 @@
      }
     },
     {
-     "say": "Here is the whole plan: December 13th into the 14th, a dark spot, warm layers, and 30 minutes for your eyes.",
+     "say": "Here is the whole plan: December 13th into the 14th, a dark spot, a sleeping bag or blanket, and 30 minutes for your eyes.",
      "show": {
       "type": "kinetic",
       "text": "DEC 13–14 · DARK · 30 MIN",

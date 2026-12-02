@@ -1235,6 +1235,32 @@
   "short": "a1201-barnard-68-cloud-size"
  },
  {
+  "ref": "th-news-1202-what-up-december",
+  "at": "2026-12-02 12:00",
+  "tag": "Jupiter",
+  "text": "What’s Up: December 2026 Skywatching Tips from NASA\n\nEuropa Clipper swings past Earth, the Geminids meteor shower peaks under dark skies, and a supermoon closes out the year.\n\nSource: NASA (01 Dec 2026).",
+  "replies": [
+   "3: Europa Clipper flies past Earth for a gravity assist on its way to Jupiter.\n\nhttps://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/"
+  ],
+  "news_title": "What’s Up: December 2026 Skywatching Tips from NASA"
+ },
+ {
+  "ref": "th-quiz-1202-length-day-min",
+  "at": "2026-12-02 17:55",
+  "tag": "Science",
+  "poll": [
+   "Uranus",
+   "Saturn",
+   "Neptune"
+  ],
+  "text": "Yesterday's answer: Uranus, 6.8 km/s around the Sun (NASA Planetary Fact Sheet).\n\nToday's quiz 🕰️ Which of these planets has the shortest day?\n\nAnswer tomorrow.",
+  "replies": [
+   "Data: NASA Planetary Fact Sheet, https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+  ],
+  "quiz": "Length of Day-1",
+  "answer": "Saturn, 10.7 hours from sunrise to sunrise (NASA Planetary Fact Sheet)"
+ },
+ {
   "ref": "th-c1202-261117-clip-d",
   "at": "2026-12-02 21:00",
   "tag": "Jupiter",

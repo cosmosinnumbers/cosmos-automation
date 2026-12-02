@@ -1,0 +1,8 @@
+# written by tools/auto_clips.py: ranked by motion graphics + cross-channel learning (config/cross-weights.json)
+- {id: 261117-clip-a, start: 0.4, end: 42.5, headline: "How far your eyes can see tonight"}  # score 1.97
+- {id: 261117-clip-b, start: 65.2, end: 104.4, headline: "Moonlight is 1.3 seconds old"}  # score 1.991
+- {id: 261117-clip-c, start: 143.9, end: 185.6, headline: "The Jupiter you see is 33 minutes old"}  # score 2.004
+- {id: 261117-clip-d, start: 213.6, end: 257.1, headline: "Pleiades light is 445 years old"}  # score 2.009
+- {id: 261117-clip-e, start: 281.9, end: 327.1, headline: "See a star nursery with your naked eye"}  # score 1.855
+- {id: 261117-clip-f, start: 355.8, end: 395.1, headline: "See 2.5 million years into the past"}  # score 1.933
+- {id: 261117-clip-g, start: 430.4, end: 469.9, headline: "How to look back in time tonight"}  # score 1.814

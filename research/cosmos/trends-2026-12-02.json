@@ -1,0 +1,626 @@
+{
+ "videos": [
+  {
+   "id": "nVRrtW7EsqY",
+   "title": "NASA Again Did the IMPOSSIBLE! 1 Light Day in Space By Humans! Astronauts HAPPY! #shorts",
+   "channel": "FactTechz",
+   "published": "2026-11-22",
+   "seconds": 52,
+   "views": 8509387,
+   "views_per_day": 945487,
+   "engagement": 0.0312,
+   "acceleration": -0.106,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "light_speed",
+   "emoji": false
+  },
+  {
+   "id": "QsHQxRlBy6Y",
+   "title": "Something Weird is Happening Inside Earth | Dhruv Rathee",
+   "channel": "Dhruv Rathee",
+   "published": "2026-11-13",
+   "seconds": 1360,
+   "views": 16840526,
+   "views_per_day": 935584,
+   "engagement": 0.0126,
+   "acceleration": -0.052,
+   "format": "other",
+   "hook": "other",
+   "theme": "earth",
+   "emoji": false
+  },
+  {
+   "id": "opHe7ElRcI8",
+   "title": "The Jupiter 2011 Incident",
+   "channel": "AI Shenanigans",
+   "published": "2026-11-24",
+   "seconds": 193,
+   "views": 4551910,
+   "views_per_day": 650272,
+   "engagement": 0.0164,
+   "acceleration": -0.142,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "jupiter",
+   "emoji": false
+  },
+  {
+   "id": "wQZPZCY30hQ",
+   "title": "Last Words Of Lady Pilot",
+   "channel": "Facts' Mine",
+   "published": "2026-11-05",
+   "seconds": 63,
+   "views": 15331253,
+   "views_per_day": 589663,
+   "engagement": 0.034,
+   "acceleration": -0.032,
+   "format": "other",
+   "hook": "other",
+   "theme": "other",
+   "emoji": false
+  },
+  {
+   "id": "wls9nP1Eu1w",
+   "title": "JUPITER vs STEPHENSON 2-18 vs TON 618! 💀 / Size Comparison #space #jupiter #ton618 #universe #earth",
+   "channel": "Dark Explain",
+   "published": "2026-11-27",
+   "seconds": 29,
+   "views": 1464407,
+   "views_per_day": 366101,
+   "engagement": 0.0106,
+   "acceleration": -0.221,
+   "format": "scale_zoom",
+   "hook": "extreme_number",
+   "theme": "jupiter",
+   "emoji": true
+  },
+  {
+   "id": "QbQRLBK2YOk",
+   "title": "What If We Launched All Earth's Trash Into Space? 🚀🌍😳 #shorts #facts",
+   "channel": "The Lake facto",
+   "published": "2026-11-28",
+   "seconds": 39,
+   "views": 995019,
+   "views_per_day": 331673,
+   "engagement": 0.0,
+   "acceleration": -0.257,
+   "format": "other",
+   "hook": "question",
+   "theme": "earth",
+   "emoji": true
+  },
+  {
+   "id": "uiiSWRsRI8Q",
+   "title": "The Man Who Jumped From Space😱",
+   "channel": "Seren Explains",
+   "published": "2026-11-12",
+   "seconds": 92,
+   "views": 5752679,
+   "views_per_day": 302772,
+   "engagement": 0.0167,
+   "acceleration": -0.003,
+   "format": "other",
+   "hook": "other",
+   "theme": "other",
+   "emoji": true
+  },
+  {
+   "id": "NiVGpee8M7s",
+   "title": "What Voyager 1 Found Beyond the Edge of Our Solar System",
+   "channel": "Astrum",
+   "published": "2026-11-18",
+   "seconds": 1885,
+   "views": 3123369,
+   "views_per_day": 240259,
+   "engagement": 0.0069,
+   "acceleration": -0.055,
+   "format": "news_angle",
+   "hook": "extreme_number",
+   "theme": "solar_system",
+   "emoji": false
+  },
+  {
+   "id": "2GfvEWiy4J8",
+   "title": "Nasa crashed a spacecraft into an asteroid to veer it off course. Did it work? | BBC News",
+   "channel": "BBC News",
+   "published": "2026-11-25",
+   "seconds": 184,
+   "views": 1266855,
+   "views_per_day": 211142,
+   "engagement": 0.0039,
+   "acceleration": -0.158,
+   "format": "mission_glitch",
+   "hook": "question",
+   "theme": "small_bodies",
+   "emoji": false
+  },
+  {
+   "id": "hL4MoP8Sw90",
+   "title": "Our Sun Looks Tiny Here!💀☝",
+   "channel": "Astrryy",
+   "published": "2026-11-28",
+   "seconds": 31,
+   "views": 549274,
+   "views_per_day": 183091,
+   "engagement": 0.0013,
+   "acceleration": -0.329,
+   "format": "other",
+   "hook": "other",
+   "theme": "sun",
+   "emoji": true
+  },
+  {
+   "id": "_GcbCHFa_qE",
+   "title": "Voyager 1 Is Now So Far, You'd See Earth as It Was 24 Hours Ago",
+   "channel": "Bulb to Big Bang",
+   "published": "2026-11-18",
+   "seconds": 178,
+   "views": 2348272,
+   "views_per_day": 180636,
+   "engagement": 0.0304,
+   "acceleration": null,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "earth",
+   "emoji": false
+  },
+  {
+   "id": "DrtNtPHYkR8",
+   "title": "How NASA Saved a Probe With Four Broken Engines",
+   "channel": "Beyond",
+   "published": "2026-12-01",
+   "seconds": 102,
+   "views": 173971,
+   "views_per_day": 173971,
+   "engagement": 0.0106,
+   "acceleration": null,
+   "format": "mission_glitch",
+   "hook": "question",
+   "theme": "other",
+   "emoji": false
+  },
+  {
+   "id": "vzNq8kCQioU",
+   "title": "The Last Soviet Citizen",
+   "channel": "Voggle",
+   "published": "2026-11-14",
+   "seconds": 158,
+   "views": 2739854,
+   "views_per_day": 161167,
+   "engagement": 0.0458,
+   "acceleration": -0.048,
+   "format": "other",
+   "hook": "other",
+   "theme": "other",
+   "emoji": false
+  },
+  {
+   "id": "RrLa_4tJZGE",
+   "title": "😱 चाँद की 3 सबसे अजीब घटनाएँ! #MoonFacts #SpaceMysteries #AmazingFacts #SpaceFacts #Shorts",
+   "channel": "JayDoc",
+   "published": "2026-11-14",
+   "seconds": 69,
+   "views": 2684960,
+   "views_per_day": 157938,
+   "engagement": 0.0001,
+   "acceleration": -0.017,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "other",
+   "emoji": true
+  },
+  {
+   "id": "FJiA7gLKxCE",
+   "title": "The Spacecraft That Never Came Back! 😱",
+   "channel": "Kronical",
+   "published": "2026-11-22",
+   "seconds": 37,
+   "views": 1163330,
+   "views_per_day": 129258,
+   "engagement": 0.0001,
+   "acceleration": null,
+   "format": "other",
+   "hook": "other",
+   "theme": "other",
+   "emoji": true
+  },
+  {
+   "id": "PV9qrf-729o",
+   "title": "4th Dimension Mein Jane Ka Rasta?🤯 #science #physics #universe",
+   "channel": "Shukla ji",
+   "published": "2026-11-21",
+   "seconds": 116,
+   "views": 1235680,
+   "views_per_day": 123568,
+   "engagement": 0.0279,
+   "acceleration": -0.094,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "galaxy",
+   "emoji": true
+  },
+  {
+   "id": "LpkbPohDICw",
+   "title": "November's Epic Sky Events 💀 #space #earth #shorts",
+   "channel": "AstroPlanet",
+   "published": "2026-11-03",
+   "seconds": 27,
+   "views": 3129798,
+   "views_per_day": 111778,
+   "engagement": 0.0147,
+   "acceleration": -0.035,
+   "format": "other",
+   "hook": "other",
+   "theme": "earth",
+   "emoji": true
+  },
+  {
+   "id": "LR91hK_smqY",
+   "title": "Someone Drilled a Hole in a Spaceship",
+   "channel": "Past the Blue",
+   "published": "2026-11-12",
+   "seconds": 71,
+   "views": 2111012,
+   "views_per_day": 111105,
+   "engagement": 0.0196,
+   "acceleration": -0.037,
+   "format": "other",
+   "hook": "other",
+   "theme": "other",
+   "emoji": false
+  },
+  {
+   "id": "NxnN30MUoaA",
+   "title": "Which planet has the most moons? 🪐 (Venus has 0 😭) #space  #shorts",
+   "channel": "susballs",
+   "published": "2026-11-03",
+   "seconds": 7,
+   "views": 3023214,
+   "views_per_day": 107971,
+   "engagement": 0.0046,
+   "acceleration": -0.018,
+   "format": "quiz_guess",
+   "hook": "extreme_number",
+   "theme": "venus",
+   "emoji": true
+  },
+  {
+   "id": "-Uqzd88AhGY",
+   "title": "Voyager 1 Becomes the First Object to Pass One Light-Day from Earth 🚀",
+   "channel": "The Silent Universe",
+   "published": "2026-11-17",
+   "seconds": 92,
+   "views": 1497640,
+   "views_per_day": 106974,
+   "engagement": 0.0003,
+   "acceleration": -0.071,
+   "format": "news_angle",
+   "hook": "extreme_number",
+   "theme": "earth",
+   "emoji": true
+  },
+  {
+   "id": "6XfXc9zF7DA",
+   "title": "Astronomical events in November 2026😲 (Part 2) #shorts #astronomicalevents #space #helpyn",
+   "channel": "Helpyn Facts'",
+   "published": "2026-11-07",
+   "seconds": 58,
+   "views": 2390379,
+   "views_per_day": 95615,
+   "engagement": 0.0001,
+   "acceleration": -0.079,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "other",
+   "emoji": true
+  },
+  {
+   "id": "gTpn5Whu2ao",
+   "title": "SPACEX CAUGHT A STARSHIP! - SpaceX Starship Flight 15",
+   "channel": "NASASpaceflight",
+   "published": "2026-11-14",
+   "seconds": 19305,
+   "views": 1595083,
+   "views_per_day": 93828,
+   "engagement": 0.0142,
+   "acceleration": -0.117,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "spaceflight",
+   "emoji": false
+  },
+  {
+   "id": "FIMRiDi3kfE",
+   "title": "Earth Becomes a Black Hole! 🌍🌀#Earth #BlackHole #SpaceFacts #ScienceFacts #WhatIf",
+   "channel": "SibtainVlogging_fact",
+   "published": "2026-11-23",
+   "seconds": 91,
+   "views": 736108,
+   "views_per_day": 92013,
+   "engagement": 0.0001,
+   "acceleration": -0.124,
+   "format": "other",
+   "hook": "other",
+   "theme": "black_hole",
+   "emoji": true
+  },
+  {
+   "id": "Yx7cZrZH9M4",
+   "title": "Did NASA lose the technology to go to the moon? #Space #science #conspiracy #debunk #stem",
+   "channel": "ASTRO ALEXANDRA",
+   "published": "2026-11-16",
+   "seconds": 119,
+   "views": 1348279,
+   "views_per_day": 89885,
+   "engagement": 0.0499,
+   "acceleration": -0.122,
+   "format": "other",
+   "hook": "question",
+   "theme": "moon",
+   "emoji": false
+  },
+  {
+   "id": "Hxk8pTWURNw",
+   "title": "JWST Just Found A Black Hole Inside A Star",
+   "channel": "AstroKobi",
+   "published": "2026-11-09",
+   "seconds": 1336,
+   "views": 1789275,
+   "views_per_day": 81330,
+   "engagement": 0.0086,
+   "acceleration": -0.084,
+   "format": "survive_x",
+   "hook": "other",
+   "theme": "black_hole",
+   "emoji": false
+  }
+ ],
+ "formats": {
+  "other": {
+   "score": 16.07,
+   "videos": 18,
+   "accelerating": false,
+   "engagement": 0.0175,
+   "ours_7d": 3,
+   "examples": [
+    "NASA Again Did the IMPOSSIBLE! 1 Light Day in Space By Humans! Astronauts HAPPY! #shorts",
+    "Something Weird is Happening Inside Earth | Dhruv Rathee"
+   ]
+  },
+  "mission_glitch": {
+   "score": 2.39,
+   "videos": 2,
+   "accelerating": false,
+   "engagement": 0.0072,
+   "ours_7d": 0,
+   "examples": [
+    "Nasa crashed a spacecraft into an asteroid to veer it off course. Did it work? | BBC News",
+    "How NASA Saved a Probe With Four Broken Engines"
+   ]
+  },
+  "scale_zoom": {
+   "score": 2.27,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0106,
+   "ours_7d": 1,
+   "examples": [
+    "JUPITER vs STEPHENSON 2-18 vs TON 618! 💀 / Size Comparison #space #jupiter #ton618 #universe #earth"
+   ]
+  },
+  "news_angle": {
+   "score": 2.15,
+   "videos": 2,
+   "accelerating": false,
+   "engagement": 0.0036,
+   "ours_7d": 0,
+   "examples": [
+    "What Voyager 1 Found Beyond the Edge of Our Solar System",
+    "Voyager 1 Becomes the First Object to Pass One Light-Day from Earth 🚀"
+   ]
+  },
+  "quiz_guess": {
+   "score": 0.67,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0046,
+   "ours_7d": 0,
+   "examples": [
+    "Which planet has the most moons? 🪐 (Venus has 0 😭) #space  #shorts"
+   ]
+  },
+  "survive_x": {
+   "score": 0.5,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0086,
+   "ours_7d": 0,
+   "examples": [
+    "JWST Just Found A Black Hole Inside A Star"
+   ]
+  }
+ },
+ "hooks": {
+  "extreme_number": {
+   "score": 19.04,
+   "videos": 11,
+   "accelerating": false,
+   "engagement": 0.013,
+   "ours_7d": null,
+   "examples": [
+    "NASA Again Did the IMPOSSIBLE! 1 Light Day in Space By Humans! Astronauts HAPPY! #shorts",
+    "The Jupiter 2011 Incident"
+   ]
+  },
+  "other": {
+   "score": 16.74,
+   "videos": 10,
+   "accelerating": false,
+   "engagement": 0.0154,
+   "ours_7d": null,
+   "examples": [
+    "Something Weird is Happening Inside Earth | Dhruv Rathee",
+    "Last Words Of Lady Pilot"
+   ]
+  },
+  "question": {
+   "score": 5.01,
+   "videos": 4,
+   "accelerating": false,
+   "engagement": 0.0161,
+   "ours_7d": null,
+   "examples": [
+    "What If We Launched All Earth's Trash Into Space? 🚀🌍😳 #shorts #facts",
+    "Nasa crashed a spacecraft into an asteroid to veer it off course. Did it work? | BBC News"
+   ]
+  }
+ },
+ "themes": {
+  "other": {
+   "score": 10.68,
+   "videos": 8,
+   "accelerating": false,
+   "engagement": 0.0159,
+   "ours_7d": null,
+   "examples": [
+    "Last Words Of Lady Pilot",
+    "The Man Who Jumped From Space😱"
+   ]
+  },
+  "earth": {
+   "score": 10.34,
+   "videos": 5,
+   "accelerating": false,
+   "engagement": 0.0116,
+   "ours_7d": null,
+   "examples": [
+    "Something Weird is Happening Inside Earth | Dhruv Rathee",
+    "What If We Launched All Earth's Trash Into Space? 🚀🌍😳 #shorts #facts"
+   ]
+  },
+  "jupiter": {
+   "score": 6.31,
+   "videos": 2,
+   "accelerating": false,
+   "engagement": 0.0135,
+   "ours_7d": null,
+   "examples": [
+    "The Jupiter 2011 Incident",
+    "JUPITER vs STEPHENSON 2-18 vs TON 618! 💀 / Size Comparison #space #jupiter #ton618 #universe #earth"
+   ]
+  },
+  "light_speed": {
+   "score": 5.87,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0312,
+   "ours_7d": null,
+   "examples": [
+    "NASA Again Did the IMPOSSIBLE! 1 Light Day in Space By Humans! Astronauts HAPPY! #shorts"
+   ]
+  },
+  "solar_system": {
+   "score": 1.49,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0069,
+   "ours_7d": null,
+   "examples": [
+    "What Voyager 1 Found Beyond the Edge of Our Solar System"
+   ]
+  },
+  "small_bodies": {
+   "score": 1.31,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0039,
+   "ours_7d": null,
+   "examples": [
+    "Nasa crashed a spacecraft into an asteroid to veer it off course. Did it work? | BBC News"
+   ]
+  },
+  "sun": {
+   "score": 1.14,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0013,
+   "ours_7d": null,
+   "examples": [
+    "Our Sun Looks Tiny Here!💀☝"
+   ]
+  },
+  "black_hole": {
+   "score": 1.08,
+   "videos": 2,
+   "accelerating": false,
+   "engagement": 0.0043,
+   "ours_7d": null,
+   "examples": [
+    "Earth Becomes a Black Hole! 🌍🌀#Earth #BlackHole #SpaceFacts #ScienceFacts #WhatIf",
+    "JWST Just Found A Black Hole Inside A Star"
+   ]
+  },
+  "galaxy": {
+   "score": 0.77,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0279,
+   "ours_7d": null,
+   "examples": [
+    "4th Dimension Mein Jane Ka Rasta?🤯 #science #physics #universe"
+   ]
+  },
+  "venus": {
+   "score": 0.67,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0046,
+   "ours_7d": null,
+   "examples": [
+    "Which planet has the most moons? 🪐 (Venus has 0 😭) #space  #shorts"
+   ]
+  },
+  "spaceflight": {
+   "score": 0.58,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0142,
+   "ours_7d": null,
+   "examples": [
+    "SPACEX CAUGHT A STARSHIP! - SpaceX Starship Flight 15"
+   ]
+  },
+  "moon": {
+   "score": 0.56,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0499,
+   "ours_7d": null,
+   "examples": [
+    "Did NASA lose the technology to go to the moon? #Space #science #conspiracy #debunk #stem"
+   ]
+  }
+ },
+ "short_share": 0.76,
+ "audience_questions": [
+  "Ye voyager ka redio signal limit kitnay km ?",
+  "Mere chomu bhai, is mein Einstein aur Hawking ki aatma ko rulane wali kya baat thi?",
+  "Communication kaise hua Etna dur se..???",
+  "How did you get connection from that far distance?",
+  "I have a suggestion. How can we listen to your videos in other Indian regional languages ?",
+  "When is AI BOOTCAMP coming where you will be teaching us how to create apps and games????",
+  "dude why does this sound so real!?",
+  "Phoenix a:Can i join?",
+  "30,000 YEARS to travel through The Oort Cloud ???"
+ ],
+ "instagram_median_likes": {
+  "CAROUSEL_ALBUM": 12451.0,
+  "IMAGE": 10213.0
+ },
+ "median_views_per_day": 161167,
+ "niche": "cosmos",
+ "date": "2026-12-02",
+ "source": "2026-W49.json",
+ "sky": []
+}

@@ -976,9 +976,10 @@ def nasa_asset(query: str, media: str, vdir: Path, key: str, taken: set) -> str 
             continue
         # 02/12/2026 Geminids: the video search gave monthly "What's Up" shows (a presenter, other topics), mission
         # reels and unrelated clips (a CubeSat deployment for "meteor over mountains"): the subject must be named
-        # in the item, and no talking heads / reels
+        # in the item, and no talking heads / reels (title only: BAD_VISUAL has "press", "report", which descriptions
+        # are full of, e.g. "impressive")
         meta = f"{d.get('title', '')} {d.get('description', '')[:600]}"
-        if a.BAD_VISUAL.search(meta) or JUNK_VIDEO.search(meta) or (words and not any(w in meta.lower() for w in words)):
+        if a.BAD_VISUAL.search(d.get("title", "")) or JUNK_VIDEO.search(d.get("title", "")) or (words and not any(w in meta.lower() for w in words)):
             continue
         try:
             if media == "video":

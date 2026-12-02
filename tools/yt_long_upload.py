@@ -275,6 +275,10 @@ def captions_only(vid: str, tag: str) -> None:
     vid_id = tag[3:]
     with tempfile.TemporaryDirectory() as d:
         gh("release", "download", tag, "--repo", REPO, "-p", f"{vid_id}.*.srt", "-D", d)
+        # tracks translated by hand (02/12/2026: the free writers had no quota) live in the repo
+        import shutil
+        for f in sorted((Path(__file__).resolve().parents[1] / "longform" / vid_id / "captions").glob(f"{vid_id}.*.srt")):
+            shutil.copy(f, Path(d) / f.name)
         found = sorted(p.name for p in Path(d).glob("*.srt"))
         print(f"{tag}: {found or 'no translated captions in the release'}")
         if DRY or not found:

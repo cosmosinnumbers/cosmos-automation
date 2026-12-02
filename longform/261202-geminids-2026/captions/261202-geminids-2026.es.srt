@@ -1,0 +1,619 @@
+1
+00:00:00,400 --> 00:00:04,173
+¿Y si una de las mejores lluvias de meteoros del año viniera de una roca, no de un cometa?
+
+2
+00:00:04,453 --> 00:00:07,668
+Son las Gemínidas, y los números detrás de ellas son extraños.
+
+3
+00:00:07,948 --> 00:00:12,626
+Las Gemínidas alcanzan su pico la noche del 13 al 14 de diciembre, con meteoros brillantes
+
+4
+00:00:12,626 --> 00:00:14,403
+posibles en todo el cielo.
+
+5
+00:00:14,683 --> 00:00:19,660
+En condiciones perfectas, durante el pico, se pueden ver 120 meteoros Gemínidas por
+
+6
+00:00:19,660 --> 00:00:19,979
+hora.
+
+7
+00:00:20,259 --> 00:00:24,780
+Haz la cuenta: son unos dos meteoros por minuto, de media, si tu cielo
+
+8
+00:00:24,780 --> 00:00:25,581
+es realmente oscuro.
+
+9
+00:00:25,861 --> 00:00:27,356
+Y este año el momento es favorable.
+
+10
+00:00:27,636 --> 00:00:31,891
+La Luna creciente se pone temprano por la tarde, dejando cielos más oscuros y
+
+11
+00:00:31,891 --> 00:00:33,706
+condiciones ideales para ver meteoros.
+
+12
+00:00:33,986 --> 00:00:35,158
+Ahora la parte extraña.
+
+13
+00:00:35,438 --> 00:00:37,763
+La mayoría de las lluvias de meteoros vienen de restos de cometas.
+
+14
+00:00:38,043 --> 00:00:39,391
+Las Gemínidas son distintas.
+
+15
+00:00:39,671 --> 00:00:45,048
+Sus diminutos restos vienen de un objeto parecido a un asteroide llamado 3200
+
+16
+00:00:45,048 --> 00:00:48,304
+Faetón, de solo unos 5.1 kilómetros de ancho.
+
+17
+00:00:48,584 --> 00:00:52,068
+Entonces, ¿cómo llena una roca tan pequeña tu cielo de meteoros cada diciembre?
+
+18
+00:00:52,348 --> 00:00:53,777
+Guarda esa pregunta.
+
+19
+00:00:54,057 --> 00:00:57,841
+Al final sabrás cuándo salir, dónde mirar, cuánto esperar y
+
+20
+00:00:57,841 --> 00:00:59,633
+qué es realmente cada estela de luz.
+
+21
+00:01:00,483 --> 00:01:01,613
+Empecemos por lo básico.
+
+22
+00:01:01,893 --> 00:01:03,306
+¿Qué es realmente una estrella fugaz?
+
+23
+00:01:03,586 --> 00:01:06,011
+Es una roca espacial que se quema en nuestra atmósfera.
+
+24
+00:01:06,291 --> 00:01:11,019
+En el espacio estas rocas se llaman meteoroides, y van desde granos de
+
+25
+00:01:11,019 --> 00:01:12,615
+polvo hasta pequeños asteroides.
+
+26
+00:01:12,895 --> 00:01:14,733
+Y hay mucho más de lo que crees.
+
+27
+00:01:15,013 --> 00:01:20,262
+Los científicos estiman que unos 44,000 kilogramos de material meteórico caen sobre la
+
+28
+00:01:20,262 --> 00:01:21,259
+Tierra cada día.
+
+29
+00:01:21,539 --> 00:01:26,202
+En un año eso suma unos 16 millones de kilogramos de polvo y
+
+30
+00:01:26,202 --> 00:01:26,505
+roca espacial.
+
+31
+00:01:26,785 --> 00:01:29,495
+Casi todo se vaporiza en nuestra atmósfera.
+
+32
+00:01:29,775 --> 00:01:33,114
+Cualquier noche despejada se suelen ver varios meteoros por hora.
+
+33
+00:01:33,394 --> 00:01:37,531
+Una lluvia de meteoros ocurre cuando la Tierra atraviesa una estela de restos de polvo, y
+
+34
+00:01:37,531 --> 00:01:39,016
+el número de meteoros se dispara.
+
+35
+00:01:39,296 --> 00:01:43,155
+Cuando un trozo sobrevive al viaje y llega al suelo, se convierte en meteorito.
+
+36
+00:01:43,435 --> 00:01:47,422
+Normalmente llega al suelo menos del 5% del objeto original.
+
+37
+00:01:47,702 --> 00:01:52,095
+De los meteoritos cuyo origen conocemos, el 99.8% viene de asteroides.
+
+38
+00:01:52,375 --> 00:01:55,879
+El 0.2% restante se reparte entre Marte y la Luna.
+
+39
+00:01:56,159 --> 00:01:57,997
+¿Podría una Gemínida llegar al suelo?
+
+40
+00:01:58,277 --> 00:01:59,303
+En teoría, sí.
+
+41
+00:01:59,583 --> 00:02:02,454
+Pero ningún meteorito se ha relacionado con ellas de forma definitiva.
+
+42
+00:02:02,734 --> 00:02:07,982
+Hasta ahora: las estrellas fugaces son rocas espaciales que caen, unos 44,000 kilogramos al día.
+
+43
+00:02:08,262 --> 00:02:10,369
+Pero ¿por qué la lluvia de diciembre es tan distinta?
+
+44
+00:02:11,219 --> 00:02:12,182
+Aquí está el giro.
+
+45
+00:02:12,462 --> 00:02:17,997
+A diferencia de la mayoría de las lluvias, que nacen de cometas, las Gemínidas nacen
+
+46
+00:02:17,997 --> 00:02:20,239
+de un asteroide: 3200 Faetón.
+
+47
+00:02:20,519 --> 00:02:26,371
+Fue descubierto el 11 de octubre de 1983 por el satélite astronómico infrarrojo IRAS.
+
+48
+00:02:26,651 --> 00:02:31,276
+Más tarde, el astrónomo Fred Whipple se dio cuenta de que este pequeño objeto es el origen
+
+49
+00:02:31,276 --> 00:02:32,447
+de los meteoros Gemínidas.
+
+50
+00:02:32,727 --> 00:02:37,955
+Y es realmente pequeño: su diámetro mide solo 3.17 millas, o 5.10
+
+51
+00:02:37,955 --> 00:02:39,374
+kilómetros.
+
+52
+00:02:39,654 --> 00:02:42,840
+Compáralo con el cometa Swift-Tuttle, el padre de las Perseidas.
+
+53
+00:02:43,120 --> 00:02:45,664
+Su núcleo mide 26 kilómetros.
+
+54
+00:02:45,944 --> 00:02:50,569
+Faetón tarda 1.4 años en dar una vuelta al Sol, en una órbita muy elíptica,
+
+55
+00:02:50,569 --> 00:02:51,677
+parecida a la de un cometa.
+
+56
+00:02:51,957 --> 00:02:55,588
+Son unos 511 días por cada vuelta al Sol.
+
+57
+00:02:55,868 --> 00:03:00,241
+Como se acerca tanto al Sol, lleva el nombre de Faetón, que en el mito
+
+58
+00:03:00,241 --> 00:03:02,428
+griego condujo el carro del dios del Sol, Helios.
+
+59
+00:03:02,708 --> 00:03:04,054
+Entonces, ¿es realmente un asteroide?
+
+60
+00:03:04,334 --> 00:03:08,751
+Cuando pasa junto al Sol no desarrolla cola de cometa, y su espectro
+
+61
+00:03:08,751 --> 00:03:10,261
+se parece al de un asteroide rocoso.
+
+62
+00:03:10,541 --> 00:03:12,249
+Aun así, sus trozos también son raros.
+
+63
+00:03:12,529 --> 00:03:16,507
+¿Qué crees que es más denso: el polvo de cometa o los trozos que se convierten en Gemínidas?
+
+64
+00:03:17,357 --> 00:03:21,698
+La respuesta: los trozos que se desprenden y forman los meteoroides Gemínidas tienen una
+
+65
+00:03:21,698 --> 00:03:24,374
+densidad de 2 a 3 gramos por centímetro cúbico.
+
+66
+00:03:24,654 --> 00:03:27,053
+Las escamas de polvo de cometa: unos 0.3.
+
+67
+00:03:27,333 --> 00:03:31,715
+Es decir, los restos de las Gemínidas son varias veces más densos que las esponjosas escamas
+
+68
+00:03:31,715 --> 00:03:33,585
+de polvo que dejan los cometas.
+
+69
+00:03:33,865 --> 00:03:35,900
+Y los meteoros están a la altura de su fama.
+
+70
+00:03:36,180 --> 00:03:40,220
+Las Gemínidas son meteoros brillantes y rápidos, y suelen ser de color amarillo.
+
+71
+00:03:40,500 --> 00:03:41,539
+Entonces, ¿qué es Faetón?
+
+72
+00:03:41,819 --> 00:03:46,379
+Es posible que sea un cometa muerto, o un nuevo tipo de objeto que los astrónomos llaman
+
+73
+00:03:46,379 --> 00:03:47,120
+cometa rocoso.
+
+74
+00:03:47,400 --> 00:03:50,100
+Su órbita parecida a la de un cometa respalda esa idea.
+
+75
+00:03:50,380 --> 00:03:53,300
+Pero los científicos no saben con certeza cómo clasificar a Faetón.
+
+76
+00:03:53,580 --> 00:03:55,195
+Aquí va una pregunta para los comentarios.
+
+77
+00:03:55,475 --> 00:03:57,705
+¿Faetón es un asteroide o un cometa muerto?
+
+78
+00:03:57,985 --> 00:03:58,785
+¿Tú qué opinas?
+
+79
+00:03:59,065 --> 00:04:01,557
+La propia lluvia también ha cambiado con el tiempo.
+
+80
+00:04:01,837 --> 00:04:05,368
+Las Gemínidas empezaron a aparecer a mediados del 1800.
+
+81
+00:04:05,648 --> 00:04:09,716
+Las primeras lluvias no eran notables, con solo 10 a 20 meteoros por
+
+82
+00:04:09,716 --> 00:04:09,984
+hora.
+
+83
+00:04:10,264 --> 00:04:13,895
+Hoy, en condiciones perfectas, el pico puede llegar a 120.
+
+84
+00:04:14,175 --> 00:04:18,119
+Desde entonces, las Gemínidas se han convertido en una de las principales lluvias de meteoros
+
+85
+00:04:18,119 --> 00:04:19,185
+del año.
+
+86
+00:04:19,465 --> 00:04:25,341
+Hasta ahora: una roca de unos 5.1 kilómetros, restos varias veces más densos que el polvo
+
+87
+00:04:25,341 --> 00:04:27,985
+de cometa, y hasta 120 meteoros por hora.
+
+88
+00:04:28,265 --> 00:04:29,769
+Pero ¿cómo se compara con el verano?
+
+89
+00:04:30,619 --> 00:04:35,029
+Las Perseidas de agosto son la lluvia de meteoros más popular del año, con
+
+90
+00:04:35,029 --> 00:04:37,264
+unos 50 a 100 meteoros por hora.
+
+91
+00:04:37,544 --> 00:04:42,466
+En condiciones perfectas, las Gemínidas pueden llegar a 120 por hora, así que en una noche
+
+92
+00:04:42,466 --> 00:04:44,233
+perfecta diciembre gana a agosto.
+
+93
+00:04:44,513 --> 00:04:49,609
+Las Perseidas vienen del cometa Swift-Tuttle, que tarda 133 años en dar una vuelta al
+
+94
+00:04:49,609 --> 00:04:50,205
+Sol.
+
+95
+00:04:50,485 --> 00:04:52,600
+A Faetón le bastan 1.4 años.
+
+96
+00:04:52,880 --> 00:04:54,822
+Dos padres, dos relojes muy distintos.
+
+97
+00:04:55,102 --> 00:04:59,231
+Si quieres ayuda para encontrar Géminis y las demás constelaciones, nuestra guía para principiantes
+
+98
+00:04:59,231 --> 00:05:02,164
+LOOK UP está hecha para noches como esta.
+
+99
+00:05:02,444 --> 00:05:03,909
+El enlace está en la descripción.
+
+100
+00:05:04,189 --> 00:05:05,966
+Hay otra diferencia: la comodidad.
+
+101
+00:05:06,246 --> 00:05:08,819
+Las Perseidas llegan con las cálidas noches de verano.
+
+102
+00:05:09,099 --> 00:05:13,435
+Las Gemínidas llegan con el frío del invierno, así que lleva un saco de dormir, una manta
+
+103
+00:05:13,435 --> 00:05:14,313
+o una tumbona.
+
+104
+00:05:14,593 --> 00:05:17,063
+La buena noticia: esta lluvia no te hace esperar.
+
+105
+00:05:17,343 --> 00:05:19,383
+Empieza hacia las 9 o las 10 de la noche.
+
+106
+00:05:19,663 --> 00:05:23,567
+Por eso se considera una de las mejores oportunidades para los más jóvenes,
+
+107
+00:05:23,567 --> 00:05:25,494
+que no tienen que quedarse despiertos hasta el amanecer.
+
+108
+00:05:25,774 --> 00:05:30,322
+Y gracias a un máximo amplio de casi 24 horas, las Gemínidas se ven en todo
+
+109
+00:05:30,322 --> 00:05:30,913
+el mundo.
+
+110
+00:05:31,193 --> 00:05:32,606
+Entonces, ¿hacia dónde debes mirar exactamente?
+
+111
+00:05:33,456 --> 00:05:37,227
+Los meteoros parecen salir de la constelación de Géminis, los Gemelos.
+
+112
+00:05:37,507 --> 00:05:39,694
+Ese punto del cielo se llama radiante.
+
+113
+00:05:39,974 --> 00:05:41,773
+Pero no tienes que mirar directamente a Géminis.
+
+114
+00:05:42,053 --> 00:05:44,245
+Los meteoros se ven en todo el cielo nocturno.
+
+115
+00:05:44,525 --> 00:05:48,620
+Busca un lugar lejos de las luces de la ciudad y de las farolas, con una vista amplia
+
+116
+00:05:48,620 --> 00:05:49,190
+del cielo.
+
+117
+00:05:49,470 --> 00:05:53,608
+Túmbate boca arriba con los pies hacia el sur y abarca todo el
+
+118
+00:05:53,608 --> 00:05:54,468
+cielo que puedas.
+
+119
+00:05:54,748 --> 00:05:55,394
+Luego espera.
+
+120
+00:05:55,674 --> 00:05:59,765
+Tras unos 30 minutos a oscuras, tus ojos se adaptan y empezarás a
+
+121
+00:05:59,765 --> 00:06:00,394
+ver meteoros.
+
+122
+00:06:00,674 --> 00:06:04,276
+¿Puedes quedarte a oscuras, sin mirar el móvil, durante esos 30 minutos?
+
+123
+00:06:04,556 --> 00:06:05,284
+Ten paciencia.
+
+124
+00:06:05,564 --> 00:06:10,032
+El espectáculo dura hasta el amanecer, y las Gemínidas se ven mejor de noche y en las
+
+125
+00:06:10,032 --> 00:06:10,814
+horas antes del alba.
+
+126
+00:06:11,094 --> 00:06:16,178
+Un plan sencillo de la guía de la NASA del cielo de 2026: sal justo después de
+
+127
+00:06:16,178 --> 00:06:17,737
+medianoche para verlas.
+
+128
+00:06:18,017 --> 00:06:19,624
+Las largas noches de diciembre también ayudan.
+
+129
+00:06:19,904 --> 00:06:24,390
+El 21 de diciembre, el solsticio de invierno trae al hemisferio norte la noche más larga
+
+130
+00:06:24,390 --> 00:06:25,399
+del año.
+
+131
+00:06:25,679 --> 00:06:29,636
+Y recuerda la ventaja de este año: la Luna creciente se pone temprano por la
+
+132
+00:06:29,636 --> 00:06:31,889
+tarde, así que las horas oscuras son tuyas.
+
+133
+00:06:32,169 --> 00:06:37,093
+Hasta ahora: Géminis es solo el radiante, tus ojos necesitan unos 30 minutos, y el
+
+134
+00:06:37,093 --> 00:06:38,518
+espectáculo dura hasta el amanecer.
+
+135
+00:06:38,798 --> 00:06:40,265
+Pero ¿qué estás viendo realmente?
+
+136
+00:06:41,115 --> 00:06:45,133
+Cada año la Tierra atraviesa la estela de restos de Faetón, y los trozos chocan
+
+137
+00:06:45,133 --> 00:06:47,039
+con nuestra atmósfera y se desintegran.
+
+138
+00:06:47,319 --> 00:06:51,872
+Cada uno se convierte en una estela ardiente y colorida, y por eso las Gemínidas vuelven
+
+139
+00:06:51,872 --> 00:06:52,783
+cada diciembre.
+
+140
+00:06:53,063 --> 00:06:57,887
+Algunos meteoritos hallados en la Tierra tienen hasta 4.6 mil millones de años, restos de los
+
+141
+00:06:57,887 --> 00:07:00,330
+materiales originales que formaron los planetas.
+
+142
+00:07:00,610 --> 00:07:05,362
+Cuando ves una Gemínida, estás viendo uno de los trozos que se desprendieron
+
+143
+00:07:05,362 --> 00:07:08,773
+de 3200 Faetón, un objeto que podría ser un cometa muerto.
+
+144
+00:07:09,053 --> 00:07:13,977
+Este es el plan completo: del 13 al 14 de diciembre, un lugar oscuro, un saco de dormir
+
+145
+00:07:13,977 --> 00:07:16,500
+o una manta, y 30 minutos para tus ojos.
+
+146
+00:07:16,780 --> 00:07:21,847
+Empieza hacia las 9 o las 10 de la noche, o sal justo después de medianoche, y sigue mirando
+
+147
+00:07:21,847 --> 00:07:22,562
+hasta el amanecer.
+
+148
+00:07:22,842 --> 00:07:24,290
+¿Cuántos meteoros vas a contar?
+
+149
+00:07:24,570 --> 00:07:26,645
+Dime tu número en los comentarios después de la noche.
+
+150
+00:07:26,925 --> 00:07:27,653
+Ten paciencia.
+
+151
+00:07:27,933 --> 00:07:31,639
+El espectáculo dura hasta el amanecer, así que tienes tiempo de sobra para ver alguno.
+
+152
+00:07:31,919 --> 00:07:37,042
+Para un plan completo del cielo de 2027, mes a mes, nuestra guía para principiantes LOOK UP está
+
+153
+00:07:37,042 --> 00:07:38,707
+enlazada en la descripción.
+
+154
+00:07:38,987 --> 00:07:42,529
+Y si los números reales sobre el cielo nocturno te alegran el día, sigue el canal.
+
+155
+00:07:42,809 --> 00:07:44,244
+Cielos despejados el día 13.

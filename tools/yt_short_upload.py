@@ -124,6 +124,14 @@ def main():
         vid = resp["id"]
         creds.append(LOG, {"p": "youtube", "k": "short", "at": int(time.time()), "id": vid, "ref": ref})
         print(f"uploaded {ref}: https://youtu.be/{vid} privacy={resp['status'].get('privacyStatus')}")
+        # caption tracks (owner 02/12/2026: Hindi and Arabic too). Only English, Hindi and Arabic now (400 units
+        # each): tools/captions_backfill.py adds the other languages with the quota left before the daily reset
+        subprocess.run(["gh", "release", "download", ref, "--repo", REPO, "-p", "*.srt", "-D", d],
+                       capture_output=True, text=True)   # no .srt in older releases: the backfill makes one
+        import yt_captions
+        files = yt_captions.tracks(Path(d), ref)
+        if files:
+            yt_captions.upload_set(yt, vid, files, langs=yt_captions.SHORT_NOW, ref=ref)
 
 
 if __name__ == "__main__":

@@ -178,7 +178,7 @@ def end_card(f: Image.Image, t: float, dur: float, big, mid, small, y: int) -> N
     for txt, fnt, col, yy in (("FULL VIDEO ON YOUTUBE", big, BRAND["amber"], 40),
                               ("@CosmosinNumbers", mid, BRAND["star"], 160),
                               ("LOOK UP · stargazing guide", small, BRAND["cyan"], 270),
-                              ("link in bio", small, BRAND["star"], 330)):
+                              ("link in bio", small, BRAND["star"], 330)):   # never a code on screen (TikTok)
         bb = cdw.textbbox((0, 0), txt, font=fnt)
         cdw.text(((card.width - (bb[2] - bb[0])) // 2 - bb[0], yy), txt, font=fnt, fill=col + (int(255 * a),))
     f.paste(card, (40, y), card)

@@ -618,7 +618,11 @@ def numbers(text: str) -> list[str]:
 BAD_VISUAL = re.compile(r"presentation|briefing|news conference|press|interview|panel|podcast|episode|report|webcast|"
                         r"emoji|mascot|cartoon|clip ?art|poster|logo|infographic|live ?stream|\bq&a\b|\bsocial\b|"
                         # weekly news shows: title cards, logos and people talking, never the subject (15/11/2026)
-                        r"this week ?@ ?nasa|what'?s up\b|skywatching tips|nasa in silicon valley|\bx-?press\b|\bhighlights? reel\b", re.I)
+                        r"this week ?@ ?nasa|what'?s up\b|skywatching tips|nasa in silicon valley|\bx-?press\b|\bhighlights? reel\b|"
+                        # broadcasts open on slates ("LIVE EVENT STARTS SOON", pad countdown clocks, the NASA logo):
+                        # the a1202 Short showed them (02/12/2026)
+                        r"live (?:launch )?coverage|launch coverage|\bcountdown\b|launch wrap|town hall|teleconference|"
+                        r"\breplay\b|\bhosts?\b|\bbroadcast", re.I)
 BAD_OPEN = re.compile(r"^\s*(did you know|in this video|today|welcome|hey|hello|have you ever|what if|imagine)\b", re.I)
 BAD_END = re.compile(r"(subscribe|thanks for watching|see you|follow for|like and)", re.I)
 

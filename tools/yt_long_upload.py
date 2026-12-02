@@ -9,7 +9,8 @@ by itself. Then: English captions from <id>.srt, thumbnail thumb_A.jpg (needs a 
 only a warning). Title, description and tags from upload.md; an old launch code in the text becomes COSMOS9.
 --replace <videoId> (owner's ok needed: it deletes a video): first deletes that video of ours from the channel and
 drops its lines from the log, so the same release (e.g. rebuilt with new animations) is uploaded again on the same Sunday.
---captions <videoId> [--tag lf-<id>]: only adds the translated captions (<id>.<lang>.srt) of the release.
+--captions <videoId> [--tag lf-<id>] [--thumb]: only adds the translated captions (<id>.<lang>.srt) of the release
+(and with --thumb sets its thumb_A.jpg again, after the thumbnails were remade).
 --reschedule <videoId> --at "YYYY-MM-DD HH:MM" (owner 06/11/2026: "Sì, lungo il 7/11, clip dall'8/11"): moves the
 publishAt of a long video of ours that is still scheduled, and the date in the log (its clips follow the new date).
 Credentials: secret YOUTUBE_TOKEN_JSON (same as the Shorts), never printed. Quota: about 2,100 of 10,000 units.
@@ -237,6 +238,8 @@ def main():
                 yt.captions().insert(part="snippet", body={"snippet": {"videoId": vid, "language": "en", "name": "English", "isDraft": False}},
                                      media_body=MediaFileUpload(str(srt), mimetype="application/octet-stream")).execute()
                 print("  captions: English uploaded")
+                import yt_captions
+                creds.append(yt_captions.CAPLOG, {"vid": vid, "lang": "en", "ref": ref, "at": int(time.time())})
             except Exception as e:  # noqa: BLE001
                 print(f"  WARNING captions not uploaded: {type(e).__name__}: {str(e)[:150]}")
         upload_translations(yt, vid, Path(d), vid_id)
@@ -249,24 +252,17 @@ def main():
                 print(f"  WARNING thumbnail not set (verified channel needed?): {type(e).__name__}: {str(e)[:150]}")
 
 
-LANG_NAMES = {"it": "Italiano", "es": "Español", "pt": "Português", "de": "Deutsch", "fr": "Français"}
+LANG_NAMES = {"it": "Italiano", "es": "Español", "pt": "Português", "de": "Deutsch", "fr": "Français",
+              "hi": "हिन्दी", "ar": "العربية", "en": "English"}
 
 
 def upload_translations(yt, vid: str, d: Path, vid_id: str, skip: set | None = None) -> None:
     """<id>.<lang>.srt from the release as caption tracks (owner 26/10/2026: Italian and other languages on every
-    video). 400 quota units each; a failure is only a warning."""
-    from googleapiclient.http import MediaFileUpload
-    for f in sorted(d.glob(f"{vid_id}.*.srt")):
-        lang = f.name[len(vid_id) + 1:-4]
-        if not re.fullmatch(r"[a-z]{2}", lang) or lang in (skip or set()):
-            continue
-        try:
-            yt.captions().insert(part="snippet", body={"snippet": {"videoId": vid, "language": lang,
-                                 "name": LANG_NAMES.get(lang, lang), "isDraft": False}},
-                                 media_body=MediaFileUpload(str(f), mimetype="application/octet-stream")).execute()
-            print(f"  captions: {lang} uploaded")
-        except Exception as e:  # noqa: BLE001
-            print(f"  WARNING {lang} captions not uploaded: {type(e).__name__}: {str(e)[:150]}")
+    video; 02/12/2026: Hindi and Arabic too). 400 quota units each; a failure is only a warning, and the quota
+    running out stops here (tools/captions_backfill.py finishes the set before the next reset)."""
+    import yt_captions
+    files = {k: v for k, v in yt_captions.tracks(d, vid_id).items() if k != "en" and k not in (skip or set())}
+    yt_captions.upload_set(yt, vid, files, ref=f"lf-{vid_id}")
 
 
 def captions_only(vid: str, tag: str) -> None:
@@ -282,6 +278,17 @@ def captions_only(vid: str, tag: str) -> None:
             shutil.copy(f, Path(d) / f.name)
         found = sorted(p.name for p in Path(d).glob("*.srt"))
         print(f"{tag}: {found or 'no translated captions in the release'}")
+        if "--thumb" in sys.argv:   # 02/12/2026: thumbnails remade (pertinent picture, one look on every channel)
+            subprocess.run(["gh", "release", "download", tag, "--repo", REPO, "-p", "thumb_A.jpg", "-D", d],
+                           capture_output=True, text=True)
+            th = Path(d) / "thumb_A.jpg"
+            if th.exists() and not DRY:
+                from googleapiclient.http import MediaFileUpload
+                try:
+                    youtube().thumbnails().set(videoId=vid, media_body=MediaFileUpload(str(th), mimetype="image/jpeg")).execute()
+                    print("  thumbnail: thumb_A.jpg set")
+                except Exception as e:  # noqa: BLE001
+                    print(f"  WARNING thumbnail not set: {type(e).__name__}: {str(e)[:150]}")
         if DRY or not found:
             return
         yt = youtube()

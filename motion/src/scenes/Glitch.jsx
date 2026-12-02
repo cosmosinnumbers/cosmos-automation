@@ -6,7 +6,7 @@ import React from "react";
 import { AbsoluteFill, Img, useCurrentFrame, useVideoConfig } from "remotion";
 import { DISPLAY, Stage, rng, theme, useUnit } from "../lib.jsx";
 
-const Content = ({ p, t, u }) => (p.src ? (
+const Content = ({ p, t, u, f }) => (p.src ? (
   <Img src={p.src} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
 ) : (
   <Stage t={t} poster={p.poster} f={f}>
@@ -24,26 +24,29 @@ export const Glitch = (p) => {
   const t = theme(p);
   const glitchFrames = p.glitchFrames || 8;
   const start = p.at != null ? p.at : Math.max(0, Math.floor((D - glitchFrames) / 2));
-  const on = f >= start && f < start + glitchFrames;
+  // a text card (the "contrast" slot of the director, 02/12/2026) breaks in, once in the middle and out again;
+  // a still or a transition glitches once
+  const burst = (a) => f >= a && f < a + glitchFrames;
+  const on = burst(start) || (!p.src && p.text && D > 3 * glitchFrames && (burst(0) || burst(D - glitchFrames)));
   const r = rng(f * 13 + 1);
   const amp = on ? (1 - Math.abs((f - start) / glitchFrames - 0.5) * 1.4) * 40 * u : 0;
   const bands = 9;
   return (
     <AbsoluteFill style={{ background: "#000" }}>
-      <AbsoluteFill><Content p={p} t={t} u={u} /></AbsoluteFill>
+      <AbsoluteFill><Content p={p} t={t} u={u} f={f} /></AbsoluteFill>
       {on ? (
         <>
           <AbsoluteFill style={{ mixBlendMode: "screen", transform: `translateX(${amp}px)`, opacity: 0.85,
-                                 filter: "url(#r)" }}><Content p={p} t={t} u={u} /></AbsoluteFill>
+                                 filter: "url(#r)" }}><Content p={p} t={t} u={u} f={f} /></AbsoluteFill>
           <AbsoluteFill style={{ mixBlendMode: "screen", transform: `translateX(${-amp}px)`, opacity: 0.85,
-                                 filter: "url(#b)" }}><Content p={p} t={t} u={u} /></AbsoluteFill>
+                                 filter: "url(#b)" }}><Content p={p} t={t} u={u} f={f} /></AbsoluteFill>
           {Array.from({ length: bands }).map((_, i) => {
             if (r() < 0.45) return null;
             const y0 = r() * 100, hgt = 2 + r() * 9;
             return (
               <AbsoluteFill key={i} style={{ clipPath: `inset(${y0}% 0 ${Math.max(0, 100 - y0 - hgt)}% 0)`,
                                              transform: `translateX(${(r() - 0.5) * 220 * u}px)` }}>
-                <Content p={p} t={t} u={u} />
+                <Content p={p} t={t} u={u} f={f} />
               </AbsoluteFill>
             );
           })}

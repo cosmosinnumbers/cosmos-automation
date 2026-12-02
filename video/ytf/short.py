@@ -316,8 +316,9 @@ def main():
     # the director picks the effects from the narration; Remotion renders them (none if Node is missing)
     long_src = load_yaml(src_dir / "script.yaml").get("sources", []) if (src_dir / "script.yaml").exists() else []
     sources_full = [s for s in long_src if s["id"] in set(spec.get("sources", []))] or long_src
+    rot = director.rotation_for(spec.get("id", sd.name), "short")   # owner 02/12/2026: every effect, in rotation
     plan = director.plan_short({**spec, "sources_full": sources_full}, timings, brand,
-                               cut_times=[k * per for k in range(1, n_vis)]) if spec.get("motion", True) else \
+                               cut_times=[k * per for k in range(1, n_vis)], rot=rot) if spec.get("motion", True) else \
         {"inserts": [], "transitions": [], "tail": 0.0, "events": []}
     plan = director.creative_pass(spec["narration"], plan)
     srcs = [(src_dir / assets[v["src"]]["file"], "video" if assets[v["src"]]["type"] == "video" else "image",
@@ -345,6 +346,9 @@ def main():
     events = [e for e in plan["events"] if e[0] < dur + tail]
     if not inserts:   # no Remotion: only the live-frame transitions keep their sounds
         events = [e for e in events if e[1] in ("glitch", "whoosh", "impact")]
+    if inserts and "--dry-run" not in sys.argv:
+        director.record(spec.get("id", sd.name), "short",
+                        [i["effect"] for i in inserts] + sorted({e for _, e in plan["transitions"]}))
     save_json(build / "motion_plan.json", {"inserts": [{k: v for k, v in i.items() if k != "props"} for i in inserts],
                                            "transitions": plan["transitions"], "tail": tail, "events": events})
     total = dur + tail
@@ -476,6 +480,11 @@ def main():
     if social:
         print("-> social variant", social)
     write_upload(sd, spec, src_dir, assets, dur)
+    try:   # YouTube caption track (02/12/2026): English here, Hindi/Arabic/... from tools/srt_translate.py
+        import captions
+        captions.write_srt(timings, out / f"{spec['id']}.srt")
+    except Exception as e:  # noqa: BLE001 - captions never stop a Short
+        print("  captions not written:", e)
     save_json(build / "short_meta.json", {"duration": dur, "captions": len(caps), "layout": "full" if full else "box"})
     print("->", dest)
 

@@ -65,22 +65,60 @@ def frame(mp4: str, t: float, out: Path) -> Path | None:
     return out if out.exists() and out.stat().st_size else None
 
 
+def has_text(g) -> bool:
+    """Big text over the picture (an Impact Frame number, a Vertigo line, a headline): rows where sharp letter
+    strokes run across more than 40% of the width in a band 4-60 px high (frame at 270x480, captions zone cut)."""
+    import numpy as np
+    e = np.zeros(g.shape, bool)
+    e[:, 1:] = np.abs(np.diff(g.astype(np.int16), axis=1)) > 70
+    d = e.copy()
+    for k in range(1, 6):
+        d[:, k:] |= e[:, :-k]
+        d[:, :-k] |= e[:, k:]
+    good = []
+    for y in range(g.shape[0]):
+        r = np.r_[0, d[y].astype(np.int8), 0]
+        st, en = np.flatnonzero(np.diff(r) == 1), np.flatnonzero(np.diff(r) == -1)
+        if len(st):
+            k = int(np.argmax(en - st))
+            if en[k] - st[k] >= 0.35 * g.shape[1] and e[y, st[k]:en[k]].mean() > 0.07:
+                good.append(y)
+    band = 0
+    for i, y in enumerate(good):
+        band = band + 1 if i and y - good[i - 1] <= 2 else 1
+        if (i + 1 == len(good) or good[i + 1] - y > 2) and 4 <= band <= 60:
+            return True
+    return False
+
+
 def detail(path: Path) -> float:
-    """Contrast + brightness of a frame: flat grey or near-black frames score low."""
+    """Contrast + brightness of a frame: flat grey or near-black frames score low. Not the subject, never the
+    cover (02/12/2026): our navy motion-graphics cards (charts, phone, typewriter) and frames with big text on
+    them (Impact Frame numbers, kinetic lines), which made covers with two titles."""
     from PIL import Image, ImageStat
-    g = Image.open(path).convert("L").resize((108, 192))
-    st = ImageStat.Stat(g)
+    import numpy as np
+    im = Image.open(path).convert("RGB").resize((270, 480))
+    a = np.asarray(im).astype(np.int16)
+    if (np.abs(a - np.array(BRAND["space"], np.int16)).sum(-1) < 40).mean() > 0.3:
+        return -1.0
+    g = np.asarray(im.convert("L"))
+    if has_text(g[:310]):   # above the burnt-in captions (y < ~1240 of 1920)
+        return -1.0
+    st = ImageStat.Stat(im.convert("L"))
     return st.stddev[0] + 0.25 * st.mean[0]
 
 
 def best_frame(mp4: str, tmp: Path, n: int = 10) -> tuple[Path | None, float]:
-    """The most detailed frame between 15% and 85% of the clip (never the opening transition)."""
+    """A clean, detailed frame of the first part of the clip, after the opening headline: our Shorts and clips
+    show the subject first (02/12/2026: frames at 60% of the Pleiades clip were Jupiter and a rocket, off topic),
+    so earlier frames count more."""
     d = duration(mp4) or 10.0
-    best, best_t, score = None, d * 0.4, -1.0
+    best, best_t, score = None, d * 0.2, -1.0
+    a, b = max(2.6, d * 0.06), max(3.0, d * 0.35)
     for i in range(n):
-        t = d * (0.15 + 0.7 * i / max(n - 1, 1))
+        t = a + (b - a) * i / max(n - 1, 1)
         f = frame(mp4, t, tmp / f"f{i}.png")
-        if f and (s := detail(f)) > score:
+        if f and (s := detail(f)) > 0 and (s := s * (1 - 0.5 * i / max(n - 1, 1))) > score:
             best, best_t, score = f, t, s
     return best, best_t
 
@@ -126,7 +164,9 @@ def clean_title(title: str) -> str:
 
 
 def key_number(title: str) -> str | None:
-    m = NUM.search(title)
+    sys.path.insert(0, str(ROOT / "video" / "ytf"))
+    from director import catalog_name   # "Barnard 68", "Voyager 1": names, not the number of the story
+    m = next((m for m in NUM.finditer(title) if not catalog_name(title, m.start())), None)
     if not m:
         return None
     n = m[1].strip(" ,.")
@@ -158,9 +198,24 @@ def build(mp4: str, title: str, out: str | Path) -> Path:
     tf, tl = fit(dr, title.upper(), "SpaceGrotesk-Bold.ttf", 104, W - 2 * margin, 4)
     lh = int(tf.size * 1.1)
     y0 = min(SAFE_BOTTOM + 60 - lh * len(tl), 1660 - lh * len(tl))   # inside the 3:4 crop (y 240-1680)
+    # same type system as the YouTube thumbnails (02/12/2026, owner: covers "uguali, in armonia" on every
+    # channel): the key number in amber, the other words white, Space Grotesk Bold, upper case
+    key = (key_number(title) or "").upper().split()
+    allw = title.upper().split()
+    at = next((k for k in range(len(allw)) if [w.strip(",.:;") for w in allw[k:k + len(key)]] ==
+               [w.strip(",.:;") for w in key] or (key and allw[k].startswith(key[0]) and len(key) == 1)), None)
+    hot = set(range(at, at + len(key))) if at is not None and key else set()
+    wi = 0
     for i, line in enumerate(tl):
         yy = y0 + i * lh
-        dr.text((W // 2, yy), line, font=tf, fill=BRAND["amber"], anchor="mt", stroke_width=6, stroke_fill=(0, 0, 0))
+        words = line.split()
+        space = dr.textlength(" ", font=tf)
+        x = (W - dr.textlength(line, font=tf)) / 2
+        for w in words:
+            col = BRAND["amber"] if (wi in hot or (not hot and i == 0)) else BRAND["star"]
+            wi += 1
+            dr.text((x, yy), w, font=tf, fill=col, anchor="lt", stroke_width=6, stroke_fill=(0, 0, 0))
+            x += dr.textlength(w, font=tf) + space
     out.parent.mkdir(parents=True, exist_ok=True)
     im.save(out, "JPEG", quality=90, optimize=True)
     return out

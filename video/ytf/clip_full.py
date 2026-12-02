@@ -74,10 +74,15 @@ def analyse(src: Path, t0: float, dur: float) -> list[dict]:
         shots[1]["s"] = 0
         shots.pop(0)
     out = []
+    texty = text_frames(src, t0, dur)
     for sh in shots:
         s, e = sh["s"], sh["e"]
         mid = a[(s + e) // 2].astype(np.uint8)
-        graphic = float(np.median(navy[s:e])) > GRAPHIC_NAVY
+        # navy cards, and (02/12/2026) the long video's wide text on a picture ("445 YEARS IN TRANSIT",
+        # "MAGNITUDE -12.74"): a 9:16 crop of it showed "0 YEA" and "OVER A" in the Pleiades clip
+        k0, k1 = int(s / FPS * TEXT_FPS), max(int(s / FPS * TEXT_FPS) + 1, int(e / FPS * TEXT_FPS))
+        graphic = float(np.median(navy[s:e])) > GRAPHIC_NAVY or \
+            sum(texty[k0:k1]) >= max(1, (k1 - k0) // 4)
         fx, _ = fullbleed.focus(Image.fromarray(mid), (FH * 9 / 16) / FW, 1.0)
         base = {"graphic": graphic, "fx": min(FX_MAX, max(FX_MIN, fx)), "illus": False}
         # graphic cards that fade into each other give no cut: a long graphic stretch gets several pictures
@@ -97,6 +102,48 @@ def analyse(src: Path, t0: float, dur: float) -> list[dict]:
         for sh in out:
             sh["low"] = bool(cyan[int(sh["t0"] * FPS):max(int(sh["t0"] * FPS) + 1, int(sh["t1"] * FPS))].any())
     return out
+
+
+TEXT_FPS = 4
+TW, TH = 480, 270
+
+
+def wide_text(g: np.ndarray, need: float = 0.9 * (FH * 9 / 16) / FW) -> bool:
+    """A line of text wider than the 9:16 window on a 480x270 grey frame: rows where sharp vertical edges (letter
+    strokes) run, with small gaps, across more than the window, in bands 4-70 px high. Stars, rings and nebulae
+    have no such runs of strokes (checked on the long video 261117: every text card found, no photo)."""
+    gx = np.abs(np.diff(g.astype(np.int16), axis=1)) > 70
+    e = np.zeros(g.shape, bool)
+    e[:, 1:] = gx
+    d = e.copy()
+    for k in range(1, 9):
+        d[:, k:] |= e[:, :-k]
+        d[:, :-k] |= e[:, k:]
+    good = []
+    for y in range(g.shape[0]):
+        r = np.r_[0, d[y].astype(np.int8), 0]
+        st, en = np.flatnonzero(np.diff(r) == 1), np.flatnonzero(np.diff(r) == -1)
+        if len(st):
+            k = int(np.argmax(en - st))
+            if en[k] - st[k] >= need * g.shape[1] and e[y, st[k]:en[k]].mean() > 0.08:
+                good.append(y)
+    band = 0
+    for i, y in enumerate(good):
+        band = band + 1 if i and y - good[i - 1] <= 2 else 1
+        nxt = good[i + 1] if i + 1 < len(good) else None
+        if (nxt is None or nxt - y > 2) and 4 <= band <= 70:
+            return True
+    return False
+
+
+def text_frames(src: Path, t0: float, dur: float) -> list[bool]:
+    """wide_text() of the clip TEXT_FPS times a second."""
+    raw = subprocess.run([ffmpeg_exe(), "-hide_banner", "-loglevel", "error", "-ss", str(t0), "-t", str(dur),
+                          "-i", str(src), "-an", "-vf", f"scale={TW}:{TH},fps={TEXT_FPS},format=gray", "-f", "rawvideo",
+                          "-pix_fmt", "gray", "-"], capture_output=True).stdout
+    n = len(raw) // (TW * TH)
+    g = np.frombuffer(raw[:n * TW * TH], np.uint8).reshape(n, TH, TW)
+    return [wide_text(f) for f in g]
 
 
 def chapter_card(frame: Image.Image) -> bool:
@@ -145,22 +192,51 @@ def pictures(vd: Path) -> list[dict]:
     return out
 
 
-def assign(shots: list[dict], pics: list[dict], caps: list, t_off: float) -> None:
+COMMON = set("see how why what look light years year time tonight back past million billion trillion eye naked "
+             "star stars sky earth".split())
+
+
+def poster_text(p: dict) -> bool:
+    """A picture with big text printed on it (mission posters, lithographs): cropped to 9:16 it shows half words
+    ("0 YEA / A OF LUNAR AND" in the Pleiades clip, 02/12/2026)."""
+    if p["type"] != "image":
+        return False
+    try:
+        g = np.asarray(Image.open(p["file"]).convert("L").resize((TW, TH)))
+    except OSError:
+        return True
+    return wide_text(g, need=0.25)
+
+
+def assign(shots: list[dict], pics: list[dict], caps: list, t_off: float, headline: str = "") -> None:
     """Every graphic shot gets a picture of something the clip talks about, preferring one named in that very
     shot; a picture already used counts less (a 40 s clip about Clipper must not show the same render 4 times)."""
     used: dict[str, int] = {}
     clip_said = words(" ".join(c for a, b, c in caps if a < t_off + shots[-1]["t1"] and b > t_off))
+    pics = [p for p in pics if not poster_text(p)] or pics
+    # the subject of the clip first (02/12/2026: the Pleiades clip covered its cards with Jupiter, Earthrise and a
+    # rocket because the voice said "Jupiter", "Earth" and "light" once): the pictures of the proper nouns of the
+    # headline ("Pleiades") take every card
+    head = words(" ".join(re.findall(r"\b[A-Z][\w-]*", headline))) - GENERIC - COMMON
+    topic = [p for p in pics if p["words"] & head]
     # a picture of something the clip never names (Callisto in a clip about Europa) would mislead: only when
     # nothing in the clip matches any picture title, every picture is allowed
     pics = [p for p in pics if p["words"] & clip_said] or pics
+    others = [p for p in pics if p not in topic]
+    k = 0
     for sh in shots:
         if not sh["graphic"] or not pics:
             continue
-        said = words(" ".join(c for a, b, c in caps if a < t_off + sh["t1"] and b > t_off + sh["t0"]))
-        best = max(pics, key=lambda p: (min(1, len(p["words"] & said)) - 0.75 * used.get(p["key"], 0),
+        said = words(" ".join(c for a, b, c in caps if a < t_off + sh["t1"] and b > t_off + sh["t0"])) - COMMON
+        # with a subject: every other card is the subject; the cards between may show what that very shot names
+        # ("much fainter than Jupiter"), so one picture does not fill the whole clip
+        named = [p for p in others if p["words"] & said]
+        pool = topic if topic and (k % 2 == 0 or not named) else (named if topic else pics)
+        best = max(pool, key=lambda p: (min(1, len(p["words"] & said)) - 0.75 * used.get(p["key"], 0),
                                         len(p["words"] & said)))
         used[best["key"]] = used.get(best["key"], 0) + 1
         sh["pic"] = best
+        k += 1
 
 
 # ---------- captions ----------
@@ -222,7 +298,7 @@ def frames(src: Path, vd: Path, t0: float, dur: float, caps: list, headline: str
     """Writes every frame of the clip to writer.stdin. Returns the landing times of the opener words (sound)."""
     shots = analyse(src, t0, dur)
     pics = pictures(vd)
-    assign(shots, pics, caps, t0)
+    assign(shots, pics, caps, t0, headline)
     g = sum(1 for s in shots if s["graphic"])
     print(f"  full layout: {len(shots)} shots, {g} graphic -> "
           f"{sum(1 for s in shots if s.get('pic'))} covered by pictures ({len(pics)} available)")

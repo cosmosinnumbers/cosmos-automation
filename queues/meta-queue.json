@@ -612,5 +612,18 @@
   "at": "2026-12-02 20:58",
   "action": "fb-story",
   "video_url": "media/shorts/c1202-261117-clip-d_story.mp4"
+ },
+ {
+  "ref": "car-a1128-apollo-17-moon-rocks",
+  "at": "2026-12-02 19:00",
+  "action": "ig-carousel",
+  "images": [
+   "https://cosmosinnumbers.github.io/media/carousels/a1128-apollo-17-moon-rocks/01.jpg",
+   "https://cosmosinnumbers.github.io/media/carousels/a1128-apollo-17-moon-rocks/02.jpg",
+   "https://cosmosinnumbers.github.io/media/carousels/a1128-apollo-17-moon-rocks/03.jpg",
+   "https://cosmosinnumbers.github.io/media/carousels/a1128-apollo-17-moon-rocks/04.jpg",
+   "https://cosmosinnumbers.github.io/media/carousels/a1128-apollo-17-moon-rocks/05.jpg"
+  ],
+  "caption": "Apollo 17 Returned 110 Kilograms of Moon Rocks (NASA data) Which number surprised you most?\n\nFull video on YouTube: @CosmosinNumbers (link in bio)\n📘 LOOK UP stargazing guide: link in bio\n\nData: APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph.\n\nText from our fact-checked Short, AI-assisted and checked by code against the sources. Images: NASA Image Library (public domain), credited on each slide.\n\n#space #astronomy #nasa #science #universe"
  }
 ]

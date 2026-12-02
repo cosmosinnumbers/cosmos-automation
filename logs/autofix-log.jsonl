@@ -11,3 +11,4 @@
 {"wf": "longform-auto", "run": "46166940486", "at": 1795886666, "kind": "transient", "by": "groq:qwen/qwen3.8-27b", "day": "2026-11-28", "result": "no-fix"}
 {"wf": "shorts-build", "run": "46775698881", "at": 1796172471, "kind": "quota", "by": "", "day": "2026-12-02", "result": "no-fix"}
 {"wf": "threads-build", "run": "46802566479", "at": 1796182928, "kind": "code", "by": "gemini:gemini-3.6-flash", "day": "2026-12-02", "result": "merged", "pr": "https://github.com/cosmosinnumbers/cosmos-automation/compare/main...autofix/threads-build-46802566479", "verify": "success"}
+{"wf": "shorts-build", "run": "46834143165", "at": 1796200478, "kind": "quota", "by": "", "day": "2026-12-02", "result": "no-fix"}

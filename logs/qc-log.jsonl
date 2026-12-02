@@ -109,3 +109,4 @@
 {"stage": "build", "p": "threads", "ref": "th-news-1202-hubble-studies-galaxy", "ok": false, "score": 68, "errors": ["near duplicate of a recent post ('NASA Hubble’s New View of NGC 4394 Raises the Bar\\n')"]}
 {"stage": "build", "p": "threads", "ref": "th-news-1202-what-up-december", "ok": true, "score": 79, "errors": []}
 {"stage": "build", "p": "threads", "ref": "th-quiz-1202-length-day-min", "ok": true, "score": 83, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-c1203-261117-clip-f", "ok": true, "score": 87, "errors": []}

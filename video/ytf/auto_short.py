@@ -36,6 +36,7 @@ import requests
 
 sys.path.insert(0, str(Path(__file__).parent))
 import claude_cli  # noqa: E402
+import ergo  # noqa: E402
 import glm  # noqa: E402
 import stock  # noqa: E402
 from common import ROOT, media_duration, save_yaml  # noqa: E402
@@ -199,6 +200,10 @@ def gemini(messages, search=True):
         out = claude_cli.chat(messages)   # repo variable LLM_FIRST=claude: Claude (subscription) writes first
         if out:
             return out
+    if not search and os.environ.get("LLM_FIRST") == "ergo" and ergo.available():
+        out = ergo.chat(messages)   # repo variable LLM_FIRST=ergo: Amazon Ergo writes first (video/ytf/ergo.py)
+        if out:
+            return out
     if not search and os.environ.get("LLM_FIRST") == "glm" and glm.available():
         out = glm.chat(messages)   # repo variable LLM_FIRST=glm: GLM writes first, Gemini and Groq are the fallbacks
         if out:
@@ -285,6 +290,10 @@ def backup_llm(messages):
     GLM (secret GLM_API_KEY, video/ytf/glm.py) comes first when the key exists: the strongest writer of the backups."""
     if claude_cli.available():
         out = claude_cli.chat(messages)
+        if out:
+            return out
+    if ergo.available():   # Amazon Ergo (secret ERGO_API_KEY, 02/12/2026): paid per token, cents per video
+        out = ergo.chat(messages)
         if out:
             return out
     if glm.available():

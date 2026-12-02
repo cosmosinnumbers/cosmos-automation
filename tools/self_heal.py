@@ -381,6 +381,10 @@ def providers():
         ("groq", 22000, lambda p: openai_compat("groq", "https://api.groq.com/openai/v1", groq if groq.startswith(
             "gsk_") else "", [], p)),
         ("glm", 60000, lambda p: openai_compat("glm", glm_base, os.environ.get("GLM_API_KEY", ""), glm_models, p)),
+        ("ergo", 110000, lambda p: openai_compat("ergo", "https://bedrock-runtime." + (os.environ.get("ERGO_REGION") or
+                                                 "us-west-2") + ".amazonaws.com/openai/v1", os.environ.get("ERGO_API_KEY") or
+                                                 os.environ.get("AWS_BEARER_TOKEN_BEDROCK", ""),
+                                                 ["global.amazon.ergo-1.0", "us.amazon.ergo-1.0"], p)),
         ("github-models", 30000, lambda p: openai_compat("github-models", "https://models.github.ai/inference", gh_tok,
                                                          ["openai/gpt-4.1", "openai/gpt-4.1-mini"], p)),
     ]

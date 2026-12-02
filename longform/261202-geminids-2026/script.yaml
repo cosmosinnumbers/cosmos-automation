@@ -25,10 +25,7 @@ tags:
 - night sky december
 - perseids vs geminids
 - real space data
-description_intro: 'The Geminids peak overnight between December 13 and 14, 2026, and this year the crescent
-  Moon sets early. Up to 120 meteors an hour under perfect conditions, from an unusual parent: asteroid
-  3200 Phaethon, only 5.1 km across. When to go out, where to look, how long to wait, and why Geminid
-  debris is several times denser than comet dust. Every number comes from NASA pages.'
+description_intro: 'The Geminids peak overnight between December 13 and 14, 2026, and this year the crescent Moon sets early. Up to 120 meteors an hour under perfect conditions, from an unusual parent: asteroid 3200 Phaethon, only 5.1 km across. When to go out, where to look, how long to wait, and why Geminid debris is several times denser than comet dust. Every number comes from NASA pages.'
 progress_bar: true
 cut_sfx: true
 chapters: false
@@ -56,21 +53,12 @@ segments:
   sources:
   - S1
   - S3
-  narration: What if one of the year's best meteor showers comes from a rock, not a comet? That is the
-    Geminids, and the numbers behind it are strange. The Geminids peak overnight between December 13th
-    and 14th, with bright meteors possible across the whole sky. Under perfect conditions, during the
-    peak, 120 Geminid meteors can be seen per hour. Do the math and that is about two meteors every minute,
-    on average, if your sky is truly dark. And this year the timing is kind. The crescent Moon sets early
-    in the evening, leaving darker skies and ideal conditions for spotting meteors. Now the strange part.
-    Most meteor showers come from comet debris. The Geminids are different. Their tiny bits of debris
-    come from an asteroid-like object called 3200 Phaethon, only about 5.1 kilometers across. So how does
-    a rock that small fill your sky with meteors every December? Keep that question in mind. By the end,
-    you'll know when to go out, where to look, how long to wait, and what each streak of light really
+  narration: What if one of the year's best meteor showers comes from a rock, not a comet? That is the Geminids, and the numbers behind it are strange. The Geminids peak overnight between December 13th and 14th, with bright meteors possible across the whole sky. Under perfect conditions, during the peak, 120 Geminid meteors can be seen per hour. Do the math and that is about two meteors every minute, on average, if your sky is truly dark. And this year the timing is kind. The crescent Moon sets early in the evening, leaving darker skies and ideal conditions for spotting meteors. Now the strange part. Most meteor showers come from comet debris. The Geminids are different. Their tiny bits of debris come from an asteroid-like object called 3200 Phaethon, only about 5.1 kilometers across. So how does a rock that small fill your sky with meteors every December? Keep that question in mind. By the end, you'll know when to go out, where to look, how long to wait, and what each streak of light really
     is.
   visuals:
-  - type: kinetic
-    text: What if one of the year's best
-    accent: []
+  - type: image
+    src: img_5
+    motion: zoom_in
   - type: kinetic
     text: DECEMBER 13–14
     accent:
@@ -104,9 +92,9 @@ segments:
   - type: image
     src: img_3
     motion: pan_left
-  - type: kinetic
-    text: So how does a rock that small
-    accent: []
+  - type: image
+    src: img_20
+    motion: pan_left
   - type: kinetic
     text: WHEN · WHERE · HOW LONG
     accent:
@@ -129,18 +117,8 @@ segments:
   sources:
   - S4
   - S3
-  narration: 'Start with the basics. What is a shooting star, really? It is a space rock burning up in
-    our atmosphere. In space, these rocks are called meteoroids, and they range in size from dust grains
-    to small asteroids. And there is far more of it than you might think. Scientists estimate that about
-    44,000 kilograms of meteoritic material falls on Earth each day. Over one year, that adds up to roughly
-    16 million kilograms of space dust and rock. Almost all of it is vaporized in our atmosphere. On any
-    clear night, several meteors per hour can usually be seen. A meteor shower happens when Earth passes
-    through a trail of dusty debris, and the number of meteors jumps. When a piece survives its trip and
-    hits the ground, it becomes a meteorite. Less than 5% of the original object usually makes it down.
-    Of the meteorites we can trace, 99.8% come from asteroids. The remaining 0.2% are split between Mars
-    and the Moon. Could a Geminid ever reach the ground? In theory, yes. But no meteorite has been traced
-    to them definitively. So far: shooting stars are falling space rocks, about 44,000 kilograms a day.
-    But why is the December shower so different?'
+  narration: 'Start with the basics. What is a shooting star, really? It is a space rock burning up in our atmosphere. In space, these rocks are called meteoroids, and they range in size from dust grains to small asteroids. And there is far more of it than you might think. Scientists estimate that about 44,000 kilograms of meteoritic material falls on Earth each day. Over one year, that adds up to roughly 16 million kilograms of space dust and rock. Almost all of it is vaporized in our atmosphere. On any clear night, several meteors per hour can usually be seen. A meteor shower happens when Earth passes through a trail of dusty debris, and the number of meteors jumps. When a piece survives its trip and hits the ground, it becomes a meteorite. Less than 5% of the original object usually makes it down. Of the meteorites we can trace, 99.8% come from asteroids. The remaining 0.2% are split between Mars and the Moon. Could a Geminid ever reach the ground? In theory, yes. But no meteorite has
+    been traced to them definitively. So far: shooting stars are falling space rocks, about 44,000 kilograms a day. But why is the December shower so different?'
   visuals:
   - type: image
     src: img_5
@@ -169,9 +147,9 @@ segments:
     decimals: 0
     bg: img_5
     dim: 0.7
-  - type: video
-    src: vid_6
-    start: 2.0
+  - type: image
+    src: img_32
+    motion: pan_up
   - type: image
     src: img_7
     motion: zoom_in
@@ -217,17 +195,8 @@ segments:
   sources:
   - S3
   - S5
-  narration: 'Here is the twist. Unlike most meteor showers, which originate from comets, the Geminids
-    originate from an asteroid: 3200 Phaethon. It was discovered on October 11, 1983, by the Infrared
-    Astronomical Satellite. Later, astronomer Fred Whipple realized that this small object is the source
-    of the Geminid meteors. And it really is small: its diameter measures only 3.17 miles, or 5.10 kilometers,
-    across. Compare that with comet Swift-Tuttle, the parent of the Perseids. Its nucleus is 26 kilometers
-    across. Phaethon takes 1.4 years to orbit the Sun once, on a highly elliptical, comet-like orbit.
-    That is about 511 days for every lap around the Sun. Because it comes so close to the Sun, it is named
-    after Phaethon, who in Greek myth drove the Sun-god Helios'' chariot. So is it really an asteroid?
-    When it passes by the Sun, it does not develop a cometary tail, and its spectra look like a rocky
-    asteroid. Yet its pieces are unusual too. Which do you think is denser: comet dust, or the bits that
-    become Geminids?'
+  narration: 'Here is the twist. Unlike most meteor showers, which originate from comets, the Geminids originate from an asteroid: 3200 Phaethon. It was discovered on October 11, 1983, by the Infrared Astronomical Satellite. Later, astronomer Fred Whipple realized that this small object is the source of the Geminid meteors. And it really is small: its diameter measures only 3.17 miles, or 5.10 kilometers, across. Compare that with comet Swift-Tuttle, the parent of the Perseids. Its nucleus is 26 kilometers across. Phaethon takes 1.4 years to orbit the Sun once, on a highly elliptical, comet-like orbit. That is about 511 days for every lap around the Sun. Because it comes so close to the Sun, it is named after Phaethon, who in Greek myth drove the Sun-god Helios'' chariot. So is it really an asteroid? When it passes by the Sun, it does not develop a cometary tail, and its spectra look like a rocky asteroid. Yet its pieces are unusual too. Which do you think is denser: comet dust, or the bits
+    that become Geminids?'
   visuals:
   - type: image
     src: img_10
@@ -305,18 +274,8 @@ segments:
   act: Dense and bright
   sources:
   - S3
-  narration: 'The answer: the bits that break off to form the Geminid meteoroids have a density of 2 to
-    3 grams per cubic centimeter. Cometary dust flakes: about 0.3. In other words, Geminid debris is several
-    times denser than the fluffy dust flakes that comets leave behind. And the meteors match their reputation.
-    The Geminids are bright and fast meteors, and they tend to be yellow in color. So what is Phaethon?
-    It is possible that it is a dead comet, or a new kind of object astronomers call a rock comet. Its
-    comet-like orbit gives credence to that idea. But scientists are not certain how to define Phaethon.
-    Here is a question for the comments. Is Phaethon an asteroid or a dead comet? What do you think? The
-    shower itself has changed over time as well. The Geminids first began appearing in the mid-1800s.
-    Those first showers were not noteworthy, with only 10 to 20 meteors seen per hour. Today, under perfect
-    conditions, the peak can reach 120. Since that time, the Geminids have grown to become one of the
-    major meteor showers of the year. So far: a rock about 5.1 kilometers wide, debris several times denser
-    than comet dust, and up to 120 meteors an hour. But how does that compare with summer?'
+  narration: 'The answer: the bits that break off to form the Geminid meteoroids have a density of 2 to 3 grams per cubic centimeter. Cometary dust flakes: about 0.3. In other words, Geminid debris is several times denser than the fluffy dust flakes that comets leave behind. And the meteors match their reputation. The Geminids are bright and fast meteors, and they tend to be yellow in color. So what is Phaethon? It is possible that it is a dead comet, or a new kind of object astronomers call a rock comet. Its comet-like orbit gives credence to that idea. But scientists are not certain how to define Phaethon. Here is a question for the comments. Is Phaethon an asteroid or a dead comet? What do you think? The shower itself has changed over time as well. The Geminids first began appearing in the mid-1800s. Those first showers were not noteworthy, with only 10 to 20 meteors seen per hour. Today, under perfect conditions, the peak can reach 120. Since that time, the Geminids have grown to become
+    one of the major meteor showers of the year. So far: a rock about 5.1 kilometers wide, debris several times denser than comet dust, and up to 120 meteors an hour. But how does that compare with summer?'
   visuals:
   - type: bars
     title: DENSITY (GRAMS PER CM³)
@@ -354,9 +313,9 @@ segments:
     src: vid_17
     start: 8.0
     ask: Is Phaethon an asteroid or a dead comet?
-  - type: kinetic
-    text: The shower itself has changed over time
-    accent: []
+  - type: image
+    src: img_37
+    motion: pan_up
   - type: bars
     title: GEMINIDS PER HOUR
     items:
@@ -368,9 +327,9 @@ segments:
       value: 120.0
       display: '120'
       decimals: 0
-  - type: kinetic
-    text: Since that time, the Geminids have grown
-    accent: []
+  - type: image
+    src: img_7
+    motion: pan_left
   - type: kinetic
     text: 5.1 KM · DENSE DEBRIS · 120/HOUR
     accent:
@@ -393,17 +352,8 @@ segments:
   sources:
   - S5
   - S3
-  narration: 'The Perseids of August are the most popular meteor shower of the year, with about 50 to
-    100 meteors seen per hour. Under perfect conditions, the Geminids can reach 120 per hour, so on a
-    perfect night December beats August. The Perseids come from comet Swift-Tuttle, which takes 133 years
-    to orbit the Sun once. Phaethon needs only 1.4 years. Two parents, two very different clocks. If you
-    want help finding Gemini and the other constellations, our beginner''s stargazing guide LOOK UP is
-    made for nights like this. The link is in the description. There is one more difference: comfort.
-    The Perseids come with warm summer nighttime weather. The Geminids come with winter temperatures,
-    so bring a sleeping bag, a blanket, or a lawn chair. The good news: this shower does not make you
-    wait. It starts around 9 or 10 p.m. That is why it is considered one of the best opportunities for
-    young viewers, who do not have to stay up until dawn. And thanks to a nearly 24-hour broad maximum,
-    the Geminids are visible across the globe. So where exactly should you look?'
+  narration: 'The Perseids of August are the most popular meteor shower of the year, with about 50 to 100 meteors seen per hour. Under perfect conditions, the Geminids can reach 120 per hour, so on a perfect night December beats August. The Perseids come from comet Swift-Tuttle, which takes 133 years to orbit the Sun once. Phaethon needs only 1.4 years. Two parents, two very different clocks. If you want help finding Gemini and the other constellations, our beginner''s stargazing guide LOOK UP is made for nights like this. The link is in the description. There is one more difference: comfort. The Perseids come with warm summer nighttime weather. The Geminids come with winter temperatures, so bring a sleeping bag, a blanket, or a lawn chair. The good news: this shower does not make you wait. It starts around 9 or 10 p.m. That is why it is considered one of the best opportunities for young viewers, who do not have to stay up until dawn. And thanks to a nearly 24-hour broad maximum, the Geminids
+    are visible across the globe. So where exactly should you look?'
   visuals:
   - type: image
     src: img_20
@@ -444,24 +394,21 @@ segments:
   - type: image
     src: img_22
     motion: zoom_in
-  - type: kinetic
-    text: The Geminids come with winter temperatures, so
-    accent: []
+  - type: image
+    src: img_32
+    motion: zoom_out
   - type: kinetic
     text: STARTS AROUND 9–10 P.M.
     accent:
     - 9–10
     bg: img_22
     dim: 0.7
-  - type: kinetic
-    text: That is why it is considered one
-    accent: []
+  - type: image
+    src: img_37
+    motion: zoom_in
   - type: video
-    src: vid_25
-    start: 8.0
-    stickman:
-      label: YOU
-      size: tiny
+    src: vid_27
+    start: 2.0
   weights:
   - 22
   - 18
@@ -479,22 +426,12 @@ segments:
   - S1
   - S2
   - S3
-  narration: 'The meteors appear to radiate from the constellation Gemini, the Twins. That point in the
-    sky is called the radiant. But you don''t have to look straight at Gemini. The meteors are visible
-    throughout the night sky. Find an area well away from the city lights and street lights, with a wide
-    view of the sky. Lie flat on your back with your feet facing south, and take in as much of the sky
-    as possible. Then wait. After about 30 minutes in the dark, your eyes will adapt and you will begin
-    to see meteors. Can you stay in the dark, without checking your phone, for those 30 minutes? Be patient.
-    The show lasts until dawn, and the Geminids are best viewed during the night and predawn hours. One
-    simple plan from NASA''s guide to the 2026 sky: step outside right after midnight to catch them. December''s
-    long nights help too. On December 21st, the winter solstice brings the Northern Hemisphere its longest
-    night of the year. And remember the bonus of this year: the crescent Moon sets early in the evening,
-    so the dark hours are all yours. So far: Gemini is only the radiant, your eyes need about 30 minutes,
-    and the show lasts until dawn. But what are you actually watching?'
+  narration: 'The meteors appear to radiate from the constellation Gemini, the Twins. That point in the sky is called the radiant. But you don''t have to look straight at Gemini. The meteors are visible throughout the night sky. Find an area well away from the city lights and street lights, with a wide view of the sky. Lie flat on your back with your feet facing south, and take in as much of the sky as possible. Then wait. After about 30 minutes in the dark, your eyes will adapt and you will begin to see meteors. Can you stay in the dark, without checking your phone, for those 30 minutes? Be patient. The show lasts until dawn, and the Geminids are best viewed during the night and predawn hours. One simple plan from NASA''s guide to the 2026 sky: step outside right after midnight to catch them. December''s long nights help too. On December 21st, the winter solstice brings the Northern Hemisphere its longest night of the year. And remember the bonus of this year: the crescent Moon sets early
+    in the evening, so the dark hours are all yours. So far: Gemini is only the radiant, your eyes need about 30 minutes, and the show lasts until dawn. But what are you actually watching?'
   visuals:
-  - type: kinetic
-    text: The meteors appear to radiate from the
-    accent: []
+  - type: image
+    src: img_32
+    motion: pan_up
   - type: kinetic
     text: LOOK EVERYWHERE
     accent:
@@ -504,9 +441,9 @@ segments:
   - type: video
     src: vid_27
     start: 8.0
-  - type: kinetic
-    text: Lie flat on your back with your
-    accent: []
+  - type: image
+    src: img_37
+    motion: zoom_in
   - type: timer
     seconds: 1800.0
     label: LET YOUR EYES ADAPT
@@ -520,14 +457,14 @@ segments:
     bg: img_22
     dim: 0.7
   - type: image
-    src: img_29
+    src: img_20
     motion: pan_left
-  - type: kinetic
-    text: One simple plan from NASA's guide to
-    accent: []
   - type: image
-    src: img_31
-    motion: pan_right
+    src: img_9
+    motion: zoom_in
+  - type: image
+    src: img_2
+    motion: pan_up
   - type: kinetic
     text: MOON DOWN EARLY
     accent:
@@ -558,17 +495,8 @@ segments:
   - S3
   - S4
   - S1
-  narration: 'Every year, Earth passes through Phaethon''s debris trail, and the bits collide with our
-    atmosphere and disintegrate. Each one becomes a fiery, colorful streak, which is why the Geminids
-    return every December. Some meteorites found on Earth are up to 4.6 billion years old, pieces of the
-    original materials that formed planets. When you see a Geminid, you are watching one of the bits and
-    pieces that broke off 3200 Phaethon, an object that might be a dead comet. Here is the whole plan:
-    December 13th into the 14th, a dark spot, a sleeping bag or blanket, and 30 minutes for your eyes.
-    Start around 9 or 10 p.m., or step out right after midnight, and keep watching until dawn. How many
-    meteors will you count? Tell me your number in the comments after the night. Be patient. The show
-    lasts until dawn, so you have plenty of time to catch a glimpse. For a full plan of the 2027 sky,
-    month by month, our beginner''s guide LOOK UP is linked in the description. And if real numbers about
-    the night sky make your day, follow the channel. Clear skies on the 13th.'
+  narration: 'Every year, Earth passes through Phaethon''s debris trail, and the bits collide with our atmosphere and disintegrate. Each one becomes a fiery, colorful streak, which is why the Geminids return every December. Some meteorites found on Earth are up to 4.6 billion years old, pieces of the original materials that formed planets. When you see a Geminid, you are watching one of the bits and pieces that broke off 3200 Phaethon, an object that might be a dead comet. Here is the whole plan: December 13th into the 14th, a dark spot, a sleeping bag or blanket, and 30 minutes for your eyes. Start around 9 or 10 p.m., or step out right after midnight, and keep watching until dawn. How many meteors will you count? Tell me your number in the comments after the night. Be patient. The show lasts until dawn, so you have plenty of time to catch a glimpse. For a full plan of the 2027 sky, month by month, our beginner''s guide LOOK UP is linked in the description. And if real numbers about the
+    night sky make your day, follow the channel. Clear skies on the 13th.'
   visuals:
   - type: video
     src: vid_33
@@ -597,9 +525,9 @@ segments:
     - 13–14
     bg: img_3
     dim: 0.7
-  - type: kinetic
-    text: Start around 9 or 10 p.m., or
-    accent: []
+  - type: image
+    src: img_7
+    motion: pan_left
   - type: kinetic
     text: HOW MANY WILL YOU COUNT?
     accent:
@@ -607,12 +535,12 @@ segments:
     bg: img_3
     dim: 0.7
     ask: How many Geminids will you count?
-  - type: kinetic
-    text: Be patient. The show lasts until dawn,
-    accent: []
   - type: image
-    src: img_36
-    motion: pan_right
+    src: img_5
+    motion: pan_up
+  - type: image
+    src: img_37
+    motion: zoom_out
   - type: image
     src: img_37
     motion: pan_up

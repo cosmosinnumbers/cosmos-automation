@@ -730,7 +730,7 @@
      }
     },
     {
-     "say": "When you see a Geminid, you are watching a small, dense piece of 3200 Phaethon, an asteroid that might be a dead comet.",
+     "say": "When you see a Geminid, you are watching one of the bits and pieces that broke off 3200 Phaethon, an object that might be a dead comet.",
      "show": {
       "type": "image",
       "query": "asteroid Phaethon"

@@ -25,6 +25,10 @@ on:
         description: "videoId of our scheduled long video to move to the date in 'at' (owner's ok only)"
         type: string
         default: ""
+      captions:
+        description: "videoId of our long video: only add the translated captions (.it/.es/... srt) of its release"
+        type: string
+        default: ""
       at:
         description: "New public date and time for reschedule, Italian time: YYYY-MM-DD HH:MM"
         type: string
@@ -66,11 +70,13 @@ jobs:
           IN_REPLACE: ${{ inputs.replace }}
           IN_RESCHEDULE: ${{ inputs.reschedule }}
           IN_AT: ${{ inputs.at }}
+          IN_CAPTIONS: ${{ inputs.captions }}
           IN_DRY: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
         run: |
           args=()
           [ -n "$IN_TAG" ] && args+=(--tag "$IN_TAG")
           [ -n "$IN_REPLACE" ] && args+=(--replace "$IN_REPLACE")
+          [ -n "$IN_CAPTIONS" ] && args+=(--captions "$IN_CAPTIONS")
           [ -n "$IN_RESCHEDULE" ] && args+=(--reschedule "$IN_RESCHEDULE" --at "$IN_AT")
           [ "$IN_DRY" = "true" ] && args+=(--dry-run)
           python tools/yt_long_upload.py "${args[@]}"

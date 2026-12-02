@@ -1,13 +1,13 @@
 {"id":"geminids-probe","title":"Probe 123 sources","sources":[
-{"title":"a","url":"https://science.nasa.gov/solar-system/meteors-meteorites/geminids/"},
-{"title":"b","url":"https://science.nasa.gov/solar-system/meteors-meteorites/facts/"},
-{"title":"c","url":"https://science.nasa.gov/solar-system/asteroids/3200-phaethon/"},
-{"title":"d","url":"https://science.nasa.gov/solar-system/skywatching/whats-up-december-2026/"},
-{"title":"e","url":"https://science.nasa.gov/solar-system/skywatching/night-sky-network/how-to-watch-a-meteor-shower/"},
-{"title":"f","url":"https://science.nasa.gov/solar-system/meteors-meteorites/"},
-{"title":"g","url":"https://www.jpl.nasa.gov/news/the-geminid-meteor-shower-is-coming/"},
-{"title":"h","url":"https://science.nasa.gov/solar-system/meteors-meteorites/perseids/"},
-{"title":"i","url":"https://www.isas.jaxa.jp/en/missions/spacecraft/developing/destiny.html"},
-{"title":"j","url":"https://science.nasa.gov/science-research/planetary-science/nasas-parker-solar-probe-sees-geminid-meteor-shower-trail/"},
-{"title":"k","url":"https://science.nasa.gov/moon/moon-phases/"}
+{"title":"a","url":"https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/"},
+{"title":"b","url":"https://www.nasa.gov/blogs/watch-the-skies/2026/01/16/most-notable-2026-astronomical-events-a-year-of-watching-the-skies/"},
+{"title":"c","url":"https://nightsky.jpl.nasa.gov/news-display.cfm?News_ID=842"},
+{"title":"d","url":"https://blogs.nasa.gov/Watch_the_Skies/tag/geminids-meteor-shower/"},
+{"title":"e","url":"https://www.jpl.nasa.gov/videos/whats-up-december-2026-skywatching-tips-from-nasa/"},
+{"title":"f","url":"https://arxiv.org/abs/1811.00759"},
+{"title":"g","url":"https://arxiv.org/abs/2303.17625"},
+{"title":"h","url":"https://science.nasa.gov/solar-system/skywatching/whats-up-december-2025-skywatching-tips-from-nasa/"},
+{"title":"i","url":"https://blogs.nasa.gov/Watch_the_Skies/tag/geminids/"},
+{"title":"j","url":"https://www.jpl.nasa.gov/news/nasa-radar-finds-asteroid-phaethon-to-be-larger-than-previously-thought/"},
+{"title":"k","url":"https://science.nasa.gov/solar-system/meteors-meteorites/geminids/"}
 ],"chapters":[{"title":"x","beats":[{"say":"probe","show":{"type":"kinetic","text":"x"}}]}]}

@@ -957,20 +957,41 @@ def repair_acts(spec: dict, problems: list[str], sources: list[dict], history: l
 
 
 # ---------- assets ----------
+QUERY_STOP = {"night", "with", "from", "over", "space", "close", "view", "photo", "image"}
+JUNK_VIDEO = re.compile(r"media reel|mission video|b-?roll package|trailer|\bdeployment\b|\bjingle\b", re.I)
+MAX_CLIP_MB = 90
+
+
 def nasa_asset(query: str, media: str, vdir: Path, key: str, taken: set) -> str | None:
     try:
         items = a.nasa_items(query, media)[:8]
     except Exception as e:  # noqa: BLE001
         print("  NASA search failed:", query, str(e)[:80])
         return None
+    words = [w for w in re.findall(r"[a-z]{4,}", query.lower()) if w not in QUERY_STOP]
     for it in items:
         d = it["data"][0]
         sid = d["nasa_id"]
         if sid in taken:
             continue
+        # 02/12/2026 Geminids: the video search gave monthly "What's Up" shows (a presenter, other topics), mission
+        # reels and unrelated clips (a CubeSat deployment for "meteor over mountains"): the subject must be named
+        # in the item, and no talking heads / reels
+        meta = f"{d.get('title', '')} {d.get('description', '')[:600]}"
+        if a.BAD_VISUAL.search(meta) or JUNK_VIDEO.search(meta) or (words and not any(w in meta.lower() for w in words)):
+            continue
         try:
             if media == "video":
                 stock.get("nasa-video", sid, vdir, key)
+                reg = stock.load_yaml(vdir / "assets.yaml") or {}
+                f = vdir / reg.get(key, {}).get("file", "-")
+                if f.is_file() and f.stat().st_size > MAX_CLIP_MB * 1024 * 1024:
+                    # GitHub refuses files over 100 MB: the 135 MB NEOWISE reel blocked the commit of the folder
+                    print(f"  skip {sid}: {f.stat().st_size // 2**20} MB")
+                    f.unlink()
+                    reg.pop(key, None)
+                    save_yaml(vdir / "assets.yaml", reg)
+                    continue
             else:
                 files = stock.get_json(f"https://images-assets.nasa.gov/image/{urllib.parse.quote(sid)}/collection.json", {})
                 jpg = next((f for t in ("~large.jpg", "~medium.jpg", "~orig.jpg") for f in files if f.endswith(t)), None)

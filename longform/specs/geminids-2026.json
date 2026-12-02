@@ -378,7 +378,7 @@
    ],
    "beats": [
     {
-     "say": "The answer: the bits that break off to form the Geminid meteoroids weigh 2 to 3 grams per cubic centimeter. Cometary dust flakes are about 0.3.",
+     "say": "The answer: the bits that break off to form the Geminid meteoroids have a density of 2 to 3 grams per cubic centimeter. Cometary dust flakes: about 0.3.",
      "show": {
       "type": "bars",
       "title": "DENSITY (GRAMS PER CM³)",
@@ -446,7 +446,7 @@
      }
     },
     {
-     "say": "Those first showers were not noteworthy, with only 10 to 20 meteors seen per hour. Today the peak can reach 120.",
+     "say": "Those first showers were not noteworthy, with only 10 to 20 meteors seen per hour. Today, under perfect conditions, the peak can reach 120.",
      "show": {
       "type": "bars",
       "title": "GEMINIDS PER HOUR",
@@ -661,7 +661,7 @@
      }
     },
     {
-     "say": "One simple plan from NASA's skywatchers: step outside right after midnight to catch them.",
+     "say": "One simple plan from NASA's guide to the 2026 sky: step outside right after midnight to catch them.",
      "show": {
       "type": "footage",
       "query": "meteor over mountains"
@@ -730,7 +730,7 @@
      }
     },
     {
-     "say": "When you see a Geminid, you are watching a small, dense piece of a rock that may once have been a comet.",
+     "say": "When you see a Geminid, you are watching a small, dense piece of 3200 Phaethon, an asteroid that might be a dead comet.",
      "show": {
       "type": "image",
       "query": "asteroid Phaethon"

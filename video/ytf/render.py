@@ -197,15 +197,23 @@ def dark_border(img: Image.Image):
 
 
 def prepare_image(path: Path, fit: str | None = None) -> Image.Image:
-    """Return a ZMAX-sized 16:9 canvas. Wide images fill it; others (or fit='contain',
-    used for infographics whose labels must stay visible) sit whole on a blurred copy."""
+    """Return a ZMAX-sized 16:9 canvas. Photos from 0.6:1 to 2.6:1 fill it; very tall or very wide ones (and
+    fit='contain', used for infographics whose labels must stay visible) sit whole on a blurred copy."""
     img = Image.open(path).convert("RGB")
     cw, ch = int(W * ZMAX), int(H * ZMAX)
     ar = img.width / img.height
-    if fit != "contain" and 1.3 <= ar <= 2.6:
+    if fit != "contain" and 0.6 <= ar <= 2.6:
+        # owner 02/12/2026: "i video devono sempre prendere tutto lo schermo". Square and portrait photos used to
+        # sit in a box on a blurred copy (the Pleiades of 261117): now they fill the 16:9 frame too, cropped around
+        # their most detailed band so the subject stays in
         s = max(cw / img.width, ch / img.height)
         img = img.resize((math.ceil(img.width * s), math.ceil(img.height * s)), Image.LANCZOS)
-        x, y = (img.width - cw) // 2, (img.height - ch) // 2
+        fx, fy = (0.5, 0.5)
+        if ar < 1.3:
+            import fullbleed
+            fx, fy = fullbleed.focus(img, 1.0, ch / img.height)
+        x = min(max(0, round(fx * img.width - cw / 2)), img.width - cw)
+        y = min(max(0, round(fy * img.height - ch / 2)), img.height - ch)
         return img.crop((x, y, x + cw, y + ch))
     dark = dark_border(img)
     if dark:
@@ -671,7 +679,8 @@ def motion_plan(script: dict, video: Path, assets: dict, shots: list[dict], timi
     if script.get("motion") is False:
         save_json(build / "motion_plan.json", {"events": []})
         return empty
-    p = director.plan_long(script, shots, timings, script.get("brand", "cosmos"))
+    vid = str(script.get("id", video.name))
+    p = director.plan_long(script, shots, timings, script.get("brand", "cosmos"), rot=director.rotation_for(vid, "long"))
     srcs = []
     for a in assets.values():
         if a.get("type") in ("video", "image") and (video / a["file"]).exists():
@@ -692,6 +701,8 @@ def motion_plan(script: dict, video: Path, assets: dict, shots: list[dict], timi
     done = motion.render_jobs([{kk: j[kk] for kk in ("effect", "out", "props")} for j in jobs], build)
     fx = {str(j["k"]): {"type": "fx", "file": j["out"], "effect": j["effect"]} for j in jobs if j["k"] >= 0 and j["out"] in done}
     events = list(p["events"]) if done else [e for e in p["events"] if e[1] in ("glitch", "whoosh", "impact")]
+    if done:
+        director.record(vid, "long", sorted({j["effect"] for j in jobs if j["out"] in done} | set(p["transitions"].values())))
     save_json(build / "motion_plan.json", {"events": events, "fx": fx, "transitions": p["transitions"]})
     hook = VideoReader(Path(hook_out), W, H, 0.0, grade=False) if hook_out in done else None
     return {"fx": fx, "transitions": {str(k): v for k, v in p["transitions"].items()}, "hook": hook,

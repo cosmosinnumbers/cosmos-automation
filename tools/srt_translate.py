@@ -1,7 +1,10 @@
 """Translated captions for the long videos (owner 26/10/2026: .srt in several languages, Italian included, on every
 YouTube video, future ones too).
 
-  python tools/srt_translate.py longform/<id>/out/<id>.srt [--langs it,es,pt,de]
+  python tools/srt_translate.py longform/<id>/out/<id>.srt [--langs it,es,pt,de,hi,ar]
+
+Hindi and Arabic since 02/12/2026 (owner: "aggiungi i sottotitoli per YouTube per la lingua indiana e araba"); the
+Shorts get their tracks too (shorts-build), older videos through tools/captions_backfill.py.
 
 Writes <id>.<lang>.srt next to the English file, same cue numbers and timings, only the text translated. The free
 writers of the pipeline do the work (Gemini, then Claude/GLM/Groq as in auto_short.gemini). A language that fails
@@ -18,13 +21,14 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "video" / "ytf"))
 
-NAMES = {"it": "Italian", "es": "Spanish", "pt": "Portuguese (Brazil)", "de": "German", "fr": "French"}
-DEFAULT = "it,es,pt,de"
+NAMES = {"it": "Italian", "es": "Spanish", "pt": "Portuguese (Brazil)", "de": "German", "fr": "French",
+         "hi": "Hindi (Devanagari script)", "ar": "Modern Standard Arabic"}
+DEFAULT = "it,es,pt,de,hi,ar"
 BATCH = 30   # cues per call: ~300 words, small enough for the free writers' token limits (60 lost lines)
 
 PROMPT = """Translate these YouTube captions of an English space documentary into {lang}.
 Rules: one translation per input line, same order, same count ({n} lines). Keep every number exactly as written in
-digits (you may adapt only the thousands/decimal separators). Keep proper names (NASA, LOOK UP, Geminids -> the usual
+Western digits 0-9 (you may adapt only the thousands/decimal separators). Keep proper names (NASA, LOOK UP, Geminids -> the usual
 {lang} name is fine). Short, natural spoken {lang}. No notes.
 Return JSON only: {{"lines": ["...", "..."]}}
 
@@ -42,7 +46,10 @@ def parse(srt: str) -> list[tuple[str, str, str]]:
 
 
 def digits(s: str) -> list[str]:
-    return [re.sub(r"[.,\s]", "", n) for n in re.findall(r"\d[\d.,]*", s)]
+    """Every number of a line, separators dropped. Hindi and Arabic may write ٤٥ or ४५ or use ٫ ٬ as separators:
+    every Unicode digit counts as its value."""
+    s = "".join(str(int(c)) if c.isdigit() and not c.isascii() else c for c in s).replace("٫", ".").replace("٬", ",")
+    return [re.sub(r"[.,\s]", "", n) for n in re.findall(r"[0-9][0-9.,]*", s)]
 
 
 def translate(texts: list[str], lang: str) -> list[str] | None:
@@ -73,6 +80,19 @@ def translate(texts: list[str], lang: str) -> list[str] | None:
         out += [str(x).strip() for x in lines]
         time.sleep(8)   # Groq free tier: tokens per minute
     return out
+
+
+def translate_srt(srt: str, lang: str, attempts: int = 2) -> str | None:
+    """The .srt in another language (same cues and timings), or None if no writer could do it."""
+    cues = parse(srt)
+    if not cues:
+        return None
+    for attempt in range(1, attempts + 1):
+        tr = translate([c[2] for c in cues], lang)
+        if tr:
+            return "\n\n".join(f"{n}\n{t}\n{x}" for (n, t, _), x in zip(cues, tr)) + "\n"
+        print(f"  {lang}: attempt {attempt} failed")
+    return None
 
 
 def main() -> None:

@@ -962,6 +962,30 @@ JUNK_VIDEO = re.compile(r"media reel|mission video|b-?roll package|trailer|\bdep
 MAX_CLIP_MB = 90
 
 
+THUMB_STOP = set("nasa image images photo view artist concept illustration from with over the and of in on at "
+                 "a an to your this that real data night sky".split())
+
+
+def pertinent_bg(vdir: Path, k: str | None, topic: str) -> str | None:
+    """The thumbnail picture must show what the video is about (02/12/2026: the Geminids thumbnails had the ISS
+    over an airglow, the meteor-shower photos were in the folder). If the chosen picture's title shares no word
+    with the topic, the photo of the video whose title shares the most is used instead (illustrations last)."""
+    reg = (stock.load_yaml(vdir / "assets.yaml") or {}) if (vdir / "assets.yaml").exists() else {}
+    want = {w.rstrip("s") for w in re.findall(r"[a-z]{4,}", topic.lower())} - THUMB_STOP
+
+    def score(key):
+        a_ = reg.get(key) or {}
+        got = {w.rstrip("s") for w in re.findall(r"[a-z]{4,}", str(a_.get("title", "")).lower())} - THUMB_STOP
+        return len(got & want), a_.get("kind") != "illustration"
+
+    if k and score(k)[0]:
+        return k
+    imgs = [x for x, a_ in reg.items() if isinstance(a_, dict) and a_.get("type") == "image"
+            and (vdir / a_.get("file", "-")).exists()]
+    best = max(imgs, key=score, default=None)
+    return best if best and score(best)[0] else k
+
+
 def nasa_asset(query: str, media: str, vdir: Path, key: str, taken: set) -> str | None:
     try:
         items = a.nasa_items(query, media)[:8]
@@ -1099,8 +1123,10 @@ def build_folder(spec: dict, sources: list[dict], report: str) -> Path:
     thumbs = {}
     for name, t in zip("ABC", spec.get("thumbs", [])[:3]):
         k = nasa_asset(t.get("query", spec["id"]), "image", vdir, f"thumb_{name}", taken) or last_img
+        k = pertinent_bg(vdir, k, f"{spec['title']} {spec['id']} {' '.join(t.get('lines', []))}")
         if k:
-            thumbs[name] = {"bg": k, "lines": t.get("lines", [spec["title"][:20]])[:3], "accent": "amber" if name != "B" else "cyan",
+            # one look on every channel (owner 02/12/2026): amber key line on all three, as the Reel covers
+            thumbs[name] = {"bg": k, "lines": t.get("lines", [spec["title"][:20]])[:3], "accent": "amber",
                             "badge": "REAL NASA DATA", "side": "left", "focus": [0.5, 0.5], "highlight": 0,
                             "stickman": bool(t.get("stickman")) or name == "C"}
     save_yaml(vdir / "thumbs.yaml", thumbs)

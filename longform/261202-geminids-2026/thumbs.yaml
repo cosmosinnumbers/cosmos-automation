@@ -1,5 +1,5 @@
 A:
-  bg: img_37
+  bg: img_7
   lines:
   - '120'
   - METEORS
@@ -9,24 +9,24 @@ A:
   side: left
   focus:
   - 0.5
-  - 0.5
+  - 0.35
   highlight: 0
   stickman: false
 B:
-  bg: img_37
+  bg: img_7
   lines:
   - NOT A
   - COMET
-  accent: cyan
+  accent: amber
   badge: REAL NASA DATA
   side: left
   focus:
   - 0.5
-  - 0.5
+  - 0.35
   highlight: 0
   stickman: true
 C:
-  bg: img_37
+  bg: img_7
   lines:
   - DEC
   - 13–14
@@ -35,6 +35,6 @@ C:
   side: left
   focus:
   - 0.5
-  - 0.5
+  - 0.35
   highlight: 0
   stickman: true

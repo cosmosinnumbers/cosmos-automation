@@ -20,10 +20,20 @@ Katana kit (owner 06/11/2026: "the motion graphics of Higgsfield Katana in my vi
   14 Light Sweep   every other counter of a long video: the number revealed like a product launch
   15 Flash Cuts    the second big-picture line (after Pullback): rapid-fire montage of our own stills
   whip / dither    two more live-frame transitions at the cuts, rotating with Zoom-through and Glitch
+
+Rotation (owner 02/12/2026: "use all the animations, not only 5, rotate them so it is never monotonous"): every
+slot above has a pool of effects that do the same job (POOLS). Rotation picks, for each slot, the effect used least
+in this video and in the last videos (logs/fx-history.jsonl, written after every render), ties broken by the video
+id: two Shorts in a row never open their number, contrast and closing beats with the same scene.
 """
 from __future__ import annotations
 
+import json
 import re
+import time
+import zlib
+from collections import Counter
+from pathlib import Path
 from urllib.parse import urlparse
 
 FPS = 30
@@ -64,7 +74,8 @@ UNITS = {"kilometers": "km", "kilometres": "km", "km": "km", "miles": "mi", "met
          "percent": "%", "%": "%", "degrees": "°", "kelvin": "K", "years": "years", "days": "days", "hours": "h",
          "minutes": "min", "seconds": "s", "billion": "billion", "million": "million", "trillion": "trillion",
          "times": "×", "tons": "t", "tonnes": "t", "kilograms": "kg", "kg": "kg", "light-years": "light-years",
-         "km/h": "km/h", "mph": "mph", "watts": "W", "kilowatts": "kW", "megawatts": "MW", "feet": "ft"}
+         "km/h": "km/h", "mph": "mph", "light-day": "light-day", "light-days": "light-days",
+         "light-hours": "light-hours", "au": "AU", "watts": "W", "kilowatts": "kW", "megawatts": "MW", "feet": "ft"}
 AGENCY = [("jpl.nasa.gov", "NASA JPL"), ("nasa.gov", "NASA"), ("esawebb.org", "ESA/WEBB"), ("esahubble", "ESA/HUBBLE"),
           ("esa.int", "ESA"), ("eso.org", "ESO"), ("stsci.edu", "STScI"), ("noirlab.edu", "NOIRLab"),
           ("sec.gov", "SEC FILINGS")]
@@ -77,6 +88,88 @@ PRODUCT = {
                   "labels": ["Real filings", "Clean data", "Link in bio"],
                   "type": ["new company story daily", "follow + data in bio"]},
 }
+
+
+# ---------- rotation (owner 02/12/2026) ----------
+HISTORY = Path(__file__).resolve().parents[2] / "logs" / "fx-history.jsonl"
+WINDOW = 6   # videos looked back at
+# effects that can do the same job: the director picks one per slot with Rotation.pick
+POOLS = {
+    "number": ("charts", "lightsweep", "vertigo"),               # a plain number of the story
+    "shock": ("impactframe", "vertigo", "lightsweep"),           # a record / "times" number
+    "contrast": ("framebreak", "glitch"),                         # but / however / turns out
+    "big": ("pullback", "flashcuts"),                             # the whole system, all of it
+    "line": ("katanatype", "papercut"),                           # a short punchy line, word by word
+    "cuts": ("whip", "zoomthrough", "dither", "glitch"),          # live-frame transitions between clips
+}
+# closing typed lines of the Shorts, rotated (the phone with the guide stays: it sells)
+CTA_LINES = {
+    "cosmos": (["new space number daily", "follow + LOOK UP in bio"], ["one real number a day", "follow for tomorrow's"],
+               ["save it for tonight's sky", "LOOK UP guide in bio"]),
+    "companies": (["new company story daily", "follow + data in bio"], ["one real filing a day", "follow for tomorrow's"]),
+}
+
+
+class Rotation:
+    """Picks the effect of a slot: the least used in this video, then in the last WINDOW videos (newest weigh
+    more), ties broken by a hash of the video id (no id: the pool order, as before 02/12/2026)."""
+
+    def __init__(self, vid: str = "", history: list[list[str]] | None = None):
+        self.vid = vid or ""
+        self.used: Counter = Counter()
+        self.recent: Counter = Counter()
+        for age, effects in enumerate(reversed((history or [])[-WINDOW:])):
+            for e in set(effects):
+                self.recent[e] += WINDOW - age
+        self.picked: list[str] = []
+
+    def order(self, e: str, k: int) -> float:
+        return zlib.crc32(f"{self.vid}:{e}".encode()) if self.vid else k
+
+    def pick(self, options) -> str:
+        opts = list(dict.fromkeys(options))
+        best = min(enumerate(opts), key=lambda kv: (self.used[kv[1]], self.recent[kv[1]], self.order(kv[1], kv[0])))[1]
+        self.used[best] += 1
+        self.picked.append(best)
+        return best
+
+    def cycle(self, pool: tuple) -> tuple:
+        """The transitions of this video: the pool starting from its least recent member."""
+        first = min(range(len(pool)), key=lambda k: (self.recent[pool[k]], self.order(pool[k], k)))
+        return pool[first:] + pool[:first]
+
+    def choice(self, items):
+        return items[zlib.crc32(self.vid.encode()) % len(items)] if self.vid else items[0]
+
+
+def load_history(kind: str, path: Path = HISTORY) -> list[list[str]]:
+    """Effects of the last videos of this kind (short|long), oldest first. Missing file: empty."""
+    out = []
+    try:
+        for line in path.read_text("utf-8").splitlines()[-200:]:
+            try:
+                j = json.loads(line)
+            except ValueError:
+                continue
+            if j.get("kind") == kind:
+                out.append(list(j.get("effects", [])))
+    except OSError:
+        pass
+    return out[-WINDOW:]
+
+
+def record(vid: str, kind: str, effects: list[str], path: Path = HISTORY) -> None:
+    """Appends what a render used (the workflows commit logs/). Never raises."""
+    try:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        with path.open("a", encoding="utf-8") as f:
+            f.write(json.dumps({"at": int(time.time()), "id": vid, "kind": kind, "effects": effects}) + "\n")
+    except OSError as e:
+        print("  fx history not written:", e)
+
+
+def rotation_for(vid: str, kind: str) -> Rotation:
+    return Rotation(vid, load_history(kind))
 
 
 # ---------- reading the narration ----------
@@ -107,8 +200,23 @@ def real_numbers(text: str) -> list[re.Match]:
             continue
         if re.search(r"[A-Za-z]-$", text[: m.start()]):  # X-59, JWST-1: names
             continue
+        if catalog_name(text, m.start()):                # Barnard 68, Apollo 17, NGC 7771, Falcon 9: names
+            continue
         out.append(m)
     return out
+
+
+NAMED = set("""barnard apollo artemis voyager pioneer gemini falcon soyuz expedition messier kepler gliese ross wolf luna
+sputnik explorer mariner viking shenzhou tianwen chang'e crew sol ngc ic hd hr hip m psr gj toi wasp lhs sn grb trappist
+lp pks abell arp sts mission flight launch pad complex starship ax""".split())
+
+
+def catalog_name(text: str, at: int) -> bool:
+    """The number right after a name that numbers things ("Barnard 68", "Apollo 17", "NGC 7771", "Voyager 1",
+    "Falcon 9"): a name, not a quantity (02/12/2026: the Barnard 68 Short counted up to "68" and the Voyager 1
+    Short showed a dashboard of "1"). "fly past Europa 49 times" stays a number."""
+    m = re.search(r"([A-Za-z][\w']*)[\s-]+$", text[:at])
+    return bool(m) and m.group(1)[0].isupper() and m.group(1).lower() in NAMED
 
 
 def number_info(text: str) -> dict | None:
@@ -228,13 +336,19 @@ def effect_sounds(effect: str, dur: float, props: dict) -> list[tuple[float, str
 
 
 # ---------- Shorts ----------
+def trivial(info: dict) -> bool:
+    """A bare "1" or "0" with no unit: nothing to count up to (a dashboard of "1" looks broken)."""
+    return info["value"] < 2 and not info["decimals"] and not info["suffix"].strip() and "from" not in info
+
+
 def plan_short(spec: dict, timings: dict, brand: str = "cosmos", n_cuts: int = 0, cut_times=(),
-               max_total: float = 58.0) -> dict:
+               max_total: float = 58.0, rot: Rotation | None = None) -> dict:
     """Return {inserts: [{effect, t0, t1, props, captions}], transitions: [(t, effect)], tail: s, events: [(t, kind)]}.
     Times in seconds on the Short's timeline (narration starts at 0)."""
     dur = timings["duration"]
     sents = sentences(timings)
     src = spec.get("sources_full") or []
+    rot = rot or Rotation()
     inserts: list[dict] = []
     busy: list[tuple[float, float]] = []
 
@@ -252,12 +366,16 @@ def plan_short(spec: dict, timings: dict, brand: str = "cosmos", n_cuts: int = 0
     used = set()
     for i, s in enumerate(sents):
         info = number_info(s["text"])
-        if info and s["start"] < dur - 4:
+        if info and not trivial(info) and s["start"] < dur - 4:
             t0 = max(2.4, s["start"] + 0.1)
             t1 = min(t0 + 3.0, dur - 3.0)
             if t1 - t0 >= 2.0 and free(t0, t1):
                 cmp_ = compare_info(s["text"])   # "N times heavier than the Sun": the pile of dots, not the dashboard
-                add("scalecompare", t0, t1, cmp_) if cmp_ else add("charts", t0, t1, {**info, "label": agency(src) + " data"})
+                if cmp_:
+                    add("scalecompare", t0, t1, cmp_)
+                else:   # rotated (02/12/2026): dashboard, product-launch sweep or vertigo zoom
+                    eff = rot.pick(POOLS["number"])
+                    add(eff, t0, t1, number_props(eff, info, agency(src) + " data"))
                 used.add(i)
                 break
     # middle: one or two scenes, by content
@@ -270,17 +388,20 @@ def plan_short(spec: dict, timings: dict, brand: str = "cosmos", n_cuts: int = 0
         if CONTRAST.search(txt):
             t1 = min(t0 + 2.6, dur - 3.5)
             if t1 - t0 >= 2.0 and free(t0, t1):
-                add("framebreak", t0, t1, {"text": ""})
+                eff = rot.pick(POOLS["contrast"])
+                add(eff, t0, t1, {"text": ""} if eff == "framebreak" else
+                    {"text": _short_title(txt, 34).upper(), "glitchFrames": 10})
                 used.add(i)
-        elif info and SHOCK.search(txt):
+        elif info and not trivial(info) and SHOCK.search(txt):
             t1 = min(t0 + 2.2, dur - 3.5)
             if t1 - t0 >= 1.8 and free(t0, t1):   # Katana impact frame: the number hits like a manga panel
-                add("impactframe", t0, t1, {"text": info["display"], "sub": info["sub"]})
+                eff = rot.pick(POOLS["shock"])
+                add(eff, t0, t1, number_props(eff, info, agency(src) + " data"))
                 used.add(i)
         elif BIG.search(txt):
             t1 = min(t0 + 2.6, dur - 3.5)
             if t1 - t0 >= 2.2 and free(t0, t1):
-                eff = "flashcuts" if any(x["effect"] == "pullback" for x in inserts) else "pullback"
+                eff = rot.pick(POOLS["big"])
                 add(eff, t0, t1, {"text": _short_title(txt, 46 if eff == "pullback" else 28)})
                 used.add(i)
     if len(inserts) < 4:   # 12 Katana Type on a short sentence of the middle third, else 04 Headlines
@@ -291,7 +412,8 @@ def plan_short(spec: dict, timings: dict, brand: str = "cosmos", n_cuts: int = 0
             t0, t1 = s["start"] - 0.15, min(s["end"] + 0.5, s["start"] + 3.2)
             if free(t0, t1):
                 ws = [{"text": w, "at": round(max(0.0, wt - t0), 2)} for wt, w in word_times(s)]
-                add("katanatype", t0, t1, {"words": ws, "accent": [w for w in words if real_numbers(w)][:2]}, captions=False)
+                add(rot.pick(POOLS["line"]), t0, t1, {"words": ws, "accent": [w for w in words if real_numbers(w)][:2]},
+                    captions=False)
                 break
         else:
             if len(src) >= 2:
@@ -301,13 +423,15 @@ def plan_short(spec: dict, timings: dict, brand: str = "cosmos", n_cuts: int = 0
                                                       "sources": [agency([s]) for s in src]})
     # cuts between clips: glitch before a contrast, zoom-through otherwise
     transitions = []
+    cycle = rot.cycle(POOLS["cuts"]) if rot.vid else CUT_CYCLE
     for t in cut_times:
         if not free(t - 0.3, t + 0.3, gap=0.2):
             continue
         nxt = next((s for s in sents if s["start"] >= t - 0.4), None)
-        transitions.append((t, "glitch" if nxt and CONTRAST.search(nxt["text"]) else CUT_CYCLE[len(transitions) % len(CUT_CYCLE)]))
+        transitions.append((t, "glitch" if nxt and CONTRAST.search(nxt["text"]) else cycle[len(transitions) % len(cycle)]))
     # 07 + 11: closing CTA after the voice (only if the Short stays under max_total)
-    cta = PRODUCT.get(brand, PRODUCT["cosmos"])
+    cta = dict(PRODUCT.get(brand, PRODUCT["cosmos"]))
+    cta["type"] = rot.choice(CTA_LINES.get(brand, CTA_LINES["cosmos"]))
     tail = 0.0
     if dur + 3.9 <= max_total:
         tail = 3.9
@@ -328,6 +452,13 @@ def plan_short(spec: dict, timings: dict, brand: str = "cosmos", n_cuts: int = 0
             "events": sorted(events)}
 
 
+def number_props(effect: str, info: dict, label: str) -> dict:
+    """Props of a number scene: the counters (charts, lightsweep) count up, the others show the display text."""
+    if effect in ("charts", "lightsweep"):
+        return {**info, "label": label}
+    return {"text": info["display"], "sub": info["sub"]}
+
+
 def _keys(text: str, cps: float = 24.0) -> list[float]:
     import motion
     return motion.typewriter_keys(text, FPS, start=5, cps=cps)
@@ -336,13 +467,15 @@ def _keys(text: str, cps: float = 24.0) -> list[float]:
 # ---------- long videos ----------
 MIN_GAP_LONG = 9.0   # seconds between two Remotion scenes in a long video (was 12: one new scene per chapter at least)
 
-def plan_long(script: dict, shots: list[dict], timings: dict, brand: str = "cosmos") -> dict:
+def plan_long(script: dict, shots: list[dict], timings: dict, brand: str = "cosmos", rot: Rotation | None = None) -> dict:
     """Turn some shots of a long video into effects (visual type 'fx'), mark chapter cuts for transitions, and
     list the sound events. Returns {fx: {shot_index: {effect, props}}, transitions: {shot_index: effect},
     events: [(t, kind)], hook: {...}}."""
     dur = timings["duration"]
+    rot = rot or Rotation()
     fx, transitions, events = {}, {}, []
     last = -99.0
+    cuts = rot.cycle(("zoomthrough", "whip", "glitch", "dither")) if rot.vid else ("zoomthrough", "whip", "glitch", "dither")
     srcs = script.get("sources", [])
     say = {}
     for seg in script.get("segments", []):
@@ -370,7 +503,7 @@ def plan_long(script: dict, shots: list[dict], timings: dict, brand: str = "cosm
             continue
         act = sh.get("chapter") or sh.get("act")
         if i and act and act.lower() not in ("intro",):
-            transitions[i] = ("zoomthrough", "whip", "glitch", "dither")[len(transitions) % 4]
+            transitions[i] = cuts[len(transitions) % 4]
             events.append((max(0.0, t0 - 1.2), "riser"))   # tension before every new chapter (owner 03/11/2026)
             chapters += 1
             # 11 Typewriter: every other chapter opens with its title typed on screen (the 11th effect in long videos)
@@ -391,27 +524,33 @@ def plan_long(script: dict, shots: list[dict], timings: dict, brand: str = "cosm
             counters += 1
             info = {"value": v["value"], "decimals": v.get("decimals", 0), "prefix": v.get("prefix", ""),
                     "suffix": v.get("suffix", ""), "label": v.get("label", "Real data"), "sub": v.get("sub", "")}
-            # odd counters: Charts dashboard; even ones: the Katana product-launch reveal (were plain counters)
-            pick = ("charts", info) if counters % 2 == 1 else ("lightsweep", info)
+            # rotated (02/12/2026): dashboard, product-launch reveal, vertigo zoom (were charts/lightsweep only)
+            eff = rot.pick(POOLS["number"])
+            pick = (eff, info if eff != "vertigo" else number_props(eff, {**info, "display": f"{info['prefix']}{_fmt(info)}{info['suffix']}"}, ""))
         elif kind == "kinetic":
             words = v.get("text", "").split()
             if SHOCK.search(v.get("text", "")) and real_numbers(v.get("text", "")):
                 info = number_info(v["text"]) or {}
                 shocks += 1
-                pick = ("impactframe" if shocks % 2 else "vertigo", {"text": info.get("display", v["text"]), "sub": info.get("sub", "")})
+                eff = rot.pick(POOLS["shock"])
+                if eff == "lightsweep" and info:
+                    pick = (eff, {**info, "label": "Real data"})
+                else:
+                    pick = ("vertigo" if eff == "lightsweep" else eff, {"text": info.get("display", v["text"]), "sub": info.get("sub", "")})
             elif 2 <= len(words) <= 9:
                 step = min(0.38, d * 0.6 / max(1, len(words)))
                 kinetics += 1   # Katana Type and Paper Cut take turns: the slam stays special
-                pick = ("katanatype" if kinetics % 2 else "papercut",
+                pick = (rot.pick(POOLS["line"]),
                         {"words": [{"text": w, "at": round(0.2 + k * step, 2)} for k, w in enumerate(words)],
                          "accent": v.get("accent", [])})
         elif kind in ("image", "video") and not mid_done and abs(t0 - dur / 2) < dur * 0.12 and CONTRAST.search(text):
-            pick = ("framebreak", {"text": ""})
+            eff = rot.pick(POOLS["contrast"])
+            pick = (eff, {"text": ""} if eff == "framebreak" else {"text": _short_title(text.split(".")[0], 34).upper(), "glitchFrames": 10})
             mid_done = True
         elif kind in ("image", "video") and BIG.search(text) and t0 > dur * 0.6 and pullbacks < 2:
             # first Pullback, then the Katana flash-cut montage: the same move tires
-            pick = ("pullback", {"text": _short_title(text.split(".")[0], 46)}) if pullbacks == 0 else \
-                ("flashcuts", {"text": _short_title(text.split(".")[0], 28)})
+            eff = rot.pick(POOLS["big"])
+            pick = (eff, {"text": _short_title(text.split(".")[0], 46 if eff == "pullback" else 28)})
             pullbacks += 1
         if pick:
             fx[i] = {"effect": pick[0], "props": pick[1], "src": v.get("src")}
@@ -435,6 +574,11 @@ def plan_long(script: dict, shots: list[dict], timings: dict, brand: str = "cosm
     hook = {"effect": "orbit", "t0": 0.0, "t1": 1.8, "props": {"label": agency(srcs) + " · REAL DATA"}}
     events += effect_sounds("orbit", 1.8, {})
     return {"fx": fx, "transitions": transitions, "events": sorted(events), "hook": hook}
+
+
+def _fmt(info: dict) -> str:
+    v = info["value"]
+    return f"{v:,.{info.get('decimals', 0)}f}"
 
 
 # ---------- optional creative pass by GLM (secret GLM_API_KEY) ----------

@@ -105,3 +105,4 @@
 {"stage": "build", "p": "threads", "ref": "th-news-1201-apod-asteroids-didymos-dimorphos", "ok": true, "score": 74, "errors": []}
 {"stage": "build", "p": "threads", "ref": "th-news-1201-hubble-studies-galaxy", "ok": false, "score": 68, "errors": ["near duplicate of a recent post ('NASA Hubble’s New View of NGC 4394 Raises the Bar\\n')"]}
 {"stage": "build", "p": "threads", "ref": "th-a1201-barnard-68-cloud-size", "ok": true, "score": 87, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-c1202-261117-clip-d", "ok": true, "score": 91, "errors": []}

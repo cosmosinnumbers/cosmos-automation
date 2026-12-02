@@ -59,9 +59,9 @@ def section(md: str, name: str) -> str:
 
 
 def clean_description(desc: str) -> str:
-    """The launch code of October (LAUNCH9, expired) becomes the current one; the LOOK UP link stays first."""
-    desc = re.sub(r"\(code LAUNCH9[^)]*\)", "(code COSMOS9)", desc)
-    return desc.replace("LAUNCH9", "COSMOS9")
+    """Launch codes (LAUNCH9, COSMOS9) ended on 30/11/2026: every mention goes; the LOOK UP link stays first."""
+    desc = re.sub(r" ?\(code (?:LAUNCH9|COSMOS9)[^)]*\)", "", desc)
+    return re.sub(r"\s*·?\s*(?:code )?\b(?:LAUNCH9|COSMOS9)\b", "", desc, flags=re.I)
 
 
 def tags_of(md: str) -> list[str]:

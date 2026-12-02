@@ -61,6 +61,9 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY || secrets.GEMINIAPIKEY3 }}
           GROK_API_KEY: ${{ secrets.GROK_API_KEY }}
           GLM_API_KEY: ${{ secrets.GLM_API_KEY }}
+          ERGO_API_KEY: ${{ secrets.ERGO_API_KEY }}
+          ERGO_REGION: ${{ vars.ERGO_REGION }}
+          ERGO_MODELS: ${{ vars.ERGO_MODELS }}
           GLM_BASE_URL: ${{ secrets.GLM_BASE_URL }}
         run: python tools/self_heal.py diagnose
       - name: Fix with Claude (only if its secret exists)

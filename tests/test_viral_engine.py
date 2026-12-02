@@ -81,6 +81,22 @@ def test_sky_event_first(tmp_path, monkeypatch):
     assert ex.plan(date(2026, 11, 16), evergreen=True, seed="x")["format"] != "sky_tonight"
 
 
+def test_major_sky_event_every_day(tmp_path, monkeypatch):
+    sky = tmp_path / "sky.json"
+    sky.write_text(json.dumps({"events": [{"date": "2026-12-14", "name": "Geminids peak", "hint": "the Geminids"},
+                                          {"date": "2026-12-22", "name": "Ursids peak", "hint": "the Ursids"}]}), "utf-8")
+    log = tmp_path / "experiments.jsonl"   # sky_tonight on 4, 5 and 6 December: over the weekly cap of 3
+    log.write_text("\n".join(json.dumps({"date": "2026-12-0%d" % d, "labels": {"format": "sky_tonight"}})
+                             for d in (4, 5, 6)), "utf-8")
+    monkeypatch.setattr(ts, "SKY", sky)
+    monkeypatch.setattr(ex, "LOG", log)
+    monkeypatch.setattr(ex, "IDEAS", tmp_path / "ideas.json")
+    monkeypatch.setattr(ex, "STATE", tmp_path / "state.json")
+    assert ex.plan(date(2026, 12, 7), seed="x")["topic"] == "the Geminids"      # 7 days before: in the window
+    assert ex.plan(date(2026, 12, 5), seed="x").get("source") != "sky-calendar"  # 9 days before, already one today
+    assert ex.plan(date(2026, 12, 15), seed="x").get("source") != "sky-calendar"  # Ursids are 7 days away: not major
+
+
 def test_format_rules_in_writer_prompt():
     sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "video" / "ytf"))
     import auto_short as a
@@ -135,7 +151,8 @@ def test_long_upload_slot_and_text():
     assert yl.next_sunday(sat, {"2026-11-08"}).date().isoformat() == "2026-11-15"
     sun_late = datetime_(2026, 11, 8, 14, tz)   # less than 3 h before the slot: next week
     assert yl.next_sunday(sun_late, set()).date().isoformat() == "2026-11-15"
-    assert "COSMOS9" in yl.clean_description("guide (code LAUNCH9 → $9 until Nov 30)") and "LAUNCH9" not in yl.clean_description("LAUNCH9")
+    assert yl.clean_description("guide (code LAUNCH9 → $9 until Nov 30)") == "guide"
+    assert yl.clean_description("guide · code COSMOS9\nnext") == "guide\nnext" and "LAUNCH9" not in yl.clean_description("LAUNCH9")
     assert yl.tags_of("## Tags\na, b, c\n(3 characters)") == ["a", "b", "c"]
 
 

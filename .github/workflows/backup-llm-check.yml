@@ -26,14 +26,25 @@ jobs:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
           GLM_API_KEY: ${{ secrets.GLM_API_KEY }}
+          ERGO_API_KEY: ${{ secrets.ERGO_API_KEY }}
+          ERGO_REGION: ${{ vars.ERGO_REGION }}
+          ERGO_MODELS: ${{ vars.ERGO_MODELS }}
           GLM_BASE_URL: ${{ secrets.GLM_BASE_URL }}
           GLM_MODELS: ${{ secrets.GLM_MODELS }}
           GH_TOKEN: ${{ github.token }}
         run: |
-          for v in BACKUP_LLM_URL BACKUP_LLM_KEY BACKUP_LLM_MODELS GROK_API_KEY GLM_API_KEY; do [ -n "${!v}" ] && echo "$v: set" || echo "$v: MISSING"; done
-          cd video/ytf && python -c "
+          for v in BACKUP_LLM_URL BACKUP_LLM_KEY BACKUP_LLM_MODELS GROK_API_KEY GLM_API_KEY ERGO_API_KEY; do [ -n "${!v}" ] && echo "$v: set" || echo "$v: MISSING"; done
+          cd video/ytf
+          python -c "
+          import ergo
+          if ergo.available():
+              r = ergo.chat([{'role': 'user', 'parts': [{'text': 'Answer with JSON only: {\"ok\": true}'}]}])
+              print('Amazon Ergo:', 'OK' if r and r[1].get('ok') else 'FAIL')
+          else:
+              print('Amazon Ergo: no ERGO_API_KEY')"
+          python -c "
           import sys; sys.argv=['x']
           import auto_short as a
           r = a.backup_llm([{'role': 'user', 'parts': [{'text': 'Answer with JSON only: {\"ok\": true}'}]}])
-          print('backup writer (GLM first when GLM_API_KEY is set):', 'OK' if r and r[1].get('ok') else 'FAIL')
+          print('backup writer (Ergo, then GLM, when their keys are set):', 'OK' if r and r[1].get('ok') else 'FAIL')
           sys.exit(0 if r else 1)"

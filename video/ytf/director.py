@@ -594,8 +594,9 @@ def creative_pass(narration: str, plan: dict) -> dict:
     """Let GLM pick the hook tag and the emphasised words; the answer is validated, anything odd keeps the
     deterministic plan. Returns the (possibly updated) plan. Never raises."""
     try:
+        import ergo
         import glm
-        if not glm.available():
+        if not (ergo.available() or glm.available()):
             return plan
 
         def check(j):
@@ -612,8 +613,9 @@ def creative_pass(narration: str, plan: dict) -> dict:
                 bad.append("accent_words not in narration")
             return bad
 
-        out = glm.chat([{"role": "user", "parts": [{"text": CREATIVE.format(narration=narration)}]}],
-                       check=check, temperature=0.7, max_tokens=400)
+        msgs = [{"role": "user", "parts": [{"text": CREATIVE.format(narration=narration)}]}]
+        out = ((ergo.chat(msgs, check=check, temperature=0.7, max_tokens=400) if ergo.available() else None)
+               or (glm.chat(msgs, check=check, temperature=0.7, max_tokens=400) if glm.available() else None))
         if not out:
             return plan
         j = out[1]

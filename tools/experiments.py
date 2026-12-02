@@ -39,6 +39,7 @@ METRICS = ROOT / "07-analytics" / "metrics" / "youtube.jsonl"
 PUBLOG = ROOT / "logs" / "youtube-publish-log.jsonl"
 NICHE = os.environ.get("NICHE", "cosmos")
 EXPLORE, MAX_PER_WEEK, HIT, WIN, LOSE, MIN_N = 0.2, 3, 2.0, 1.3, 0.7, 5
+MAJOR_SKY = re.compile(r"geminid|perseid|quadrantid|eclipse", re.I)   # sky events people search most
 
 
 def jl(path: Path) -> list[dict]:
@@ -132,8 +133,13 @@ def plan(today: date, evergreen: bool = False, seed: str | None = None, hot: boo
     # 1. a sky event the viewer can see in the next 4 days, not covered in the last 2 days (sales review 13/11/2026:
     #    it was 2 and 3. People search an event in the days before it, and "what to see tonight" is the content that
     #    matches the product, a stargazing guide: each event now gets up to two Shorts instead of one)
-    sky = [e for e in ts.sky_events(today, 4)]
-    if sky and not evergreen and not hot and "sky_tonight" in allowed and recent_formats(log, today, 2).get("sky_tonight", 0) == 0:
+    #    Sales review 02/12/2026 (Jev, 0-4 for the first sale in 14 days: "Geminids push" 1.62, the top of 13 actions):
+    #    the biggest events of the year (MAJOR_SKY) get 8 days of lead time, one Short a day, past the weekly cap.
+    sky = [e for e in ts.sky_events(today, 8) if e["in_days"] <= 4 or MAJOR_SKY.search(e.get("name", ""))]
+    major = bool(sky) and bool(MAJOR_SKY.search(sky[0].get("name", "")))
+    sky_ok = "sky_tonight" in allowed or (major and "sky_tonight" in lib["formats"])
+    if sky and not evergreen and not hot and sky_ok and \
+            recent_formats(log, today, 1 if major else 2).get("sky_tonight", 0) == 0:
         e = sky[0]
         out.update(format="sky_tonight", topic=e["hint"], source="sky-calendar", why=f"{e['name']} il {e['date']}")
     # 1b. no calendar event, but a sky story is hot in the news today (aurora alert, a new comet, an eclipse): the

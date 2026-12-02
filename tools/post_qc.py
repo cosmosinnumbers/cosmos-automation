@@ -150,7 +150,7 @@ def trends(path: Path | None = None) -> dict[str, float]:
                 for w in words(p.get("caption", "")[:200]):
                     out[w] = out.get(w, 0) + 0.3
         for term, t in d.get("trends", {}).items():
-            if t.get("last_4w", 0) or t.get("change", 0) > 0:
+            if isinstance(t, dict) and (t.get("last_4w", 0) or t.get("change", 0) > 0):
                 for w in words(term):
                     out[w] = out.get(w, 0) + 1.0 + max(0, t.get("change", 0)) / 50
     top = dict(sorted(out.items(), key=lambda kv: -kv[1])[:60])

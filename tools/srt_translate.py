@@ -20,7 +20,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "video" / "ytf"))
 
 NAMES = {"it": "Italian", "es": "Spanish", "pt": "Portuguese (Brazil)", "de": "German", "fr": "French"}
 DEFAULT = "it,es,pt,de"
-BATCH = 60   # cues per call: ~600 words, small enough for the free writers' token limits
+BATCH = 30   # cues per call: ~300 words, small enough for the free writers' token limits (60 lost lines)
 
 PROMPT = """Translate these YouTube captions of an English space documentary into {lang}.
 Rules: one translation per input line, same order, same count ({n} lines). Keep every number exactly as written in
@@ -61,10 +61,15 @@ def translate(texts: list[str], lang: str) -> list[str] | None:
         if len(lines) != len(part):
             print(f"  {lang}: batch {i // BATCH + 1} came back with {len(lines)}/{len(part)} lines")
             return None
-        for en, tr in zip(part, lines):
+        # 02/12/2026: "9 p.m." -> "21" threw away the whole Italian track. A changed number keeps the English
+        # line for that cue; more than 5% of such cues means a bad translation and the language is dropped
+        bad = 0
+        for k, (en, tr) in enumerate(zip(part, lines)):
             if sorted(digits(en)) != sorted(digits(str(tr))):
-                print(f"  {lang}: numbers changed in '{en[:60]}' -> '{str(tr)[:60]}'")
-                return None
+                print(f"  {lang}: numbers changed in '{en[:60]}' -> '{str(tr)[:60]}': English kept")
+                lines[k], bad = en, bad + 1
+        if bad > max(2, len(part) // 20):
+            return None
         out += [str(x).strip() for x in lines]
         time.sleep(8)   # Groq free tier: tokens per minute
     return out

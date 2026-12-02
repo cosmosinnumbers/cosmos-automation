@@ -9,6 +9,7 @@ by itself. Then: English captions from <id>.srt, thumbnail thumb_A.jpg (needs a 
 only a warning). Title, description and tags from upload.md; an old launch code in the text becomes COSMOS9.
 --replace <videoId> (owner's ok needed: it deletes a video): first deletes that video of ours from the channel and
 drops its lines from the log, so the same release (e.g. rebuilt with new animations) is uploaded again on the same Sunday.
+--captions <videoId> [--tag lf-<id>]: only adds the translated captions (<id>.<lang>.srt) of the release.
 --reschedule <videoId> --at "YYYY-MM-DD HH:MM" (owner 06/11/2026: "Sì, lungo il 7/11, clip dall'8/11"): moves the
 publishAt of a long video of ours that is still scheduled, and the date in the log (its clips follow the new date).
 Credentials: secret YOUTUBE_TOKEN_JSON (same as the Shorts), never printed. Quota: about 2,100 of 10,000 units.
@@ -135,6 +136,11 @@ def main():
     a = sys.argv[1:]
     tag = a[a.index("--tag") + 1] if "--tag" in a else None
     replace = a[a.index("--replace") + 1] if "--replace" in a else None
+    if "--captions" in a:
+        vid = a[a.index("--captions") + 1]
+        old = [e for e in creds.events(LOG) if e.get("id") == vid and e.get("k") == "long"]
+        captions_only(vid, tag or (old[0]["ref"] if old else sys.exit(f"--captions {vid}: give --tag lf-<id>")))
+        return
     if "--reschedule" in a:
         reschedule(a[a.index("--reschedule") + 1], a[a.index("--at") + 1])
         return
@@ -174,6 +180,8 @@ def main():
         for f in (f"{vid_id}.mp4", "upload.md", f"{vid_id}.srt", "thumb_A.jpg", "qc.md"):
             if f in names:
                 pats += ["-p", f]
+        if any(re.fullmatch(re.escape(vid_id) + r"\.[a-z]{2}\.srt", n) for n in names):
+            pats += ["-p", f"{vid_id}.*.srt"]   # translated captions (tools/srt_translate.py)
         gh("release", "download", ref, "--repo", REPO, *pats, "-D", d)
         md = (Path(d) / "upload.md").read_text("utf-8")
         qcf = Path(d) / "qc.md"
@@ -231,6 +239,7 @@ def main():
                 print("  captions: English uploaded")
             except Exception as e:  # noqa: BLE001
                 print(f"  WARNING captions not uploaded: {type(e).__name__}: {str(e)[:150]}")
+        upload_translations(yt, vid, Path(d), vid_id)
         thumb = Path(d) / "thumb_A.jpg"
         if thumb.exists():
             try:
@@ -238,6 +247,47 @@ def main():
                 print("  thumbnail: thumb_A.jpg")
             except Exception as e:  # noqa: BLE001
                 print(f"  WARNING thumbnail not set (verified channel needed?): {type(e).__name__}: {str(e)[:150]}")
+
+
+LANG_NAMES = {"it": "Italiano", "es": "Español", "pt": "Português", "de": "Deutsch", "fr": "Français"}
+
+
+def upload_translations(yt, vid: str, d: Path, vid_id: str, skip: set | None = None) -> None:
+    """<id>.<lang>.srt from the release as caption tracks (owner 26/10/2026: Italian and other languages on every
+    video). 400 quota units each; a failure is only a warning."""
+    from googleapiclient.http import MediaFileUpload
+    for f in sorted(d.glob(f"{vid_id}.*.srt")):
+        lang = f.name[len(vid_id) + 1:-4]
+        if not re.fullmatch(r"[a-z]{2}", lang) or lang in (skip or set()):
+            continue
+        try:
+            yt.captions().insert(part="snippet", body={"snippet": {"videoId": vid, "language": lang,
+                                 "name": LANG_NAMES.get(lang, lang), "isDraft": False}},
+                                 media_body=MediaFileUpload(str(f), mimetype="application/octet-stream")).execute()
+            print(f"  captions: {lang} uploaded")
+        except Exception as e:  # noqa: BLE001
+            print(f"  WARNING {lang} captions not uploaded: {type(e).__name__}: {str(e)[:150]}")
+
+
+def captions_only(vid: str, tag: str) -> None:
+    """--captions <videoId> --tag lf-<id>: adds the translated tracks of the release to a video already on the
+    channel (languages it already has are skipped). Nothing else changes."""
+    vid_id = tag[3:]
+    with tempfile.TemporaryDirectory() as d:
+        subprocess.run(["gh", "release", "download", tag, "--repo", REPO, "-p", f"{vid_id}.*.srt", "-D", d],
+                       capture_output=True, text=True)   # no translated track in the release: not an error
+        # tracks translated by hand (02/12/2026: the free writers had no quota) live in the repo
+        import shutil
+        for f in sorted((Path(__file__).resolve().parents[1] / "longform" / vid_id / "captions").glob(f"{vid_id}.*.srt")):
+            shutil.copy(f, Path(d) / f.name)
+        found = sorted(p.name for p in Path(d).glob("*.srt"))
+        print(f"{tag}: {found or 'no translated captions in the release'}")
+        if DRY or not found:
+            return
+        yt = youtube()
+        have = {c["snippet"]["language"] for c in yt.captions().list(part="snippet", videoId=vid).execute().get("items", [])}
+        print(f"  tracks already on {vid}: {sorted(have)}")
+        upload_translations(yt, vid, Path(d), vid_id, skip=have)
 
 
 if __name__ == "__main__":

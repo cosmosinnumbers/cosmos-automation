@@ -1,0 +1,13 @@
+{"id":"geminids-probe","title":"Probe 123 sources","sources":[
+{"title":"a","url":"https://science.nasa.gov/solar-system/meteors-meteorites/geminids/"},
+{"title":"b","url":"https://science.nasa.gov/solar-system/meteors-meteorites/facts/"},
+{"title":"c","url":"https://science.nasa.gov/solar-system/asteroids/3200-phaethon/"},
+{"title":"d","url":"https://science.nasa.gov/solar-system/skywatching/whats-up-december-2026/"},
+{"title":"e","url":"https://science.nasa.gov/solar-system/skywatching/night-sky-network/how-to-watch-a-meteor-shower/"},
+{"title":"f","url":"https://science.nasa.gov/solar-system/meteors-meteorites/"},
+{"title":"g","url":"https://www.jpl.nasa.gov/news/the-geminid-meteor-shower-is-coming/"},
+{"title":"h","url":"https://science.nasa.gov/solar-system/meteors-meteorites/perseids/"},
+{"title":"i","url":"https://www.isas.jaxa.jp/en/missions/spacecraft/developing/destiny.html"},
+{"title":"j","url":"https://science.nasa.gov/science-research/planetary-science/nasas-parker-solar-probe-sees-geminid-meteor-shower-trail/"},
+{"title":"k","url":"https://science.nasa.gov/moon/moon-phases/"}
+],"chapters":[{"title":"x","beats":[{"say":"probe","show":{"type":"kinetic","text":"x"}}]}]}

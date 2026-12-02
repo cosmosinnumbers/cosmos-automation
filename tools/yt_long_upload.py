@@ -274,7 +274,8 @@ def captions_only(vid: str, tag: str) -> None:
     channel (languages it already has are skipped). Nothing else changes."""
     vid_id = tag[3:]
     with tempfile.TemporaryDirectory() as d:
-        gh("release", "download", tag, "--repo", REPO, "-p", f"{vid_id}.*.srt", "-D", d)
+        subprocess.run(["gh", "release", "download", tag, "--repo", REPO, "-p", f"{vid_id}.*.srt", "-D", d],
+                       capture_output=True, text=True)   # no translated track in the release: not an error
         # tracks translated by hand (02/12/2026: the free writers had no quota) live in the repo
         import shutil
         for f in sorted((Path(__file__).resolve().parents[1] / "longform" / vid_id / "captions").glob(f"{vid_id}.*.srt")):

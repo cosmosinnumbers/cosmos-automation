@@ -32,6 +32,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 import auto_short as a  # noqa: E402
 import claude_cli  # noqa: E402
+import ergo  # noqa: E402
 import glm  # noqa: E402
 import qc  # noqa: E402
 import stock  # noqa: E402
@@ -195,6 +196,7 @@ def llm(msgs: list) -> tuple[str, dict]:
             except (ValueError, KeyError, IndexError, requests.RequestException) as e:
                 print(f"  Gemini {m}: unusable answer ({type(e).__name__})", flush=True)
     out = ((claude_cli.chat(msgs, timeout=900) if claude_cli.available() else None)
+           or (ergo.chat(msgs, max_tokens=32000, timeout=600) if ergo.available() else None)
            or (glm.chat(msgs, max_tokens=32000, timeout=600) if glm.available() else None) or a.backup_llm(msgs))
     if not out:   # the free writers are often briefly over capacity: one more round after a minute
         print("  no writer answered: one more try in 60 s", flush=True)
@@ -500,6 +502,7 @@ def review(spec: dict, sources: list[dict]) -> list[str]:
     # the reviewer is GLM with reasoning on (the strongest model, and not the Gemini that wrote the script) when
     # GLM_API_KEY exists; else Groq/xAI as before
     out = ((claude_cli.chat(msgs, timeout=600) if claude_cli.available() else None)
+           or (ergo.chat(msgs, temperature=0.2, timeout=300) if ergo.available() else None)
            or (glm.chat(msgs, thinking=True, temperature=0.2, timeout=300) if glm.available() else None)
            or a.backup_llm(msgs))
     if not out:
@@ -521,6 +524,7 @@ def retention_review(spec: dict) -> tuple[list[str], dict]:
         chs.append(f"## Act {ci} (internal, not shown): {ch.get('title', '')}\n" + "\n".join(f"- {b.get('say', '')}" for b in ch.get("beats", [])))
     msgs = [{"role": "user", "parts": [{"text": RETENTION_REVIEW.format(script="\n\n".join(chs))}]}]
     out = ((claude_cli.chat(msgs, timeout=600) if claude_cli.available() else None)
+           or (ergo.chat(msgs, temperature=0.2, timeout=300) if ergo.available() else None)
            or (glm.chat(msgs, thinking=True, temperature=0.3, timeout=300) if glm.available() else None)
            or a.backup_llm(msgs))
     j = out[1] if out else None

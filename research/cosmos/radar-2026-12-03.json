@@ -1,0 +1,804 @@
+{
+ "date": "2026-12-03",
+ "made_at": "2026-12-03T06:41+00:00",
+ "hours": 48,
+ "sources": {
+  "news": 378,
+  "hn": 2,
+  "wiki": 5,
+  "trends": 20,
+  "agency": 10
+ },
+ "skipped": {
+  "reddit": "RuntimeError: no subreddit readable"
+ },
+ "stories": [
+  {
+   "title": "Moon phase today: What the Moon will look like on December 2, 2026",
+   "heat": 61.1,
+   "sky": true,
+   "primary": null,
+   "outlets": 47,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "2",
+    "2026",
+    "december",
+    "geminid",
+    "grace",
+    "like",
+    "look",
+    "meteor",
+    "moon",
+    "night",
+    "peak",
+    "phase",
+    "shower",
+    "soon"
+   ],
+   "newest": "2026-12-03T05:29+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54X0pBa3plVEJMQnBRWFJXS1dBS1BCUEVnNk1IUld1YVBYamM4WE9QWWdtakNCM05xWVZtamNuQ1JDOFZEUkhmSV9heHpsTExBZFZvV3ljTWdkYWVuQS1MWDRTT2NWNTA?oc=5",
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE9DOTdUUFFFa3JvbGhzQmVoTVNhRlJVUWpRQmNHbnk5UEdjbTE2Q3pwVnYyNzZxZkRWY0RfMlFfaGNBYTdFSFRDT1k2V0hHMVZQRTRydFM1bWs4LWJlX3VoNWl0U1Rjck4wVERjRDNZWEMxaXpfbWM3RmtR0gF6QVVfeXFMUEFZM3F4VlNsS0pDN2xIY1piaE8xbHRVOVU4WnlvRVVYUmdHQ3V2N25NRncxSXd2VnFnc3hUTDhoRWlXNWZiR1NhRzhYY0JVWnBQeU1ueEtpdHBEZGZteml6RGJ4LUJBR3pLMTctS1I0SDBzNnRxb2VkMVE?oc=5",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaVdfaDJpNnk2VTNJMUUxOUh3Mm5KQ1d4UkF3YzJaTGRLOFBUdXVZZGk5bFJhQmMwaHRXUXpYZnpzM1NqTmpMcmpYcFZ6SDhBX0xmTGFSeVpHWjE5alg0bG5vaXdTZkNmdEZqMllhUzhuSXRWNGwtUzZKVkxSSXRWbi1STGV0OUJaRk1YSW9rVFIyZnF1UmI5Yg?oc=5",
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxQS1F4WnlCNXpGT0hVckY0dXpzRll4R2trcGhKSWM3WnlEcUtwUHFLQkNZeUtBdFBsYkI3eExGSFpqVmhVY1lzWFkwX0RicmR0b3pFZVFkNWhDS0NUNTBRYzd5UmVqWE9mdHVWZGtFeVNyaWZiVVhjQVJUV0JFakxnTkprMmxaVGFLRUl1WG9VMkFSQ1huUUlkeUZ3ZlBXOEhVNXJiVGFmTDNZaDlMVWd0Skp2bXFOZV9KYXhHMTRUcUNyTjBnLWc?oc=5"
+   ]
+  },
+  {
+   "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+   "heat": 28.6,
+   "sky": true,
+   "primary": null,
+   "outlets": 22,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "2.8",
+    "beyond",
+    "billion",
+    "democrat",
+    "gaia",
+    "galaxy",
+    "inside",
+    "latest",
+    "like",
+    "look",
+    "massive",
+    "milky",
+    "revealed",
+    "spacecraft"
+   ],
+   "newest": "2026-12-03T06:00+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSTVVXy1sazBRT0trMzhzT2Rhaldoc0R1Um5COTg5RmtvUS1RWlZGbUpzai1DeTV4NXFmN0RMcFVNS3J1UFlUZmI5T1JBY1E5N1lzdlFub1hMMlRFNjFrc1ZmTkt4MjdacDV4bW42WE9xY1U3NFNMeXJQV09CT0o1ZWEtajI5SjU3MG5zbmVmMURqNnZzeHI3NFdWbkdmajlKWFotYWFCbkN0UEVzd0RPeGx0ZFpSS1pJU0VYZFNEWQ?oc=5",
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZFV5VXVjTW5qWFA3OXQ0M0VJdkp4SzUxdVZHSl9lYkdLb1Rwd3ZZRDJFQ2YwOHdNV2dwZDRfaXQ4UFAwc1FFZmhNSWhqZHJmX25qU3pSSnQ4LVVLc1kxbFhiTVh2MkJZNUJlYkdqOFFoVDVCTEF4M3dzNWZIZVY0WElCOUxyQmhkMjZvXzV3d29qMDRScEI1TFFvT0xqWUtJa183NEhsNWpveDZMcEx2Q0FBTU03dTgxRU5HV0ZsSVljeGhMaFZzZGF6dzk?oc=5",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE51N2s1cVRHWXRReVJNUVo2c21Uemt6eFJ2UkFMZzJKQ2YwR1VHbDR6NTRpRC1SQkc1WUZzRmRhVUNGQ3NfMTRHWXNiSnZMOWx0Ri1mRGtB?oc=5",
+    "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQSUY3Q3FmMWVncl9Remw3a3NKd3BIMnhOLU93N0RkZzZvSGpWaHNoWDY2NVFXYXc3Nms5WFVYLURfMFAxVmdON0VScHF2cUpDYk5oSHpHNVNKcGF2d1VBVXJYdWlVYzI1U1N3R0w2WVVmRUYxQ0VzWTZrUTY3dXdVTVVfdTZQZm0zdFZBb2lLX1RmdENhRHlmM2UzbVNZc3hNTHpuUzYydnVEdGMyRDczVHFPZ05adUZfWGVQUE4wYmtWc19BZ3JjY2FCeGZkSlNDMk9RSkZVcFBPOTBuZ0ttLWZGNkQ5MlE?oc=5"
+   ]
+  },
+  {
+   "title": "The best meteor shower of the year is coming this December. Here's how to see it",
+   "heat": 20.8,
+   "sky": true,
+   "primary": null,
+   "outlets": 16,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "2018",
+    "astronomical",
+    "best",
+    "biggest",
+    "bring",
+    "coming",
+    "december",
+    "event",
+    "meteor",
+    "rare",
+    "shower",
+    "since",
+    "stargazer",
+    "supermoon"
+   ],
+   "newest": "2026-12-02T18:02+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE10dktVQ2hXRmVQaURTMHJERjhuUzRqOEZLdjlqb0JvZWtKb09HUEFING1FY3NNS09WSWwxbVpIb1l6OW9YdmczRWZpWHA0bjltbU5PZjR1U2hCa1Y2VWtOdTIwSF92VUhzRGd3N0xSaDFnQmNlTm1hWlpWdw?oc=5",
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE9pNGJjYldINk5kRS1ZV3RxZUpCTjdOYUVHTmZsZ25jNUsyTkhQeG9URUMyRW1YNVp4bVVlNzlJSnlsU1d3dVphc3FmeC1CSGJ6WUxqRGN1X3pXN1JLd25fbm1oaWM3bTZxVkJVR0ZrMkFyZU5Z?oc=5",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZU1GaWZkekxLU21vdUVyZkFuMUNOcG52X2UyVTh1cmpDZ19JRmNvVVB2S3ljVDFYb3ZSR2k3VEw1RXVDaVRObVlnMTRYTHM0Sk9CQ0R5ZGd6V3RPWTdJRlpiNUl3ZkE0MkhQWG1EMkdULWdXUnpPVG00S2VNOHZjZ0EtVS1xQVU3cGJNNGtiWE5peGRLbTdwd291ekJrS2FZRkhyRnFfSWN0dDI3ekJkTUo4REtjazNkaERwZkw0YVhJUVE?oc=5",
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQ19PMTRQVTVMejVwd1BHdG5Fb3BvVFZVVzRKNlF1UzZISHFyV3REdTRmYlQ1cHNLZjJVVjhfLVZmUVFsY1B4cFlXUXhsNXFoRmdhOTdfWlJxR0h2V0JPZlZTU2lkMmowcWhkeE1Xb3plUzZJZVIxaUVqLVhTODRKQlo0Y0VEejYtVjdvZkZYbGpFMVZIRXc5dmNxaXFWMHM0U3NiUnRQMXA4bGl6eXd6VnQ1aFFZTXdFUzlwUXpfQ0hyM29uN1hEbV9udmZ6UQ?oc=5"
+   ]
+  },
+  {
+   "title": "NASA's DART Mission Created a Huge Crater on the Asteroid Dimorphos",
+   "heat": 16.9,
+   "sky": true,
+   "primary": null,
+   "outlets": 13,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "33",
+    "arrive",
+    "asteroid",
+    "camera",
+    "capture",
+    "crater",
+    "created",
+    "dart",
+    "defense",
+    "dimorpho",
+    "effectiveness",
+    "europe",
+    "hera",
+    "huge"
+   ],
+   "newest": "2026-12-03T05:25+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSzRFMEdJQUpQWEI3ZGFzMFpaNncwVFR5RzYzN0M2b0Y5alN2cFlUeFhfV0NETTB4YVAtNXdheVdOOU1qUjVxc1N1bXc0UkJUUHNhOXFETk55eGpzcFVNZDdtSG9KWVhaanpxZ3JyVWF4blQ4YXFZUDdsM3gxc1BZWlY0a0dNbWw1QkNiZGhtQXRjVFpQSUFKVWRkWTUxZVJIeldZMTNSV0g?oc=5",
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTE82NW5xdHFuVFNKQmx4eURhN0FzMEM1aklIRHg0dHdnQkRyNmM1OHh5Q1FEdHByY1gzcFctNTFrWDVqUTA4amJhaUNyNkxKNGVjNFlYSjFnaE91SVE3YlFDOGhsTktlTnVtbk9BTEhKMXZzYmFiSlhr?oc=5",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTFBrZXF4YkJaVFlHMG83ZFZYMlA0cUctT0pqWVdPQTEzdjVnald2MHVJaTVhR091NmRvWTZPNERvQmlMS3lUNm9HT3hwS0RnS3JMbGhDNmJuV05BTkdOa2JicHFlMnd5NE1fTWhlUXRkVFpjYWZHM0E?oc=5",
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JdmtPU1I5b0JEdHcwRjFPTHJhZktQdkcxZDd5Y0h1N3lWbmsxWUw1UkdIdkpmMk1VaXNhMUY4ZFJiWlhSVmF1bVlnY3NRMjVWcUZQY1IyZkQwSnVlaFY3Z1I0eDYxa0ZwMk9EQWJRR2R1NGtMNlFiQWtROA?oc=5"
+   ]
+  },
+  {
+   "title": "Gaia telescope discovers 26 black holes and hundreds of likely planets",
+   "heat": 10.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 10,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "23",
+    "26",
+    "black",
+    "discover",
+    "dormant",
+    "exoplanet",
+    "gaia",
+    "hole",
+    "hundred",
+    "likely",
+    "planet",
+    "reveal",
+    "revealing",
+    "secret"
+   ],
+   "newest": "2026-12-03T04:30+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTlR0UzNkbjhWNDZxWjNrOFByRldKdDc5YzZUTkRRNG8xOWdRZFZfM2lOeVZYZTVvZ3lIZmU5T3VqemxNTXc1NFBYdzlNMUxSU1FUcFpPS1VqRjZreUVUSVBheExDcDZxVmlWcExya0lzaFcxWTFMN0xxdk4wY0ZZcXg4cTFfTFRKTHc?oc=5",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWE1BMkdMQmVfMmx6QksxQzJyLUZjZ2dxLVRJMlZqR0xKYlo1aloyb2FoVGRlOXpKVDk3MVhBbW5CRDhibHpGX1RMeEVRdzZ1eWMzc2ttUThKa2VTNjNiX0tvWU03UldRRmlrMjFEVDk4LURfVU54c0RlMTFJOUtucWFnekgzNHEyRll3ZVpfWHJiTkh1bjlicGZ4alE?oc=5",
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE15NmcxQjlTVk9abVctRDFqX1Iwd1JCLWZQaFJRbHBzR25LSW9GNWFBZ05za2t5aVJ0UUllX0hxZXREZ0VJN3duRGhHbkpYV1o3cC1v?oc=5",
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRTh2SzJSbURQZUlFTUZPdEZ3VUhWN1p2Q3Nyc0o0UlpENngzNGs5RUZNdUZUb05hY184djhKRG9uNWo0YXNTV0xkTllRQVYycHJGNmlJUjBMRmpsc2E2LVJOSGpzNE9nazJtVGdrT0pJT0tmTmdadFVvaFpkNENvVHVqYWkyN1k?oc=5"
+   ]
+  },
+  {
+   "title": "NASA Data Captures El Niño’s Kelvin Waves Off California Coastline",
+   "heat": 8.0,
+   "sky": false,
+   "primary": "https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/",
+   "outlets": 7,
+   "signals": [
+    "agency",
+    "news"
+   ],
+   "keywords": [
+    "biggest",
+    "california",
+    "capture",
+    "coast",
+    "data",
+    "kelvin",
+    "level",
+    "raising",
+    "satellite",
+    "seen",
+    "show",
+    "southern",
+    "track",
+    "wave"
+   ],
+   "newest": "2026-12-03T05:43+00:00",
+   "links": [
+    "https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/",
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTFBwSGNLdnNIZXhqSmNROUIwcVhWV3JtaU0zY2VJMGVGQkVjSjktTF8wRkgza3FzVHBXZncwalVCRHNyLWdKTzdLdjF4NmVYNnNyZHgwV3JKSnIzZXVhQ01FdjgxZG5wV1JjeVdnRWUwRFlxeHNwUlBLd0tCdWh4QdIBgwFBVV95cUxNdWFHUnJIdlFfbllXNElZeDJETEFjQnY2cW9XS0drcmdNVnVtTkN3QkVaUW15YkJqckY4RHBtbm1TNGhYQUpQbnZBSmlJMDdoT2VhYi0tdTFDUmNhSklGcUlkMW1GQUNKdDNNR1dNM1FFSEJKeWRYZ2pqWWdyQXFnUlFlSQ?oc=5",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYUQ3TVJFSkhOaTgwRG1DTnVjUHo0MjluV0g4MnVZUE5hbUVkU3NvdWw0d2JmVk55UUx0VHNzTlBZTllURHhnT0ZxRHdNOUt4S2h3YzB6eGtfMlJ3MUw5Z25teG9xMGtQRGlfWDVZT0NHZkZLNlVYcFBjOFQxRTRvSNIBhgFBVV95cUxPRXNXT2ZCcUs0c3RzVG9XbG9fVFBoZ0NjYTZwVkFMWWRfMzFIN1hZREVicmZfR3Q4TkYyVHVIc2pLeS1PUmtQVnFWc0ZTMWI3bjNxUFhWYjNiMmVhN1JHMHhZVXJWM1ZuYnllTS10alR0ZzgzcWN0SEpmRGw0WlB5UW5nOTQ4dw?oc=5",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNN3kwcUVfdFlMeGxJWDd4aC1MU3NYYlJzM2J0cGpfSHFycjF3cmM4bm5nVGkySjFiZzV4bWZxc29ENm5BRVBZSzBFY3hqczBpdWpIR0l2R3N3UXp1Ml9DbzlwRFVNYXVKeXZFUmJHVzQtQ2p2TjRuTEV1ejBLZlBHMEphR3Z0dTVTN2J4QVJFNVd4NmE1UjZfak1GMUQxSUM4WnBmWUdXVndqUQ?oc=5"
+   ]
+  },
+  {
+   "title": "Watch Mars: One Day on the Red Planet",
+   "heat": 7.8,
+   "sky": true,
+   "primary": null,
+   "outlets": 6,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "42",
+    "agency",
+    "carroll",
+    "county",
+    "democrat",
+    "develop",
+    "dhabi",
+    "digital",
+    "intelligent",
+    "mars",
+    "mirror",
+    "partner",
+    "planet",
+    "scalable"
+   ],
+   "newest": "2026-12-03T03:04+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLU9ZVXQ1TTBmY2ZkbkRnMkZyeUV5SHNacjJTVVA4NEtybWJ0NHZLXzI5R2VYdUtqLW0teUJqbG5UR0NLMWJxVU1IQnNGZjhJUjhzQUlaZGxIbW1CTmxPTno4NVFUNjJvUGpqQ3o1UlJyUzAzRXRIc0lKY05kZ2E1bXpJaElKTjJwMHBj?oc=5",
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxPT2dmLTNqMVptMnZIZDF1UTN1bzg0QkhpclcybnRyTV9tNHpOa1BpbS1hX09BOGp1cjR3VlJhT3c1VUhzWmwya0tqUGZWTUJIdHhUR0c1NE92THBtdXQ0bGtfNnhSTXcySDF5bEI5NjNJbUczWlZsVFpMU2tWcUY4NElJUUlkYWQ2T1ZTQmxaQWs1X2VVdEFrSTlXQ3VjYUlTX1Vvck1PcmkzVFZUclRZLXlYRENzQ1U?oc=5",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNXFJX3V3MTZQOVNJTExWVC01bjVUQThKdkhZSDkxZVBnLUJSTVpMem5yZGRKaUxVODc4UzdpcXNTU1JyWDBnQm55ajhVV2VzYmtSQmtkVlJUdUFrYjhvVWhiZkhORjV5UUxZT3VzeEpyWWVaczRRNjFpbDFVNWZ3WWdSWVRMcWUyTnVHUjVWQmFMTFJm?oc=5",
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRFJadnV6bkpGYWVZWE1INHJRbnZrd1Z1Z280RmFIN3Nkd2psZlpKc3R4TzlrekRnWTBBNjdUTlRieVI4azNndHRsNXpnaEZrSlZnWk1kY1dEM29HME93UTRVU1lHMXN4bHBJX2lmelV5WGtINTkzUGlhQjlMeW9qTGptd0RaVnM1a1hEdHRmdVFGWUNKc2RZbTZsYXdQbEZSTF9scEh4RUZTbEp3bUtVcEV3?oc=5"
+   ]
+  },
+  {
+   "title": "NASA explains what caused fireball over Ohio, Great Lakes on Thanksgiving Eve",
+   "heat": 6.5,
+   "sky": true,
+   "primary": null,
+   "outlets": 5,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "120",
+    "32",
+    "answer",
+    "bright",
+    "broke",
+    "caused",
+    "explain",
+    "fireball",
+    "great",
+    "lake",
+    "mile",
+    "ohio",
+    "pound",
+    "taurid"
+   ],
+   "newest": "2026-12-02T17:06+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZENXa2tZaE5wU0RyRThadm9qVjhUaVB5NDRsS2hzMkoxWnZwQk90SVV4TlBvRVFfbEpTX3hvTjBxWmRhTTZWWkFzRU9GNFJGczI3LUNPMUtIQVNpUC1Mb0VaYURXeDlCYjd5bi1VRkxqalJvOGNfUjRZNkNFc0p5N0F3anVUWjlnRkNHN3gzWHJHSFVkdW9HLWdMaTFKT3VhVkJ6eGFGUGFQYjhPeFB4ME02TDhSbzZJZWxTZ2o4bUNvRUVnbnNzQUZBU2ZEOFdLenc?oc=5",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZkVoa3pmYkE5czhfVTBUZFpRVHROSnlwTTdLTlhYR2hRYjhMQS0ySG1INURLTHk5VVRkQ3A0aXlQYjVzSGJsM2RhVzViYmVqa0N5YWFCeXZwVl9tU1E0eFk4bHhTMEJJTnVFR1BQRUd2M0lfNXF1NVZuaXdSQ2k2RUM2TFg5SjZYeXNtWnJscGhEN0U5Q0FXMVFRR0FoaGJuOXY4TUVMSWVaQWVnUVZLMmx2ONIBxwFBVV95cUxNdnU1MW5wTGFrdjFMbG0yVHNFMERVZFprMmpaMmQ2VTNwM0NyWTdpSGFmeTViTmlXaFd5MlhmdFJrVHY5U1Z4UFg0aGZGQVFlc0JRNXdqcEdzcE95WVdZbkVwd3NieW9zSGJUczZTdnRmN2pYZTRIU3FtUW1pWThJdzBlQzlLTVI0NVk2cEtaTWNPdzRGMDdFbzhjcUFMR1lGZE9MdktUU1hWZ3NicWU0X0NmNEpYVmFDY2poWTJ4QWNPb3JBeUVB?oc=5",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdUJJMXNRM1F5NHFfVFhsY3hORmtaa2JjMWVFY3NTcGNxQTVRd2dmYU1CV3BfUVpWSEhFY0I0MXlFZUpXdjl0MEJqMExqRHppbWl5aGxOUDR3OXQwWHZwSEM2SUZScFhKb2Q5YVZGaThGSm4xdnBDa0RwVEZ1dHRWLUxrTjFWU0RaazlxNjFXXzdneC1sdkYyZ3AzRWxZV0RLa0tHNFcwMXJZZw?oc=5",
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaWllZWZzeXdrRkV1QjFvNXlzaS1Sb1Jfb0tUU0N1Si1kQ1E0eHJ4R19oS3prQmE2SkNVdFU3QUJjQnZYbzJPMTlsQllxb3FQQmlTSTRlY0Nsdk1uSVExMGFGSlQ5LWNhS19BTGFXQ0QxeXhTNXRKTlRqeUtnNWowNVZUdw?oc=5"
+   ]
+  },
+  {
+   "title": "December Skywatching In NJ: Geminids, Christmas Supermoon, Planetary Parade",
+   "heat": 6.5,
+   "sky": true,
+   "primary": null,
+   "outlets": 5,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "christma",
+    "clipper",
+    "december",
+    "europa",
+    "geminid",
+    "guide",
+    "light",
+    "meteor",
+    "parade",
+    "planet",
+    "planetary",
+    "shower",
+    "skie",
+    "skywatching"
+   ],
+   "newest": "2026-12-02T17:02+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUUdwNGUxMHY5aE5OVnBudllzSVNLdnJUWWExYV8zcXJnai1DbkdiTUJHbU1ZblpqYUYxRHY4NEVpVGZGd2NOWHJ4TE45RFoxSjZRWTc5RUltMkpNSVFiQ05PdktUYzQ1SS1yX21yMGlOVlJJMlBuS19WQkNqcjF6M0swWWZBcklVX3drNGY4Y3NRbnVCZVBib1Q2NV9HMHh4U3pDMm05UVRrWnlo0gHCAUFVX3lxTE54M2prdkN2Z1dtUmZ6bGFvUXdwYm9LcUUxZ1RXM3phc1h1TEtsUS1FcGJpamN5cU9MWnNYckR4U0p0dFpvZ0FSTWZCS2l0NGI2YlNjLWM4YXFOZm5UdUc5UlhaZVk1TlA5WXhoQ0MzU0hSTDlFanpqdnNuNkpKZDM4NHNKbTB1d1VFbWtjQzhRZFpQR0MzSTdRekZmOWNNMlNYVDJWcXZOTGVsODRhQUFVbnpkN0hWTVlrbExXYVFfWTZR?oc=5",
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSzdsNk5MUDB1U0lLMERMZUw0bW10cDhSVjhVS2c0ZDZtR3FGZEQ0d2JqVHZ5V2o2b3N4ZjREWGpqWHUyeWU3SVdTNUVfcnUzUnJVREVvYVBuVjhabUJXaXVGbXdjLTJTVkd1UTB5MThxZ2lTNVRtYjItS2NhcTVqZGxCdXZOVEJXb2NwM2hzdlMzSmlaX2tYV3lkRGtseU83UFlPNkF2V0pJLU9xOFJYeDJ2dTN5aHZNd2JlcXVjeG5xV19vUVHSAcYBQVVfeXFMTUs3bDZOTFAwdVNJSzBETGVMNG1tdHA4UlY4VUtnNGQ2bUdxRmRENHdialR2eVdqNm9zeGY0RFhqalh1MnllN0lXUzVFX3J1M1JyVURFb2FQblY4Wm1CV2l1Rm13Yy0yU1ZHdVEweTE4cWdpUzVUbWIyLUtjYXE1amRsQnV2TlRCV29jcDNoc3ZTM0ppWl9rWFd5ZERrbHlPN1BZTzZBdldKSS1PcThSWHgydnUzeWh2TXdiZXF1Y3hucVdfb1FR?oc=5",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUVMxeXVZc3ZYTWdZcE5xZnlaSjE0QnIxTUNlN3o1cGNLQUNsRFN4ZENlVjlaUkFPTmZSMTkxVmpuU0pLZE93VG1DckNqc09TWlBGd280c19iYllWOEVFZkxNLW5vd2FiRjNycFJXZEF5bGRjZzg5ZGVIbTI5TUtZOUpKb3ZuSVpy?oc=5",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxPdllMdEhYblJQNTVwcnpBbWFvY0RWVVcyOGZJQ1dKSU14N0NCNDZCRGpRSWp4OUFYNklhR21mcXdKd2Y3Zi1ncm02WlJhSUt1QUliRTFtS0paWVhJTE9vNFpOdjFONmJXTU8yM3NxSDh1eWFOR0ZhZjFLdTlMV3ZXTVF4X2k0QnQ0SkF0WEREVkhnX0YyM3pfM0Y4TldGUdIBswFBVV95cUxQQ3d0d3JzUEVVRGRHRjJDWXFqaENQUzRlMEFWcTZ3RC1iQkdRLUlNY1VPSFRGcXRyVE1scE85Qk9OZTlfTVZaYzBfSjJOVm1yZnB0ejFaX1ViR2VSMHBTelhGckVnU3gyVnZ0d0pYUlBDMm10SUd1NlpFM0F5WXM3QTdodGljTmY3Y1VhQ3pLU0ZTNksxMHpaSTVnOXhhV0JSVFRFeS0yNG12ZmhwaHpzcC13OA?oc=5"
+   ]
+  },
+  {
+   "title": "NASA's Artemis Moon Missions Inspire The Next Generation Of Space Explorers! TWIS Notes",
+   "heat": 5.2,
+   "sky": true,
+   "primary": null,
+   "outlets": 4,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "artemi",
+    "astronaut",
+    "explorer",
+    "generation",
+    "home",
+    "hurtle",
+    "including",
+    "inspire",
+    "know",
+    "mission",
+    "moon",
+    "next",
+    "note",
+    "splashdown"
+   ],
+   "newest": "2026-12-02T18:00+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUndKcGwyLW8takU1NnUtY2VEUkNoRURLY1NGNkdYa2VrS2taM0FfWDNQR0J0X3NtVGpYTjdLYWZ2SFp6RTBoZUllUml1UW5GcFZkLXpJMktLVlJ4MEw5VjBrS0Z6WVQ5WXVOUDdXTGxqdWd0Z2Jsa3A4d3RiMVJYdTBiT3dMb0NCbHBmSA?oc=5",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLTExWmUxaHJxUUdNZUZNY0N1UGNBVFgzd21LQWRCNTg0MUlqeXBBMUNDY3IwSGw3MFVOdFRhMG5OUkFEZFJDMTRyXzM3RGVYRGpGbDktcUo2TDl5X0ExLUUxeEFSS0p2a2VUOGQydmhjWnZmV0FxQTFCeFJTejVqbUxjNWt6bkVma1ZnNHBRdDQ0LTlwQWFLNTY1b21mTmZwYlVtUFdvTzA3Z9IBrwFBVV95cUxNS3ViVmV3Q1pZbDE2M0RLdmM3YUVsRlh5a0otMUFtVXBPR1NmLWlYOTNCZ3lndE1KbU5lbEhMUzZjSTdnN3FWVU9EYlhrMGpjM0dIXzVEVzdxRlZjX3dWMzRjUG9jYjB0UnpWT0tlTjUweFl6OG5TTU1FdWI3NDhZclA0cVl5cDdBakctQXdIdjZsWWRJZDZYWmd4REx6NXoxTS0xbjZ2VTdqb0pLMU44?oc=5",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQnZTWUFNMm1mN3EwemNvbERvY2g5WXFMV0xQNEtDS2t1dEduelpjeHh3ZFNfUjRCTkNzRHdBZ0JtaFZhZzVEOFZja1dFYk9SOTVpQUl2cTlDc1hFR1I2NC1QaUwzaVBCWVJfUlpsUzV3cGQ2ak5jWjUxMFJHcER0c19rOGRJWWZtelVkbNIBkgFBVV95cUxPZkMwNXB1QWFRRGpTSUg0OGloRTFtS2JZaGZyYUp2eFVVWFI5R3czOWFMTTRZUFl6SHJLZ1ZmcjZCZnVjTzNZdTU4bWNISGdYaS1vdUJ2OVEtMWRlMmpqdlNpdWY3OVlOT3NRZTBjUV9Nem05aGVuUnZYWFhsaURUZmNlVWhGczdHcTFXWTl2WTlGZw?oc=5",
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdEluWHhfTGRSVk9GYzdpSkRoWThUdlhSR1RTUlZqVDJvWi1JaEtSOWZuYjRXZnhVaGU4ZklwYk12QTdSYmhNQXJrQkhsRHpZNFJVU0s5QUg4emdzR2FsY3hzODFobkloWnVUelVLUnBfR0M0a1NGYTNOVVBvQVFoaEhzQ1Z5bUtSQTFFUHVQOHE?oc=5"
+   ]
+  },
+  {
+   "title": "Build a team for a Mars mission at Space Center Houston’s new exhibit",
+   "heat": 5.2,
+   "sky": true,
+   "primary": null,
+   "outlets": 4,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "3",
+    "build",
+    "center",
+    "exhibit",
+    "houston",
+    "inside",
+    "mars",
+    "meteorite",
+    "mission",
+    "outpost",
+    "printed",
+    "team",
+    "touch",
+    "unveil"
+   ],
+   "newest": "2026-12-02T23:14+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaU44d29RQWdscFFkSlVFemtlWjF4dWVjdE9YVHFONi1QbFgtRnR3NDBOeTI5UXBUcGRTazlZVXMtRE9LMWprelAzWEFlRkFITkc2NG54SS1VVENPLXY3RTJXdjFRc1JkcWRJVVlxNngwU3ZIVEVXRkppRVJPSUY3WkN3X252cGoxb2s2Zk5HWGNnNS1XblA2ckNrVnVaT3ppbXRHdGFQY2hHWEFIclJGODBSMGRIdGhUbUZ6MmRETXc?oc=5",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxPa0ZWWWRyRVZqUkhtbTVHa2paTzRXcFB1VGNsUE4xVUo2dk1TbGJTT21lS09ub1ZfQXlnOWZZLTNiM1EzQldKLVRVQWoxVjdSWjNXalZrbjFiSnhZTkVCUkF2a0NiMVFlTzdZa21xeF9VV1Fvc3FvcV9BNFRJcHhRYWdWd25MUE9KY0xHQ1M5OGtlc21NTUE?oc=5",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNM1VzQTRZSkt3M1hRbmFfUWc0cEsyS1RKU2FnNkFrdE9iWTFKT1JuVmVRSjJGZVMyWV9hamIxT2szTXJUYWxnVGhWVFM0YkpydEtkNmUtYnZ1R0hUN1VvX0V2U0lqTlRxbWRCZHA3di10M0NTbU81elRBQzhSeHdodk9QUFp6aDV0anRuUXhmMU9VR1NTSk1Na0VPNGRBY1hCUnhzeEVXdW5OZG9NY0pDTUU1d29NTGROckJR?oc=5",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQWZDVUQ5U2ROVE4tQnZzTHNNeVlSMmljWV9ZVUJ6YkxSMjJmUHRrVDZYNDNFdUQ0ckYxYWYwdVlfN29GTVJ6VWpJdXd1dF9oa2lRUkxvNWU5UDQyTXI5LVRGd2RYLUxxMkZqcXNXdUJ2aGwwbFBDZXhvc0o3SXNXRl9uTFl0Y1dpYWJKTkxVcWlZQ1VmUXdocWFNNzBsbWFuaFE?oc=5"
+   ]
+  },
+  {
+   "title": "NASA’s Europa Clipper is about to slingshot past Earth on its way to a hidden alien ocean",
+   "heat": 5.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 5,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "3",
+    "alien",
+    "approache",
+    "assist",
+    "calibration",
+    "clipper",
+    "deep",
+    "earth",
+    "europa",
+    "flyby",
+    "gravity",
+    "hidden",
+    "instrument",
+    "largest"
+   ],
+   "newest": "2026-12-03T01:35+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE9sdXdBVzVzTVZib1VTSGp1TElOMklyZ2EzMi1mM0laaTZhbWV1UHIycW1xMDNQSFN1emYzYnltc25DRGQyY2o0aWhKLWxaUlRGTFRSejBLNFF5VmJGakFSS2doaWhKTzhIT1otbm9KSQ?oc=5",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbFh0ZkVCOVAyVEFwVTVCVk5uZnhURDJET2pfSzlPSjRXQTBXQzVRYkUzN09lMnZvbmNiUE5hMkhjZTRVMWtxRjMxcmlhNDlObEdrRVZkbVVtU1lEQm5nT1VlVGFkQTkwU3JIMlFRbndFekVmdXBaQ2xNVThNTEs0OUNUaWdKTUxuLVpBa0Q3MGhmWGtQbzEwVkZ3?oc=5",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZEthOGNZckNUWEx3LWk5Q1B3SldpeGgyaDllUW5jVnNpcHEtUHV1YlFWLUdwbV9VMWNOUENBY2tudnJOcDVqMVM3ZThHaUZHcmhoUXZ5ajJiVExhTlJrdzdzNk9feTEzZWpDZjBQeFU1dkNoRG9kQVpjOXJnTWV6TTZwNWs0VkFmQldQX3doTlR6TGxkeG5RZlBmWVhnRDFDNXc?oc=5",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdUxhRVJzQlFHSTd4WFBPY19UT1I0eXhjOW5jTHp3TmR5RjNhMHI4clBERUFFakhpRGs0SHNXcjB6WlJsOEI0cDBMOUM4OGJLS2U2R0xodm1rTWVUVEdkd0ZCdkwwU1RCa24xTmFkRVZHU1N6NnpNRUtTNXhIaE1Vag?oc=5"
+   ]
+  },
+  {
+   "title": "Artemis 3 Mission: NASA Prepares for Lunar Landing System Tests | Dec. 2, 2026 | News 19 at 6 p.m.",
+   "heat": 5.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 5,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "2",
+    "2026",
+    "3",
+    "artemi",
+    "earth",
+    "lander",
+    "landing",
+    "lunar",
+    "mission",
+    "orbit",
+    "prepare",
+    "system",
+    "test",
+    "testing"
+   ],
+   "newest": "2026-12-03T03:39+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxObU9rWlNWVDZXTTF2Umk3bTNtQjJJbV9tMjk5NWpnN1ZiSXR5Wmt3RnlHMlFUak9sTHdHNUFXbHNhbnBMOFV1VldteGpma2F6VE1GTUM2Y1RsVXZGTnIxd1dncGRQQnIybDdZdGFjMHlJUG0tN0pFV0JHOEZqWnpQdmlkLXozMDg?oc=5",
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaXZBQUN4OEZPa3g2Mnp1Y3NiZTRSYVRVb29aTWE1LWJ3NjZrQWwxaEZnZlp4Wmd5R1lWVmhmMjBTTFYyZ0JwVEIxckxsOU53WEFlSXBEcW9idHlKVHowaFdRWjNhNThfbklTX2VPRXVyclNMOE9vcUxIVUpyUk1laXNNcm9zOGM?oc=5",
+    "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMXhKNHhsd09sN1dJUWUtaXE2ZjljQnptMjF2cXVqQlJBM1FGbDlLbnNicWJ4Sy1sazhlLXZmeElxYnNsTkl3ZGVEQkZ4MXBDdHJRbGNCNEI4amF3dFdIajZNb0JiVVRzMFdFbVJ0UEgtZEpnT0hBLTNIdUdIVVlZLVdHakkxWDlGMDVfVVQ1dld2MVhLbW9STWFyZGdmVDZzNWpJV2Jiem5oYk4xMjJOZFZVTW81SnFndEEwUTF6Q0I3cnlLSmZxQ2NJLXVDTnQ4VTk5UHlhV1JCTVExLUlJ?oc=5",
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMDFaREVxTG1JOHVLQTdNNHZFZ1Y1TndsYUExdmh3T1IxX0ZEa09kQXZhS0NueGdDNEhkRDVBbGpSRVRJdnBOd0NNcXpkMHp2SFRMRHFzMTk1QTdhZFZQZklQYzh0M295cG96VWlyZmNIQW02S2h1T3Fwb0QzSWgtcTV3?oc=5"
+   ]
+  },
+  {
+   "title": "Evidence of abiotic phosphorylation in samples from asteroid Bennu",
+   "heat": 5.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 5,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "abiotic",
+    "asteroid",
+    "bennu",
+    "chemical",
+    "crucial",
+    "evidence",
+    "found",
+    "ingredient",
+    "life",
+    "phosphorylation",
+    "returned",
+    "sample",
+    "sand",
+    "structure"
+   ],
+   "newest": "2026-12-02T22:52+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QZ3Zobm90bERnTFFEYkRKdzBIMlNISklacFRhNVluVWhGVlVFZlNEZV9ZbUdvRUlyWTlubnJTQjhndXVmZkpSWXMxeE1KcnV4Umlsd3BmRlBveHEtQlFN?oc=5",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQ1NhdnVPWXFvWWoyRGtqWmdLMEhoTlNzaDJneGdaaHBDSm9laWpEaG1nUGltNm9ndDhRTU5QWUpLTmJWSlBET1prM1RzNV9xS1QzbzA4TlYxN3hrOWhtWFZzSGhvYXp0TU0weUs2MDBRVmhrekw3SmkzWXlndTNFTUl0eVM4eVBuOFRjOEJkYlRUbGNuNlBCNFZRaUZtbndrSTg2SnNiYzhUak50ek05WEtVaw?oc=5",
+    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5MWURsTmlzS1RhUElSR0N6UDJ1SGdOM3FZOGk3MElWeE9jbkZaNXRWZ0VBcnBOSjRMSjFlalZQc2ozcWQ2WW1KajE4VHo4ZXJaR1dueEtMZF9qNXFvT1dVUzVnRQ?oc=5",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0OUs0dlAzcDlfYVA2RXcxX3otU3lvX0UxRnNndDhfX0NkbnVJUUU3Y0VmT09TR0puV0UxZHZBbFhqNllmbDJ5RUJ2OHdqYWhYZVJJTnZLTjFpVzZtOUJnVXprc19oQ3d0YzYxSnE1czh4eUQ5WlE?oc=5"
+   ]
+  },
+  {
+   "title": "‘Goldmine’ of data from Gaia telescope unwraps mysteries of Milky Way",
+   "heat": 4.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 4,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "cosmic",
+    "data",
+    "europe",
+    "extensive",
+    "gaia",
+    "goldmine",
+    "largest",
+    "milky",
+    "most",
+    "mysterie",
+    "offer",
+    "release",
+    "survey",
+    "telescope"
+   ],
+   "newest": "2026-12-02T15:24+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLXlXQ1dWUUt6NnpfY1lYQU4tZnJoRUxfU1cyWkprMTdfN1hiZjNlbzZubGJGMW1NR0hrYXlHcGVhSnJudGJHdkpkRXJWWERYWUlrSnhUWWlxNFFnWW96MVo4RkhHVGU5UllXRFN0X0w1enZmZFpQSkRNdVB2eEViajI0Mkp5am1ocU9uMzRsYXJxcXRzdjR3?oc=5",
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTzZSQl9CaW9mLVJIaWtTUkhaUTFYTlFzWTdTYVQ2UGZ1dFdtcm9pNlZ0UjYwVWlHTE9WNGxSbTBhd1ppTkZyQ2x5VW4xYlNRM21GMHcxaEVnak53ekdRaEY5RlhranFMeDh4LXZ3MVpJczVrbkx2aThQY3B3bmtWTER6QlFWeDY1UmdjdmFNU0pvYjA4TDFJNnh5R0liOGxBbUxTanZlU1FJcXJVSGVHNVZzV2loS0xs?oc=5",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZlFGNXlZbEdjRXlVXzd3cDlENnNpc2JVY1Rza09JOTVMZHoxOFhuMDBZTm5qMFZFR3lMdl9yTVJSak1pTUtXcDJ1QmJXVVNaMHZPOWJRYk1IaENydFdFV0szSmVzeG9jT2tHM2g5bDgySlBNU0ozMkFpcXNTTURtaTR5UFlCaFZnTGN6MExaeE9aaEVnbGdkUVoydDJiVWhmZkE?oc=5",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRDBubEkxYlo1dUNwdXlISWQyc3ZGdFNZS2xVV1J6RFg4NVlYMTFrMXhwWTBUaXV6RGNLRFprX09xeVZsdTMwMmRuZzRpWUd3VGFzWE96YXZJdkhEUXY3X3p1c09LelBROWV5Y2RiOGdqVHFOVndhM0hEY3hOVnVnTUotN1l6ZndrTURjanFjYTU5UXJJZnR1SkJwanI3ZUxTaV90WENnQjdWZw?oc=5"
+   ]
+  },
+  {
+   "title": "Things to do in Kingston: Holiday Market, Astronomy Learning and Trivia!",
+   "heat": 4.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 1,
+   "signals": [
+    "news",
+    "trends"
+   ],
+   "keywords": [
+    "astronomy",
+    "holiday",
+    "kingston",
+    "learning",
+    "market",
+    "thing",
+    "trivia"
+   ],
+   "newest": "2026-12-02T22:10-08:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxORlBSS2R4dEo2Z1NTUHY3QV9YYUYzUjhldDNyandVN2FVSkFLeHRwOFlhLVc5ekNpVlBwWmg2SnRTeXV0SkdvZjRPZjRiX2J0Y0FPaDRIVTZUR2xlU0NhZzZqU1FfRVJYcW9pNzREbEFVZjMwZmw4RGpLZml5LU5Ua25id3VVWWNVaGZhc1N1U292Tk5tS3pyUnhaNVFmaFQ2UW0xNXdJYy05akZ5eEtPMUZiVQ?oc=5",
+    "https://trends.google.com/trending/rss?geo=US"
+   ]
+  },
+  {
+   "title": "Octopus-Inspired Robot Could Explore Spacecraft and Navigate Rugged Asteroid Surfaces",
+   "heat": 4.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 4,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "around",
+    "asteroid",
+    "explore",
+    "finding",
+    "four",
+    "inspired",
+    "limbed",
+    "navigate",
+    "octopu",
+    "robot",
+    "rugged",
+    "soft",
+    "spacecraft",
+    "starfish"
+   ],
+   "newest": "2026-12-02T18:17+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxQc0hieTFENmFuc2FfVExlYnhKVk9FSG1tbHpyQUxucE5sZFkwM2J6eXBhamhjMkZGUkl2SWtzdTdOcEJ6Uk51WFBOMXZHN3J3bFM5WExacUczZDAwR2FIQmxjbE9WWThILWxUS2JsemsxSGlnNTBvSXp4M2FUbjZRN29vVzN1akZwdFRtUko4NlhSRlI3cndmSmMtZ09LcnpSSHhVenRjTEFBZThVLVJ6b2Y0dUw?oc=5",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxOV3l4YzZRRFE2X3l0SGQ0NXZTd1hvMXR5RUptbURQLWhXVEFrUXl5UDk5UHVLV2c2bjR6VXNMbTQwOFJCRjFwUHRoaWUyelpLVWZRZlZTR09VazQ3czExc1Y2aXlXRFM4alBINGZmYXBraXp6X3UtOEpBR1hqeVpoRWN1R0lHckdRT3NRcGZqSmplREtGLVE3OWZvQkdBalZQ?oc=5",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZFg1d2RIanFWVF9nLVZRT2p6bW1rSXhrTFVXb18yVnpRdzc0ckpfZGhMUUszQzU2T2ZnMmxCYmd5YjhObmxRci1pWHVuSEJXdUdWQzRjRFpJVy13eHNiSmZ4Zmw5SFVoNkJhV1d6bDlGU01sY3FhZXA3NzZPNnJ6M1Q0UzJUbzJldkN0MV9aTHVBRF9Ja0xqNQ?oc=5",
+    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRjhwWmc3cmZ6UDJoOTYwVHQyYnd1cDZBaUU2OG1jZHVKaUlERE9Na2NYQVM1bFRtWlhIVHVUSUllMmR3T1NwdFVydHFOcXRJYjU0MTlHTFQxQkpReEVXdElER0lXLUhQVVJpZzNjNzhiWDZJYkdoT2VQV1psSXA2bjk2RTBieGoxZlFXeGlPWEI4T0JIbUgxUm1UbWJLYlZWXzEzMGphZVdpbExhQWhMd21wUVRUQmpqM2trTjVOeUoxeWZKV1M5eTBkREhXa0RNVkhkdtIB1AFBVV95cUxPRjhwWmc3cmZ6UDJoOTYwVHQyYnd1cDZBaUU2OG1jZHVKaUlERE9Na2NYQVM1bFRtWlhIVHVUSUllMmR3T1NwdFVydHFOcXRJYjU0MTlHTFQxQkpReEVXdElER0lXLUhQVVJpZzNjNzhiWDZJYkdoT2VQV1psSXA2bjk2RTBieGoxZlFXeGlPWEI4T0JIbUgxUm1UbWJLYlZWXzEzMGphZVdpbExhQWhMd21wUVRUQmpqM2trTjVOeUoxeWZKV1M5eTBkREhXa0RNVkhkdg?oc=5"
+   ]
+  },
+  {
+   "title": "Humans Are Degrading Earth's Biosphere Faster Than Any Event Except the Dinosaur Asteroid",
+   "heat": 4.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 4,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "asteroid",
+    "biosphere",
+    "degrading",
+    "dinosaur",
+    "earth",
+    "event",
+    "except",
+    "faster",
+    "find",
+    "human",
+    "killing",
+    "life",
+    "only",
+    "ravaged"
+   ],
+   "newest": "2026-12-02T18:55+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdXhRWm5RaHFYcTViY3JXSU15QlNsWmNSdjhHU0lwOTh1dUF6dUFrZF9lczJlRzVPc0NvTmJpSmFmZUlTaVp0WnRHX0FOS0loeC04Z001eFNCSmFCSVFUR29McFZCVlFFaHk5LVlNS2c4QUV5azUycEJvUnpBbUppZXNhdG9HS1kwcVUzdVI0YjNGMWs5N2xHZmh3UnprdlNIV3VReGVfRWVsdzE0VGYxcnZSVHR2cWVjdGtqb0N1SzRBVUhBLUxiOXA0OXpBX2pWUWpXOXBB?oc=5",
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVVFOU1Fndl9qbWlVTHZrUWJjdmtPOVNCYnA4TDExdGhGbUg0dDJNci1keFRYTW1qRWlSVVdKN28yVldfb04wb1RuOTN4V1BIcmF5c0wzdmpCVjVFWkZyeU5qZW5BYTYwNXpXUHVkOUluRFdWV3BSZjdPbnFSMGFOT2FUbl9QZ3hPVTZBMGpMNFN6RnlnREtzYXVWUEY1bHJENU5uMFFUSFZLSERSamF3dQ?oc=5",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxONWxIS2VCQXJqX21qdjAyUmpLWlFGSEh0dDVMaW1OLXhmSVBWMmEwdVJMOWZkb3ZOZU42eU9GbTI0bzFlbktMczJZUVZKNlZfcjRHZkgzTE9ENVJpYzVNMWxPVy0xTUZUYmx4MVpURDk3eHJKMnlfSEJlSDZJZTYwc1hkbGR0c0ZSWWpJY2JwSjdqU18yd1piYTh3?oc=5",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTGJQSGlYWXpaTEpaeXFmdUVJTUE5a1NDNFZuV2J3anJXbUFjLUhmcVpXbGQ4cTFfUnAyS3dvV3UxVHN4NkZVYmhER1ZSU0RsVVVIOXVhSW1lVW5rNDNtMlZHZmE3N3Ftek91UHpJRkQ0T0E1SmZqRWZ3T0ZuUVU4UUphR1BlZWpBV3J3dnJvdU5JUmZETnRlbWRESUFCOEFXUjJnRWt3?oc=5"
+   ]
+  },
+  {
+   "title": "Up to 120 Meteors an Hour Could Light Up December Skies Next Week",
+   "heat": 3.9,
+   "sky": true,
+   "primary": null,
+   "outlets": 3,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "120",
+    "150",
+    "december",
+    "hour",
+    "light",
+    "meteor",
+    "next",
+    "shooting",
+    "skie",
+    "star",
+    "week"
+   ],
+   "newest": "2026-12-03T00:03+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxQN3BMUVRaN2pFWmZDem8yb2I3VFVscTFnTmEyQlBUVUVWaE9US3J0eHgxUGtKOXExbmdYZFR2aFNqZnhZcGg2ekQ2Zzh4aE9kdEhYdl9fYVZmdDRDTThZQ2owalh2OUxvdmtoY2JuWVA4QUVxb1RURzV4bnZuMnNaelBHa296NDk2dGhLeEtOS2JyMWhLT2V0Y1AxaUhJYmFq?oc=5",
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTFBxTW5GbDNwc3lXRDlRTmNPU2JuMUM5MUhiTE9PNzBUVFU3UE1YdzNEMlEwSU5ad0kzN2xRNFFOb3ZWb3IzYUtNNjhzd2pKNWc4RE1Kc3c3LU5qQWxoNTJVb3p6RDNVRnVWTlZGZUlXRlhNcVRJaFJIM0hGdG8?oc=5",
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxQLXdLbC1ZNUlaa2hLUFJZOXFpSS1zNWhjQVFKZXZob2R2SlR4aVRuVGJsRndPMm1PS0x4QlZaVjRhTnRVcmZlb2xmS1BQeld2eFVjZmNMWXJ1MlVBZ1lhTF9yWDJKbTRibjQyenB1TEJzdlFZNjJkRzhJSUVFUjFYSHZmWnREZw?oc=5"
+   ]
+  },
+  {
+   "title": "NASA firms up design for nuclear spacecraft bound for Mars in 2028",
+   "heat": 3.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 3,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "1",
+    "2028",
+    "beyond",
+    "bound",
+    "design",
+    "firm",
+    "mars",
+    "nuclear",
+    "powered",
+    "send",
+    "spacecraft",
+    "want"
+   ],
+   "newest": "2026-12-02T19:24+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE5hZldLc2hQdGpYWWRuekkxTmZXdkw0dkE5Q3ZzRHI0ZnUzT1hYWXNJY2pJUDBJTFJ3aGFkZXQ4VFNsVkl6ajVPY0JHemZITXhhQVlhWGNIVmdZZ0lVdUhCSjRXampOZ1Nsd25rT3VNeEJTa2FFZ2JpYWxyWQ?oc=5",
+    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRV95X2dpOFh4T0FXZGZ0VWJIclREOGpUTC1mWWZyZDdVcEJuRUdSdGhMS204U0ZDQ0NyckxaLVNMX2hfN204LTlFb0VXRkVCTmtJRTN5R2U4RVp2dkp0Q2diQ1ZqV2k3OTg5UG4wUEdWNUJzUnZVcTQwanVfWnVWT0lUdXlfNGo2N2dDQ29QZ0gwRXdMeGF0UVh5LTRqRkluM2NHSlJCS0Z2ZnpTZXVSWkxnaE5XUHlxN1hWNmtDamlDY2dtWjBMMmdlZU1BWXRWSEdQZnJsbmFYbnkxMlBGN9IB6AFBVV95cUxNdm9tR1NOdmg1WGJtNW5fNS1KV0ktU28yUDZENWdsVlQxOXB6VWk5SjI4N3I2UkNRUnVfSHNmYWZuMnBNSFR2N0M3OEJVcVZaQjFWWEN2SDJ3WU9XSS1GdnVoa1VFeGlDMWhVNEZQT2ZVYjJ6TVY2OTI3ajlLMXptWVg0RGlsbFViUE1xNjllanlsNTUxcVhWejdRNXNMcmJhZzMwYU5xejRHNWN1Nmw5S2ZWQ082bmZXNTNxQlBQNFdrSkdTYlZuRGJXa0RGNXhVS2ZzdzZQbGpFMTRxdU5obkRoU0dlbUNH?oc=5",
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMy0wTjFndE9sOTlWT212N2N6V2EzeFprME1LQVlOMmN6QW1QUURhTVV6NVJpdlBhbzRwWXVVY2Z2ZXc3azMyOVEwME9ULWlPNkRPNmVjZGctazJ5Vi0zanY4MUNMSGJ1OU15cGs3NDRjSVRseF9lUFNraW5URkFlaEN2aFh3TzJiRl81S2xoRmJYZTQ?oc=5"
+   ]
+  },
+  {
+   "title": "NASA Launches Foundation Model to Support Medical Research",
+   "heat": 3.0,
+   "sky": false,
+   "primary": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
+   "outlets": 2,
+   "signals": [
+    "agency",
+    "news"
+   ],
+   "keywords": [
+    "foundation",
+    "launche",
+    "medical",
+    "model",
+    "research",
+    "support",
+    "unveil"
+   ],
+   "newest": "2026-12-03T05:20+00:00",
+   "links": [
+    "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdUR1d3dsbElnLVhYcUhHOXd5RG1pdEZXVDNwejBCSWpTblpBcUZ4SlIxbWZGcGMwRWhpQ1YwSzllcTRnbW5GblV6RXNtN2UydkNHbW11bGtqbzNKVmRhd1V0RUQzTmpTMF9DQXpzakZ5ZFVMR2t0NmxsSWE0dWpjeklWWEtHOEVjOFE?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zeHAxdE00RkpwZnZFOFBLREdiZTNuYUtYNGsxUk1SRmtWa0dRZ3hFLUp2eDlIRERKRWN0MGZ2dG9DWFNtTUdFSllINUl3SWpJYmFldVo0RjlzdzA?oc=5"
+   ]
+  },
+  {
+   "title": "What’s Up: December 2026 Skywatching Tips from NASA",
+   "heat": 3.0,
+   "sky": false,
+   "primary": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
+   "outlets": 2,
+   "signals": [
+    "agency",
+    "news"
+   ],
+   "keywords": [
+    "2026",
+    "december",
+    "laboratory",
+    "propulsion",
+    "skywatching",
+    "tips"
+   ],
+   "newest": "2026-12-01T17:27+00:00",
+   "links": [
+    "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbXJ5ei1iVEtjV0JINWJfNDdoaTNlU18teWZPOXNscVpVN3NhQUV2V0hZNXJHX2tpcGJpTGhjcEJjbm9Hb2lHUTA0MVREX1hDMjExZ2U0RS1leHFiTXQ1b3R3UXNNQ2t4RnlBdmhfbWVkTDJnQlluM3ZENG5FQ2x3b2V6X3ZPSTFrQ1FaZzZYcHdLbGhUNGpmM0J1aXFONDVsSzVOb0RvZUZ6bGF5SEYtV2RhSVpfaFQ3?oc=5",
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTmNhWEgydzJpRHYzdkppQ2FXdmpjcXFtQkdOZDE0SHZSdTcxbkRDRkQzUEIyWll0OWo2Ql8wcUZUd2RMTTlCWC04SEdlNUluSkRWWi0xMWdpQUxLZFRseldtUk1rdTJGdkRJeVB4SE9FZDY2X1lpRkoxSmM4WUxmTVEtb2Y2ejA0dnc?oc=5"
+   ]
+  },
+  {
+   "title": "Learning about NASA’s Nancy Grace Roman Space Telescope with the Springfield Museums",
+   "heat": 3.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 3,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "7",
+    "grace",
+    "learning",
+    "museum",
+    "nancy",
+    "planetarium",
+    "reveal",
+    "roman",
+    "springfield",
+    "telescope"
+   ],
+   "newest": "2026-12-02T17:23+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVkZrcUM4SzRQQkljSVBTdXRQbnozbHNwSl83N25YT19xN1ZLdVNwN3oyZlFyU1E5OWE0c2JZYWlvTEJ0MWZRWF9lUjBPN2JKTjhIaFNELUZwYURTcjU0LXl2SWVWcW5yckRFZnpiQzdxM2RxQnN3UFg3aHNZN0lORUtldF9BZEV1Yi1zUWozQVhCa0s2aXZtaGNSYTlVbkNkX0txaUNHS0dIQzJLWXNiQUxBSEdQTERTWE1fdmZIVS0zcEpQYkNnN1p2WVBYOGfSAdQBQVVfeXFMTXdmbUkyVVFuc2R6OHlFZWEwZW9oV1J4a2dMamdGbWotN1hZeEZlcVZiVW1ZX2hxb05rVkNSdl80YlV5ZW0zQ2NGZVJTcHVsS0NKLXhWVHBqLTNvN1B4OUM2dW55MTlob2ctVWVScUJTaWktTEZSZUIyeGJ2MTBmY3oySjZJNkFzSGtpeTEzODdGYlpnNnZBNG5VQllEYzRnRTNCcmtjLUk1NzAyZkMzZTJaeVRmVmQ2MG5vTC1JNmFtT1pkYnBBMDN0RVlqcUJVT3hOMjg?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5HV1p1RDJhYWVaNjUxai1MOGk3LUZLeW9ZVWFQOVZXamU5YksydTBCRExGanNCektvSXNPNFdZcFJzOURQMWFlUGJIRHRrb2NXeGp4Qnd4cTQ5alU4Yzc0NmZkYzlkdw?oc=5",
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUGVoRFJncG40NG84aGhnYVhleGY2dVVzNXZuTzJwRVFlQm93RnJtU3l0Sl9ubERzTEYyWjFOamVObzNaTGVCTGNYMHdqVVZRSnkycnhxczhEYXIxY1RhVlpNYXEyYllwQkVpRXNoaVpxUlFYdVczM3NjTzEtdll1WVlvVTY3bEJzVk45Vjg2TQ?oc=5"
+   ]
+  },
+  {
+   "title": "Starscapes brings astro-tourism to Hornbill Festival",
+   "heat": 3.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 3,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "2026",
+    "astro",
+    "astronomy",
+    "bring",
+    "centre",
+    "experience",
+    "exploration",
+    "festival",
+    "hornbill",
+    "sets",
+    "starscape",
+    "tourism"
+   ],
+   "newest": "2026-12-03T04:38+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQ0FtTTBjQnhaaTBRU2VQbElBOUtFT0w1SmVNMTVLZk0yMEZQa0t0MGdKUjY3U0JIVUx5R0xjUVFVcG0zUDFVX1doTDdrSUN1Ymc5NHhWeDZoVUFqS2luc1lfWWtNYjdZNWhPa2RLNXRkZEdNSXpHaU9aejJSR3ltblE5c3k?oc=5",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZzJncGJrU0JwSk9hNWVMUnJaRXV1VHA2Um00UF8yZEZHM3ZYdDJIa29BZl9zU2FBR0N1TzN6d0p3TEJrY0FZNXlReEtYNFZ6dzNLR0NsTThqSXBzMUdBbk5PekJXbjBXNWxNRE9VQUo2MnpES29VR1pSTUUyUmtSNXgwNHhlVmxES3pGaVB0VXBEVjBJUVhXaTJrTGU1T0dNOHNwRE9oWkE5S1NCSmo3N0RnTQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQejdkOHBnRHJldUk0NGFCSEFpdkFpV2VEejV3WlhnUFRuRk1BZmpTMkJGWGFpdUlKNENnenNZcDg0R3Z0cUctOHQ5OWQ0REdjZGZCb05XcVNBT0ZzZG45TUx1aFhfNVh1WkdlLWJwTUtRM0tway1HaFl4U0ZKSEFwcE1wZ1VfeHY4dXl2R2N1aFU5N3ZqX0czZW83Y3VfODR3SGVj?oc=5"
+   ]
+  },
+  {
+   "title": "Eerie apocalypse simulator tests your survival skills against nuclear warfare and solar storms — would you make it?",
+   "heat": 3.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 3,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "against",
+    "apocalypse",
+    "asteroid",
+    "black",
+    "eerie",
+    "hole",
+    "lets",
+    "make",
+    "nuclear",
+    "simulator",
+    "skill",
+    "solar",
+    "storm",
+    "strike"
+   ],
+   "newest": "2026-12-02T13:21+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMFNHbG9qTGwxSjAwb3g2Nkd5WW0wcTVyakVpUjUxSmRJVkRwdk4tbVcxS0Zaa283R3p6bFY1UVJyWDhLY3gzckdFeVNYMmgweHBMV25xV2VFX1lzNWRvbVE0TGZCSkhheVBFRy10dFNlU1c5VlB4WDl3cE9UeXgxTGRZX0VYVUplMWxNcHFoWWNIOFFnelhJS1BXbFVIMVlFNU5Reg?oc=5",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcGFfNWJMMkkxbGFPN0hRQlhwcTJ2WjFHNDRERFVjV3hxd0J5aEJhUjlpY1diMkNnWWp3MlZidEJPVzVRemVfV0p3V25PSE5Rd2JLak85X0JFbUp2Zzg1azRMcXYtdnVkRmdUZW9DdUxuaHFnMUszUHlYNmVvRzJZYUhzWUFRVFhQVDZpNnVmSnFNdmdIMzZGYWZrSE40TEpTUHQyWFpCNkxtbmtyeUxF?oc=5",
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE4xdmQzOEluVDM5ejhJbVlRbDJKSE40SFNlN1lzQ1FWRHJZcmRDQ3hSYmhCSkg3c0RKSzJ5c1Zzd2RGWjh1MFVmTUZ2VEdIVC1pUU5DWnBCbUVacm1PRzhQWEZsOW1VakpwOG9MdlpkcDY1ZjY4emJaaVhuUQ?oc=5"
+   ]
+  }
+ ]
+}

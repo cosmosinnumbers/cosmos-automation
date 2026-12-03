@@ -1,0 +1,615 @@
+{
+ "videos": [
+  {
+   "id": "opHe7ElRcI8",
+   "title": "The Jupiter 2011 Incident",
+   "channel": "AI Shenanigans",
+   "published": "2026-11-24",
+   "seconds": 193,
+   "views": 5039036,
+   "views_per_day": 629879,
+   "engagement": 0.0159,
+   "acceleration": -0.031,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "jupiter",
+   "emoji": false
+  },
+  {
+   "id": "OcbHwe9zwQY",
+   "title": "2011 Jupiter incident 💀 — 2011 Jupiter incident edit #shorts",
+   "channel": "DDLC",
+   "published": "2026-11-29",
+   "seconds": 47,
+   "views": 1859929,
+   "views_per_day": 619976,
+   "engagement": 0.017,
+   "acceleration": null,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "jupiter",
+   "emoji": true
+  },
+  {
+   "id": "wQZPZCY30hQ",
+   "title": "Last Words Of Lady Pilot",
+   "channel": "Facts' Mine",
+   "published": "2026-11-05",
+   "seconds": 63,
+   "views": 15382255,
+   "views_per_day": 569713,
+   "engagement": 0.034,
+   "acceleration": -0.034,
+   "format": "other",
+   "hook": "other",
+   "theme": "other",
+   "emoji": false
+  },
+  {
+   "id": "2etNI386MQg",
+   "title": "KMJS livestream November 22, 2026 Episode - Replay | Kapuso Mo, Jessica Soho",
+   "channel": "GMA Public Affairs",
+   "published": "2026-11-22",
+   "seconds": 4198,
+   "views": 3984364,
+   "views_per_day": 398436,
+   "engagement": 0.002,
+   "acceleration": null,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "other",
+   "emoji": false
+  },
+  {
+   "id": "ru5PM63MsRo",
+   "title": "A Black Hole Would Cut You in Pieces | Neil deGrasse Tyson",
+   "channel": "Why In Motion",
+   "published": "2026-12-01",
+   "seconds": 75,
+   "views": 395406,
+   "views_per_day": 395406,
+   "engagement": 0.0234,
+   "acceleration": null,
+   "format": "other",
+   "hook": "you",
+   "theme": "black_hole",
+   "emoji": false
+  },
+  {
+   "id": "wls9nP1Eu1w",
+   "title": "JUPITER vs STEPHENSON 2-18 vs TON 618! 💀 / Size Comparison #space #jupiter #ton618 #universe #earth",
+   "channel": "Dark Explain",
+   "published": "2026-11-27",
+   "seconds": 29,
+   "views": 1467562,
+   "views_per_day": 293512,
+   "engagement": 0.0106,
+   "acceleration": -0.198,
+   "format": "scale_zoom",
+   "hook": "extreme_number",
+   "theme": "jupiter",
+   "emoji": true
+  },
+  {
+   "id": "uiiSWRsRI8Q",
+   "title": "The Man Who Jumped From Space😱",
+   "channel": "Seren Explains",
+   "published": "2026-11-12",
+   "seconds": 92,
+   "views": 5981496,
+   "views_per_day": 284833,
+   "engagement": 0.0165,
+   "acceleration": -0.059,
+   "format": "other",
+   "hook": "other",
+   "theme": "other",
+   "emoji": true
+  },
+  {
+   "id": "NiVGpee8M7s",
+   "title": "What Voyager 1 Found Beyond the Edge of Our Solar System",
+   "channel": "Astrum",
+   "published": "2026-11-18",
+   "seconds": 1885,
+   "views": 3196593,
+   "views_per_day": 228328,
+   "engagement": 0.0068,
+   "acceleration": -0.05,
+   "format": "news_angle",
+   "hook": "extreme_number",
+   "theme": "solar_system",
+   "emoji": false
+  },
+  {
+   "id": "42vKslZjnDI",
+   "title": "On avait jamais vu ça, et c'est terrifiant",
+   "channel": "Greg",
+   "published": "2026-11-30",
+   "seconds": 67,
+   "views": 424301,
+   "views_per_day": 212150,
+   "engagement": 0.0494,
+   "acceleration": null,
+   "format": "other",
+   "hook": "other",
+   "theme": "other",
+   "emoji": false
+  },
+  {
+   "id": "QbQRLBK2YOk",
+   "title": "What If We Launched All Earth's Trash Into Space? 🚀🌍😳 #shorts #facts",
+   "channel": "The Lake facto",
+   "published": "2026-11-28",
+   "seconds": 39,
+   "views": 1017983,
+   "views_per_day": 203596,
+   "engagement": 0.0,
+   "acceleration": -0.386,
+   "format": "other",
+   "hook": "question",
+   "theme": "earth",
+   "emoji": true
+  },
+  {
+   "id": "2GfvEWiy4J8",
+   "title": "Nasa crashed a spacecraft into an asteroid to veer it off course. Did it work? | BBC News",
+   "channel": "BBC News",
+   "published": "2026-11-25",
+   "seconds": 184,
+   "views": 1274502,
+   "views_per_day": 182071,
+   "engagement": 0.0039,
+   "acceleration": -0.138,
+   "format": "mission_glitch",
+   "hook": "question",
+   "theme": "small_bodies",
+   "emoji": false
+  },
+  {
+   "id": "DrtNtPHYkR8",
+   "title": "How NASA Saved a Probe With Four Broken Engines",
+   "channel": "Beyond",
+   "published": "2026-12-01",
+   "seconds": 102,
+   "views": 347591,
+   "views_per_day": 173795,
+   "engagement": 0.0121,
+   "acceleration": -0.001,
+   "format": "mission_glitch",
+   "hook": "question",
+   "theme": "other",
+   "emoji": false
+  },
+  {
+   "id": "_GcbCHFa_qE",
+   "title": "Voyager 1 Is Now So Far, You'd See Earth as It Was 24 Hours Ago",
+   "channel": "Bulb to Big Bang",
+   "published": "2026-11-18",
+   "seconds": 178,
+   "views": 2397186,
+   "views_per_day": 171227,
+   "engagement": 0.0303,
+   "acceleration": -0.052,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "earth",
+   "emoji": false
+  },
+  {
+   "id": "vzNq8kCQioU",
+   "title": "The Last Soviet Citizen",
+   "channel": "Voggle",
+   "published": "2026-11-14",
+   "seconds": 158,
+   "views": 2777232,
+   "views_per_day": 154290,
+   "engagement": 0.0457,
+   "acceleration": -0.043,
+   "format": "other",
+   "hook": "other",
+   "theme": "other",
+   "emoji": false
+  },
+  {
+   "id": "RrLa_4tJZGE",
+   "title": "😱 चाँद की 3 सबसे अजीब घटनाएँ! #MoonFacts #SpaceMysteries #AmazingFacts #SpaceFacts #Shorts",
+   "channel": "JayDoc",
+   "published": "2026-11-14",
+   "seconds": 69,
+   "views": 2777175,
+   "views_per_day": 154287,
+   "engagement": 0.0001,
+   "acceleration": -0.023,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "other",
+   "emoji": true
+  },
+  {
+   "id": "hL4MoP8Sw90",
+   "title": "Our Sun Looks Tiny Here!💀☝",
+   "channel": "Astrryy",
+   "published": "2026-11-28",
+   "seconds": 31,
+   "views": 552136,
+   "views_per_day": 138034,
+   "engagement": 0.0013,
+   "acceleration": -0.246,
+   "format": "other",
+   "hook": "other",
+   "theme": "sun",
+   "emoji": true
+  },
+  {
+   "id": "PV9qrf-729o",
+   "title": "4th Dimension Mein Jane Ka Rasta?🤯 #science #physics #universe",
+   "channel": "Shukla ji",
+   "published": "2026-11-21",
+   "seconds": 116,
+   "views": 1252826,
+   "views_per_day": 113893,
+   "engagement": 0.0278,
+   "acceleration": -0.078,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "galaxy",
+   "emoji": true
+  },
+  {
+   "id": "LR91hK_smqY",
+   "title": "Someone Drilled a Hole in a Spaceship",
+   "channel": "Past the Blue",
+   "published": "2026-11-12",
+   "seconds": 71,
+   "views": 2151918,
+   "views_per_day": 107595,
+   "engagement": 0.0195,
+   "acceleration": -0.032,
+   "format": "other",
+   "hook": "other",
+   "theme": "other",
+   "emoji": false
+  },
+  {
+   "id": "NxnN30MUoaA",
+   "title": "Which planet has the most moons? 🪐 (Venus has 0 😭) #space  #shorts",
+   "channel": "susballs",
+   "published": "2026-11-03",
+   "seconds": 7,
+   "views": 3091661,
+   "views_per_day": 106609,
+   "engagement": 0.0046,
+   "acceleration": -0.013,
+   "format": "quiz_guess",
+   "hook": "extreme_number",
+   "theme": "venus",
+   "emoji": true
+  },
+  {
+   "id": "-Uqzd88AhGY",
+   "title": "Voyager 1 Becomes the First Object to Pass One Light-Day from Earth 🚀",
+   "channel": "The Silent Universe",
+   "published": "2026-11-17",
+   "seconds": 92,
+   "views": 1498715,
+   "views_per_day": 99914,
+   "engagement": 0.0003,
+   "acceleration": -0.066,
+   "format": "news_angle",
+   "hook": "extreme_number",
+   "theme": "earth",
+   "emoji": true
+  },
+  {
+   "id": "WAOGNjARh6k",
+   "title": "30 नवंबर को आसमान में दिखेगा अद्भुत नज़ारा! 😱🌌 #shorts #facts #astronomy",
+   "channel": "FactoralHindi",
+   "published": "2026-11-25",
+   "seconds": 42,
+   "views": 692543,
+   "views_per_day": 98934,
+   "engagement": 0.0001,
+   "acceleration": null,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "other",
+   "emoji": true
+  },
+  {
+   "id": "6XfXc9zF7DA",
+   "title": "Astronomical events in November 2026😲 (Part 2) #shorts #astronomicalevents #space #helpyn",
+   "channel": "Helpyn Facts'",
+   "published": "2026-11-07",
+   "seconds": 58,
+   "views": 2392466,
+   "views_per_day": 92017,
+   "engagement": 0.0001,
+   "acceleration": -0.038,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "other",
+   "emoji": true
+  },
+  {
+   "id": "gTpn5Whu2ao",
+   "title": "SPACEX CAUGHT A STARSHIP! - SpaceX Starship Flight 15",
+   "channel": "NASASpaceflight",
+   "published": "2026-11-14",
+   "seconds": 19305,
+   "views": 1595895,
+   "views_per_day": 88660,
+   "engagement": 0.0142,
+   "acceleration": -0.055,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "spaceflight",
+   "emoji": false
+  },
+  {
+   "id": "Yx7cZrZH9M4",
+   "title": "Did NASA lose the technology to go to the moon? #Space #science #conspiracy #debunk #stem",
+   "channel": "ASTRO ALEXANDRA",
+   "published": "2026-11-16",
+   "seconds": 119,
+   "views": 1359534,
+   "views_per_day": 84970,
+   "engagement": 0.05,
+   "acceleration": -0.055,
+   "format": "other",
+   "hook": "question",
+   "theme": "moon",
+   "emoji": false
+  },
+  {
+   "id": "FIMRiDi3kfE",
+   "title": "Earth Becomes a Black Hole! 🌍🌀#Earth #BlackHole #SpaceFacts #ScienceFacts #WhatIf",
+   "channel": "SibtainVlogging_fact",
+   "published": "2026-11-23",
+   "seconds": 91,
+   "views": 736796,
+   "views_per_day": 81866,
+   "engagement": 0.0001,
+   "acceleration": -0.11,
+   "format": "other",
+   "hook": "other",
+   "theme": "black_hole",
+   "emoji": true
+  }
+ ],
+ "formats": {
+  "other": {
+   "score": 9.21,
+   "videos": 19,
+   "accelerating": false,
+   "engagement": 0.0183,
+   "ours_7d": 4,
+   "examples": [
+    "The Jupiter 2011 Incident",
+    "2011 Jupiter incident 💀 — 2011 Jupiter incident edit #shorts"
+   ]
+  },
+  "mission_glitch": {
+   "score": 2.08,
+   "videos": 2,
+   "accelerating": false,
+   "engagement": 0.008,
+   "ours_7d": 0,
+   "examples": [
+    "Nasa crashed a spacecraft into an asteroid to veer it off course. Did it work? | BBC News",
+    "How NASA Saved a Probe With Four Broken Engines"
+   ]
+  },
+  "news_angle": {
+   "score": 1.92,
+   "videos": 2,
+   "accelerating": false,
+   "engagement": 0.0035,
+   "ours_7d": 1,
+   "examples": [
+    "What Voyager 1 Found Beyond the Edge of Our Solar System",
+    "Voyager 1 Becomes the First Object to Pass One Light-Day from Earth 🚀"
+   ]
+  },
+  "scale_zoom": {
+   "score": 1.71,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0106,
+   "ours_7d": 1,
+   "examples": [
+    "JUPITER vs STEPHENSON 2-18 vs TON 618! 💀 / Size Comparison #space #jupiter #ton618 #universe #earth"
+   ]
+  },
+  "quiz_guess": {
+   "score": 0.62,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0046,
+   "ours_7d": 0,
+   "examples": [
+    "Which planet has the most moons? 🪐 (Venus has 0 😭) #space  #shorts"
+   ]
+  }
+ },
+ "hooks": {
+  "extreme_number": {
+   "score": 18.08,
+   "videos": 13,
+   "accelerating": false,
+   "engagement": 0.01,
+   "ours_7d": null,
+   "examples": [
+    "The Jupiter 2011 Incident",
+    "2011 Jupiter incident 💀 — 2011 Jupiter incident edit #shorts"
+   ]
+  },
+  "other": {
+   "score": 9.04,
+   "videos": 7,
+   "accelerating": false,
+   "engagement": 0.0238,
+   "ours_7d": null,
+   "examples": [
+    "Last Words Of Lady Pilot",
+    "The Man Who Jumped From Space😱"
+   ]
+  },
+  "question": {
+   "score": 3.76,
+   "videos": 4,
+   "accelerating": false,
+   "engagement": 0.0165,
+   "ours_7d": null,
+   "examples": [
+    "What If We Launched All Earth's Trash Into Space? 🚀🌍😳 #shorts #facts",
+    "Nasa crashed a spacecraft into an asteroid to veer it off course. Did it work? | BBC News"
+   ]
+  },
+  "you": {
+   "score": 2.31,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0234,
+   "ours_7d": null,
+   "examples": [
+    "A Black Hole Would Cut You in Pieces | Neil deGrasse Tyson"
+   ]
+  }
+ },
+ "themes": {
+  "other": {
+   "score": 13.12,
+   "videos": 10,
+   "accelerating": false,
+   "engagement": 0.018,
+   "ours_7d": null,
+   "examples": [
+    "Last Words Of Lady Pilot",
+    "KMJS livestream November 22, 2026 Episode - Replay | Kapuso Mo, Jessica Soho"
+   ]
+  },
+  "jupiter": {
+   "score": 9.01,
+   "videos": 3,
+   "accelerating": false,
+   "engagement": 0.0145,
+   "ours_7d": null,
+   "examples": [
+    "The Jupiter 2011 Incident",
+    "2011 Jupiter incident 💀 — 2011 Jupiter incident edit #shorts"
+   ]
+  },
+  "black_hole": {
+   "score": 2.79,
+   "videos": 2,
+   "accelerating": false,
+   "engagement": 0.0118,
+   "ours_7d": null,
+   "examples": [
+    "A Black Hole Would Cut You in Pieces | Neil deGrasse Tyson",
+    "Earth Becomes a Black Hole! 🌍🌀#Earth #BlackHole #SpaceFacts #ScienceFacts #WhatIf"
+   ]
+  },
+  "earth": {
+   "score": 2.77,
+   "videos": 3,
+   "accelerating": false,
+   "engagement": 0.0102,
+   "ours_7d": null,
+   "examples": [
+    "What If We Launched All Earth's Trash Into Space? 🚀🌍😳 #shorts #facts",
+    "Voyager 1 Is Now So Far, You'd See Earth as It Was 24 Hours Ago"
+   ]
+  },
+  "solar_system": {
+   "score": 1.33,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0068,
+   "ours_7d": null,
+   "examples": [
+    "What Voyager 1 Found Beyond the Edge of Our Solar System"
+   ]
+  },
+  "small_bodies": {
+   "score": 1.06,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0039,
+   "ours_7d": null,
+   "examples": [
+    "Nasa crashed a spacecraft into an asteroid to veer it off course. Did it work? | BBC News"
+   ]
+  },
+  "sun": {
+   "score": 0.81,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0013,
+   "ours_7d": null,
+   "examples": [
+    "Our Sun Looks Tiny Here!💀☝"
+   ]
+  },
+  "galaxy": {
+   "score": 0.67,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0278,
+   "ours_7d": null,
+   "examples": [
+    "4th Dimension Mein Jane Ka Rasta?🤯 #science #physics #universe"
+   ]
+  },
+  "venus": {
+   "score": 0.62,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0046,
+   "ours_7d": null,
+   "examples": [
+    "Which planet has the most moons? 🪐 (Venus has 0 😭) #space  #shorts"
+   ]
+  },
+  "spaceflight": {
+   "score": 0.52,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0142,
+   "ours_7d": null,
+   "examples": [
+    "SPACEX CAUGHT A STARSHIP! - SpaceX Starship Flight 15"
+   ]
+  },
+  "moon": {
+   "score": 0.5,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.05,
+   "ours_7d": null,
+   "examples": [
+    "Did NASA lose the technology to go to the moon? #Space #science #conspiracy #debunk #stem"
+   ]
+  }
+ },
+ "short_share": 0.8,
+ "audience_questions": [
+  "dude why does this sound so real!?",
+  "Ngl this should turn into a movie, WHO AGREES???",
+  "What's the name of the song?",
+  "I made a similar edit as well, but I will make the title and description the same as yours, would you mind if I try it?",
+  "oh no, where is Mateo?",
+  "how how did they get onto the Jupiter?",
+  "Phoenix a:Can i join?",
+  "30,000 YEARS to travel through The Oort Cloud ???"
+ ],
+ "instagram_median_likes": {
+  "CAROUSEL_ALBUM": 11030,
+  "IMAGE": 9499
+ },
+ "median_views_per_day": 171227,
+ "niche": "cosmos",
+ "date": "2026-12-03",
+ "source": "2026-W49.json",
+ "sky": []
+}

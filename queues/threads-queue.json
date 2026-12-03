@@ -1271,6 +1271,32 @@
   "short": "c1202-261117-clip-d"
  },
  {
+  "ref": "th-news-1203-apod-dragon-egg",
+  "at": "2026-12-03 12:00",
+  "tag": "Astronomy",
+  "text": "Here there be dragons?\n\nThere are no actual dragons in space, but the featured image shows a beautiful emission nebula called the Dragon's Egg. It earned this name due to its shape and closeness to another striking nebula known as the Dragons of Ara.\n\nSource: NASA Astronomy Picture of the Day, \"The Dragon's Egg\" (3 Dec 2026).\nhttps://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/",
+  "replies": [
+   "What we see as the \"egg\" is gas that was ejected from the central star and is ionized by its radiation. This seemingly central star is still the object of active studies."
+  ],
+  "news_title": "APOD: 2026 December 3 – The Dragon’s Egg"
+ },
+ {
+  "ref": "th-quiz-1203-mass-min",
+  "at": "2026-12-03 17:55",
+  "tag": "Science",
+  "poll": [
+   "Earth",
+   "Mercury",
+   "Neptune"
+  ],
+  "text": "Yesterday's answer: Saturn, 10.7 hours from sunrise to sunrise (NASA Planetary Fact Sheet).\n\nToday's quiz ⚖️ Which of these planets is the least massive?\n\nAnswer tomorrow.",
+  "replies": [
+   "Data: NASA Planetary Fact Sheet, https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+  ],
+  "quiz": "Mass-1",
+  "answer": "Mercury, 0.330 × 10^24 kg (NASA Planetary Fact Sheet)"
+ },
+ {
   "ref": "th-c1203-261117-clip-f",
   "at": "2026-12-03 21:00",
   "tag": "Hubble",

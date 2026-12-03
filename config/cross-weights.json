@@ -1,27 +1,27 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "items": 57,
- "posts": 130,
+ "posts": 135,
  "channels": {
   "youtube:short": {
-   "posts": 51,
-   "median_views": 136
+   "posts": 52,
+   "median_views": 143.5
   },
   "youtube:long": {
-   "posts": 7,
-   "median_views": 22
+   "posts": 6,
+   "median_views": 21.5
   },
   "instagram:reel": {
-   "posts": 22,
-   "median_views": 132.5
+   "posts": 23,
+   "median_views": 130
   },
   "facebook:reel": {
-   "posts": 25,
-   "median_views": 1
+   "posts": 28,
+   "median_views": 1.0
   },
   "threads:video": {
-   "posts": 25,
-   "median_views": 18
+   "posts": 26,
+   "median_views": 18.0
   }
  },
  "top": [
@@ -43,7 +43,7 @@
   },
   {
    "title": "What a light-year really is",
-   "score": 4.385,
+   "score": 4.387,
    "views": 1187,
    "channels": {
     "instagram": 4.85,
@@ -82,7 +82,7 @@
   },
   {
    "title": "NASA's Roman Telescope Got Sharper by Moving a Mirror",
-   "score": 3.448,
+   "score": 3.449,
    "views": 938,
    "channels": {
     "youtube": 3.45
@@ -98,10 +98,10 @@
   },
   {
    "title": "The Moon Swings 295 °C in One Day. Here's Why",
-   "score": 3.186,
+   "score": 3.042,
    "views": 752,
    "channels": {
-    "youtube": 3.19
+    "youtube": 3.04
    },
    "themes": [
     "Estremi (temperatura, velocità)",
@@ -135,11 +135,45 @@
  ],
  "bottom": [
   {
-   "title": "How a 12,800-Pound Spacecraft Flew 550 Miles Over Mars",
-   "score": 0.429,
-   "views": 68,
+   "title": "5 Things You Can See Tonight Without a Telescope",
+   "score": 0.492,
+   "views": 8,
    "channels": {
-    "youtube": 0.45,
+    "youtube": 0.49
+   },
+   "themes": [
+    "Telescopi"
+   ],
+   "themes_en": [
+    "telescopes"
+   ],
+   "published": "2026-11-22",
+   "hour": 16
+  },
+  {
+   "title": "The Nearest Star to the Sun Is Invisible to the Naked Eye",
+   "score": 0.494,
+   "views": 25,
+   "channels": {
+    "youtube": 0.49
+   },
+   "themes": [
+    "Luce, distanze e anni luce",
+    "Galassie, nebulose, stelle"
+   ],
+   "themes_en": [
+    "light, distances and light-years",
+    "galaxies, nebulae, stars"
+   ],
+   "published": "2026-10-28",
+   "hour": 21
+  },
+  {
+   "title": "How a 12,800-Pound Spacecraft Flew 550 Miles Over Mars",
+   "score": 0.496,
+   "views": 73,
+   "channels": {
+    "youtube": 0.55,
     "threads": 0.39
    },
    "themes": [
@@ -154,47 +188,13 @@
    "hour": 21
   },
   {
-   "title": "The Nearest Star to the Sun Is Invisible to the Naked Eye",
-   "score": 0.498,
-   "views": 25,
-   "channels": {
-    "youtube": 0.5
-   },
-   "themes": [
-    "Luce, distanze e anni luce",
-    "Galassie, nebulose, stelle"
-   ],
-   "themes_en": [
-    "light, distances and light-years",
-    "galaxies, nebulae, stars"
-   ],
-   "published": "2026-10-28",
-   "hour": 21
-  },
-  {
-   "title": "5 Things You Can See Tonight Without a Telescope",
-   "score": 0.54,
-   "views": 8,
-   "channels": {
-    "youtube": 0.54
-   },
-   "themes": [
-    "Telescopi"
-   ],
-   "themes_en": [
-    "telescopes"
-   ],
-   "published": "2026-11-22",
-   "hour": 16
-  },
-  {
    "title": "Has anyone actually seen Europa's ocean?",
-   "score": 0.556,
+   "score": 0.557,
    "views": 156,
    "channels": {
     "youtube": 0.21,
     "threads": 0.39,
-    "instagram": 0.83,
+    "instagram": 0.84,
     "facebook": 1.0
    },
    "themes": [
@@ -212,177 +212,177 @@
  "features": {
   "theme": {
    "extremes": {
-    "mean": 1.752,
-    "n": 4,
-    "lift": 0.12
+    "mean": 1.809,
+    "n": 3,
+    "lift": 0.154
    },
    "scale_size": {
-    "mean": 1.677,
+    "mean": 1.658,
     "n": 8,
-    "lift": 0.072
+    "lift": 0.054
    },
    "telescopes": {
-    "mean": 1.652,
+    "mean": 1.634,
     "n": 5,
-    "lift": 0.05
+    "lift": 0.033
    },
    "light_distance": {
-    "mean": 1.565,
-    "n": 12,
-    "lift": -0.014
+    "mean": 1.633,
+    "n": 13,
+    "lift": 0.038
    },
    "planets": {
-    "mean": 1.543,
-    "n": 30,
-    "lift": -0.051
+    "mean": 1.533,
+    "n": 29,
+    "lift": -0.067
    },
    "news": {
-    "mean": 1.534,
+    "mean": 1.518,
     "n": 7,
-    "lift": -0.036
+    "lift": -0.051
    },
    "explainer": {
-    "mean": 1.511,
+    "mean": 1.491,
     "n": 8,
-    "lift": -0.053
+    "lift": -0.072
    },
    "deep_sky": {
-    "mean": 1.389,
+    "mean": 1.379,
     "n": 10,
-    "lift": -0.148
+    "lift": -0.158
    },
    "records_missions": {
-    "mean": 1.187,
+    "mean": 1.178,
     "n": 15,
-    "lift": -0.316
+    "lift": -0.325
    }
   },
   "format": {
    "scale_zoom": {
-    "mean": 1.718,
+    "mean": 1.707,
     "n": 12,
-    "lift": 0.114
+    "lift": 0.1
    },
    "quiz_guess": {
-    "mean": 1.502,
+    "mean": 1.475,
     "n": 3,
-    "lift": -0.055
+    "lift": -0.077
    },
    "news_angle": {
-    "mean": 1.49,
+    "mean": 1.451,
     "n": 3,
-    "lift": -0.063
+    "lift": -0.093
    },
    "survive_x": {
-    "mean": 1.436,
+    "mean": 1.435,
     "n": 2,
-    "lift": -0.099
+    "lift": -0.102
    },
    "mission_glitch": {
-    "mean": 1.259,
+    "mean": 1.252,
     "n": 5,
-    "lift": -0.225
+    "lift": -0.233
    },
    "countdown_top": {
-    "mean": 1.248,
-    "n": 2,
-    "lift": -0.223
+    "mean": 1.231,
+    "n": 1,
+    "lift": -0.233
    },
    "audience_question": {
-    "mean": 0.995,
+    "mean": 0.998,
     "n": 5,
     "lift": -0.4
    },
    "myth_number": {
     "mean": 0.852,
     "n": 1,
-    "lift": -0.474
+    "lift": -0.476
    },
    "sky_tonight": {
-    "mean": 0.8,
+    "mean": 0.784,
     "n": 3,
-    "lift": -0.516
+    "lift": -0.527
    }
   },
   "hook": {
    "extreme_number": {
-    "mean": 1.664,
-    "n": 33,
-    "lift": 0.13
+    "mean": 1.665,
+    "n": 34,
+    "lift": 0.128
    },
    "comparison": {
-    "mean": 1.519,
+    "mean": 1.516,
     "n": 3,
-    "lift": -0.043
+    "lift": -0.048
    },
    "you": {
-    "mean": 1.296,
+    "mean": 1.292,
     "n": 2,
-    "lift": -0.191
+    "lift": -0.196
    },
    "question": {
-    "mean": 1.289,
+    "mean": 1.283,
     "n": 8,
-    "lift": -0.214
+    "lift": -0.221
    },
    "paradox": {
-    "mean": 1.258,
+    "mean": 1.256,
     "n": 4,
-    "lift": -0.222
+    "lift": -0.226
    }
   },
   "hour": {
    "20": {
-    "mean": 1.66,
-    "n": 12,
-    "lift": 0.065
+    "mean": 1.684,
+    "n": 11,
+    "lift": 0.079
    },
    "13": {
-    "mean": 1.579,
+    "mean": 1.541,
     "n": 4,
-    "lift": -0.002
+    "lift": -0.032
    },
    "12": {
-    "mean": 1.537,
+    "mean": 1.524,
     "n": 1,
-    "lift": -0.03
+    "lift": -0.042
    },
    "21": {
-    "mean": 1.368,
-    "n": 22,
-    "lift": -0.206
+    "mean": 1.414,
+    "n": 23,
+    "lift": -0.172
    },
    "18": {
-    "mean": 1.25,
+    "mean": 1.231,
     "n": 1,
-    "lift": -0.219
+    "lift": -0.233
    },
    "16": {
-    "mean": 1.207,
+    "mean": 1.172,
     "n": 4,
-    "lift": -0.257
+    "lift": -0.282
    },
    "15": {
-    "mean": 1.147,
+    "mean": 1.12,
     "n": 7,
-    "lift": -0.308
+    "lift": -0.329
    },
    "22": {
-    "mean": 1.1,
+    "mean": 1.082,
     "n": 3,
-    "lift": -0.323
+    "lift": -0.337
    }
   },
   "short_headline": {
    "no": {
-    "mean": 1.677,
-    "n": 33,
-    "lift": 0.152
+    "mean": 1.666,
+    "n": 32,
+    "lift": 0.119
    },
    "yes": {
-    "mean": 1.456,
-    "n": 24,
-    "lift": -0.132
+    "mean": 1.488,
+    "n": 25,
+    "lift": -0.106
    }
   }
  },
@@ -391,7 +391,7 @@
    "dim": "format",
    "value": "sky_tonight",
    "label": "Cielo stasera",
-   "lift": -0.516,
+   "lift": -0.527,
    "n": 3,
    "do": false
   },
@@ -407,31 +407,31 @@
    "dim": "hour",
    "value": "22",
    "label": "ore 22",
-   "lift": -0.323,
+   "lift": -0.337,
    "n": 3,
-   "do": false
-  },
-  {
-   "dim": "theme",
-   "value": "records_missions",
-   "label": "Record e missioni",
-   "lift": -0.316,
-   "n": 15,
    "do": false
   },
   {
    "dim": "hour",
    "value": "15",
    "label": "ore 15",
-   "lift": -0.308,
+   "lift": -0.329,
    "n": 7,
+   "do": false
+  },
+  {
+   "dim": "theme",
+   "value": "records_missions",
+   "label": "Record e missioni",
+   "lift": -0.325,
+   "n": 15,
    "do": false
   },
   {
    "dim": "hour",
    "value": "16",
    "label": "ore 16",
-   "lift": -0.257,
+   "lift": -0.282,
    "n": 4,
    "do": false
   },
@@ -439,7 +439,7 @@
    "dim": "format",
    "value": "mission_glitch",
    "label": "Missione + intoppo concreto",
-   "lift": -0.225,
+   "lift": -0.233,
    "n": 5,
    "do": false
   },
@@ -447,7 +447,7 @@
    "dim": "hook",
    "value": "paradox",
    "label": "Paradosso",
-   "lift": -0.222,
+   "lift": -0.226,
    "n": 4,
    "do": false
   },
@@ -455,16 +455,8 @@
    "dim": "hook",
    "value": "question",
    "label": "Domanda",
-   "lift": -0.214,
+   "lift": -0.221,
    "n": 8,
-   "do": false
-  },
-  {
-   "dim": "hour",
-   "value": "21",
-   "label": "ore 21",
-   "lift": -0.206,
-   "n": 22,
    "do": false
   }
  ],
@@ -493,15 +485,15 @@
  ],
  "avoid_en": [],
  "next_long": {
-  "from": "Apollo 17 Returned 110 Kilograms of Moon Rocks",
-  "score": 2.558,
+  "from": "Pleiades light is 445 years old",
+  "score": 2.718,
   "channels": {
-   "youtube": 3.45,
-   "threads": 0.78
+   "facebook": 0.0,
+   "youtube": 3.62
   },
   "themes": [
-   "planets"
+   "light_distance"
   ],
-  "hint": "Our clip 'Apollo 17 Returned 110 Kilograms of Moon Rocks' was a hit (2.558x our median across channels: youtube 3.45x, threads 0.78x). Make the next long video in the same vein (planets and moons): a question with a surprising, measurable answer, explained step by step with animated numbers, built so every chapter works as a 30-50 s clip on its own. New topic and NEW measured numbers, never the same facts."
+  "hint": "Our clip 'Pleiades light is 445 years old' was a hit (2.718x our median across channels: facebook 0.0x, youtube 3.62x). Make the next long video in the same vein (light, distances and light-years): a question with a surprising, measurable answer, explained step by step with animated numbers, built so every chapter works as a 30-50 s clip on its own. New topic and NEW measured numbers, never the same facts."
  }
 }

@@ -188,7 +188,7 @@ def pictures(vd: Path) -> list[dict]:
         f = vd / a.get("file", "")
         if f.exists() and a.get("check", "ok") == "ok":
             out.append({"key": key, "file": f, "type": a["type"], "illus": a.get("kind") == "illustration",
-                        "credit": a.get("credit", ""), "words": subject(a.get("title", ""), key)})
+                        "credit": a.get("credit", ""), "title": a.get("title", ""), "words": subject(a.get("title", ""), key)})
     return out
 
 
@@ -196,11 +196,21 @@ COMMON = set("see how why what look light years year time tonight back past mill
              "star stars sky earth".split())
 
 
+VIDEO_START = 4.0   # NASA videos open on a title card ("ORION NEBULA" in the 261117 clip e, 03/12/2026)
+# monthly sky shows and phone/social reels: presenters, phone screens, other topics (clip e showed a phone)
+SHOW = re.compile(r"what'?s up|skywatching tips|what you see|this week|reel|rptrpkg|podcast", re.I)
+
+
 def poster_text(p: dict) -> bool:
     """A picture with big text printed on it (mission posters, lithographs): cropped to 9:16 it shows half words
     ("0 YEA / A OF LUNAR AND" in the Pleiades clip, 02/12/2026)."""
-    if p["type"] != "image":
-        return False
+    if p["type"] != "image":   # footage: a frame inside the part the clip uses (VIDEO_START on)
+        raw = subprocess.run([ffmpeg_exe(), "-hide_banner", "-loglevel", "error", "-ss", str(VIDEO_START + 1),
+                              "-i", str(p["file"]), "-frames:v", "1", "-vf", f"scale={TW}:{TH},format=gray",
+                              "-f", "rawvideo", "-pix_fmt", "gray", "-"], capture_output=True).stdout
+        if len(raw) < TW * TH:
+            return False
+        return wide_text(np.frombuffer(raw[:TW * TH], np.uint8).reshape(TH, TW), need=0.25)
     try:
         g = np.asarray(Image.open(p["file"]).convert("L").resize((TW, TH)))
     except OSError:
@@ -213,7 +223,7 @@ def assign(shots: list[dict], pics: list[dict], caps: list, t_off: float, headli
     shot; a picture already used counts less (a 40 s clip about Clipper must not show the same render 4 times)."""
     used: dict[str, int] = {}
     clip_said = words(" ".join(c for a, b, c in caps if a < t_off + shots[-1]["t1"] and b > t_off))
-    pics = [p for p in pics if not poster_text(p)] or pics
+    pics = [p for p in pics if not SHOW.search(f"{p['file'].name} {p.get('title', '')}") and not poster_text(p)] or pics
     # the subject of the clip first (02/12/2026: the Pleiades clip covered its cards with Jupiter, Earthrise and a
     # rocket because the voice said "Jupiter", "Earth" and "light" once): the pictures of the proper nouns of the
     # headline ("Pleiades") take every card
@@ -221,7 +231,7 @@ def assign(shots: list[dict], pics: list[dict], caps: list, t_off: float, headli
     topic = [p for p in pics if p["words"] & head]
     # a picture of something the clip never names (Callisto in a clip about Europa) would mislead: only when
     # nothing in the clip matches any picture title, every picture is allowed
-    pics = [p for p in pics if p["words"] & clip_said] or pics
+    pics = [p for p in pics if p["words"] & (clip_said - COMMON)] or pics
     others = [p for p in pics if p not in topic]
     k = 0
     for sh in shots:
@@ -332,7 +342,8 @@ def frames(src: Path, vd: Path, t0: float, dur: float, caps: list, headline: str
         if sh["graphic"] and sh.get("pic"):
             if k not in visuals:
                 p = sh["pic"]
-                visuals[k] = fullbleed.Visual(p["file"], p["type"], index=k)
+                visuals[k] = fullbleed.Visual(p["file"], p["type"], VIDEO_START if p["type"] == "video" else 0.0,
+                                              index=k)
             v = visuals[k]
             n_sub = max(1, round(span / fullbleed.SUB_S))
             sub_len = span / n_sub

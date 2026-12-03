@@ -1,0 +1,9 @@
+# written by tools/auto_clips.py: ranked by motion graphics + cross-channel learning (config/cross-weights.json)
+- {id: 261202-clip-a, start: 14.7, end: 52.1, headline: "120 meteors per hour from a rock"}  # score 1.84
+- {id: 261202-clip-b, start: 60.5, end: 103.2, headline: "44,000 kg of space dust falls daily"}  # score 1.966
+- {id: 261202-clip-c, start: 131.2, end: 171.7, headline: "Here is the twist"}  # score 1.931
+- {id: 261202-clip-d, start: 197.4, end: 227.1, headline: "Geminid rocks denser than comet dust"}  # score 1.658
+- {id: 261202-clip-e, start: 238.0, end: 269.8, headline: "From 20 to 120 meteors per hour"}  # score 1.831
+- {id: 261202-clip-f, start: 302.4, end: 332.6, headline: "Watch Geminids at night with a blanket"}  # score 1.817
+- {id: 261202-clip-g, start: 364.6, end: 391.9, headline: "Best after midnight on winter solstice"}  # score 1.719
+- {id: 261202-clip-h, start: 401.1, end: 442.6, headline: "Each Geminid is a 4.6 billion‑year piece"}  # score 1.875

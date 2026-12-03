@@ -75,6 +75,32 @@ def analyse(src: Path, t0: float, dur: float) -> list[dict]:
         shots.pop(0)
     out = []
     texty = text_frames(src, t0, dur)
+    # a shot can hold a graphic stretch without a hard cut (the long video's Flash Cuts grid, a kinetic word
+    # fading in over the picture: clip 261117-g, 03/12/2026): runs of 1 s+ of text or navy frames become shots
+    flag = np.zeros(n, bool)
+    for i in range(n):
+        k = int(i / FPS * TEXT_FPS)
+        flag[i] = navy[i] > GRAPHIC_NAVY or (k < len(texty) and texty[k])
+    split = []
+    for sh in shots:
+        s, e = sh["s"], sh["e"]
+        cuts_in = [s]
+        i = s
+        while i < e:
+            if flag[i]:
+                j = i
+                while j < e and flag[j]:
+                    j += 1
+                if j - i >= FPS and i - cuts_in[-1] >= MIN_SHOT * FPS:
+                    cuts_in.append(i)
+                if j - i >= FPS and e - j >= MIN_SHOT * FPS:
+                    cuts_in.append(j)
+                i = j
+            else:
+                i += 1
+        cuts_in.append(e)
+        split += [{"s": x, "e": y} for x, y in zip(cuts_in, cuts_in[1:]) if y > x]
+    shots = split
     for sh in shots:
         s, e = sh["s"], sh["e"]
         mid = a[(s + e) // 2].astype(np.uint8)
@@ -137,13 +163,42 @@ def wide_text(g: np.ndarray, need: float = 0.9 * (FH * 9 / 16) / FW) -> bool:
 
 
 def text_frames(src: Path, t0: float, dur: float) -> list[bool]:
-    """wide_text() of the clip TEXT_FPS times a second."""
+    """wide_text() of the clip TEXT_FPS times a second, also at a third of the size: very big letters
+    ("PLEIADES" of a Katana Type) have wide flat strokes that break the runs at 480 px."""
     raw = subprocess.run([ffmpeg_exe(), "-hide_banner", "-loglevel", "error", "-ss", str(t0), "-t", str(dur),
                           "-i", str(src), "-an", "-vf", f"scale={TW}:{TH},fps={TEXT_FPS},format=gray", "-f", "rawvideo",
                           "-pix_fmt", "gray", "-"], capture_output=True).stdout
     n = len(raw) // (TW * TH)
     g = np.frombuffer(raw[:n * TW * TH], np.uint8).reshape(n, TH, TW)
-    return [wide_text(f) for f in g]
+    small = [np.asarray(Image.fromarray(f).resize((TW // 3, TH // 3), Image.BILINEAR)) for f in g]
+    return [wide_text(f) or wide_small(sm) for f, sm in zip(g, small)]
+
+
+def wide_small(g: np.ndarray) -> bool:
+    """wide_text at 160x90, bands 2-30 px, for words half as wide as the 9:16 window: the window follows the
+    picture's detail, not the word, so "ORION'S BELT" (clip 261117-e) was cut to "LT" though it would fit."""
+    need = 0.5 * (FH * 9 / 16) / FW
+    gx = np.abs(np.diff(g.astype(np.int16), axis=1)) > 60
+    e = np.zeros(g.shape, bool)
+    e[:, 1:] = gx
+    d = e.copy()
+    for k in range(1, 5):
+        d[:, k:] |= e[:, :-k]
+        d[:, :-k] |= e[:, k:]
+    rows = []
+    for y in range(g.shape[0]):
+        r = np.r_[0, d[y].astype(np.int8), 0]
+        st, en = np.flatnonzero(np.diff(r) == 1), np.flatnonzero(np.diff(r) == -1)
+        if len(st):
+            k = int(np.argmax(en - st))
+            if en[k] - st[k] >= need * g.shape[1] and e[y, st[k]:en[k]].mean() > 0.1:
+                rows.append(y)
+    band = 0
+    for i, y in enumerate(rows):
+        band = band + 1 if i and y - rows[i - 1] <= 1 else 1
+        if (i + 1 == len(rows) or rows[i + 1] - y > 1) and 2 <= band <= 30:
+            return True
+    return False
 
 
 def chapter_card(frame: Image.Image) -> bool:

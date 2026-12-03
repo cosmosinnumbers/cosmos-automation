@@ -282,6 +282,10 @@ def captions_only(vid: str, tag: str) -> None:
             subprocess.run(["gh", "release", "download", tag, "--repo", REPO, "-p", "thumb_A.jpg", "-D", d],
                            capture_output=True, text=True)
             th = Path(d) / "thumb_A.jpg"
+            fixed = Path(__file__).resolve().parents[1] / "longform" / vid_id / "thumbs" / "thumb_A.jpg"
+            if fixed.exists():   # remade by hand in the repo (the release of an uploaded video stays as it was)
+                th = fixed
+            print(f"  thumbnail: {th}")
             if th.exists() and not DRY:
                 from googleapiclient.http import MediaFileUpload
                 try:

@@ -1307,6 +1307,29 @@
   "short": "c1203-261117-clip-f"
  },
  {
+  "ref": "th-data-1204-neptune-escape-velocity",
+  "at": "2026-12-04 12:00",
+  "tag": "Space",
+  "text": "🚀 Neptune's escape velocity is 2.1 times Earth's.\n\nNASA lists 23.5 km/s for Neptune and 11.2 km/s for Earth. That is the speed a rocket needs to leave the planet for good.\n\nData: NASA Planetary Fact Sheet.\nhttps://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+  "replies": []
+ },
+ {
+  "ref": "th-quiz-1204-gravity-max",
+  "at": "2026-12-04 17:55",
+  "tag": "Science",
+  "poll": [
+   "Uranus",
+   "Neptune",
+   "Jupiter"
+  ],
+  "text": "Yesterday's answer: Mercury, 0.330 × 10^24 kg (NASA Planetary Fact Sheet).\n\nToday's quiz 🏋️ Which of these planets has the strongest surface gravity?\n\nAnswer tomorrow.",
+  "replies": [
+   "Data: NASA Planetary Fact Sheet, https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+  ],
+  "quiz": "Gravity-0",
+  "answer": "Jupiter, 23.1 m/s² at the surface (NASA Planetary Fact Sheet)"
+ },
+ {
   "ref": "th-a1204-hd-112987-b-exoplanet",
   "at": "2026-12-04 21:00",
   "tag": "Sun",

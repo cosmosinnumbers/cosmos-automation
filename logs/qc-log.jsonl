@@ -113,3 +113,5 @@
 {"stage": "build", "p": "threads", "ref": "th-news-1203-apod-dragon-egg", "ok": true, "score": 72, "errors": []}
 {"stage": "build", "p": "threads", "ref": "th-quiz-1203-mass-min", "ok": true, "score": 79, "errors": []}
 {"stage": "build", "p": "threads", "ref": "th-a1204-hd-112987-b-exoplanet", "ok": true, "score": 83, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-news-1204-apod-northern-mercury-from", "ok": false, "score": 80, "errors": ["numbers not found in the source ['3.0']"]}
+{"stage": "build", "p": "threads", "ref": "th-quiz-1204-gravity-max", "ok": true, "score": 78, "errors": []}

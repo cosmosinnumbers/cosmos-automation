@@ -667,6 +667,18 @@
   "video_url": "media/shorts/c1203-261117-clip-f_story.mp4"
  },
  {
+  "ref": "car-a1130-europa-clipper-mars-flyby-gravity",
+  "at": "2026-12-04 19:00",
+  "action": "ig-carousel",
+  "images": [
+   "https://cosmosinnumbers.github.io/media/carousels/a1130-europa-clipper-mars-flyby-gravity/01.jpg",
+   "https://cosmosinnumbers.github.io/media/carousels/a1130-europa-clipper-mars-flyby-gravity/02.jpg",
+   "https://cosmosinnumbers.github.io/media/carousels/a1130-europa-clipper-mars-flyby-gravity/03.jpg",
+   "https://cosmosinnumbers.github.io/media/carousels/a1130-europa-clipper-mars-flyby-gravity/04.jpg"
+  ],
+  "caption": "How a 12,800-Pound Spacecraft Flew 550 Miles Over Mars (NASA data) Which number surprised you most?\n\nFull video on YouTube: @CosmosinNumbers (link in bio)\n📘 LOOK UP stargazing guide: link in bio\n\nData: NASA’s Europa Clipper Zooming by Earth on Way to Jupiter’s Icy Moon.\n\nText from our fact-checked Short, AI-assisted and checked by code against the sources. Images: NASA Image Library (public domain), credited on each slide.\n\n#space #astronomy #nasa #science #universe"
+ },
+ {
   "ref": "sr-a1204-hd-112987-b-exoplanet",
   "at": "2026-12-04 20:59",
   "action": "ig-reel",
@@ -719,15 +731,29 @@
   "video_url": "media/shorts/c1204-261117-clip-b_story.mp4"
  },
  {
-  "ref": "car-a1130-europa-clipper-mars-flyby-gravity",
-  "at": "2026-12-04 19:00",
-  "action": "ig-carousel",
-  "images": [
-   "https://cosmosinnumbers.github.io/media/carousels/a1130-europa-clipper-mars-flyby-gravity/01.jpg",
-   "https://cosmosinnumbers.github.io/media/carousels/a1130-europa-clipper-mars-flyby-gravity/02.jpg",
-   "https://cosmosinnumbers.github.io/media/carousels/a1130-europa-clipper-mars-flyby-gravity/03.jpg",
-   "https://cosmosinnumbers.github.io/media/carousels/a1130-europa-clipper-mars-flyby-gravity/04.jpg"
-  ],
-  "caption": "How a 12,800-Pound Spacecraft Flew 550 Miles Over Mars (NASA data) Which number surprised you most?\n\nFull video on YouTube: @CosmosinNumbers (link in bio)\n📘 LOOK UP stargazing guide: link in bio\n\nData: NASA’s Europa Clipper Zooming by Earth on Way to Jupiter’s Icy Moon.\n\nText from our fact-checked Short, AI-assisted and checked by code against the sources. Images: NASA Image Library (public domain), credited on each slide.\n\n#space #astronomy #nasa #science #universe"
+  "ref": "sr-c1205-261117-clip-g",
+  "at": "2026-12-06 21:03",
+  "action": "ig-reel",
+  "video_url": "media/shorts/c1205-261117-clip-g.mp4",
+  "caption": "How to look back in time tonight\n\nFull video on YouTube: @CosmosinNumbers (link in bio)\n📘 LOOK UP stargazing guide: link in bio\n\nSources in the YouTube description. Synthetic voice; script drafted with AI assistance and fact-checked.\n#space #astronomy #science"
+ },
+ {
+  "ref": "fr-c1205-261117-clip-g",
+  "at": "2026-12-06 21:08",
+  "action": "fb-reel",
+  "video_url": "media/shorts/c1205-261117-clip-g.mp4",
+  "caption": "How to look back in time tonight\n\nFull video on YouTube: @CosmosinNumbers\n📘 LOOK UP stargazing guide: https://gum.co/u/5lo91i50\n\nSources in the YouTube description. Synthetic voice; script drafted with AI assistance and fact-checked.\n#space #astronomy #science"
+ },
+ {
+  "ref": "si-c1205-261117-clip-g",
+  "at": "2026-12-06 21:08",
+  "action": "ig-story",
+  "video_url": "media/shorts/c1205-261117-clip-g_story.mp4"
+ },
+ {
+  "ref": "sf-c1205-261117-clip-g",
+  "at": "2026-12-06 21:09",
+  "action": "fb-story",
+  "video_url": "media/shorts/c1205-261117-clip-g_story.mp4"
  }
 ]

@@ -1338,5 +1338,38 @@
    "Source: HD 112987 b: https://science.nasa.gov/exoplanet-catalog/hd-112987-b/"
   ],
   "short": "a1204-hd-112987-b-exoplanet"
+ },
+ {
+  "ref": "th-data-1205-mercury-orbital-period",
+  "at": "2026-12-05 12:00",
+  "tag": "Space",
+  "text": "📅 Mercury's year is only 24% of Earth's.\n\nNASA lists 88.0 Earth days for Mercury and 365.2 Earth days for Earth. That is how long one trip around the Sun takes.\n\nData: NASA Planetary Fact Sheet.\nhttps://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+  "replies": []
+ },
+ {
+  "ref": "th-quiz-1205-mean-temperature-min",
+  "at": "2026-12-05 16:00",
+  "tag": "Science",
+  "poll": [
+   "Jupiter",
+   "Mars",
+   "Saturn"
+  ],
+  "text": "Yesterday's answer: Jupiter, 23.1 m/s² at the surface (NASA Planetary Fact Sheet).\n\nToday's quiz 🌡️ Which of these planets is the coldest on average?\n\nAnswer tomorrow.",
+  "replies": [
+   "Data: NASA Planetary Fact Sheet, https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+  ],
+  "quiz": "Mean Temperature-1",
+  "answer": "Saturn, -140 °C on average (NASA Planetary Fact Sheet)"
+ },
+ {
+  "ref": "th-c1205-261117-clip-g",
+  "at": "2026-12-05 21:00",
+  "tag": "Moon",
+  "text": "How to look back in time tonight\n\nHere is the ten-minute plan. Start with the Moon if it is up: it is the easiest warm-up, about 30 Earths away. Find Orion's belt, then drop your eyes just below it for the fuzzy Orion Nebula. Then find the bright open cluster of the Pleiades, in the constellation Taurus.\n\nSources: in the full video's description on YouTube.\nNarration: synthetic voice; script AI-assisted, checked by a human. Full videos on YouTube: @CosmosinNumbers",
+  "replies": [
+   "Full video: 5 Things You Can See Tonight Without a Telescope: https://youtu.be/oFU4mAYEz4U"
+  ],
+  "short": "c1205-261117-clip-g"
  }
 ]

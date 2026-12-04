@@ -1,27 +1,27 @@
 {
- "updated": "2026-12-03",
- "items": 57,
- "posts": 135,
+ "updated": "2026-12-04",
+ "items": 59,
+ "posts": 140,
  "channels": {
   "youtube:short": {
-   "posts": 52,
-   "median_views": 143.5
+   "posts": 54,
+   "median_views": 136.0
   },
   "youtube:long": {
    "posts": 6,
    "median_views": 21.5
   },
   "instagram:reel": {
-   "posts": 23,
-   "median_views": 130
+   "posts": 24,
+   "median_views": 130.0
   },
   "facebook:reel": {
-   "posts": 28,
+   "posts": 30,
    "median_views": 1.0
   },
   "threads:video": {
    "posts": 26,
-   "median_views": 18.0
+   "median_views": 17.0
   }
  },
  "top": [
@@ -43,7 +43,7 @@
   },
   {
    "title": "What a light-year really is",
-   "score": 4.387,
+   "score": 4.385,
    "views": 1187,
    "channels": {
     "instagram": 4.85,
@@ -62,10 +62,10 @@
   },
   {
    "title": "The most common planet size in the galaxy doesn't exist in our solar system. 🪐 Bigger tha",
-   "score": 3.556,
+   "score": 3.765,
    "views": 64,
    "channels": {
-    "threads": 3.56
+    "threads": 3.77
    },
    "themes": [
     "Scala e dimensioni",
@@ -82,7 +82,7 @@
   },
   {
    "title": "NASA's Roman Telescope Got Sharper by Moving a Mirror",
-   "score": 3.449,
+   "score": 3.447,
    "views": 938,
    "channels": {
     "youtube": 3.45
@@ -97,11 +97,28 @@
    "hour": 20
   },
   {
+   "title": "Pleiades light is 445 years old",
+   "score": 3.27,
+   "views": 593,
+   "channels": {
+    "facebook": 0.0,
+    "youtube": 4.36
+   },
+   "themes": [
+    "Luce, distanze e anni luce"
+   ],
+   "themes_en": [
+    "light, distances and light-years"
+   ],
+   "published": "2026-12-02",
+   "hour": 21
+  },
+  {
    "title": "The Moon Swings 295 °C in One Day. Here's Why",
-   "score": 3.042,
+   "score": 3.185,
    "views": 752,
    "channels": {
-    "youtube": 3.04
+    "youtube": 3.19
    },
    "themes": [
     "Estremi (temperatura, velocità)",
@@ -113,30 +130,12 @@
    ],
    "published": "2026-10-28",
    "hour": 13
-  },
-  {
-   "title": "NASA's Perseverance rover has now driven 45.22 km on Mars: the longest drive ever on anoth",
-   "score": 3.0,
-   "views": 3,
-   "channels": {
-    "facebook": 3.0
-   },
-   "themes": [
-    "Record e missioni",
-    "Pianeti e lune"
-   ],
-   "themes_en": [
-    "records and missions",
-    "planets and moons"
-   ],
-   "published": "2026-10-24",
-   "hour": null
   }
  ],
  "bottom": [
   {
    "title": "5 Things You Can See Tonight Without a Telescope",
-   "score": 0.492,
+   "score": 0.495,
    "views": 8,
    "channels": {
     "youtube": 0.49
@@ -152,10 +151,10 @@
   },
   {
    "title": "The Nearest Star to the Sun Is Invisible to the Naked Eye",
-   "score": 0.494,
+   "score": 0.498,
    "views": 25,
    "channels": {
-    "youtube": 0.49
+    "youtube": 0.5
    },
    "themes": [
     "Luce, distanze e anni luce",
@@ -169,31 +168,12 @@
    "hour": 21
   },
   {
-   "title": "How a 12,800-Pound Spacecraft Flew 550 Miles Over Mars",
-   "score": 0.496,
-   "views": 73,
-   "channels": {
-    "youtube": 0.55,
-    "threads": 0.39
-   },
-   "themes": [
-    "Record e missioni",
-    "Pianeti e lune"
-   ],
-   "themes_en": [
-    "records and missions",
-    "planets and moons"
-   ],
-   "published": "2026-11-30",
-   "hour": 21
-  },
-  {
    "title": "Has anyone actually seen Europa's ocean?",
-   "score": 0.557,
+   "score": 0.562,
    "views": 156,
    "channels": {
     "youtube": 0.21,
-    "threads": 0.39,
+    "threads": 0.41,
     "instagram": 0.84,
     "facebook": 1.0
    },
@@ -207,182 +187,203 @@
    ],
    "published": "2026-11-18",
    "hour": 21
+  },
+  {
+   "title": "What Europa Clipper will measure",
+   "score": 0.603,
+   "views": 165,
+   "channels": {
+    "youtube": 0.84,
+    "threads": 0.41,
+    "instagram": 0.66,
+    "facebook": 0.0
+   },
+   "themes": [
+    "Record e missioni",
+    "Pianeti e lune"
+   ],
+   "themes_en": [
+    "records and missions",
+    "planets and moons"
+   ],
+   "published": "2026-11-19",
+   "hour": 21
   }
  ],
  "features": {
   "theme": {
    "extremes": {
-    "mean": 1.809,
-    "n": 3,
-    "lift": 0.154
+    "mean": 1.701,
+    "n": 2,
+    "lift": 0.068
    },
    "scale_size": {
-    "mean": 1.658,
+    "mean": 1.687,
     "n": 8,
-    "lift": 0.054
-   },
-   "telescopes": {
-    "mean": 1.634,
-    "n": 5,
-    "lift": 0.033
+    "lift": 0.065
    },
    "light_distance": {
-    "mean": 1.633,
+    "mean": 1.686,
     "n": 13,
-    "lift": 0.038
+    "lift": 0.072
+   },
+   "telescopes": {
+    "mean": 1.663,
+    "n": 5,
+    "lift": 0.044
    },
    "planets": {
-    "mean": 1.533,
+    "mean": 1.568,
     "n": 29,
-    "lift": -0.067
+    "lift": -0.039
    },
    "news": {
-    "mean": 1.518,
+    "mean": 1.54,
     "n": 7,
-    "lift": -0.051
-   },
-   "explainer": {
-    "mean": 1.491,
-    "n": 8,
-    "lift": -0.072
+    "lift": -0.044
    },
    "deep_sky": {
-    "mean": 1.379,
-    "n": 10,
-    "lift": -0.158
+    "mean": 1.365,
+    "n": 11,
+    "lift": -0.178
+   },
+   "explainer": {
+    "mean": 1.351,
+    "n": 8,
+    "lift": -0.18
    },
    "records_missions": {
-    "mean": 1.178,
+    "mean": 1.297,
     "n": 15,
-    "lift": -0.325
+    "lift": -0.242
    }
   },
   "format": {
    "scale_zoom": {
-    "mean": 1.707,
+    "mean": 1.735,
     "n": 12,
-    "lift": 0.1
-   },
-   "quiz_guess": {
-    "mean": 1.475,
-    "n": 3,
-    "lift": -0.077
+    "lift": 0.111
    },
    "news_angle": {
-    "mean": 1.451,
+    "mean": 1.491,
     "n": 3,
-    "lift": -0.093
+    "lift": -0.074
    },
    "survive_x": {
-    "mean": 1.435,
+    "mean": 1.452,
     "n": 2,
-    "lift": -0.102
+    "lift": -0.099
    },
    "mission_glitch": {
-    "mean": 1.252,
+    "mean": 1.268,
     "n": 5,
-    "lift": -0.233
-   },
-   "countdown_top": {
-    "mean": 1.231,
-    "n": 1,
-    "lift": -0.233
+    "lift": -0.228
    },
    "audience_question": {
-    "mean": 0.998,
+    "mean": 1.264,
     "n": 5,
-    "lift": -0.4
+    "lift": -0.23
+   },
+   "countdown_top": {
+    "mean": 1.229,
+    "n": 1,
+    "lift": -0.241
+   },
+   "quiz_guess": {
+    "mean": 1.178,
+    "n": 3,
+    "lift": -0.28
    },
    "myth_number": {
-    "mean": 0.852,
+    "mean": 0.854,
     "n": 1,
-    "lift": -0.476
+    "lift": -0.478
    },
    "sky_tonight": {
-    "mean": 0.784,
+    "mean": 0.791,
     "n": 3,
-    "lift": -0.527
+    "lift": -0.526
    }
   },
   "hook": {
    "extreme_number": {
-    "mean": 1.665,
-    "n": 34,
-    "lift": 0.128
+    "mean": 1.689,
+    "n": 35,
+    "lift": 0.145
    },
    "comparison": {
-    "mean": 1.516,
-    "n": 3,
-    "lift": -0.048
+    "mean": 1.459,
+    "n": 4,
+    "lift": -0.097
    },
    "you": {
-    "mean": 1.292,
+    "mean": 1.302,
     "n": 2,
     "lift": -0.196
    },
    "question": {
-    "mean": 1.283,
+    "mean": 1.289,
     "n": 8,
-    "lift": -0.221
+    "lift": -0.223
    },
    "paradox": {
-    "mean": 1.256,
+    "mean": 1.266,
     "n": 4,
     "lift": -0.226
    }
   },
   "hour": {
-   "20": {
-    "mean": 1.684,
-    "n": 11,
-    "lift": 0.079
-   },
    "13": {
-    "mean": 1.541,
+    "mean": 1.579,
     "n": 4,
-    "lift": -0.032
+    "lift": -0.015
    },
    "12": {
-    "mean": 1.524,
+    "mean": 1.567,
     "n": 1,
-    "lift": -0.042
+    "lift": -0.022
    },
    "21": {
-    "mean": 1.414,
+    "mean": 1.525,
     "n": 23,
-    "lift": -0.172
+    "lift": -0.075
+   },
+   "20": {
+    "mean": 1.513,
+    "n": 12,
+    "lift": -0.069
    },
    "18": {
-    "mean": 1.231,
+    "mean": 1.229,
     "n": 1,
-    "lift": -0.233
+    "lift": -0.241
    },
    "16": {
-    "mean": 1.172,
+    "mean": 1.175,
     "n": 4,
-    "lift": -0.282
+    "lift": -0.286
    },
    "15": {
-    "mean": 1.12,
-    "n": 7,
-    "lift": -0.329
+    "mean": 1.129,
+    "n": 8,
+    "lift": -0.332
    },
    "22": {
-    "mean": 1.082,
+    "mean": 1.105,
     "n": 3,
-    "lift": -0.337
+    "lift": -0.328
    }
   },
   "short_headline": {
    "no": {
-    "mean": 1.666,
+    "mean": 1.752,
     "n": 32,
-    "lift": 0.119
+    "lift": 0.231
    },
    "yes": {
-    "mean": 1.488,
-    "n": 25,
-    "lift": -0.106
+    "mean": 1.423,
+    "n": 27,
+    "lift": -0.188
    }
   }
  },
@@ -391,23 +392,7 @@
    "dim": "format",
    "value": "sky_tonight",
    "label": "Cielo stasera",
-   "lift": -0.527,
-   "n": 3,
-   "do": false
-  },
-  {
-   "dim": "format",
-   "value": "audience_question",
-   "label": "Risposta a una domanda vera",
-   "lift": -0.4,
-   "n": 5,
-   "do": false
-  },
-  {
-   "dim": "hour",
-   "value": "22",
-   "label": "ore 22",
-   "lift": -0.337,
+   "lift": -0.526,
    "n": 3,
    "do": false
   },
@@ -415,31 +400,63 @@
    "dim": "hour",
    "value": "15",
    "label": "ore 15",
-   "lift": -0.329,
-   "n": 7,
+   "lift": -0.332,
+   "n": 8,
    "do": false
   },
   {
-   "dim": "theme",
-   "value": "records_missions",
-   "label": "Record e missioni",
-   "lift": -0.325,
-   "n": 15,
+   "dim": "hour",
+   "value": "22",
+   "label": "ore 22",
+   "lift": -0.328,
+   "n": 3,
    "do": false
   },
   {
    "dim": "hour",
    "value": "16",
    "label": "ore 16",
-   "lift": -0.282,
+   "lift": -0.286,
    "n": 4,
+   "do": false
+  },
+  {
+   "dim": "format",
+   "value": "quiz_guess",
+   "label": "Indovina il numero",
+   "lift": -0.28,
+   "n": 3,
+   "do": false
+  },
+  {
+   "dim": "theme",
+   "value": "records_missions",
+   "label": "Record e missioni",
+   "lift": -0.242,
+   "n": 15,
+   "do": false
+  },
+  {
+   "dim": "short_headline",
+   "value": "no",
+   "label": "headline lunga",
+   "lift": 0.231,
+   "n": 32,
+   "do": true
+  },
+  {
+   "dim": "format",
+   "value": "audience_question",
+   "label": "Risposta a una domanda vera",
+   "lift": -0.23,
+   "n": 5,
    "do": false
   },
   {
    "dim": "format",
    "value": "mission_glitch",
    "label": "Missione + intoppo concreto",
-   "lift": -0.233,
+   "lift": -0.228,
    "n": 5,
    "do": false
   },
@@ -455,7 +472,7 @@
    "dim": "hook",
    "value": "question",
    "label": "Domanda",
-   "lift": -0.221,
+   "lift": -0.223,
    "n": 8,
    "do": false
   }
@@ -463,37 +480,37 @@
  "prefer": [
   "Estremi (temperatura, velocità)",
   "Scala e dimensioni",
-  "Telescopi",
   "Luce, distanze e anni luce",
+  "Telescopi",
   "Pianeti e lune",
   "Notizia del giorno",
-  "Spiegone di un concetto",
   "Galassie, nebulose, stelle",
+  "Spiegone di un concetto",
   "Record e missioni"
  ],
  "avoid": [],
  "prefer_en": [
   "extremes (temperature, speed)",
   "scale and size comparisons",
-  "telescopes",
   "light, distances and light-years",
+  "telescopes",
   "planets and moons",
   "news of the day",
-  "explaining a familiar concept for real",
   "galaxies, nebulae, stars",
+  "explaining a familiar concept for real",
   "records and missions"
  ],
  "avoid_en": [],
  "next_long": {
   "from": "Pleiades light is 445 years old",
-  "score": 2.718,
+  "score": 3.27,
   "channels": {
    "facebook": 0.0,
-   "youtube": 3.62
+   "youtube": 4.36
   },
   "themes": [
    "light_distance"
   ],
-  "hint": "Our clip 'Pleiades light is 445 years old' was a hit (2.718x our median across channels: facebook 0.0x, youtube 3.62x). Make the next long video in the same vein (light, distances and light-years): a question with a surprising, measurable answer, explained step by step with animated numbers, built so every chapter works as a 30-50 s clip on its own. New topic and NEW measured numbers, never the same facts."
+  "hint": "Our clip 'Pleiades light is 445 years old' was a hit (3.27x our median across channels: facebook 0.0x, youtube 4.36x). Make the next long video in the same vein (light, distances and light-years): a question with a surprising, measurable answer, explained step by step with animated numbers, built so every chapter works as a 30-50 s clip on its own. New topic and NEW measured numbers, never the same facts."
  }
 }

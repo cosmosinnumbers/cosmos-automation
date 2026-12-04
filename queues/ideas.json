@@ -181,5 +181,25 @@
   "created": "2026-12-02",
   "score_from": 3.64,
   "hint": "Our Short 'Apollo 17 Returned 110 Kilograms of Moon Rocks (NASA data)' did 3.64x our median. Make the same format and angle on a different object. Same format and pace, NEW measured numbers from primary sources, never the same facts."
+ },
+ {
+  "id": "ERJcwuuZ0HQ-1",
+  "from": "How a 12,800-Pound Spacecraft Flew 550 Miles Over Mars (NASA data)",
+  "from_id": "ERJcwuuZ0HQ",
+  "format": "audience_question",
+  "priority": 2,
+  "created": "2026-12-04",
+  "score_from": 5.19,
+  "hint": "Our Short 'How a 12,800-Pound Spacecraft Flew 550 Miles Over Mars (NASA data)' did 5.19x our median. Make the next step of the same story or a neighbouring object (a sequel: 'Part 2'). Same format and pace, NEW measured numbers from primary sources, never the same facts."
+ },
+ {
+  "id": "ERJcwuuZ0HQ-2",
+  "from": "How a 12,800-Pound Spacecraft Flew 550 Miles Over Mars (NASA data)",
+  "from_id": "ERJcwuuZ0HQ",
+  "format": "audience_question",
+  "priority": 1,
+  "created": "2026-12-04",
+  "score_from": 5.19,
+  "hint": "Our Short 'How a 12,800-Pound Spacecraft Flew 550 Miles Over Mars (NASA data)' did 5.19x our median. Make the same format and angle on a different object. Same format and pace, NEW measured numbers from primary sources, never the same facts."
  }
 ]

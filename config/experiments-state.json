@@ -1,19 +1,26 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "n_shorts": 52,
  "formats": {
+  "audience_question": {
+   "n": 7,
+   "wins": 2.15,
+   "losses": 1.95,
+   "mean": 1.54,
+   "decision": "vince"
+  },
   "other": {
    "n": 23,
-   "wins": 7.88,
-   "losses": 4.34,
+   "wins": 7.69,
+   "losses": 4.08,
    "mean": 1.52,
    "decision": "vince"
   },
   "scale_zoom": {
    "n": 10,
-   "wins": 1.84,
+   "wins": 1.54,
    "losses": 2.76,
-   "mean": 1.32,
+   "mean": 1.31,
    "decision": "vince"
   },
   "news_angle": {
@@ -25,7 +32,7 @@
   },
   "myth_number": {
    "n": 2,
-   "wins": 1.0,
+   "wins": 0.8,
    "losses": 0.64,
    "mean": 1.19,
    "decision": "esplora"
@@ -37,70 +44,70 @@
    "mean": 1.04,
    "decision": "esplora"
   },
-  "audience_question": {
-   "n": 7,
-   "wins": 1.15,
-   "losses": 3.11,
-   "mean": 0.88,
-   "decision": "esplora"
-  },
   "sky_tonight": {
    "n": 3,
    "wins": 0.0,
-   "losses": 2.33,
-   "mean": 0.69,
+   "losses": 2.13,
+   "mean": 0.68,
    "decision": "esplora"
   }
  },
  "hooks": {
+  "paradox": {
+   "n": 4,
+   "wins": 1.0,
+   "losses": 1.3,
+   "mean": 1.89,
+   "decision": "esplora"
+  },
   "you": {
    "n": 5,
-   "wins": 2.21,
-   "losses": 1.51,
+   "wins": 2.13,
+   "losses": 1.31,
    "mean": 1.64,
    "decision": "vince"
   },
   "other": {
    "n": 10,
    "wins": 2.52,
-   "losses": 2.45,
+   "losses": 2.32,
    "mean": 1.49,
    "decision": "vince"
   },
   "extreme_number": {
    "n": 20,
-   "wins": 6.75,
+   "wins": 6.3,
    "losses": 3.73,
-   "mean": 1.42,
+   "mean": 1.41,
    "decision": "vince"
   },
   "comparison": {
    "n": 4,
-   "wins": 0.59,
+   "wins": 0.54,
    "losses": 0.9,
-   "mean": 1.19,
+   "mean": 1.18,
    "decision": "esplora"
   },
   "question": {
    "n": 9,
-   "wins": 1.66,
-   "losses": 3.77,
+   "wins": 1.56,
+   "losses": 3.48,
    "mean": 0.84,
-   "decision": "esplora"
-  },
-  "paradox": {
-   "n": 4,
-   "wins": 0.0,
-   "losses": 2.3,
-   "mean": 0.73,
    "decision": "esplora"
   }
  },
  "themes": {
+  "mars": {
+   "n": 3,
+   "wins": 1.41,
+   "losses": 0.41,
+   "mean": 2.57,
+   "decision": "esplora"
+  },
   "moon": {
    "n": 5,
    "wins": 2.06,
-   "losses": 1.0,
+   "losses": 0.8,
    "mean": 2.1,
    "decision": "vince"
   },
@@ -115,7 +122,7 @@
    "n": 1,
    "wins": 0.41,
    "losses": 0.0,
-   "mean": 1.72,
+   "mean": 1.71,
    "decision": "esplora"
   },
   "spaceflight": {
@@ -127,17 +134,17 @@
   },
   "jupiter": {
    "n": 10,
-   "wins": 3.53,
-   "losses": 3.36,
-   "mean": 1.33,
+   "wins": 3.46,
+   "losses": 3.07,
+   "mean": 1.32,
    "decision": "vince"
   },
   "other": {
    "n": 5,
-   "wins": 1.15,
+   "wins": 1.06,
    "losses": 0.66,
-   "mean": 1.3,
-   "decision": "vince"
+   "mean": 1.29,
+   "decision": "esplora"
   },
   "saturn": {
    "n": 1,
@@ -148,29 +155,22 @@
   },
   "solar_system": {
    "n": 3,
-   "wins": 0.59,
+   "wins": 0.54,
    "losses": 0.33,
-   "mean": 1.26,
+   "mean": 1.25,
    "decision": "esplora"
   },
   "galaxy": {
    "n": 3,
-   "wins": 1.0,
+   "wins": 0.8,
    "losses": 1.15,
    "mean": 1.23,
    "decision": "esplora"
   },
-  "mars": {
-   "n": 3,
-   "wins": 0.41,
-   "losses": 1.41,
-   "mean": 1.02,
-   "decision": "esplora"
-  },
   "sun": {
    "n": 8,
-   "wins": 1.66,
-   "losses": 2.63,
+   "wins": 1.56,
+   "losses": 2.5,
    "mean": 0.96,
    "decision": "esplora"
   },
@@ -183,27 +183,34 @@
   },
   "light_speed": {
    "n": 6,
-   "wins": 0.92,
+   "wins": 0.74,
    "losses": 2.48,
-   "mean": 0.87,
+   "mean": 0.86,
    "decision": "esplora"
   },
   "iss": {
    "n": 1,
    "wins": 0.0,
    "losses": 0.41,
-   "mean": 0.85,
+   "mean": 0.84,
    "decision": "esplora"
   },
   "stars": {
    "n": 1,
    "wins": 0.0,
    "losses": 0.64,
-   "mean": 0.63,
+   "mean": 0.62,
    "decision": "esplora"
   }
  },
  "hits": [
+  {
+   "title": "How a 12,800-Pound Spacecraft Flew 550 Miles Over Mars (NASA data)",
+   "id": "ERJcwuuZ0HQ",
+   "score": 5.19,
+   "views": 66,
+   "pct": 593.6
+  },
   {
    "title": "11 Earths Fit Across Jupiter (NASA data)",
    "id": "Z0e8oVP51bo",
@@ -215,13 +222,13 @@
    "title": "Apollo 17 Returned 110 Kilograms of Moon Rocks (NASA data)",
    "id": "6CU5mUoRABE",
    "score": 3.81,
-   "views": 965,
+   "views": 967,
    "pct": 53.1
   },
   {
    "title": "NASA's Roman Telescope Got Sharper by Moving a Mirror",
    "id": "fD8pNtTwvXs",
-   "score": 3.72,
+   "score": 3.71,
    "views": 938,
    "pct": 53.2
   },
@@ -231,13 +238,6 @@
    "score": 3.04,
    "views": 752,
    "pct": 50.0
-  },
-  {
-   "title": "Europa Clipper is not a life detector",
-   "id": "uNIeY5pXVis",
-   "score": 2.52,
-   "views": 423,
-   "pct": 124.6
   }
  ]
 }

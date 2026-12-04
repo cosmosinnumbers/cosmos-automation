@@ -691,5 +691,31 @@
   "at": "2026-12-04 21:05",
   "action": "fb-story",
   "video_url": "media/shorts/a1204-hd-112987-b-exoplanet_story.mp4"
+ },
+ {
+  "ref": "sr-c1204-261117-clip-b",
+  "at": "2026-12-05 21:01",
+  "action": "ig-reel",
+  "video_url": "media/shorts/c1204-261117-clip-b.mp4",
+  "caption": "Moonlight is 1.3 seconds old\n\nFull video on YouTube: @CosmosinNumbers (link in bio)\n📘 LOOK UP stargazing guide: link in bio\n\nSources in the YouTube description. Synthetic voice; script drafted with AI assistance and fact-checked.\n#space #astronomy #science"
+ },
+ {
+  "ref": "fr-c1204-261117-clip-b",
+  "at": "2026-12-05 21:06",
+  "action": "fb-reel",
+  "video_url": "media/shorts/c1204-261117-clip-b.mp4",
+  "caption": "Moonlight is 1.3 seconds old\n\nFull video on YouTube: @CosmosinNumbers\n📘 LOOK UP stargazing guide: https://gum.co/u/5lo91i50\n\nSources in the YouTube description. Synthetic voice; script drafted with AI assistance and fact-checked.\n#space #astronomy #science"
+ },
+ {
+  "ref": "si-c1204-261117-clip-b",
+  "at": "2026-12-05 21:06",
+  "action": "ig-story",
+  "video_url": "media/shorts/c1204-261117-clip-b_story.mp4"
+ },
+ {
+  "ref": "sf-c1204-261117-clip-b",
+  "at": "2026-12-05 21:07",
+  "action": "fb-story",
+  "video_url": "media/shorts/c1204-261117-clip-b_story.mp4"
  }
 ]

@@ -112,3 +112,4 @@
 {"stage": "build", "p": "threads", "ref": "th-c1203-261117-clip-f", "ok": true, "score": 87, "errors": []}
 {"stage": "build", "p": "threads", "ref": "th-news-1203-apod-dragon-egg", "ok": true, "score": 72, "errors": []}
 {"stage": "build", "p": "threads", "ref": "th-quiz-1203-mass-min", "ok": true, "score": 79, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-a1204-hd-112987-b-exoplanet", "ok": true, "score": 83, "errors": []}

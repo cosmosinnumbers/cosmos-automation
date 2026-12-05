@@ -44,10 +44,15 @@ def facebook():
     am = [links.amazon()] if links.amazon() else []   # LOOK UP on Amazon, once config/stores.json has the link
     sites = [free, look, *am, *dict.fromkeys([*old, *base])]  # keep the links already there (site, TikTok, Instagram)
     website = ", ".join(sites)
-    about = cur.get("about") or ""
-    if free not in about:
-        about = ("Real space. Real data. Space explainers from real NASA/ESA images and public data. "
-                 f"Free sky calendar, The Next 30 Nights: {free} | Full videos: youtube.com/@CosmosinNumbers")
+    import offer   # sales review 05/12/2026: the offer of the moment leads (Geminids, then gift), rewritten every run
+    season = {"geminids": f"☄️ Geminids peak Dec 13-14: when & where to look, free: {free}",
+              "gift": f"🎁 Last-minute gift for a space lover, LOOK UP (instant PDF): {look}"}.get(offer.season(), "")
+    about = (f"{season} | Real space, real NASA data. Full videos: youtube.com/@CosmosinNumbers" if season else
+             "Real space. Real data. Space explainers from real NASA/ESA images and public data. "
+             f"Free sky calendar, The Next 30 Nights: {free} | Full videos: youtube.com/@CosmosinNumbers")[:255]
+    if about == (cur.get("about") or "") and website == (cur.get("website") or ""):
+        print("already done")
+        return
     print("new website:", website, "| about:", len(about), "chars")
     if DRY:
         return
@@ -68,10 +73,14 @@ def youtube():
             f"📘 LOOK UP, our beginner's stargazing guide: {look}\n"
             f"🆓 Free PDF, The Solar System in 20 Numbers: {free}")
     import links
+    import offer
+    season = offer.description_line(sky, look)   # sales review 05/12/2026: offer of the moment on top
     if links.amazon():   # LOOK UP on Amazon takes the third line; short lines, the description allows 1000 characters
         head = (f"🔭 Free sky calendar, next 30 nights: {sky}\n"
                 f"📘 LOOK UP stargazing guide: {look}\n"
                 f"📦 On Amazon ({links.amazon_formats()}): {links.amazon()}")
+    if season:   # the season line has the calendar link: the calendar line goes
+        head = season + "\n" + "\n".join(ln for ln in head.split("\n") if sky not in ln)
     if cur.startswith(head):
         print("already done")
         return
@@ -205,4 +214,5 @@ def audit():
 
 
 if __name__ == "__main__":
-    {"facebook": facebook, "youtube": youtube, "audit": audit}[sys.argv[1]]()
+    for target in sys.argv[1].split(","):   # e.g. "facebook,youtube" (the daily run)
+        {"facebook": facebook, "youtube": youtube, "audit": audit}[target]()

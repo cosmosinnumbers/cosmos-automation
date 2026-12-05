@@ -75,8 +75,8 @@ def test_html_and_placeholders_blocked_then_cleaned():
 def test_launch9_and_code_rules():
     assert any("LAUNCH9" in x for x in errs(GOOD, replies=["LOOK UP: https://cosmosinnumbers.gumroad.com/l/look-up\nCode LAUNCH9"]))
     assert any("COSMOS9" in x for x in errs(GOOD, replies=["LOOK UP: https://cosmosinnumbers.gumroad.com/l/look-up"]))
-    for text in cta.TEXTS:  # every rotating CTA reply is valid
-        assert errs(GOOD, replies=[text]) == [], text
+    for text in cta.TEXTS:  # every rotating CTA reply is valid (today: the COSMOS9 rule ended 30/11/2026)
+        assert errs(GOOD, replies=[text], today=date.today()) == [], text
         assert len(text) <= 500, text   # Threads limit
     # a sky post gets a "go out and find it" line; the reply is the same on a retry; an own product reply stays first
     sky = cta.first_reply("th-x", [], post="The Geminid meteor shower peaks tonight")
@@ -165,3 +165,17 @@ if __name__ == "__main__":
         if name.startswith("test_"):
             f()
             print("ok", name)
+
+
+def test_seasonal_offer():
+    import offer
+    look, free = "https://gum.co/u/a", "https://gum.co/u/b"
+    assert offer.season(date(2026, 12, 5)) == "geminids" and offer.season(date(2026, 12, 20)) == "gift"
+    assert offer.season(date(2026, 12, 27)) == "" and offer.cta_texts(look, free, date(2027, 1, 3)) == []
+    assert offer.when(date(2026, 12, 13)).startswith("TONIGHT") and "8 nights" in offer.when(date(2026, 12, 5))
+    for d in (date(2026, 12, 5), date(2026, 12, 13), date(2026, 12, 20)):
+        for t in offer.cta_texts(look, free, d):
+            assert len(t) <= 280 and look in t and errs(GOOD, replies=[t], today=d) == [], t
+    cd = offer.countdown_post(date(2026, 12, 6))
+    assert cd and all(len(o) <= 25 for o in cd["poll"]) and len(cd["text"]) <= 500
+    assert offer.countdown_post(date(2026, 12, 15)) is None

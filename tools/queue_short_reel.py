@@ -112,8 +112,11 @@ def slot(now: datetime, last: datetime | None) -> datetime:
 def caption(title: str, now: datetime, fb: bool = False) -> str:
     code = " · code COSMOS9" if now < COSMOS9_UNTIL else ""
     import links   # tracked link on Facebook (clickable there); Instagram captions are not clickable: bio
-    product = (f"📘 LOOK UP stargazing guide: {links.link(links.LOOK_UP, 'facebook', 'post')}{code}" if fb
-               else f"📘 LOOK UP stargazing guide: link in bio{code}")
+    import offer   # sales review 05/12/2026: in season the timely line replaces the generic one
+    look = links.link(links.LOOK_UP, 'facebook', 'post')
+    seasonal = offer.cta_texts(look, links.link(links.SKY, 'facebook', 'post'), now)
+    product = ((seasonal[0] if seasonal else f"📘 LOOK UP stargazing guide: {look}{code}") if fb
+               else (offer.caption_line(now) or f"📘 LOOK UP stargazing guide: link in bio{code}"))
     return (f"{title.replace(' #shorts', '').strip()}\n\nFull video on YouTube: @CosmosinNumbers"
             f"{'' if fb else ' (link in bio)'}\n{product}\n\nSources in the YouTube description. "
             "Synthetic voice; script drafted with AI assistance and fact-checked.\n#space #astronomy #science")

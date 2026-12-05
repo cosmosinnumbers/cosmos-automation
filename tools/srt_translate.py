@@ -65,8 +65,8 @@ def translate(texts: list[str], lang: str) -> list[str] | None:
             # 03/12/2026: Gemini's free quota was used up (429 on every model) and its 10 slow retries per batch
             # ran the backfill into its 60-minute limit: TRANSLATE_FIRST=backup asks the backup writers first
             if os.environ.get("TRANSLATE_FIRST") == "backup":
-                out = a.backup_llm(msg)
-                j = out[1] if out else None
+                got = a.backup_llm(msg)
+                j = got[1] if got else None
             if j is None:
                 _, j = a.gemini(msg, search=False)
         except SystemExit as e:   # every writer down: this language is skipped

@@ -201,5 +201,25 @@
   "created": "2026-12-04",
   "score_from": 5.19,
   "hint": "Our Short 'How a 12,800-Pound Spacecraft Flew 550 Miles Over Mars (NASA data)' did 5.19x our median. Make the same format and angle on a different object. Same format and pace, NEW measured numbers from primary sources, never the same facts."
+ },
+ {
+  "id": "nw2u0o3q9z8-1",
+  "from": "Pleiades light is 445 years old",
+  "from_id": "nw2u0o3q9z8",
+  "format": "news_angle",
+  "priority": 2,
+  "created": "2026-12-05",
+  "score_from": 2.58,
+  "hint": "Our Short 'Pleiades light is 445 years old' did 2.58x our median. Make the next step of the same story or a neighbouring object (a sequel: 'Part 2'). Same format and pace, NEW measured numbers from primary sources, never the same facts."
+ },
+ {
+  "id": "nw2u0o3q9z8-2",
+  "from": "Pleiades light is 445 years old",
+  "from_id": "nw2u0o3q9z8",
+  "format": "news_angle",
+  "priority": 1,
+  "created": "2026-12-05",
+  "score_from": 2.58,
+  "hint": "Our Short 'Pleiades light is 445 years old' did 2.58x our median. Make the same format and angle on a different object. Same format and pace, NEW measured numbers from primary sources, never the same facts."
  }
 ]

@@ -174,7 +174,9 @@ def main():
         code = " · code COSMOS9" if day < COSMOS9_UNTIL else ""
         title = f"{'Rewind: ' if reuse else ''}{headline[:90]} #shorts"  # a new title: the upload skips a title already on the channel
         look = links.link(links.LOOK_UP, "youtube", "description")   # tracked: the funnel report counts the clicks
-        desc = (f"📘 LOOK UP, our beginner's guide to the night sky: {look}{code}\n"
+        import offer
+        season = offer.description_line(links.link(links.SKY, "youtube", "description"), look, day)
+        desc = ((season + "\n" if season else "") + f"📘 LOOK UP, our beginner's guide to the night sky: {look}{code}\n"
                 "On a Short the links are not clickable: you find them on our channel page, @CosmosinNumbers.\n\n"
                 f"Full video: {long_title} {url}\n\n{narration}\n\n"
                 "Clip of the full video: sources and credits are in its description. Synthetic voice; script drafted "

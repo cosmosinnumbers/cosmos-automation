@@ -32,11 +32,18 @@ def _product() -> str:
     import sys
     sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "tools"))
     import links
+    import offer
     name, free = links.free("youtube", "description")
-    return (f"🆓 {name[0].upper() + name[1:]}: {free}\n"
-            f"📘 LOOK UP, our beginner's guide to the night sky, no telescope needed: {links.link(links.LOOK_UP, 'youtube', 'description')} "
-            + ("(code COSMOS9 → $7.41 until Nov 30)" if date.today() <= date(2026, 11, 30) else "")).strip() \
-        + (f"\n📦 {links.amazon_formats()[0].upper() + links.amazon_formats()[1:]} edition on Amazon: {links.amazon()}" if links.amazon() else "")
+    look = links.link(links.LOOK_UP, 'youtube', 'description')
+    season = offer.description_line(free, look)   # sales review 05/12/2026: timely line first (Geminids, then gift)
+    lines = [f"🆓 {name[0].upper() + name[1:]}: {free}",
+             f"📘 LOOK UP, our beginner's guide to the night sky, no telescope needed: {look}"
+             + (" (code COSMOS9 → $7.41 until Nov 30)" if date.today() <= date(2026, 11, 30) else "")]
+    if links.amazon():
+        lines.append(f"📦 {links.amazon_formats()[0].upper() + links.amazon_formats()[1:]} edition on Amazon: {links.amazon()}")
+    if season:   # a link already in the season line is not repeated below it
+        lines = [season] + [ln for ln in lines if ln.split()[-1] not in season]
+    return "\n".join(lines)
 
 
 PRODUCT = _product()

@@ -406,7 +406,23 @@ def value(s: str) -> float | None:
         return None
 
 
+def countdown(day: datetime) -> dict | None:
+    """Sales review 05/12/2026: until the Geminid peak the 16:00 quiz becomes a countdown poll (the quiz posts got
+    ~20 views; a sky event people can go out and see is what the stargazing guide sells). The CTA reply with the free
+    calendar is added at publish time by cta.first_reply (sky post)."""
+    import offer
+    post = offer.countdown_post(day)
+    if not post:
+        return None
+    return {"ref": f"th-geminids-{day:%m%d}", "at": f"{day:%Y-%m-%d} {slot_at(day, 'quiz')}", "tag": "Astronomy",
+            "poll": post["poll"], "text": post["text"],
+            "replies": ["Data: IMO and NASA meteor shower guides; Moon phase computed with PyEphem."]}
+
+
 def quiz(day: datetime, queue: list[dict]) -> dict | None:
+    cd = countdown(day)
+    if cd:
+        return cd
     sheet = factsheet()
     recent = [i.get("quiz", "") for i in queue if i.get("poll")][-14:]
     rnd = random.Random(day.strftime("%Y%m%d"))
@@ -434,7 +450,8 @@ def quiz(day: datetime, queue: list[dict]) -> dict | None:
         raw = row[best].rstrip("*")
         answer = f"{name(best)}, {raw} {unit} (NASA Planetary Fact Sheet)"
         prev = next((i for i in reversed(queue) if i.get("poll") and i["at"] < f"{day:%Y-%m-%d}"), None)
-        top = f"Yesterday's answer: {prev['answer']}.\n\n" if prev and prev.get("answer") else ""
+        fresh = prev and prev["at"] >= f"{day - timedelta(days=2):%Y-%m-%d}"   # no week-old answer after a pause
+        top = f"Yesterday's answer: {prev['answer']}.\n\n" if fresh and prev.get("answer") else ""
         text = f"{top}Today's quiz {emo} Which of these planets {qmax if d == 0 else qmin}?\n\nAnswer tomorrow."
         return {"ref": f"th-quiz-{day:%m%d}-{slug(label, 2)}-{'max' if d == 0 else 'min'}",
                 "at": f"{day:%Y-%m-%d} {slot_at(day, 'quiz')}", "tag": "Science", "poll": opts, "text": text,

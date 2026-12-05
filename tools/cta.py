@@ -14,6 +14,7 @@ import re
 import zlib
 
 import links
+import offer
 
 CODE = "Code COSMOS9 → $7.41 until Nov 30."
 SKY_POST = re.compile(r"tonight|meteor|shower|eclipse|supermoon|full moon|new moon|night sky|naked eye|binocular|"
@@ -38,6 +39,9 @@ def texts(source: str = "threads", sky: bool = False) -> list[str]:
     if am:   # live on Amazon: one text in the rotation for readers who buy books there, not on a store they never heard of
         out.append(f"LOOK UP is now on Amazon too ({links.amazon_formats()}): {am}\n"
                    f"Or the PDF with 14 bonus posters: {look}\n{CODE}")
+    seasonal = offer.cta_texts(look, free)
+    if seasonal:   # sales review 05/12/2026: in season the timely lines are the whole pool (Jev: 2.7-3.0 vs 2.2)
+        return seasonal + [t for t in out if "Amazon" in t]
     if sky:
         out += [
             f"Go out and find it: LOOK UP shows where and when to look, with your eyes or ordinary binoculars: {look}\n{CODE}",

@@ -23,6 +23,10 @@ jobs:
           BACKUP_LLM_KEY: ${{ secrets.BACKUP_LLM_KEY }}
           BACKUP_LLM_MODELS: ${{ secrets.BACKUP_LLM_MODELS }}
           GROK_API_KEY: ${{ secrets.GROK_API_KEY }}
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          TYPESAFE_API_KEY: ${{ secrets.TYPESAFE_API_KEY }}
+          JEV_ENABLED: ${{ vars.JEV_ENABLED }}
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
           GLM_API_KEY: ${{ secrets.GLM_API_KEY }}
@@ -33,7 +37,7 @@ jobs:
           GLM_MODELS: ${{ secrets.GLM_MODELS }}
           GH_TOKEN: ${{ github.token }}
         run: |
-          for v in BACKUP_LLM_URL BACKUP_LLM_KEY BACKUP_LLM_MODELS GROK_API_KEY GLM_API_KEY ERGO_API_KEY; do [ -n "${!v}" ] && echo "$v: set" || echo "$v: MISSING"; done
+          for v in BACKUP_LLM_URL BACKUP_LLM_KEY BACKUP_LLM_MODELS GROK_API_KEY GLM_API_KEY ERGO_API_KEY MISTRAL_API_KEY OPENROUTER_API_KEY TYPESAFE_API_KEY; do [ -n "${!v}" ] && echo "$v: set" || echo "$v: MISSING"; done
           cd video/ytf
           python -c "
           import ergo
@@ -42,6 +46,18 @@ jobs:
               print('Amazon Ergo:', 'OK' if r and r[1].get('ok') else 'FAIL')
           else:
               print('Amazon Ergo: no ERGO_API_KEY')"
+          python -c "
+          import sys; sys.argv=['x']
+          import auto_short as a, jev
+          msg = [{'role': 'user', 'content': 'Answer with JSON only: {\"ok\": true}'}]
+          for label, url, tok, models in a.free_writers():
+              r = a.openai_writer(url, tok, models.split(',')[0], msg, label)
+              print('free writer', label, ':', 'OK' if r and r[1].get('ok') else 'FAIL')
+          if jev.available():
+              v = jev.check_items(['Webb finds water vapor on a rocky exoplanet'], 'Is this space science news?', purpose='check')
+              print('Jev (TypeSafe):', 'OK' if v and v[0] > 0.5 else 'FAIL', v)
+          else:
+              print('Jev (TypeSafe): no TYPESAFE_API_KEY')"
           python -c "
           import sys; sys.argv=['x']
           import auto_short as a

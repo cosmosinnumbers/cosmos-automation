@@ -25,6 +25,7 @@ on:
         default: false
 
 permissions:
+  models: read  # GitHub Models: the last free backup writer, no secret
   contents: write
 
 concurrency: longform-build
@@ -110,6 +111,10 @@ jobs:
           ID: ${{ steps.pick.outputs.id }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY || secrets.GEMINIAPIKEY3 }}
           GROK_API_KEY: ${{ secrets.GROK_API_KEY }}
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          TYPESAFE_API_KEY: ${{ secrets.TYPESAFE_API_KEY }}
+          JEV_ENABLED: ${{ vars.JEV_ENABLED }}
           GLM_API_KEY: ${{ secrets.GLM_API_KEY }}
           ERGO_API_KEY: ${{ secrets.ERGO_API_KEY }}
           ERGO_REGION: ${{ vars.ERGO_REGION }}

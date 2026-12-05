@@ -38,6 +38,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 import claude_cli  # noqa: E402
 import ergo  # noqa: E402
 import glm  # noqa: E402
+import jev  # noqa: E402
 import stock  # noqa: E402
 from common import ROOT, media_duration, save_yaml  # noqa: E402
 
@@ -281,13 +282,63 @@ def smaller(chat: list[dict], keep: float = 0.6) -> list[dict]:
     return [*chat[:i], {**chat[i], "content": head + "\n[...source text shortened...]\n" + tail}, *chat[i + 1:]]
 
 
+def free_writers() -> list[tuple[str, str, str, str]]:
+    """(label, chat URL, token, models) of the OpenAI-compatible writers that have a key, in order of use.
+    Free ones (05/12/2026, owner: "se dobbiamo aggiungere altre AI gratuite facciamolo"):
+      MISTRAL_API_KEY     Mistral La Plateforme, free "Experiment" plan (phone number, no card): big monthly quota,
+                          the long video's writer when Gemini is over quota. Models: MISTRAL_MODELS or the defaults.
+      GROK_API_KEY        Groq (gsk_) or xAI (xai-) by prefix; BACKUP_LLM_URL/KEY/MODELS for any other endpoint.
+      OPENROUTER_API_KEY  OpenRouter, only its ":free" models (50 requests a day without credit).
+      GitHub Models       the repo token, no secret (the workflow needs `permissions: models: read`).
+    Built once per run: the model lists are network calls."""
+    if _WRITERS:
+        return _WRITERS
+    out = []
+    mk = os.environ.get("MISTRAL_API_KEY", "")
+    if mk and os.environ.get("MISTRAL_ENABLED") != "false":
+        out.append(("mistral", "https://api.mistral.ai/v1/chat/completions", mk,
+                    os.environ.get("MISTRAL_MODELS") or "mistral-large-latest,mistral-medium-latest,mistral-small-latest"))
+    # GROK_API_KEY (the name the owner used on 30/10/2026): provider from the key prefix, model from its /models list
+    key = os.environ.get("BACKUP_LLM_KEY") or os.environ.get("GROK_API_KEY") or os.environ.get("GROQ_API_KEY") or ""
+    provider = {"gsk_": "groq", "xai-": "xai"}.get(key[:4], "")
+    base = {"groq": "https://api.groq.com/openai/v1", "xai": "https://api.x.ai/v1"}.get(provider)
+    if key and (base or os.environ.get("BACKUP_LLM_URL")):
+        out.append((provider or "backup", os.environ.get("BACKUP_LLM_URL") or f"{base}/chat/completions", key,
+                    os.environ.get("BACKUP_LLM_MODELS") or (backup_models(base, key) if base else "")))
+    ok = os.environ.get("OPENROUTER_API_KEY", "")
+    if ok and os.environ.get("OPENROUTER_ENABLED") != "false":
+        out.append(("openrouter", "https://openrouter.ai/api/v1/chat/completions", ok,
+                    os.environ.get("OPENROUTER_MODELS") or openrouter_free_models(ok)))
+    gh_tok = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+    if gh_tok:
+        out.append(("github-models", "https://models.github.ai/inference/chat/completions", gh_tok,
+                    os.environ.get("GITHUB_MODELS") or "openai/gpt-4.1,openai/gpt-4.1-mini"))
+    _WRITERS[:] = [w for w in out if w[3]]
+    return _WRITERS
+
+
+_WRITERS: list[tuple[str, str, str, str]] = []
+
+
+def openrouter_free_models(tok: str) -> str:
+    """The ":free" models of OpenRouter's list, biggest first (they come and go: never hard-coded)."""
+    try:
+        r = requests.get("https://openrouter.ai/api/v1/models", headers={"Authorization": f"Bearer {tok}"}, timeout=30)
+        ids = [m["id"] for m in r.json().get("data", []) if str(m.get("id", "")).endswith(":free")]
+    except Exception as e:  # noqa: BLE001
+        print(f"  openrouter: model list failed ({type(e).__name__})", flush=True)
+        return ""
+    ids = [i for i in ids if not re.search(r"vision|image|embed|audio|tts|guard|coder", i)]
+    size = lambda i: max([float(x) for x in re.findall(r"(\d+(?:\.\d+)?)b\b", i)] or [0])  # noqa: E731
+    ids.sort(key=size, reverse=True)
+    print("  openrouter free models:", ", ".join(ids[:3]) or "none", flush=True)
+    return ",".join(ids[:3])
+
+
 def backup_llm(messages):
-    """Backup writer (owner decision 30/10/2026), only on the RSS path: it writes from the article texts already
-    extracted by the code and its draft goes through the same check() as Gemini's. Any OpenAI-compatible
-    chat endpoint: secrets BACKUP_LLM_URL / BACKUP_LLM_KEY / BACKUP_LLM_MODELS (e.g. Groq or OpenRouter free tier);
-    without them, GitHub Models with the repo token (on 30/10/2026 it answered a bare "OK": treated as unavailable).
-    (raw text, parsed JSON) or None.
-    GLM (secret GLM_API_KEY, video/ytf/glm.py) comes first when the key exists: the strongest writer of the backups."""
+    """Backup writer (owner decision 30/10/2026): its draft goes through the same check() as Gemini's.
+    Order: Claude (subscription token), Amazon Ergo (paid, ERGO_API_KEY), GLM (GLM_API_KEY), then the
+    OpenAI-compatible writers of free_writers(). (raw text, parsed JSON) or None."""
     if claude_cli.available():
         out = claude_cli.chat(messages)
         if out:
@@ -300,38 +351,42 @@ def backup_llm(messages):
         out = glm.chat(messages)
         if out:
             return out
-    # GROK_API_KEY (the name the owner used on 30/10/2026): provider from the key prefix, model from its /models list
-    key = os.environ.get("BACKUP_LLM_KEY") or os.environ.get("GROK_API_KEY") or os.environ.get("GROQ_API_KEY") or ""
-    provider = {"gsk_": "groq", "xai-": "xai"}.get(key[:4], "")
-    base = {"groq": "https://api.groq.com/openai/v1", "xai": "https://api.x.ai/v1"}.get(provider)
-    if provider:
-        print(f"  backup writer provider: {provider}", flush=True)
-    url = os.environ.get("BACKUP_LLM_URL") or (f"{base}/chat/completions" if base else
-                                               "https://models.github.ai/inference/chat/completions")
-    tok = key or os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
-    models = os.environ.get("BACKUP_LLM_MODELS") or (backup_models(base, tok) if base else
-                                                     "openai/gpt-4.1-mini,openai/gpt-4o-mini")
-    if not tok:
-        print("  backup writer: no token", flush=True)
-        return None
     chat = [{"role": "assistant" if m["role"] == "model" else "user",
              "content": "".join(p.get("text", "") for p in m["parts"])} for m in messages]
+    writers = free_writers()
+    if not writers:
+        print("  backup writer: no token", flush=True)
+    for label, url, tok, models in writers:
+        if label in _SPENT:
+            continue
+        print(f"  backup writer provider: {label}", flush=True)
+        out = openai_writer(url, tok, models, chat, label)
+        if out:
+            return out
+    return None
+
+
+_SPENT: set[str] = set()   # providers out of daily/monthly quota in this run: not asked again
+
+
+def openai_writer(url: str, tok: str, models: str, chat: list[dict], label: str = ""):
+    """One OpenAI-compatible endpoint, its models in order. (raw text, parsed JSON) or None."""
     for model in [m.strip() for m in models.split(",") if m.strip()]:
         msgs, waits, strict = chat, 0, True
-        # 413 (request over the per-minute token limit): smaller blocks; 429 / 503: wait and retry; 400 "Failed to
-        # validate JSON": once more without the JSON mode, the JSON is then cut out of the text
+        # 413 (request over the per-minute token limit): smaller blocks; 429 / 503: wait and retry; 400 on the JSON
+        # mode: once more without it, the JSON is then cut out of the text
         for shrink in range(8):
             body = {"model": model, "messages": msgs, "temperature": 0.4}
             if strict:
                 body["response_format"] = {"type": "json_object"}
             try:
-                r = requests.post(url, timeout=120, headers={"Authorization": f"Bearer {tok}"}, json=body)
+                r = requests.post(url, timeout=180, headers={"Authorization": f"Bearer {tok}"}, json=body)
                 text = r.json()["choices"][0]["message"]["content"] or "" if r.status_code == 200 else ""
             except (requests.RequestException, ValueError, KeyError, IndexError, TypeError) as e:
                 print(f"  backup writer {model}: no usable answer ({type(e).__name__})", flush=True)
                 r = None
                 break
-            if r.status_code == 400 and "validate JSON" in r.text and strict:
+            if r.status_code == 400 and strict and re.search(r"json|response_format", r.text, re.I):
                 print(f"  backup writer {model} HTTP 400 (JSON mode): retrying without it", flush=True)
                 strict = False
                 continue
@@ -340,10 +395,15 @@ def backup_llm(messages):
                 time.sleep(30)
                 waits += 1
                 continue
-            if r.status_code == 429 and "per minute" in r.text and waits < 2:
+            if r.status_code == 429 and re.search(r"per day|daily|per month|monthly|quota|credits", r.text, re.I) \
+                    and "per minute" not in r.text:
+                print(f"  backup writer {label} HTTP 429 (daily/monthly quota): next provider", flush=True)
+                _SPENT.add(label)
+                return None
+            if r.status_code == 429 and waits < 2:
                 m = re.search(r"try again in ([\d.]+)s", r.text)
                 pause = min(70.0, float(m.group(1)) + 2) if m else 62.0
-                print(f"  backup writer {model} HTTP 429 (tokens per minute): waiting {pause:.0f} s", flush=True)
+                print(f"  backup writer {model} HTTP 429 (rate limit): waiting {pause:.0f} s", flush=True)
                 time.sleep(pause)
                 waits += 1
                 continue
@@ -457,6 +517,14 @@ def rss_items(days=7, n=10):
     if any(it["heat"] for it in items):
         items.sort(key=lambda x: -x["heat"])   # stable: equal heat keeps newest first
         print("  hottest feed items:", [(round(i["heat"], 1), i["title"][:50]) for i in items[:3] if i["heat"]])
+    # Jev (05/12/2026): viral potential + "real space news" of every candidate. Off-topic items (p < 0.15) are dropped,
+    # the rest are ordered by Jev's score with the radar heat as a bonus. Without the key: the order above.
+    jev.rank_news(items)
+    if any("jev" in it for it in items):
+        items = [it for it in items if it.get("jev_space", 1.0) >= 0.15]
+        hot = max([it["heat"] for it in items] + [1.0])
+        items.sort(key=lambda x: -(x.get("jev", 0.5) + 0.3 * x["heat"] / hot))
+        print("  Jev top feed items:", [(it.get("jev"), it["title"][:50]) for it in items[:3]])
     seen, out = set(), []
     for it in items:
         if it["url"] in seen:
@@ -648,8 +716,9 @@ def viral_problems(spec) -> list[str]:
     return out
 
 
-def check(spec) -> tuple[list[str], list[str], str]:
-    """(missing numbers, source problems, report). A number matches with or without thousands separators."""
+def check(spec, facts: bool = True) -> tuple[list[str], list[str], str]:
+    """(missing numbers, source problems, report). A number matches with or without thousands separators.
+    facts=False skips the Jev fact check (text copied from the page itself, e.g. the Threads news leads)."""
     texts, problems = [], []
     for s in spec.get("sources", []):
         try:
@@ -685,6 +754,14 @@ def check(spec) -> tuple[list[str], list[str], str]:
     vp = viral_problems(spec)
     problems += vp
     rep += [f"- Regole retention: {'; '.join(vp) or 'ok'}"]
+    # Jev fact check (05/12/2026): claims of the narration against the sources read above. Only a clear "not supported"
+    # sends the draft back to the writer; without Jev (no key, error) the number check above stays the only one.
+    if facts and texts and jev.available():
+        p = jev.supported(spec["narration"], blob, "short-facts")
+        if p is not None:
+            rep.append(f"- Jev: narrazione supportata dalle fonti con probabilita {p:.2f}")
+            if p < float(os.environ.get("JEV_FACT_MIN") or 0.1):
+                problems.append(f"Jev: the narration makes claims the sources do not support (p={p:.2f}): stick to them")
     return missing, problems, "\n".join(rep) + "\n"
 
 

@@ -54,6 +54,8 @@ jobs:
         env:
           PAGES_TOKEN: ${{ secrets.PAGES_TOKEN }}
           NASA_API_KEY: ${{ secrets.NASA_API_KEY }}
+          TYPESAFE_API_KEY: ${{ secrets.TYPESAFE_API_KEY }}  # Jev: news order + engagement score
+          JEV_ENABLED: ${{ vars.JEV_ENABLED }}
           IN_DATE: ${{ inputs.date }}
           IN_ONLY: ${{ inputs.only }}
           IN_DRY: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}

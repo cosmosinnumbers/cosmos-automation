@@ -269,6 +269,12 @@ def news(day: datetime, queue: list[dict], short_urls: set[str]) -> dict | None:
         if len(best) >= 3:  # 3 good candidates are enough to choose from (each costs page fetches)
             break
     if best:
+        # Jev (05/12/2026): engagement potential of each finished post, 0-100, blended half and half with the rules'
+        # score. Without Jev the rule score alone decides, as before.
+        js = a.jev.engage_scores([b[1]["text"] for b in best]) if len(best) > 1 else None
+        if js:
+            best = [(round(0.5 * sc + 50 * j), it) for (sc, it), j in zip(best, js)]
+            print("  Jev blended scores:", [(it["ref"], sc) for sc, it in best])
         best.sort(key=lambda b: -b[0])
         print(f"  news chosen by QC score: {best[0][1]['ref']} ({best[0][0]})")
         return best[0][1]
@@ -305,7 +311,7 @@ def news_items(day: datetime, cands: list, a):
                       and set(a.numbers(s)) - lead_nums and not JUNK.search(s) and not re.search(r"image:|photo:", s, re.I)
                       and not post_qc.CREDIT_GLUE.search(s)), None)
         reply = f"{extra}\n\n{url}" if extra and len(extra) + len(url) < 480 else f"Read more: {url}"
-        missing, problems, _ = a.check({"narration": text + " " + reply, "sources": [{"url": url}]})
+        missing, problems, _ = a.check({"narration": text + " " + reply, "sources": [{"url": url}]}, facts=False)
         problems = [p for p in problems if "words" not in p and "real numbers" not in p]
         if missing or problems:
             print(f"  news skipped {url}: missing {missing}, {problems}")

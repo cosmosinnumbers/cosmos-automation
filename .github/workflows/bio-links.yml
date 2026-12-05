@@ -2,6 +2,13 @@
 name: bio-links
 
 on:
+  # sales review 05/12/2026: every morning the Facebook Page and YouTube channel texts follow the offer of the moment
+  # (tools/offer.py: Geminids until 14/12, gift until 24/12, then back). Idempotent: no change, no write.
+  schedule:
+    - cron: "17 6 * * *"
+  push:
+    branches: [main]
+    paths: [tools/offer.py, tools/bio_links.py, .github/workflows/bio-links.yml]
   workflow_dispatch:
     inputs:
       target:
@@ -33,7 +40,7 @@ jobs:
       - env:
           META_JSON: ${{ secrets.META_JSON }}
           THREADS_JSON: ${{ secrets.THREADS_JSON }}
-          TARGET: ${{ inputs.target }}
+          TARGET: ${{ inputs.target || 'facebook,youtube' }}
           DRY: ${{ inputs.dry_run }}
         run: python tools/bio_links.py "$TARGET" $([ "$DRY" = "true" ] && echo --dry-run)
       - if: inputs.target == 'audit'

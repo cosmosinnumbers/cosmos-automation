@@ -165,6 +165,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY || secrets.GEMINIAPIKEY3 }}
           GROK_API_KEY: ${{ secrets.GROK_API_KEY }}
           GLM_API_KEY: ${{ secrets.GLM_API_KEY }}
+          TRANSLATE_FIRST: backup
           GLM_BASE_URL: ${{ secrets.GLM_BASE_URL }}
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
         run: '[ -f "$DIR/short/out/$ID.srt" ] && python tools/srt_translate.py "$DIR/short/out/$ID.srt" --langs hi,ar,it,es,pt,de'

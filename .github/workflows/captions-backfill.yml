@@ -39,7 +39,7 @@ jobs:
   backfill:
     if: vars.CAPTIONS_BACKFILL_ENABLED != 'false'
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 150
     env:
       TZ: Europe/Rome
       PYTHONIOENCODING: utf-8
@@ -59,6 +59,14 @@ jobs:
           GLM_API_KEY: ${{ secrets.GLM_API_KEY }}
           GLM_BASE_URL: ${{ secrets.GLM_BASE_URL }}
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          ERGO_API_KEY: ${{ secrets.ERGO_API_KEY }}
+          ERGO_REGION: ${{ vars.ERGO_REGION }}
+          ERGO_MODELS: ${{ vars.ERGO_MODELS }}
+          BACKUP_LLM_URL: ${{ secrets.BACKUP_LLM_URL }}
+          BACKUP_LLM_KEY: ${{ secrets.BACKUP_LLM_KEY }}
+          BACKUP_LLM_MODELS: ${{ secrets.BACKUP_LLM_MODELS }}
+          # 03/12/2026: Gemini's free quota was used up and its retries ran the job out of time
+          TRANSLATE_FIRST: backup
           IN_ONLY: ${{ inputs.only }}
           IN_MAX: ${{ inputs.max || '20' }}
           IN_FORCE: ${{ github.event_name == 'workflow_dispatch' && inputs.force }}

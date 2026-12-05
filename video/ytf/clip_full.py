@@ -75,6 +75,32 @@ def analyse(src: Path, t0: float, dur: float) -> list[dict]:
         shots.pop(0)
     out = []
     texty = text_frames(src, t0, dur)
+    # a shot can hold a graphic stretch without a hard cut (the long video's Flash Cuts grid, a kinetic word
+    # fading in over the picture: clip 261117-g, 03/12/2026): runs of 1 s+ of text or navy frames become shots
+    flag = np.zeros(n, bool)
+    for i in range(n):
+        k = int(i / FPS * TEXT_FPS)
+        flag[i] = navy[i] > GRAPHIC_NAVY or (k < len(texty) and texty[k])
+    split = []
+    for sh in shots:
+        s, e = sh["s"], sh["e"]
+        cuts_in = [s]
+        i = s
+        while i < e:
+            if flag[i]:
+                j = i
+                while j < e and flag[j]:
+                    j += 1
+                if j - i >= FPS and i - cuts_in[-1] >= MIN_SHOT * FPS:
+                    cuts_in.append(i)
+                if j - i >= FPS and e - j >= MIN_SHOT * FPS:
+                    cuts_in.append(j)
+                i = j
+            else:
+                i += 1
+        cuts_in.append(e)
+        split += [{"s": x, "e": y} for x, y in zip(cuts_in, cuts_in[1:]) if y > x]
+    shots = split
     for sh in shots:
         s, e = sh["s"], sh["e"]
         mid = a[(s + e) // 2].astype(np.uint8)
@@ -137,13 +163,42 @@ def wide_text(g: np.ndarray, need: float = 0.9 * (FH * 9 / 16) / FW) -> bool:
 
 
 def text_frames(src: Path, t0: float, dur: float) -> list[bool]:
-    """wide_text() of the clip TEXT_FPS times a second."""
+    """wide_text() of the clip TEXT_FPS times a second, also at a third of the size: very big letters
+    ("PLEIADES" of a Katana Type) have wide flat strokes that break the runs at 480 px."""
     raw = subprocess.run([ffmpeg_exe(), "-hide_banner", "-loglevel", "error", "-ss", str(t0), "-t", str(dur),
                           "-i", str(src), "-an", "-vf", f"scale={TW}:{TH},fps={TEXT_FPS},format=gray", "-f", "rawvideo",
                           "-pix_fmt", "gray", "-"], capture_output=True).stdout
     n = len(raw) // (TW * TH)
     g = np.frombuffer(raw[:n * TW * TH], np.uint8).reshape(n, TH, TW)
-    return [wide_text(f) for f in g]
+    small = [np.asarray(Image.fromarray(f).resize((TW // 3, TH // 3), Image.BILINEAR)) for f in g]
+    return [wide_text(f) or wide_small(sm) for f, sm in zip(g, small)]
+
+
+def wide_small(g: np.ndarray) -> bool:
+    """wide_text at 160x90, bands 2-30 px, for words half as wide as the 9:16 window: the window follows the
+    picture's detail, not the word, so "ORION'S BELT" (clip 261117-e) was cut to "LT" though it would fit."""
+    need = 0.5 * (FH * 9 / 16) / FW
+    gx = np.abs(np.diff(g.astype(np.int16), axis=1)) > 60
+    e = np.zeros(g.shape, bool)
+    e[:, 1:] = gx
+    d = e.copy()
+    for k in range(1, 5):
+        d[:, k:] |= e[:, :-k]
+        d[:, :-k] |= e[:, k:]
+    rows = []
+    for y in range(g.shape[0]):
+        r = np.r_[0, d[y].astype(np.int8), 0]
+        st, en = np.flatnonzero(np.diff(r) == 1), np.flatnonzero(np.diff(r) == -1)
+        if len(st):
+            k = int(np.argmax(en - st))
+            if en[k] - st[k] >= need * g.shape[1] and e[y, st[k]:en[k]].mean() > 0.1:
+                rows.append(y)
+    band = 0
+    for i, y in enumerate(rows):
+        band = band + 1 if i and y - rows[i - 1] <= 1 else 1
+        if (i + 1 == len(rows) or rows[i + 1] - y > 1) and 2 <= band <= 30:
+            return True
+    return False
 
 
 def chapter_card(frame: Image.Image) -> bool:
@@ -188,7 +243,7 @@ def pictures(vd: Path) -> list[dict]:
         f = vd / a.get("file", "")
         if f.exists() and a.get("check", "ok") == "ok":
             out.append({"key": key, "file": f, "type": a["type"], "illus": a.get("kind") == "illustration",
-                        "credit": a.get("credit", ""), "words": subject(a.get("title", ""), key)})
+                        "credit": a.get("credit", ""), "title": a.get("title", ""), "words": subject(a.get("title", ""), key)})
     return out
 
 
@@ -196,11 +251,21 @@ COMMON = set("see how why what look light years year time tonight back past mill
              "star stars sky earth".split())
 
 
+VIDEO_START = 4.0   # NASA videos open on a title card ("ORION NEBULA" in the 261117 clip e, 03/12/2026)
+# monthly sky shows and phone/social reels: presenters, phone screens, other topics (clip e showed a phone)
+SHOW = re.compile(r"what'?s up|skywatching tips|what you see|this week|reel|rptrpkg|podcast", re.I)
+
+
 def poster_text(p: dict) -> bool:
     """A picture with big text printed on it (mission posters, lithographs): cropped to 9:16 it shows half words
     ("0 YEA / A OF LUNAR AND" in the Pleiades clip, 02/12/2026)."""
-    if p["type"] != "image":
-        return False
+    if p["type"] != "image":   # footage: a frame inside the part the clip uses (VIDEO_START on)
+        raw = subprocess.run([ffmpeg_exe(), "-hide_banner", "-loglevel", "error", "-ss", str(VIDEO_START + 1),
+                              "-i", str(p["file"]), "-frames:v", "1", "-vf", f"scale={TW}:{TH},format=gray",
+                              "-f", "rawvideo", "-pix_fmt", "gray", "-"], capture_output=True).stdout
+        if len(raw) < TW * TH:
+            return False
+        return wide_text(np.frombuffer(raw[:TW * TH], np.uint8).reshape(TH, TW), need=0.25)
     try:
         g = np.asarray(Image.open(p["file"]).convert("L").resize((TW, TH)))
     except OSError:
@@ -213,7 +278,7 @@ def assign(shots: list[dict], pics: list[dict], caps: list, t_off: float, headli
     shot; a picture already used counts less (a 40 s clip about Clipper must not show the same render 4 times)."""
     used: dict[str, int] = {}
     clip_said = words(" ".join(c for a, b, c in caps if a < t_off + shots[-1]["t1"] and b > t_off))
-    pics = [p for p in pics if not poster_text(p)] or pics
+    pics = [p for p in pics if not SHOW.search(f"{p['file'].name} {p.get('title', '')}") and not poster_text(p)] or pics
     # the subject of the clip first (02/12/2026: the Pleiades clip covered its cards with Jupiter, Earthrise and a
     # rocket because the voice said "Jupiter", "Earth" and "light" once): the pictures of the proper nouns of the
     # headline ("Pleiades") take every card
@@ -221,7 +286,7 @@ def assign(shots: list[dict], pics: list[dict], caps: list, t_off: float, headli
     topic = [p for p in pics if p["words"] & head]
     # a picture of something the clip never names (Callisto in a clip about Europa) would mislead: only when
     # nothing in the clip matches any picture title, every picture is allowed
-    pics = [p for p in pics if p["words"] & clip_said] or pics
+    pics = [p for p in pics if p["words"] & (clip_said - COMMON)] or pics
     others = [p for p in pics if p not in topic]
     k = 0
     for sh in shots:
@@ -332,7 +397,8 @@ def frames(src: Path, vd: Path, t0: float, dur: float, caps: list, headline: str
         if sh["graphic"] and sh.get("pic"):
             if k not in visuals:
                 p = sh["pic"]
-                visuals[k] = fullbleed.Visual(p["file"], p["type"], index=k)
+                visuals[k] = fullbleed.Visual(p["file"], p["type"], VIDEO_START if p["type"] == "video" else 0.0,
+                                              index=k)
             v = visuals[k]
             n_sub = max(1, round(span / fullbleed.SUB_S))
             sub_len = span / n_sub

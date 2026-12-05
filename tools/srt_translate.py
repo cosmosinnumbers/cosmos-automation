@@ -14,6 +14,7 @@ digits must all be in the translated cue, separators aside), or that language is
 from __future__ import annotations
 
 import json
+import os
 import re
 import sys
 import time
@@ -60,7 +61,14 @@ def translate(texts: list[str], lang: str) -> list[str] | None:
         msg = [{"role": "user", "parts": [{"text": PROMPT.format(lang=NAMES.get(lang, lang), n=len(part),
                                                                   lines=json.dumps(part, ensure_ascii=False))}]}]
         try:
-            _, j = a.gemini(msg, search=False)
+            j = None
+            # 03/12/2026: Gemini's free quota was used up (429 on every model) and its 10 slow retries per batch
+            # ran the backfill into its 60-minute limit: TRANSLATE_FIRST=backup asks the backup writers first
+            if os.environ.get("TRANSLATE_FIRST") == "backup":
+                out = a.backup_llm(msg)
+                j = out[1] if out else None
+            if j is None:
+                _, j = a.gemini(msg, search=False)
         except SystemExit as e:   # every writer down: this language is skipped
             print(f"  {lang}: no writer ({str(e)[:120]})")
             return None

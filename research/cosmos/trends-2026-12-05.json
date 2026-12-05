@@ -1,0 +1,620 @@
+{
+ "videos": [
+  {
+   "id": "eKRdjG4Cwoc",
+   "title": "Cutting the Universe in Half Until the Planck Length",
+   "channel": "Quantum Slice",
+   "published": "2026-11-25",
+   "seconds": 525,
+   "views": 5888923,
+   "views_per_day": 588892,
+   "engagement": 0.0072,
+   "acceleration": null,
+   "format": "other",
+   "hook": "other",
+   "theme": "galaxy",
+   "emoji": false
+  },
+  {
+   "id": "COHfm_mFyuU",
+   "title": "Is The 2011 Jupiter Incident FAKE?",
+   "channel": "KreekCraft",
+   "published": "2026-11-27",
+   "seconds": 16,
+   "views": 3202176,
+   "views_per_day": 457453,
+   "engagement": 0.0151,
+   "acceleration": null,
+   "format": "quiz_guess",
+   "hook": "extreme_number",
+   "theme": "jupiter",
+   "emoji": false
+  },
+  {
+   "id": "QbQRLBK2YOk",
+   "title": "What If We Launched All Earth's Trash Into Space? 🚀🌍😳 #shorts #facts",
+   "channel": "The Lake facto",
+   "published": "2026-11-28",
+   "seconds": 39,
+   "views": 1648220,
+   "views_per_day": 235460,
+   "engagement": 0.0,
+   "acceleration": -0.071,
+   "format": "other",
+   "hook": "question",
+   "theme": "earth",
+   "emoji": true
+  },
+  {
+   "id": "NiVGpee8M7s",
+   "title": "What Voyager 1 Found Beyond the Edge of Our Solar System",
+   "channel": "Astrum",
+   "published": "2026-11-18",
+   "seconds": 1885,
+   "views": 3282948,
+   "views_per_day": 205184,
+   "engagement": 0.0068,
+   "acceleration": -0.053,
+   "format": "news_angle",
+   "hook": "extreme_number",
+   "theme": "solar_system",
+   "emoji": false
+  },
+  {
+   "id": "wls9nP1Eu1w",
+   "title": "JUPITER vs STEPHENSON 2-18 vs TON 618! 💀 / Size Comparison #space #jupiter #ton618 #universe #earth",
+   "channel": "Dark Explain",
+   "published": "2026-11-27",
+   "seconds": 29,
+   "views": 1473190,
+   "views_per_day": 184148,
+   "engagement": 0.0106,
+   "acceleration": -0.123,
+   "format": "scale_zoom",
+   "hook": "extreme_number",
+   "theme": "jupiter",
+   "emoji": true
+  },
+  {
+   "id": "Ug1RB4eMJEE",
+   "title": "실패 지점이 344곳인데 수리도 불가능했던 제임스 웹, 100억 달러를 걸고 150만 km 밖으로 떠난 이유",
+   "channel": "우주한입",
+   "published": "2026-12-04",
+   "seconds": 1199,
+   "views": 167478,
+   "views_per_day": 167478,
+   "engagement": 0.003,
+   "acceleration": null,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "other",
+   "emoji": false
+  },
+  {
+   "id": "RrLa_4tJZGE",
+   "title": "😱 चाँद की 3 सबसे अजीब घटनाएँ! #MoonFacts #SpaceMysteries #AmazingFacts #SpaceFacts #Shorts",
+   "channel": "JayDoc",
+   "published": "2026-11-14",
+   "seconds": 69,
+   "views": 2969181,
+   "views_per_day": 141389,
+   "engagement": 0.0001,
+   "acceleration": -0.01,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "other",
+   "emoji": true
+  },
+  {
+   "id": "42vKslZjnDI",
+   "title": "On avait jamais vu ça, et c'est terrifiant",
+   "channel": "Greg",
+   "published": "2026-11-30",
+   "seconds": 67,
+   "views": 535652,
+   "views_per_day": 133913,
+   "engagement": 0.046,
+   "acceleration": -0.184,
+   "format": "other",
+   "hook": "other",
+   "theme": "other",
+   "emoji": false
+  },
+  {
+   "id": "8H6aDWt7f3s",
+   "title": "December Sky Will Be Spectacular",
+   "channel": "Fact Wala Banda",
+   "published": "2026-11-27",
+   "seconds": 45,
+   "views": 1006394,
+   "views_per_day": 125799,
+   "engagement": 0.0001,
+   "acceleration": null,
+   "format": "other",
+   "hook": "other",
+   "theme": "other",
+   "emoji": false
+  },
+  {
+   "id": "ru5PM63MsRo",
+   "title": "A Black Hole Would Cut You in Pieces | Neil deGrasse Tyson",
+   "channel": "Why In Motion",
+   "published": "2026-12-01",
+   "seconds": 75,
+   "views": 435531,
+   "views_per_day": 108882,
+   "engagement": 0.0228,
+   "acceleration": -0.238,
+   "format": "other",
+   "hook": "you",
+   "theme": "black_hole",
+   "emoji": false
+  },
+  {
+   "id": "d4wwK7OsF9I",
+   "title": "We Saw Alien Weather (First Time Ever)",
+   "channel": "Cleo Abram",
+   "published": "2026-11-23",
+   "seconds": 49,
+   "views": 1230377,
+   "views_per_day": 102531,
+   "engagement": 0.0454,
+   "acceleration": null,
+   "format": "news_angle",
+   "hook": "paradox",
+   "theme": "other",
+   "emoji": false
+  },
+  {
+   "id": "LR91hK_smqY",
+   "title": "Someone Drilled a Hole in a Spaceship",
+   "channel": "Past the Blue",
+   "published": "2026-11-12",
+   "seconds": 71,
+   "views": 2209216,
+   "views_per_day": 96052,
+   "engagement": 0.0193,
+   "acceleration": -0.074,
+   "format": "other",
+   "hook": "other",
+   "theme": "other",
+   "emoji": false
+  },
+  {
+   "id": "PV9qrf-729o",
+   "title": "4th Dimension Mein Jane Ka Rasta?🤯 #science #physics #universe",
+   "channel": "Shukla ji",
+   "published": "2026-11-21",
+   "seconds": 116,
+   "views": 1286931,
+   "views_per_day": 91923,
+   "engagement": 0.0276,
+   "acceleration": -0.06,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "galaxy",
+   "emoji": true
+  },
+  {
+   "id": "6XfXc9zF7DA",
+   "title": "Astronomical events in November 2026😲 (Part 2) #shorts #astronomicalevents #space #helpyn",
+   "channel": "Helpyn Facts'",
+   "published": "2026-11-07",
+   "seconds": 58,
+   "views": 2398653,
+   "views_per_day": 85666,
+   "engagement": 0.0001,
+   "acceleration": -0.034,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "other",
+   "emoji": true
+  },
+  {
+   "id": "-Uqzd88AhGY",
+   "title": "Voyager 1 Becomes the First Object to Pass One Light-Day from Earth 🚀",
+   "channel": "The Silent Universe",
+   "published": "2026-11-17",
+   "seconds": 92,
+   "views": 1501136,
+   "views_per_day": 83396,
+   "engagement": 0.0003,
+   "acceleration": -0.055,
+   "format": "news_angle",
+   "hook": "extreme_number",
+   "theme": "earth",
+   "emoji": true
+  },
+  {
+   "id": "hL4MoP8Sw90",
+   "title": "Our Sun Looks Tiny Here!💀☝",
+   "channel": "Astrryy",
+   "published": "2026-11-28",
+   "seconds": 31,
+   "views": 561624,
+   "views_per_day": 80232,
+   "engagement": 0.0013,
+   "acceleration": -0.136,
+   "format": "other",
+   "hook": "other",
+   "theme": "sun",
+   "emoji": true
+  },
+  {
+   "id": "gTpn5Whu2ao",
+   "title": "SPACEX CAUGHT A STARSHIP! - SpaceX Starship Flight 15",
+   "channel": "NASASpaceflight",
+   "published": "2026-11-14",
+   "seconds": 19305,
+   "views": 1597370,
+   "views_per_day": 79868,
+   "engagement": 0.0142,
+   "acceleration": -0.05,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "spaceflight",
+   "emoji": false
+  },
+  {
+   "id": "Yx7cZrZH9M4",
+   "title": "Did NASA lose the technology to go to the moon? #Space #science #conspiracy #debunk #stem",
+   "channel": "ASTRO ALEXANDRA",
+   "published": "2026-11-16",
+   "seconds": 119,
+   "views": 1382776,
+   "views_per_day": 76820,
+   "engagement": 0.0502,
+   "acceleration": -0.047,
+   "format": "other",
+   "hook": "question",
+   "theme": "moon",
+   "emoji": false
+  },
+  {
+   "id": "lY76b_w_43E",
+   "title": "How Our Solar System Actually Moves Through Space! 🌌#SolarSystem #SpaceFacts #Astronomy #Cosmos",
+   "channel": "Galaxy Jiya 001",
+   "published": "2026-11-06",
+   "seconds": 23,
+   "views": 2102791,
+   "views_per_day": 75099,
+   "engagement": 0.0149,
+   "acceleration": -0.008,
+   "format": "myth_number",
+   "hook": "question",
+   "theme": "galaxy",
+   "emoji": true
+  },
+  {
+   "id": "Hxk8pTWURNw",
+   "title": "JWST Just Found A Black Hole Inside A Star",
+   "channel": "AstroKobi",
+   "published": "2026-11-09",
+   "seconds": 1336,
+   "views": 1836774,
+   "views_per_day": 73470,
+   "engagement": 0.0086,
+   "acceleration": -0.031,
+   "format": "survive_x",
+   "hook": "other",
+   "theme": "black_hole",
+   "emoji": false
+  },
+  {
+   "id": "f9UiLDJFYnw",
+   "title": "TON-618 is stranger than we think...",
+   "channel": "What If",
+   "published": "2026-11-20",
+   "seconds": 1527,
+   "views": 1010792,
+   "views_per_day": 72199,
+   "engagement": 0.0059,
+   "acceleration": null,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "other",
+   "emoji": false
+  },
+  {
+   "id": "WAOGNjARh6k",
+   "title": "30 नवंबर को आसमान में दिखेगा अद्भुत नज़ारा! 😱🌌 #shorts #facts #astronomy",
+   "channel": "FactoralHindi",
+   "published": "2026-11-25",
+   "seconds": 42,
+   "views": 694342,
+   "views_per_day": 69434,
+   "engagement": 0.0001,
+   "acceleration": -0.099,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "other",
+   "emoji": true
+  },
+  {
+   "id": "3gvpFEbKNsE",
+   "title": "Animals that were sent to space #facts #shorts #viral",
+   "channel": "Learners Hub",
+   "published": "2026-11-28",
+   "seconds": 26,
+   "views": 399508,
+   "views_per_day": 66584,
+   "engagement": 0.0327,
+   "acceleration": null,
+   "format": "other",
+   "hook": "other",
+   "theme": "other",
+   "emoji": false
+  },
+  {
+   "id": "FIMRiDi3kfE",
+   "title": "Earth Becomes a Black Hole! 🌍🌀#Earth #BlackHole #SpaceFacts #ScienceFacts #WhatIf",
+   "channel": "SibtainVlogging_fact",
+   "published": "2026-11-23",
+   "seconds": 91,
+   "views": 739219,
+   "views_per_day": 61601,
+   "engagement": 0.0001,
+   "acceleration": null,
+   "format": "other",
+   "hook": "other",
+   "theme": "black_hole",
+   "emoji": true
+  },
+  {
+   "id": "L1g_MJVnfAY",
+   "title": "New mini moon orbiting earth for the rest of the year! #space #science #astronomy #news",
+   "channel": "ASTRO ALEXANDRA",
+   "published": "2026-11-11",
+   "seconds": 67,
+   "views": 1328098,
+   "views_per_day": 57743,
+   "engagement": 0.0505,
+   "acceleration": null,
+   "format": "news_angle",
+   "hook": "other",
+   "theme": "moon",
+   "emoji": false
+  }
+ ],
+ "formats": {
+  "other": {
+   "score": 8.52,
+   "videos": 17,
+   "accelerating": false,
+   "engagement": 0.0136,
+   "ours_7d": 4,
+   "examples": [
+    "Cutting the Universe in Half Until the Planck Length",
+    "What If We Launched All Earth's Trash Into Space? 🚀🌍😳 #shorts #facts"
+   ]
+  },
+  "quiz_guess": {
+   "score": 4.98,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0151,
+   "ours_7d": 0,
+   "examples": [
+    "Is The 2011 Jupiter Incident FAKE?"
+   ]
+  },
+  "news_angle": {
+   "score": 2.39,
+   "videos": 4,
+   "accelerating": false,
+   "engagement": 0.0258,
+   "ours_7d": 3,
+   "examples": [
+    "What Voyager 1 Found Beyond the Edge of Our Solar System",
+    "We Saw Alien Weather (First Time Ever)"
+   ]
+  },
+  "scale_zoom": {
+   "score": 2.0,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0106,
+   "ours_7d": 1,
+   "examples": [
+    "JUPITER vs STEPHENSON 2-18 vs TON 618! 💀 / Size Comparison #space #jupiter #ton618 #universe #earth"
+   ]
+  },
+  "myth_number": {
+   "score": 0.82,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0149,
+   "ours_7d": 1,
+   "examples": [
+    "How Our Solar System Actually Moves Through Space! 🌌#SolarSystem #SpaceFacts #Astronomy #Cosmos"
+   ]
+  },
+  "survive_x": {
+   "score": 0.8,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0086,
+   "ours_7d": 0,
+   "examples": [
+    "JWST Just Found A Black Hole Inside A Star"
+   ]
+  }
+ },
+ "hooks": {
+  "extreme_number": {
+   "score": 17.82,
+   "videos": 11,
+   "accelerating": false,
+   "engagement": 0.0076,
+   "ours_7d": null,
+   "examples": [
+    "Is The 2011 Jupiter Incident FAKE?",
+    "What Voyager 1 Found Beyond the Edge of Our Solar System"
+   ]
+  },
+  "other": {
+   "score": 13.97,
+   "videos": 9,
+   "accelerating": false,
+   "engagement": 0.0184,
+   "ours_7d": null,
+   "examples": [
+    "Cutting the Universe in Half Until the Planck Length",
+    "On avait jamais vu ça, et c'est terrifiant"
+   ]
+  },
+  "question": {
+   "score": 4.21,
+   "videos": 3,
+   "accelerating": false,
+   "engagement": 0.0217,
+   "ours_7d": null,
+   "examples": [
+    "What If We Launched All Earth's Trash Into Space? 🚀🌍😳 #shorts #facts",
+    "Did NASA lose the technology to go to the moon? #Space #science #conspiracy #debunk #stem"
+   ]
+  },
+  "you": {
+   "score": 1.18,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0228,
+   "ours_7d": null,
+   "examples": [
+    "A Black Hole Would Cut You in Pieces | Neil deGrasse Tyson"
+   ]
+  },
+  "paradox": {
+   "score": 1.12,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0454,
+   "ours_7d": null,
+   "examples": [
+    "We Saw Alien Weather (First Time Ever)"
+   ]
+  }
+ },
+ "themes": {
+  "other": {
+   "score": 11.54,
+   "videos": 10,
+   "accelerating": false,
+   "engagement": 0.0153,
+   "ours_7d": null,
+   "examples": [
+    "실패 지점이 344곳인데 수리도 불가능했던 제임스 웹, 100억 달러를 걸고 150만 km 밖으로 떠난 이유",
+    "😱 चाँद की 3 सबसे अजीब घटनाएँ! #MoonFacts #SpaceMysteries #AmazingFacts #SpaceFacts #Shorts"
+   ]
+  },
+  "galaxy": {
+   "score": 8.22,
+   "videos": 3,
+   "accelerating": false,
+   "engagement": 0.0166,
+   "ours_7d": null,
+   "examples": [
+    "Cutting the Universe in Half Until the Planck Length",
+    "4th Dimension Mein Jane Ka Rasta?🤯 #science #physics #universe"
+   ]
+  },
+  "jupiter": {
+   "score": 6.98,
+   "videos": 2,
+   "accelerating": false,
+   "engagement": 0.0129,
+   "ours_7d": null,
+   "examples": [
+    "Is The 2011 Jupiter Incident FAKE?",
+    "JUPITER vs STEPHENSON 2-18 vs TON 618! 💀 / Size Comparison #space #jupiter #ton618 #universe #earth"
+   ]
+  },
+  "earth": {
+   "score": 3.47,
+   "videos": 2,
+   "accelerating": false,
+   "engagement": 0.0001,
+   "ours_7d": null,
+   "examples": [
+    "What If We Launched All Earth's Trash Into Space? 🚀🌍😳 #shorts #facts",
+    "Voyager 1 Becomes the First Object to Pass One Light-Day from Earth 🚀"
+   ]
+  },
+  "black_hole": {
+   "score": 2.65,
+   "videos": 3,
+   "accelerating": false,
+   "engagement": 0.0105,
+   "ours_7d": null,
+   "examples": [
+    "A Black Hole Would Cut You in Pieces | Neil deGrasse Tyson",
+    "JWST Just Found A Black Hole Inside A Star"
+   ]
+  },
+  "solar_system": {
+   "score": 2.23,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0068,
+   "ours_7d": null,
+   "examples": [
+    "What Voyager 1 Found Beyond the Edge of Our Solar System"
+   ]
+  },
+  "moon": {
+   "score": 1.46,
+   "videos": 2,
+   "accelerating": false,
+   "engagement": 0.0504,
+   "ours_7d": null,
+   "examples": [
+    "Did NASA lose the technology to go to the moon? #Space #science #conspiracy #debunk #stem",
+    "New mini moon orbiting earth for the rest of the year! #space #science #astronomy #news"
+   ]
+  },
+  "sun": {
+   "score": 0.87,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0013,
+   "ours_7d": null,
+   "examples": [
+    "Our Sun Looks Tiny Here!💀☝"
+   ]
+  },
+  "spaceflight": {
+   "score": 0.87,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0142,
+   "ours_7d": null,
+   "examples": [
+    "SPACEX CAUGHT A STARSHIP! - SpaceX Starship Flight 15"
+   ]
+  }
+ },
+ "short_share": 0.76,
+ "audience_questions": [
+  "So you're telling me that if I start with the smallest thing possible and double its size 615 times, it'll fill the whole observable universe?",
+  "-\"Sir, what dish would you like?",
+  "So why didn't they announce about the incident during that time?",
+  "Phoenix a:Can i join?"
+ ],
+ "instagram_median_likes": {
+  "CAROUSEL_ALBUM": 11172.5,
+  "IMAGE": 10472.0
+ },
+ "median_views_per_day": 91923,
+ "niche": "cosmos",
+ "date": "2026-12-05",
+ "source": "2026-W49.json",
+ "sky": [
+  {
+   "date": "2026-12-14",
+   "name": "Geminids peak",
+   "hint": "the Geminids meteor shower peak around 14 December 2026, debris of asteroid 3200 Phaethon: when and where to look and how many to expect",
+   "computed": true,
+   "in_days": 9
+  }
+ ]
+}

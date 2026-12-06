@@ -1396,5 +1396,15 @@
   "replies": [
    "Data: IMO and NASA meteor shower guides; Moon phase computed with PyEphem."
   ]
+ },
+ {
+  "ref": "th-a1206-volunteers-track-orion",
+  "at": "2026-12-06 21:00",
+  "tag": "Moon",
+  "text": "34 Volunteer Groups Tracked NASA's Orion Spacecraft (NASA data)\n\nIf you tracked Orion to the Moon, 34 volunteer groups joined you. And their results were far more accurate than engineers expected. NASA invited amateur radio operators and private teams to follow the spacecraft. Out of all participants, 18 volunteer groups successfully tracked Orion in space.\n\nSource: NASA.\nNarration: synthetic voice; script AI-assisted, checked by a human. Full videos on YouTube: @CosmosinNumbers",
+  "replies": [
+   "Source: NASA Volunteers Tracked Artemis II, Could Help Future Missions: https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/"
+  ],
+  "short": "a1206-volunteers-track-orion"
  }
 ]

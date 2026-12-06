@@ -122,3 +122,4 @@
 {"stage": "build", "p": "threads", "ref": "th-news-1206-apod-messenger-first-day", "ok": true, "score": 83, "errors": []}
 {"stage": "build", "p": "threads", "ref": "th-news-1206-apod-northern-mercury-from", "ok": false, "score": 76, "errors": ["numbers not found in the source ['3.0']"]}
 {"stage": "build", "p": "threads", "ref": "th-geminids-1206", "ok": true, "score": 73, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-a1206-volunteers-track-orion", "ok": true, "score": 83, "errors": []}

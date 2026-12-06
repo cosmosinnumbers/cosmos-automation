@@ -1371,5 +1371,30 @@
    "Full video: 5 Things You Can See Tonight Without a Telescope: https://youtu.be/oFU4mAYEz4U"
   ],
   "short": "c1205-261117-clip-g"
+ },
+ {
+  "ref": "th-news-1206-apod-messenger-first-day",
+  "at": "2026-12-06 12:00",
+  "tag": "Sun",
+  "text": "MESSENGER's First Day (NASA Astronomy Picture of the Day)\n\nOne solar day on a planet is the length of time from noon to noon. A solar day lasts 24 hours on planet Earth.\n\nSource: NASA APOD (5 Dec 2026).\nhttps://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
+  "replies": [
+   "On Mercury a solar day is about 176 Earth days long and beginning in April 2011, during its first Mercury solar day in orbit, the MESSENGER spacecraft imaged nearly the entire surface of the innermost planet. The image data was used to generate a global monochrome map at 250 meters per pixel resolution and a 1 kilometer per pixel resolution color map.\n\nImage: NASA/JHU APL/CIW."
+  ],
+  "news_title": "APOD: 2026 December 5 – MESSENGER’s First Day"
+ },
+ {
+  "ref": "th-geminids-1206",
+  "at": "2026-12-06 16:00",
+  "tag": "Astronomy",
+  "poll": [
+   "Yes, alarm set ⏰",
+   "Only if it's clear",
+   "Too cloudy here",
+   "What are Geminids?"
+  ],
+  "text": "☄️ 7 nights to the Geminid peak: the night of Dec 13-14. Up to 120 shooting stars an hour under dark skies.\n\nThe best hours are after midnight: around 2 am Gemini is highest, so you see the most meteors.\n\nAre you going out to watch?",
+  "replies": [
+   "Data: IMO and NASA meteor shower guides; Moon phase computed with PyEphem."
+  ]
  }
 ]

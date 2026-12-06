@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-05",
- "n_shorts": 53,
+ "updated": "2026-12-06",
+ "n_shorts": 55,
  "formats": {
   "audience_question": {
    "n": 7,
    "wins": 2.02,
    "losses": 1.95,
-   "mean": 1.52,
+   "mean": 1.49,
    "decision": "vince"
   },
   "other": {
-   "n": 24,
-   "wins": 8.07,
+   "n": 25,
+   "wins": 8.83,
    "losses": 4.0,
-   "mean": 1.51,
+   "mean": 1.44,
    "decision": "vince"
   },
   "scale_zoom": {
    "n": 10,
-   "wins": 1.54,
-   "losses": 2.63,
-   "mean": 1.27,
+   "wins": 1.47,
+   "losses": 2.5,
+   "mean": 1.21,
    "decision": "esplora"
   },
   "news_angle": {
-   "n": 4,
-   "wins": 1.47,
-   "losses": 0.51,
-   "mean": 1.18,
+   "n": 5,
+   "wins": 0.67,
+   "losses": 2.15,
+   "mean": 1.07,
    "decision": "esplora"
   },
   "myth_number": {
    "n": 2,
    "wins": 0.8,
    "losses": 0.64,
-   "mean": 1.14,
+   "mean": 1.07,
    "decision": "esplora"
   },
   "mission_glitch": {
    "n": 3,
-   "wins": 0.33,
+   "wins": 0.26,
    "losses": 0.97,
-   "mean": 1.01,
+   "mean": 0.98,
    "decision": "esplora"
   },
   "sky_tonight": {
    "n": 3,
    "wins": 0.0,
-   "losses": 2.13,
-   "mean": 0.66,
+   "losses": 1.93,
+   "mean": 0.64,
    "decision": "esplora"
   }
  },
@@ -57,42 +57,42 @@
    "n": 4,
    "wins": 1.0,
    "losses": 1.17,
-   "mean": 1.86,
+   "mean": 1.84,
    "decision": "esplora"
   },
   "you": {
    "n": 5,
    "wins": 1.93,
    "losses": 1.31,
-   "mean": 1.58,
+   "mean": 1.49,
    "decision": "vince"
   },
   "other": {
    "n": 10,
-   "wins": 2.23,
+   "wins": 2.07,
    "losses": 2.32,
-   "mean": 1.44,
+   "mean": 1.37,
    "decision": "vince"
   },
   "extreme_number": {
-   "n": 21,
-   "wins": 7.1,
-   "losses": 3.65,
-   "mean": 1.43,
+   "n": 23,
+   "wins": 7.16,
+   "losses": 5.09,
+   "mean": 1.34,
    "decision": "vince"
   },
   "comparison": {
    "n": 4,
-   "wins": 0.54,
-   "losses": 0.9,
-   "mean": 1.15,
+   "wins": 0.47,
+   "losses": 0.77,
+   "mean": 1.09,
    "decision": "esplora"
   },
   "question": {
    "n": 9,
    "wins": 1.43,
    "losses": 3.48,
-   "mean": 0.82,
+   "mean": 0.79,
    "decision": "esplora"
   }
  },
@@ -101,105 +101,105 @@
    "n": 3,
    "wins": 1.41,
    "losses": 0.41,
-   "mean": 2.52,
+   "mean": 2.48,
    "decision": "esplora"
   },
   "moon": {
    "n": 5,
-   "wins": 1.86,
+   "wins": 1.8,
    "losses": 0.8,
-   "mean": 2.02,
+   "mean": 1.9,
    "decision": "vince"
   },
   "telescope": {
    "n": 3,
    "wins": 0.52,
    "losses": 0.33,
-   "mean": 1.92,
+   "mean": 1.81,
    "decision": "esplora"
   },
   "earth": {
    "n": 1,
    "wins": 0.41,
    "losses": 0.0,
-   "mean": 1.67,
+   "mean": 1.6,
    "decision": "esplora"
   },
   "spaceflight": {
    "n": 1,
    "wins": 0.8,
    "losses": 0.0,
-   "mean": 1.61,
+   "mean": 1.52,
    "decision": "esplora"
   },
   "jupiter": {
    "n": 10,
-   "wins": 3.3,
-   "losses": 3.07,
-   "mean": 1.28,
+   "wins": 2.34,
+   "losses": 3.71,
+   "mean": 1.22,
    "decision": "esplora"
   },
   "other": {
-   "n": 5,
-   "wins": 1.0,
-   "losses": 0.66,
-   "mean": 1.25,
+   "n": 7,
+   "wins": 2.0,
+   "losses": 1.66,
+   "mean": 1.2,
    "decision": "esplora"
   },
   "saturn": {
    "n": 1,
-   "wins": 0.41,
+   "wins": 0.33,
    "losses": 0.0,
-   "mean": 1.25,
+   "mean": 1.18,
    "decision": "esplora"
   },
   "solar_system": {
    "n": 3,
-   "wins": 0.54,
+   "wins": 0.47,
    "losses": 0.33,
-   "mean": 1.22,
+   "mean": 1.17,
    "decision": "esplora"
   },
   "galaxy": {
    "n": 3,
    "wins": 0.8,
    "losses": 1.15,
-   "mean": 1.19,
+   "mean": 1.14,
    "decision": "esplora"
   },
   "light_speed": {
    "n": 7,
    "wins": 1.74,
-   "losses": 2.35,
-   "mean": 1.09,
+   "losses": 2.15,
+   "mean": 1.04,
    "decision": "esplora"
   },
   "sun": {
    "n": 8,
    "wins": 1.43,
-   "losses": 2.5,
-   "mean": 0.93,
+   "losses": 2.38,
+   "mean": 0.9,
    "decision": "esplora"
   },
   "venus": {
    "n": 1,
    "wins": 0.0,
    "losses": 0.26,
-   "mean": 0.87,
+   "mean": 0.84,
    "decision": "esplora"
   },
   "iss": {
    "n": 1,
    "wins": 0.0,
    "losses": 0.33,
-   "mean": 0.83,
+   "mean": 0.81,
    "decision": "esplora"
   },
   "stars": {
    "n": 1,
    "wins": 0.0,
    "losses": 0.64,
-   "mean": 0.61,
+   "mean": 0.58,
    "decision": "esplora"
   }
  },
@@ -207,35 +207,35 @@
   {
    "title": "How a 12,800-Pound Spacecraft Flew 550 Miles Over Mars (NASA data)",
    "id": "ERJcwuuZ0HQ",
-   "score": 5.15,
-   "views": 65,
+   "score": 5.14,
+   "views": 67,
    "pct": 593.6
   },
   {
    "title": "11 Earths Fit Across Jupiter (NASA data)",
    "id": "Z0e8oVP51bo",
-   "score": 3.67,
+   "score": 3.42,
    "views": 960,
    "pct": 59.1
   },
   {
    "title": "Apollo 17 Returned 110 Kilograms of Moon Rocks (NASA data)",
    "id": "6CU5mUoRABE",
-   "score": 3.65,
-   "views": 968,
-   "pct": 53.1
+   "score": 3.4,
+   "views": 969,
+   "pct": 53.2
   },
   {
    "title": "NASA's Roman Telescope Got Sharper by Moving a Mirror",
    "id": "fD8pNtTwvXs",
-   "score": 3.55,
+   "score": 3.3,
    "views": 938,
    "pct": 53.2
   },
   {
    "title": "The Moon Swings 295 °C in One Day. Here's Why (NASA data)",
    "id": "6qv4TZ6AqdU",
-   "score": 2.91,
+   "score": 2.71,
    "views": 752,
    "pct": 50.0
   }

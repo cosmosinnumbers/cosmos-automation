@@ -123,3 +123,7 @@
 {"stage": "build", "p": "threads", "ref": "th-news-1206-apod-northern-mercury-from", "ok": false, "score": 76, "errors": ["numbers not found in the source ['3.0']"]}
 {"stage": "build", "p": "threads", "ref": "th-geminids-1206", "ok": true, "score": 73, "errors": []}
 {"stage": "build", "p": "threads", "ref": "th-a1206-volunteers-track-orion", "ok": true, "score": 83, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-news-1207-apod-apod-2026-december", "ok": true, "score": 67, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-news-1207-apod-northern-mercury-from", "ok": false, "score": 74, "errors": ["numbers not found in the source ['3.0']"]}
+{"stage": "build", "p": "threads", "ref": "th-geminids-1207", "ok": true, "score": 68, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-a1207-250-hours-andromeda-photo", "ok": true, "score": 83, "errors": []}

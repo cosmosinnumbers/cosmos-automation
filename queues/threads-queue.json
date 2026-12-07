@@ -1406,5 +1406,40 @@
    "Source: NASA Volunteers Tracked Artemis II, Could Help Future Missions: https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/"
   ],
   "short": "a1206-volunteers-track-orion"
+ },
+ {
+  "ref": "th-news-1207-apod-apod-2026-december",
+  "at": "2026-12-07 12:00",
+  "tag": "Sun",
+  "text": "What does the solar wind sound like?\n\nA wind of fast moving particles blows out from our Sun, and although space transmits sound poorly, particle impact and variable-field data from NASA's near-Sun Parker Solar Probe is being translated into sound.\n\nSource: NASA Astronomy Picture of the Day, \"APOD: 2026 December 6: Parker: Sounds of the Solar Wind\" (6 Dec 2026).\nhttps://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
+  "replies": [
+   "The disarming audio track of the featured video recounts several of these reverberations, including spooky-sounding plasma oscillations (heard first), hurricane-sounding whistler mode waves (heard next), and hard-to-describe dispersive chirping waves (heard last)."
+  ],
+  "news_title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind"
+ },
+ {
+  "ref": "th-geminids-1207",
+  "at": "2026-12-07 16:00",
+  "tag": "Astronomy",
+  "poll": [
+   "Yes, alarm set ⏰",
+   "Only if it's clear",
+   "Too cloudy here",
+   "What are Geminids?"
+  ],
+  "text": "☄️ 6 nights to the Geminid peak: the night of Dec 13-14. Up to 120 shooting stars an hour under dark skies.\n\nThis year the Moon is only a thin crescent and sets by about 9 pm. The second half of the night is truly dark.\n\nAre you going out to watch?",
+  "replies": [
+   "Data: IMO and NASA meteor shower guides; Moon phase computed with PyEphem."
+  ]
+ },
+ {
+  "ref": "th-a1207-250-hours-andromeda-photo",
+  "at": "2026-12-07 21:00",
+  "tag": "Astronomy",
+  "text": "250 Hours of Sky Exposure Reveals Andromeda (NASA data)\n\nAstronomers spent nearly 250 hours capturing one deep cosmic photo. And the hidden structures it revealed change how we see space. This single portrait of Andromeda took over 2 years to collect. Telescopes gathered faint starlight night after night across the dark sky.\n\nSource: NASA.\nNarration: synthetic voice; script AI-assisted, checked by a human. Full videos on YouTube: @CosmosinNumbers",
+  "replies": [
+   "Source: APOD: 2026 December 7 – Deep Andromeda: https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/"
+  ],
+  "short": "a1207-250-hours-andromeda-photo"
  }
 ]

@@ -1,30 +1,30 @@
 {
- "start": "2026-11-30",
- "end": "2026-12-29",
+ "start": "2026-12-07",
+ "end": "2027-01-05",
  "days": 30,
  "latitude": "40° N",
  "method": "Computed with PyEphem for 40° N. Meteor shower peaks and rates: IMO Meteor Shower Calendar. Dates are UTC and can shift by one day where you live.",
  "planets": [
   {
    "name": "Mercury",
-   "text": "too low to see well; by the end of the period: hidden in the Sun's glare",
+   "text": "hidden in the Sun's glare",
    "mag": -0.5,
-   "constellation": "Libra",
-   "when": "too low to see well",
+   "constellation": "Scorpius",
+   "when": "hidden in the Sun's glare",
    "visible": false
   },
   {
    "name": "Venus",
    "text": "before dawn, midway up in the south-east before sunrise",
-   "mag": -4.5,
+   "mag": -4.4,
    "constellation": "Virgo",
    "when": "before dawn",
    "visible": true
   },
   {
    "name": "Mars",
-   "text": "before dawn, high in the south-west before sunrise",
-   "mag": 0.5,
+   "text": "before dawn, high in the south-west before sunrise; by the end of the period: before dawn, midway up in the south-west before sunrise",
+   "mag": 0.3,
    "constellation": "Leo",
    "when": "before dawn",
    "visible": true
@@ -40,40 +40,13 @@
   {
    "name": "Saturn",
    "text": "evening, midway up in the south-east after sunset; by the end of the period: evening, high in the south after sunset",
-   "mag": 0.7,
+   "mag": 0.8,
    "constellation": "Cetus",
    "when": "evening",
    "visible": true
   }
  ],
  "events": [
-  {
-   "at": "2026-11-30T08:00+00:00",
-   "date": "2026-11-30",
-   "kind": "pairing",
-   "name": "Moon near Jupiter",
-   "planet": "Jupiter",
-   "separation_deg": 1,
-   "moon_lit_pct": 60,
-   "text": "The Moon (60% lit) passes about 1° from Jupiter: the easiest way to find the planet."
-  },
-  {
-   "at": "2026-11-30T17:00+00:00",
-   "date": "2026-11-30",
-   "kind": "pairing",
-   "name": "Moon near Mars",
-   "planet": "Mars",
-   "separation_deg": 3,
-   "moon_lit_pct": 56,
-   "text": "The Moon (56% lit) passes about 3° from Mars: the easiest way to find the planet."
-  },
-  {
-   "at": "2026-12-01T06:08+00:00",
-   "date": "2026-12-01",
-   "kind": "moon",
-   "name": "Last quarter",
-   "text": "Last quarter Moon: rises around midnight, evenings stay dark."
-  },
   {
    "at": "2026-12-09T00:51+00:00",
    "date": "2026-12-09",
@@ -144,44 +117,27 @@
    "separation_deg": 5,
    "moon_lit_pct": 74,
    "text": "The Moon (74% lit) passes about 5° from Mars: the easiest way to find the planet."
+  },
+  {
+   "at": "2026-12-30T18:59+00:00",
+   "date": "2026-12-30",
+   "kind": "moon",
+   "name": "Last quarter",
+   "text": "Last quarter Moon: rises around midnight, evenings stay dark."
+  },
+  {
+   "at": "2027-01-04T03:25+00:00",
+   "date": "2027-01-04",
+   "kind": "meteors",
+   "name": "Quadrantids meteor shower peak",
+   "shower": "Quadrantids",
+   "zhr": 80,
+   "parent": "asteroid 2003 EH1",
+   "moon_lit_pct": 12,
+   "text": "Quadrantids peak: up to 80 meteors an hour under a perfect dark sky, debris of asteroid 2003 EH1. Moon 12% lit: a dark sky, the Moon is out of the way. Best after midnight."
   }
  ],
  "moon": [
-  {
-   "date": "2026-11-30",
-   "lit": 55,
-   "waxing": false
-  },
-  {
-   "date": "2026-12-01",
-   "lit": 44,
-   "waxing": false
-  },
-  {
-   "date": "2026-12-02",
-   "lit": 34,
-   "waxing": false
-  },
-  {
-   "date": "2026-12-03",
-   "lit": 24,
-   "waxing": false
-  },
-  {
-   "date": "2026-12-04",
-   "lit": 16,
-   "waxing": false
-  },
-  {
-   "date": "2026-12-05",
-   "lit": 10,
-   "waxing": false
-  },
-  {
-   "date": "2026-12-06",
-   "lit": 5,
-   "waxing": false
-  },
   {
    "date": "2026-12-07",
    "lit": 2,
@@ -296,35 +252,70 @@
    "date": "2026-12-29",
    "lit": 60,
    "waxing": false
+  },
+  {
+   "date": "2026-12-30",
+   "lit": 50,
+   "waxing": false
+  },
+  {
+   "date": "2026-12-31",
+   "lit": 39,
+   "waxing": false
+  },
+  {
+   "date": "2027-01-01",
+   "lit": 30,
+   "waxing": false
+  },
+  {
+   "date": "2027-01-02",
+   "lit": 21,
+   "waxing": false
+  },
+  {
+   "date": "2027-01-03",
+   "lit": 14,
+   "waxing": false
+  },
+  {
+   "date": "2027-01-04",
+   "lit": 8,
+   "waxing": false
+  },
+  {
+   "date": "2027-01-05",
+   "lit": 4,
+   "waxing": false
   }
  ],
  "charts": {
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "evening": [
    {
     "name": "Saturn",
-    "az": 134,
-    "alt": 41,
+    "az": 143,
+    "alt": 44,
     "mag": 0.8
    }
   ],
   "morning": [
    {
     "name": "Venus",
-    "az": 137,
+    "az": 140,
     "alt": 29,
     "mag": -4.4
    },
    {
     "name": "Mars",
-    "az": 212,
-    "alt": 59,
-    "mag": 0.4
+    "az": 222,
+    "alt": 55,
+    "mag": 0.2
    },
    {
     "name": "Jupiter",
-    "az": 226,
-    "alt": 56,
+    "az": 236,
+    "alt": 51,
     "mag": -2.1
    }
   ]

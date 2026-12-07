@@ -6,18 +6,6 @@
  ],
  "events": [
   {
-   "date": "2026-11-30",
-   "name": "Moon near Jupiter",
-   "hint": "the Moon passing close to Jupiter around 30 November 2026: how to use the Moon to find the planet with your own eyes, and Jupiter's real numbers",
-   "computed": true
-  },
-  {
-   "date": "2026-11-30",
-   "name": "Moon near Mars",
-   "hint": "the Moon passing close to Mars around 30 November 2026: how to use the Moon to find the planet with your own eyes, and Mars's real numbers",
-   "computed": true
-  },
-  {
    "date": "2026-12-14",
    "name": "Geminids peak",
    "hint": "the Geminids meteor shower peak around 14 December 2026, debris of asteroid 3200 Phaethon: when and where to look and how many to expect",

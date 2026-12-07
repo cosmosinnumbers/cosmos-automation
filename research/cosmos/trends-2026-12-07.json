@@ -1,0 +1,614 @@
+{
+ "videos": [
+  {
+   "id": "qEhiTlEWh6I",
+   "title": "Astronauts Caught Rare \"Red Sprite\" Lightning Shooting Into Space From The ISS!",
+   "channel": "UNIVERSIA",
+   "published": "2026-12-01",
+   "seconds": 9,
+   "views": 8713109,
+   "views_per_day": 1452184,
+   "engagement": 0.0003,
+   "acceleration": -0.099,
+   "format": "other",
+   "hook": "other",
+   "theme": "iss",
+   "emoji": false
+  },
+  {
+   "id": "kLsDD3MvOWY",
+   "title": "How fast does Jupiter spin? 🪐 #space #facts #astronomy",
+   "channel": "voidverse",
+   "published": "2026-12-05",
+   "seconds": 12,
+   "views": 1610743,
+   "views_per_day": 805371,
+   "engagement": 0.0002,
+   "acceleration": -0.475,
+   "format": "audience_question",
+   "hook": "question",
+   "theme": "jupiter",
+   "emoji": true
+  },
+  {
+   "id": "QsHQxRlBy6Y",
+   "title": "Something Weird is Happening Inside Earth | Dhruv Rathee",
+   "channel": "Dhruv Rathee",
+   "published": "2026-11-13",
+   "seconds": 1360,
+   "views": 17082970,
+   "views_per_day": 711790,
+   "engagement": 0.0125,
+   "acceleration": -0.039,
+   "format": "other",
+   "hook": "other",
+   "theme": "earth",
+   "emoji": false
+  },
+  {
+   "id": "eKRdjG4Cwoc",
+   "title": "Cutting the Universe in Half Until the Planck Length",
+   "channel": "Quantum Slice",
+   "published": "2026-11-25",
+   "seconds": 525,
+   "views": 6865249,
+   "views_per_day": 572104,
+   "engagement": 0.0069,
+   "acceleration": -0.019,
+   "format": "other",
+   "hook": "other",
+   "theme": "galaxy",
+   "emoji": false
+  },
+  {
+   "id": "uiiSWRsRI8Q",
+   "title": "The Man Who Jumped From Space😱",
+   "channel": "Seren Explains",
+   "published": "2026-11-12",
+   "seconds": 92,
+   "views": 7660798,
+   "views_per_day": 306431,
+   "engagement": 0.0157,
+   "acceleration": 0.024,
+   "format": "other",
+   "hook": "other",
+   "theme": "other",
+   "emoji": true
+  },
+  {
+   "id": "5icgX2jJ5uM",
+   "title": "What Would Earth Look Like Without Humans? #space #cosmicexploration #earth #facts",
+   "channel": "Cosmic science infinite",
+   "published": "2026-12-01",
+   "seconds": 23,
+   "views": 1503046,
+   "views_per_day": 250507,
+   "engagement": 0.0156,
+   "acceleration": -0.05,
+   "format": "other",
+   "hook": "question",
+   "theme": "earth",
+   "emoji": false
+  },
+  {
+   "id": "xvTcNkieLoc",
+   "title": "This Is How Astronauts Escape Zero Gravity 🤯🚀",
+   "channel": "Play Toss",
+   "published": "2026-11-30",
+   "seconds": 55,
+   "views": 1481180,
+   "views_per_day": 246863,
+   "engagement": 0.0142,
+   "acceleration": null,
+   "format": "other",
+   "hook": "other",
+   "theme": "spaceflight",
+   "emoji": true
+  },
+  {
+   "id": "QbQRLBK2YOk",
+   "title": "What If We Launched All Earth's Trash Into Space? 🚀🌍😳 #shorts #facts",
+   "channel": "The Lake facto",
+   "published": "2026-11-28",
+   "seconds": 39,
+   "views": 1773598,
+   "views_per_day": 197066,
+   "engagement": 0.0,
+   "acceleration": -0.083,
+   "format": "other",
+   "hook": "question",
+   "theme": "earth",
+   "emoji": true
+  },
+  {
+   "id": "wbDkGEufCZ8",
+   "title": "The Leaf on the Spaceship Window",
+   "channel": "Past the Blue",
+   "published": "2026-11-22",
+   "seconds": 69,
+   "views": 2700641,
+   "views_per_day": 180042,
+   "engagement": 0.0242,
+   "acceleration": null,
+   "format": "other",
+   "hook": "other",
+   "theme": "other",
+   "emoji": false
+  },
+  {
+   "id": "YXbvCatmvIE",
+   "title": "6 Rare Space Events in December 2026! 😱🌌 #shorts #space #astronomy #voicekabi #december #fyp #viral",
+   "channel": "VOICEKABI",
+   "published": "2026-11-30",
+   "seconds": 37,
+   "views": 1253442,
+   "views_per_day": 179063,
+   "engagement": 0.0298,
+   "acceleration": null,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "other",
+   "emoji": true
+  },
+  {
+   "id": "NiVGpee8M7s",
+   "title": "What Voyager 1 Found Beyond the Edge of Our Solar System",
+   "channel": "Astrum",
+   "published": "2026-11-18",
+   "seconds": 1885,
+   "views": 3345833,
+   "views_per_day": 176096,
+   "engagement": 0.0067,
+   "acceleration": -0.096,
+   "format": "news_angle",
+   "hook": "extreme_number",
+   "theme": "solar_system",
+   "emoji": false
+  },
+  {
+   "id": "wls9nP1Eu1w",
+   "title": "JUPITER vs STEPHENSON 2-18 vs TON 618! 💀 / Size Comparison #space #jupiter #ton618 #universe #earth",
+   "channel": "Dark Explain",
+   "published": "2026-11-27",
+   "seconds": 29,
+   "views": 1477534,
+   "views_per_day": 147753,
+   "engagement": 0.0106,
+   "acceleration": -0.099,
+   "format": "scale_zoom",
+   "hook": "extreme_number",
+   "theme": "jupiter",
+   "emoji": true
+  },
+  {
+   "id": "RrLa_4tJZGE",
+   "title": "😱 चाँद की 3 सबसे अजीब घटनाएँ! #MoonFacts #SpaceMysteries #AmazingFacts #SpaceFacts #Shorts",
+   "channel": "JayDoc",
+   "published": "2026-11-14",
+   "seconds": 69,
+   "views": 3184777,
+   "views_per_day": 138468,
+   "engagement": 0.0001,
+   "acceleration": -0.004,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "other",
+   "emoji": true
+  },
+  {
+   "id": "_GcbCHFa_qE",
+   "title": "Voyager 1 Is Now So Far, You'd See Earth as It Was 24 Hours Ago",
+   "channel": "Bulb to Big Bang",
+   "published": "2026-11-18",
+   "seconds": 178,
+   "views": 2519641,
+   "views_per_day": 132612,
+   "engagement": 0.0296,
+   "acceleration": -0.1,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "earth",
+   "emoji": false
+  },
+  {
+   "id": "2GfvEWiy4J8",
+   "title": "Nasa crashed a spacecraft into an asteroid to veer it off course. Did it work? | BBC News",
+   "channel": "BBC News",
+   "published": "2026-11-25",
+   "seconds": 184,
+   "views": 1281716,
+   "views_per_day": 106809,
+   "engagement": 0.0039,
+   "acceleration": -0.166,
+   "format": "mission_glitch",
+   "hook": "question",
+   "theme": "small_bodies",
+   "emoji": false
+  },
+  {
+   "id": "F6UEqiVw5Ug",
+   "title": "A Family Space Adventure - Part 1",
+   "channel": "SolarBalls",
+   "published": "2026-11-28",
+   "seconds": 561,
+   "views": 825390,
+   "views_per_day": 91710,
+   "engagement": 0.0253,
+   "acceleration": null,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "other",
+   "emoji": false
+  },
+  {
+   "id": "LR91hK_smqY",
+   "title": "Someone Drilled a Hole in a Spaceship",
+   "channel": "Past the Blue",
+   "published": "2026-11-12",
+   "seconds": 71,
+   "views": 2262308,
+   "views_per_day": 90492,
+   "engagement": 0.0192,
+   "acceleration": -0.03,
+   "format": "other",
+   "hook": "other",
+   "theme": "other",
+   "emoji": false
+  },
+  {
+   "id": "IPbXJvRZnh8",
+   "title": "James Webb Looked at the Extreme Deep Field Again — Here's What Changed",
+   "channel": "Late Science",
+   "published": "2026-12-02",
+   "seconds": 7403,
+   "views": 350228,
+   "views_per_day": 87557,
+   "engagement": 0.0096,
+   "acceleration": -0.121,
+   "format": "other",
+   "hook": "other",
+   "theme": "telescope",
+   "emoji": false
+  },
+  {
+   "id": "42vKslZjnDI",
+   "title": "On avait jamais vu ça, et c'est terrifiant",
+   "channel": "Greg",
+   "published": "2026-11-30",
+   "seconds": 67,
+   "views": 590150,
+   "views_per_day": 84307,
+   "engagement": 0.0444,
+   "acceleration": -0.255,
+   "format": "other",
+   "hook": "other",
+   "theme": "other",
+   "emoji": false
+  },
+  {
+   "id": "Ug1RB4eMJEE",
+   "title": "실패 지점이 344곳인데 수리도 불가능했던 제임스 웹, 100억 달러를 걸고 150만 km 밖으로 떠난 이유",
+   "channel": "우주한입",
+   "published": "2026-12-04",
+   "seconds": 1199,
+   "views": 248218,
+   "views_per_day": 82739,
+   "engagement": 0.0025,
+   "acceleration": -0.293,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "other",
+   "emoji": false
+  },
+  {
+   "id": "PV9qrf-729o",
+   "title": "4th Dimension Mein Jane Ka Rasta?🤯 #science #physics #universe",
+   "channel": "Shukla ji",
+   "published": "2026-11-21",
+   "seconds": 116,
+   "views": 1316538,
+   "views_per_day": 82283,
+   "engagement": 0.0274,
+   "acceleration": -0.051,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "galaxy",
+   "emoji": true
+  },
+  {
+   "id": "-Uqzd88AhGY",
+   "title": "Voyager 1 Becomes the First Object to Pass One Light-Day from Earth 🚀",
+   "channel": "The Silent Universe",
+   "published": "2026-11-17",
+   "seconds": 92,
+   "views": 1502885,
+   "views_per_day": 75144,
+   "engagement": 0.0003,
+   "acceleration": -0.049,
+   "format": "news_angle",
+   "hook": "extreme_number",
+   "theme": "earth",
+   "emoji": true
+  },
+  {
+   "id": "ru5PM63MsRo",
+   "title": "A Black Hole Would Cut You in Pieces | Neil deGrasse Tyson",
+   "channel": "Why In Motion",
+   "published": "2026-12-01",
+   "seconds": 75,
+   "views": 447172,
+   "views_per_day": 74528,
+   "engagement": 0.0226,
+   "acceleration": -0.154,
+   "format": "other",
+   "hook": "you",
+   "theme": "black_hole",
+   "emoji": false
+  },
+  {
+   "id": "AfLcPorAbGA",
+   "title": "2011 JUPITER INCIDENT..",
+   "channel": "steak",
+   "published": "2026-11-24",
+   "seconds": 1085,
+   "views": 893281,
+   "views_per_day": 74440,
+   "engagement": 0.0146,
+   "acceleration": null,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "jupiter",
+   "emoji": false
+  },
+  {
+   "id": "gTpn5Whu2ao",
+   "title": "SPACEX CAUGHT A STARSHIP! - SpaceX Starship Flight 15",
+   "channel": "NASASpaceflight",
+   "published": "2026-11-14",
+   "seconds": 19305,
+   "views": 1598489,
+   "views_per_day": 72658,
+   "engagement": 0.0142,
+   "acceleration": -0.045,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "spaceflight",
+   "emoji": false
+  }
+ ],
+ "formats": {
+  "other": {
+   "score": 6.2,
+   "videos": 20,
+   "accelerating": false,
+   "engagement": 0.0164,
+   "ours_7d": 6,
+   "examples": [
+    "Astronauts Caught Rare \"Red Sprite\" Lightning Shooting Into Space From The ISS!",
+    "Something Weird is Happening Inside Earth | Dhruv Rathee"
+   ]
+  },
+  "audience_question": {
+   "score": 5.82,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0002,
+   "ours_7d": 0,
+   "examples": [
+    "How fast does Jupiter spin? 🪐 #space #facts #astronomy"
+   ]
+  },
+  "scale_zoom": {
+   "score": 1.07,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0106,
+   "ours_7d": 0,
+   "examples": [
+    "JUPITER vs STEPHENSON 2-18 vs TON 618! 💀 / Size Comparison #space #jupiter #ton618 #universe #earth"
+   ]
+  },
+  "news_angle": {
+   "score": 0.89,
+   "videos": 2,
+   "accelerating": false,
+   "engagement": 0.0035,
+   "ours_7d": 3,
+   "examples": [
+    "What Voyager 1 Found Beyond the Edge of Our Solar System",
+    "Voyager 1 Becomes the First Object to Pass One Light-Day from Earth 🚀"
+   ]
+  },
+  "mission_glitch": {
+   "score": 0.77,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0039,
+   "ours_7d": 0,
+   "examples": [
+    "Nasa crashed a spacecraft into an asteroid to veer it off course. Did it work? | BBC News"
+   ]
+  }
+ },
+ "hooks": {
+  "other": {
+   "score": 26.95,
+   "videos": 9,
+   "accelerating": false,
+   "engagement": 0.0163,
+   "ours_7d": null,
+   "examples": [
+    "Astronauts Caught Rare \"Red Sprite\" Lightning Shooting Into Space From The ISS!",
+    "Something Weird is Happening Inside Earth | Dhruv Rathee"
+   ]
+  },
+  "question": {
+   "score": 9.82,
+   "videos": 4,
+   "accelerating": false,
+   "engagement": 0.0049,
+   "ours_7d": null,
+   "examples": [
+    "How fast does Jupiter spin? 🪐 #space #facts #astronomy",
+    "What Would Earth Look Like Without Humans? #space #cosmicexploration #earth #facts"
+   ]
+  },
+  "extreme_number": {
+   "score": 9.05,
+   "videos": 11,
+   "accelerating": false,
+   "engagement": 0.0146,
+   "ours_7d": null,
+   "examples": [
+    "6 Rare Space Events in December 2026! 😱🌌 #shorts #space #astronomy #voicekabi #december #fyp #viral",
+    "What Voyager 1 Found Beyond the Edge of Our Solar System"
+   ]
+  },
+  "you": {
+   "score": 0.54,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0226,
+   "ours_7d": null,
+   "examples": [
+    "A Black Hole Would Cut You in Pieces | Neil deGrasse Tyson"
+   ]
+  }
+ },
+ "themes": {
+  "iss": {
+   "score": 10.49,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0003,
+   "ours_7d": null,
+   "examples": [
+    "Astronauts Caught Rare \"Red Sprite\" Lightning Shooting Into Space From The ISS!"
+   ]
+  },
+  "earth": {
+   "score": 9.87,
+   "videos": 5,
+   "accelerating": false,
+   "engagement": 0.0116,
+   "ours_7d": null,
+   "examples": [
+    "Something Weird is Happening Inside Earth | Dhruv Rathee",
+    "What Would Earth Look Like Without Humans? #space #cosmicexploration #earth #facts"
+   ]
+  },
+  "other": {
+   "score": 8.33,
+   "videos": 8,
+   "accelerating": false,
+   "engagement": 0.0202,
+   "ours_7d": null,
+   "examples": [
+    "The Man Who Jumped From Space😱",
+    "The Leaf on the Spaceship Window"
+   ]
+  },
+  "jupiter": {
+   "score": 7.42,
+   "videos": 3,
+   "accelerating": false,
+   "engagement": 0.0085,
+   "ours_7d": null,
+   "examples": [
+    "How fast does Jupiter spin? 🪐 #space #facts #astronomy",
+    "JUPITER vs STEPHENSON 2-18 vs TON 618! 💀 / Size Comparison #space #jupiter #ton618 #universe #earth"
+   ]
+  },
+  "galaxy": {
+   "score": 4.73,
+   "videos": 2,
+   "accelerating": false,
+   "engagement": 0.0171,
+   "ours_7d": null,
+   "examples": [
+    "Cutting the Universe in Half Until the Planck Length",
+    "4th Dimension Mein Jane Ka Rasta?🤯 #science #physics #universe"
+   ]
+  },
+  "spaceflight": {
+   "score": 2.31,
+   "videos": 2,
+   "accelerating": false,
+   "engagement": 0.0142,
+   "ours_7d": null,
+   "examples": [
+    "This Is How Astronauts Escape Zero Gravity 🤯🚀",
+    "SPACEX CAUGHT A STARSHIP! - SpaceX Starship Flight 15"
+   ]
+  },
+  "solar_system": {
+   "score": 1.27,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0067,
+   "ours_7d": null,
+   "examples": [
+    "What Voyager 1 Found Beyond the Edge of Our Solar System"
+   ]
+  },
+  "small_bodies": {
+   "score": 0.77,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0039,
+   "ours_7d": null,
+   "examples": [
+    "Nasa crashed a spacecraft into an asteroid to veer it off course. Did it work? | BBC News"
+   ]
+  },
+  "telescope": {
+   "score": 0.63,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0096,
+   "ours_7d": null,
+   "examples": [
+    "James Webb Looked at the Extreme Deep Field Again — Here's What Changed"
+   ]
+  },
+  "black_hole": {
+   "score": 0.54,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0226,
+   "ours_7d": null,
+   "examples": [
+    "A Black Hole Would Cut You in Pieces | Neil deGrasse Tyson"
+   ]
+  }
+ },
+ "short_share": 0.64,
+ "audience_questions": [
+  "Why does this make me emotional?",
+  "If this keeps happening where people dont believe and dismiss and we are proved wrong WHY are we not learning from the past and still do it?",
+  "I think we just found a few more hundred people who think the ISS was worth the investment, how satisfying must that be?",
+  "Is this the pulsar?",
+  "What could that be?",
+  "I have a suggestion. How can we listen to your videos in other Indian regional languages ?",
+  "When is AI BOOTCAMP coming where you will be teaching us how to create apps and games????",
+  "So you're telling me that if I start with the smallest thing possible and double its size 615 times, it'll fill the whole observable universe?",
+  "Notice the relatively huge number of slices between the quark and the plank length?"
+ ],
+ "instagram_median_likes": {
+  "CAROUSEL_ALBUM": 14170,
+  "IMAGE": 12110
+ },
+ "median_views_per_day": 138468,
+ "niche": "cosmos",
+ "date": "2026-12-07",
+ "source": "2026-W50.json",
+ "sky": [
+  {
+   "date": "2026-12-14",
+   "name": "Geminids peak",
+   "hint": "the Geminids meteor shower peak around 14 December 2026, debris of asteroid 3200 Phaethon: when and where to look and how many to expect",
+   "computed": true,
+   "in_days": 7
+  }
+ ]
+}

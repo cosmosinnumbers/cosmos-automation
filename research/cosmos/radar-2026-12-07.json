@@ -1,0 +1,768 @@
+{
+ "date": "2026-12-07",
+ "made_at": "2026-12-07T18:54+00:00",
+ "hours": 48,
+ "sources": {
+  "news": 400,
+  "hn": 3,
+  "wiki": 6,
+  "trends": 19,
+  "agency": 11
+ },
+ "skipped": {
+  "reddit": "RuntimeError: no subreddit readable"
+ },
+ "stories": [
+  {
+   "title": "NASA to release first images from Nancy Grace Roman Space Telescope",
+   "heat": 63.7,
+   "sky": true,
+   "primary": null,
+   "outlets": 49,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "1",
+    "300",
+    "camera",
+    "ever",
+    "grace",
+    "infrared",
+    "megapixel",
+    "miss",
+    "nancy",
+    "powerful",
+    "release",
+    "reveal",
+    "roman",
+    "span"
+   ],
+   "newest": "2026-12-07T18:29+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVEJMWnB0WjRPb3BrX3IxdzJlLXFnNFhfMnZ5VWRVaWJsZU4yOENBbVY3UGNLLUpsQ1JRRzhQYzBLdl9Ua2hhdjlqcVRPY2lQQ3ctTlg1OVpmN09qX0s3VHVNTmY3NFZXMGM5SnN2SFNXTG12TmItMkx4cFFhSDg5SEprWHYzUmlhS3ZMQWtyNmhUT2RwVWJhTUt1V0NENFM5V0dZMWR3?oc=5",
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZVctRVRxbHdHa0czYWRueThIUWx1V0xXQm90R0hhVWpicXZhNWV1b2plZ1gyaVEyOHJmN1NJVWkxZzFUUVo2SmtUYU1UQ0pUZ01BR0VfUWVfX2pfX1hxLUEzV0NfSE9fZVFtdUJiRTgyYTI1WUlUUDZhb1N4YTExdEdsbS13MWdVa0t2ay1RM3F5Qm9FZnFSRjZ5UDN5TkJsLUViUzI1bDdkQ1ZOTFgzMmJmNlV6UQ?oc=5",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxNX2xlY090ZWZTWlYzNXNnZU50X1ZYUUVHbWN6R3pjN2FqeUoxVGxfNDJmdUpneDZUN3BaU05qcHZfbUpFYTEtSzJlR2tRTXJVNlBCOG9PVG5Oc0xuRFJUbnBZRnIwdG01ZzZ5cGtxR0w0NjYwY1h1SEJ5QnlCcmx1QWY2aHFKQ0F1VWpxblZrM1lEVWFtcUROMWViMnc?oc=5",
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTkdyUXBKWlE0ZXlkaVY1Z2VOV1JBdXd1Z29XNGZGZ05nbTVyeWJwTTFXSk5XR0k5bkNfbkx1eTNYd0hTb0YxWEI1eTZ3THVaT2dVZXlYYndJbXpqYndiZHF5ZnN4TFBHbmFuYkZzX29Cb0FMdGE1bHVxWkRicTZEWm5VWVN0aElVU2NmdzlXSl9vb1l1cmFBN213Q2xfb1hVR2RYa1Z4T3BOZGFXOEF5aVY2OUlnVllnc040WGN3VDk?oc=5"
+   ]
+  },
+  {
+   "title": "The Year’s Best Meteor Shower Peaks: The Night Sky This Week",
+   "heat": 39.0,
+   "sky": true,
+   "primary": null,
+   "outlets": 30,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "150",
+    "appear",
+    "around",
+    "best",
+    "celestial",
+    "geminid",
+    "hour",
+    "meteor",
+    "night",
+    "peak",
+    "perseid",
+    "prolific",
+    "shower",
+    "starwatch"
+   ],
+   "newest": "2026-12-07T17:03+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRll3d0lhbnB1MG80dU9rWUdKZU51eERNRkZBazBMMWpFdmRRNDdCeGpjTmhBUWVISktXSmtDU1dhU29KblJUd2dUaHozMnpfY29SaG9Zc1MxRVlaZUNYa1BSbmF3dGg1RXBIVEx0cU9NdGhDVTcxLVl5RFBFRmVlSzdqa3hENV83QXRQclA0ZkhnbzI2YURjMFU5QVBFSWlzNGUybTNtN2RDRUZ5WVJ1ZklBMWxUay1k?oc=5",
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTE1GZzhESGdpMUZVRkl1THhCMFFEdG1kcXRXa2lfZFRveF9VbEwyWkdzcVRaUlduSFM0YUlzelNGV2N5MmR0OUtoZHJlSzlwWktUNjg4dkhCeFZ2a29lVm5MNmJuUVdIcmtlbDVkN0lR?oc=5",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWmVpZHkzdEdTNDE3VFhGRFRKMm1MMEo4R2MyMFRfYk9nWkFIZ1piTkZwZXJKUmF6cVJva2NxNFVnNW1zTWg4VGkyaHBPbGhxT3lyY19zZ0dqWlZmeGhZNTJwczRBdnJJTnBtU2pGb3NIZUh4TGJhbEN5dlktalRmVTNNR2zSAYoBQVVfeXFMTjI4RUYxY3hPekNFenZXODBoRDNoYzVOYk1tU0Q1OHM4Y0Q5ZVpJaUZ0cGhWMHdQdlE5TTFxVlJmSGFBWHJyMlh6V1Rib3p0LVBvNWpoSS0wQUdIQnR4Vm16Q3FULWUtSkF0TXVxVnBBNGV4aUpVR3BoVGx2N2dDWDRpQjJCeDBGOFln?oc=5",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcHBFZDFSdDRuMVR4dTd4Q2c1ZDF2SGFtWFhHdm5FTGwzanBSNXRMOXBrX1ZBNHkwaXpfaWtVaFlkSmQydVNadjNQcHB2bTMwMkxkSW92TUxUUmdQdW9IbmZCbF93SXJVRGh5YkFnUW5mTmkyeWpXbVRiYXBnVUJYQ2d5UUV1dzV6eEVkMEp3MUtwbXQ2aGYzNUJhT2QwWEwwN2xzVWVSNkpraWJoS2hV?oc=5"
+   ]
+  },
+  {
+   "title": "Watch China's Tianwen-2 asteroid probe collect rare samples from Earth's 'mini-moon' Kamo'oalewa (video)",
+   "heat": 39.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 39,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "2",
+    "asteroid",
+    "china",
+    "collect",
+    "earth",
+    "kamo",
+    "mini",
+    "moon",
+    "near",
+    "oalewa",
+    "probe",
+    "rare",
+    "sample",
+    "small"
+   ],
+   "newest": "2026-12-07T17:19+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNcHVYR3UxS2tCbGQyZEhGMUNJeXllci1ueWFRa2FZeE9Nc0tvaExqRmNQeHF1SlE3cUpMSVVLaS1WejlpUWo5bTdvWlZQWm1XX0RRb2VEUkFzT1JCZ0h4RzNZQ2tzdXh1TXNZdFh5RlBFMmpURWJLSVczZWt2VHVRMGRaNmQ5SUdHRXdFV1B4aVpuSUx2R2VVTHYtRGd5MzNYTFdjTGlFdUZVRVVEbXdWa1hKMzVnbXNTa05LWjZLeGJxbzJvQ1F3VjVfa1hibWhySGVIak4yRGhWa2pma2lMNl9laGhUVldzcHdZcHZPZkI5LU0?oc=5",
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBheEtLS2lXNExHZ3I3X0RDUjVra0NTSWZkampsUlJ3MTdEdGlUX3Q4bVlBRkRqczJRa3NNQUlHeTVvX3h3blB2NXpURmdDRmoxZGRV?oc=5",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWUXlwOUhuWElwZzRVYjFmRHFIUTc4ZENyU1F1NnNzT1VPQnhrRkttNWZBSEhzODQtNmNoQV9ZTkpYckY0eE5UWWpqTnlpY1paenVBcVc4ZG1DYmlYUTNaNXpFaS01WmVQbnpPV2NKLUd5MEhudlE?oc=5",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOS2xYXzFPel9tN2JlUWFITFFpYkJyWmktc010MHp3aTdqb00tMElybUNUMlZTTEp4UTM0VGQwcFBtcDZiazd2cGZjQ3FYM3hfZ0ZGQWpucjJSUUdRV3lqUEhFVklKVHZfdDVOVm11NTdIc1dBOHBJclVlckl0REhJVWlWUzlqdmxqMVo1eU4yUE9iSklSN3hiMHp1d3Z0dUhFeUdzUE5CVEvSAa4BQVVfeXFMTS1EZHNnNUJfamZXWlJrcmdKM3NMc2F4OTBhNFhFM19vaUNzaE9xbnRibVc4WFY3VUt3b0tSX1A4dHZyRmxRcXdzM3hMM1RQTXF0UzF3UkN2eFFpbjZWSzlvVnp0M1B1Zm9HLWJHaE96VVRId2d4cHpJTjUtTXBDY2RFaU53VmEtQ2c3NUxFMHFZR3hZUlhheTYyR2NHWWtHZGV0OWxJdEFuOFRfX1Rn?oc=5"
+   ]
+  },
+  {
+   "title": "NASA to unveil first images from new wide-eyed space telescope",
+   "heat": 15.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 15,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "cosmic",
+    "daily",
+    "dark",
+    "energy",
+    "eyed",
+    "hunt",
+    "planet",
+    "preview",
+    "probe",
+    "release",
+    "roman",
+    "showcasing",
+    "showing",
+    "telescope"
+   ],
+   "newest": "2026-12-07T17:59+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE1fODRxamR4OWJ4OGVxeldKTlFERFhUb1RMbVlHZ2UyX2o4RVBSaFh6MHIwc0VIRWk3TC02LTNYb05UMzZPYVJPTERxTTNmM1BMdU1nY0ZZQUhXZzhkZkVua0F2X1I3WmM3SnFFSFQ5bkQ?oc=5",
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaHUwY2hmT2dnVnNHZTh0TWZuOTR6UFFsY1MxQjNyYmZNWjNKMTJaVjlNeUw4Tzh5RERSMTFOUGNtd0pRTC1hVFI1NUZfWUNNalcxZDYydnpDSE85NkpxNGhNQ19rNml4bGRKQnc1SUNkUE9pUk4wNXpOLUhuYWF1Q0ZKVGRDdlNuaGtzZUJiVUVwOS14MjloOFVYMEJHeWZEX0RpbW1HR2JjOVBxaGMtS2pOeTQ5bUltTUtaZVpSd0pqSEt1MUxIQ0dRTDA?oc=5",
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOXRwZVlNa2oxNTRUTXhPSEpLNnQxdzA4NXNkSUN6NzRVZWRVMDd3dlJZUUZfb2lqUWdRLWRJbS1aNnItYVdkZEZRYWtKa2Z3a2tMYk1xLUNMX0NDcFEzUjlfSzVwMmhQaGhWTDNLR1RpSWlkVzVKUE4yRExMTHM2dkNzMzlBS0ZBeDFRMjhTS2dCMTlacGExSGg2a3RwcVFKU3FfYjhreUpDMHpVRk92ektXWDhVRGM1TWoyQUZfOExpbVVJOHc0StIByAFBVV95cUxNOXRwZVlNa2oxNTRUTXhPSEpLNnQxdzA4NXNkSUN6NzRVZWRVMDd3dlJZUUZfb2lqUWdRLWRJbS1aNnItYVdkZEZRYWtKa2Z3a2tMYk1xLUNMX0NDcFEzUjlfSzVwMmhQaGhWTDNLR1RpSWlkVzVKUE4yRExMTHM2dkNzMzlBS0ZBeDFRMjhTS2dCMTlacGExSGg2a3RwcVFKU3FfYjhreUpDMHpVRk92ektXWDhVRGM1TWoyQUZfOExpbVVJOHc0Sg?oc=5",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxOM0lCa0NERjdIbm1RTUFfS2pETkt5bDRrWUdXNDBhRnlTaENiTjdtWDJfckNBWnpFcUFHLU94VUQtUVhKQUZoVEZUUXYxWVppRUJzcThDX3lhaTdkR3lZLXVua190WjZMMXpISmptVUlUdGFYWUN3a3I3MnlaUWhfYzdtNGFBQU43LTg3VC1MbHp4ZUNOcktNSkxzQkQ2TFY0WkQ1QTAwVlVrejBHN2s2bDVHeUJ4X2ExdFRRSWJB?oc=5"
+   ]
+  },
+  {
+   "title": "NASA to show first scientific images from Roman telescope on December 7 — Anadolu",
+   "heat": 14.3,
+   "sky": true,
+   "primary": null,
+   "outlets": 11,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "2026",
+    "7",
+    "anadolu",
+    "balad",
+    "december",
+    "like",
+    "livestream",
+    "look",
+    "moon",
+    "phase",
+    "reveal",
+    "roman",
+    "scientific",
+    "show"
+   ],
+   "newest": "2026-12-07T17:09+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbXJCTDB3VnhMWlV1M0JQbFplbTlDeUhpX3NfMkxmMDVJU3FPc3Q4dUlUS2gxU092R1pFYlV2cTNGU09LdDhsbXVEUW15dWQyWUt1MVRJZUZEMkNVRDZCZUwxVWk2TEp4MUxINDdiRXVKVmtibE10amJNaDk3UThpZlFEMHZOekR3OW1iT2lkOUNvYVQzS2trWVAwNEE5RzhvS0hz?oc=5",
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zRF92dlpQdDVKTXY1YUZnYmx0R2NXWHB6akxqWkFaYl9NQ21neDlORldnblRtZlF5UkFzTEdldVlrNk5GUllwSmFRUnBta1N6cVEzVTFtaEV1ZFJ6aHI0?oc=5",
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2WDJIZ1JrVTJvc1pHTVRmUE5HV1UwOHpXNGFvSG8yYkJZUDNWQXBXMDI5QmVTNUh3VWdrVTJtbWY4STdUWGpyZGpqOVNCT1JhblRtRm1QbUU1bVRsamtya2RYZ0ZaeFpLSW9ycEh3?oc=5",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9YeExzSkdmWjIwaXJPWmpPVEh6RDdqODlSOWtGZnhwdkkzUG95ejRoYlZKM1kxMGhlRFlsZW52ZkxRdE5VNVNOM0tScTdyckZ2QWRtZlhhcTFnVklpanZuZ21aZmtCT2w5?oc=5"
+   ]
+  },
+  {
+   "title": "Former NASA contractor pleads guilty to listing a stolen rover wheel on Facebook Marketplace",
+   "heat": 14.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 12,
+   "signals": [
+    "news",
+    "wiki"
+   ],
+   "keywords": [
+    "2,000",
+    "40,000",
+    "contractor",
+    "faceboo",
+    "facebook",
+    "former",
+    "guilty",
+    "listing",
+    "lunar",
+    "marketplace",
+    "plead",
+    "rover",
+    "selling",
+    "stole"
+   ],
+   "newest": "2026-12-07T17:01+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxPS1FkNHJmNlVrbzAxZDlDdkx4MzE4SlhPSml3X3JweEdSNGsyVEpXYTlqbWdPSk1OaXJXdFdVUjBJX2tnczFySkQyUDAtTEplQ1lHSUp0eWpZSEtqVGxSdEpoeGpISldoS2Fhb00xYm4wUWV3UHU4NUlxck5DSTh0TS1OVjNwbWF4azVSRnQ1cklJUFdXRl85dHpzQjlxTjh5WmlJSzl1WmpLMU4xYjNWZzcxTzFfenZFRkQxNDBnTDViQng1WW1yRDBYU1p4dw?oc=5",
+    "https://news.google.com/rss/articles/CBMi5AJBVV95cUxOOFVHTEtvS1laM0N6NFhNM1dXMWkzZ3YtMU9uSl92TGFLRUtWYklEYTFUSmo1YjZzWC01bDJaWERjRnFwMG1oRDVYVEFONnRKVTQtTm90SlBWdTY1SkxsdE9WdU5zNzVZWEhMOTBuZS1tYjhpdXpRNVVTTEsxVXVFZTBtdmpVV2VUMVdLX2g1OGF6aktMakVTdGJRcGs2bEFKS2NnanFoUmZaaEM4cnRKTWFKWlU2MjN1MlFFcTFmTy1CdGRqZWx6eS10am5WWTZNWk5BUXJqZmtQeXI1ckVRbDJMMTdSTEhEMVFhRXpKQnRBN1JHRFd0cEs0U2dDa1EzSVgxWXN5cUMwdmRxTm1aRC1hSFdWMXB1eWFlUzctNlN2MWItSkxoRlBVeTFGdkdybHJEdDg2M25VZUNmVU1hREhUdU1WYjRNQkpEY2JtWV9VWGxvSko2Nl9tR1lWeVJxX2hxQ9IB6gJBVV95cUxPUzloejR4T2ZQZTI5ZzRFbjRIWURNYXdjZmlJQVp1ODFDaktGY2xxVnNBeDdkRjZrelNibDdHa3pfOXE2Z29uZ0lYMmNvSG9HR2lwcTV2Ump0dC1BWjdqU1FGWm1rM2EySWkwNm05U2NHVlI3VUJlVWdiU1otZFBZbEpxQ0YwMzEyOEE0QXJ0bVJhVzY5VGxYNnJxUHdLbUNYb3ZoeHh0OWpyQm0xWW9kcjdqNU4yTFRLTUQyMFNSX3BSSmM4Ty03VThEUC1wajBJcmhhb2RjalhpNmhjMm1mUWRuRWplU0JleWhxQ3dyRkR3Z3dCNjdNdXRDMFB1TnR4bmxfVW5UeGJqRnRRMFRtS20xbTQzaUpVajM2NWk5aGRuZFQ2dUhMOGNid0M1eUtHQ3U5NjZmcVhKdFN6OFN2WUd2VjlZdmRuazlKWGZjM3hEY0NzV0Q0Tk1CWWdhWGJrQXZhdjFwd29UUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSW1mUW0xTnpQVkhPMllXYWJuQlg5Q1QwMnVJSkZuS1V4aGY1SXN2aklQejhhYjR5MTdsbGtHSDhPS09lZEFGanQzbHZRUUhsdlg4d3NFQlJRZGVDNEM2OFVNdnpMSUtLWUtqQTNWTS1uY0FiQ2ZrWXlmVzhUbi04MUVkQ1liSlV3eWZGaUd2VkZXb19XdWYwSkM3Vk9mRUFRZGl1N0pPQWVXRWE5SzFmZmRMNi0xeTRCTDBMdUN3ZUp2ZWczLUJUbVhZeHFBVjQ3MGRfZjhR?oc=5",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNemEtczY0UllpVXhaczNQZDJJXzZwMUN6TlNMYzdFanVpcnE4aUhHNEVPMmxQNXRwSEpwc0loYkVocUlqRGJqeW95OTcyS0lka2ZfOTd4Z2ZpMHBHNXdLbTl2d2lwdmJhdW9DN2RWSUFNa2Y5YUxjbnBjeXlIM2l3RVhESlR6MUJYMjNUSDM4aFdfdmRwRS00?oc=5"
+   ]
+  },
+  {
+   "title": "Astronaut Chris Hadfield rebuts NHL player Dylan Holloway's moon landing denial",
+   "heat": 8.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 8,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "astronaut",
+    "blue",
+    "chri",
+    "conspiracy",
+    "denial",
+    "down",
+    "dylan",
+    "hadfield",
+    "holloway",
+    "landing",
+    "loui",
+    "moon",
+    "player",
+    "rebut"
+   ],
+   "newest": "2026-12-07T17:47+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN0Z1aEQwQVFqdE1mdGIyZzA0VjVlc1IzTTVLMTg1cDZCVlJpVUtjczhlc0JwellpYmw3anNNNGNlYWtIWkxON0hfRnVNWmQzSkFvWFdQWVFkMTdQdlVpdmNCRUhJdnJWZUNEaUl5LVRLZElrSE84SFZ0Z3RrZlBybU0wYUJNT3g4cXJmY2lhTTljVGQ3QmVNOFJWYWdVTWR0dVJOT0M2dTFUdEE?oc=5",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZWg3Q2Zpdm9YLTVqRmcwdW5tWlBxQkVMdjZXUm1fYmRUYVYtVWF0X1ktdTVYbFlUemdTN3RMWEdOcV96NlAzUHEtdDVBcUI1YU5rV0IzM2w0V29hNC1KVGo0UzNMQXFyb2tObl81ajJfR3Q3d1Q0Rmo3eWVrYXFYMzQ5V01LYm00d0dBcUkxY2RUWFlYOFcxaGRtUDBfdFJmYzk1ckFXel9SOGc?oc=5",
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRDk4OE94X21VZTNSMi10WlhaLTFPcGcyTzlfc2FHd0wxQkNFRjJ2UTRfLTRQdmRxUVRWUXhyS1VBYkdPU0RhVEx2czdCLWhvYktjN0NHQ0FFZ2s2RGpJR1JnX255VjFiU3haSGdia1IzS3QzOGNVVGxadkRjOXdnSFJBc9IBiAFBVV95cUxQeHg2N3JmdkU3akRLUHZFTXVLZk1nNHJ6eUVjd3laYnBFTHZYVVJWN3Nxa0gxczQyUmFSOXg0MXA0RmxXVWpoMDZiaTdGTHVEbW9FYUR4RU1QbHplQVRHM0tIWUZTeGdndUgxWEwzcHU3d3pxWFlQYlFhTVZ0OF9QblFYLWxTaXBf?oc=5",
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORDc1amg5LV9feTZoTEszLS1USmNKM0FQQ2hlX2FUdWczM0RLWWpKcFlUYmdJNUlXZHRtWGN2NmpzTjMxaHhVV29rUkdXckpXQlQ4U1JGYzhKbWtOMHdDX3plQ1NpcERaUmZ3QWVGZnBCNzU4ekpOSXdtTWhHSjYxNjZfdlAwWUdXTGVuVndxTm94Rzg3NnBrOXJXSHZNbVdyaTMwSjlQbWphdjk2VVZsMWRGRDZKdGtR?oc=5"
+   ]
+  },
+  {
+   "title": "Tesla, SpaceX Call Off Merger Talks",
+   "heat": 7.38,
+   "sky": false,
+   "primary": null,
+   "outlets": 0,
+   "signals": [
+    "hn"
+   ],
+   "keywords": [
+    "call",
+    "merger",
+    "spacex",
+    "talk",
+    "tesla"
+   ],
+   "newest": "2026-12-07T12:18+00:00",
+   "links": [
+    "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV",
+    "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2"
+   ]
+  },
+  {
+   "title": "Spectacular meteor shower to light up Scotland’s December skies",
+   "heat": 5.2,
+   "sky": true,
+   "primary": null,
+   "outlets": 4,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "2026",
+    "before",
+    "best",
+    "bring",
+    "christma",
+    "december",
+    "light",
+    "meteor",
+    "pagasa",
+    "scotland",
+    "shower",
+    "skie",
+    "spectacular",
+    "supermoon"
+   ],
+   "newest": "2026-12-07T02:47+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdEhlb0h2WElmaTh6TW1uOThLT04ydjl2ZUR6dmtLa0hQaWt3VXkxVXk1Q3JyS2J1c2NyV0VxTmYxc0oyQkR6ejhHNDItRE9uTG8tdDRJcjNvWmJIbmtRNmgwcnRYLWp6TjhsUG9hS0lqcmVPSHBXSWdHWkZac25xT0ZJQWt3cGxiRGNFYV9GSEhxRXlHMmZVT2VYV3dPdmh1V0E?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1felg2TEFVZU1PX3FPckU3ZlFENmk1U1ptY0RfZVVTbUkwSlQ4cXBaRFhiQUdDcmUxN1FUSmN4RWNEb0kycGM2NTB0WDNNY2VCbXV2YmI0X1U1YWlqeFZrMFdmd2dGMU0?oc=5",
+    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORzJSYlYtUGNjaDQyQ2xETFdsVXljYTRab3UzMUJ6SHNhclg4Ri1VQ3pFRGxDdUhhMFJibEZONEI5RlV4MnZEMDRTcUFzSXZhQXhNQ05EVFltd29idm9QbDNfSUJWLV9qRzd5ZHQxSzlEdjdCa3lXejZhdFNCLXVYSTZra3VCeU5qRWdHd0RNM3dSLVJqaVpWWURtUGhZNENid0hHSmxkSExjVUxSb0lFUngwQ1BMRG1uMmtRZ1hET2dRNTgtMU40TlJpYi1taWppLU5lMlhpOA?oc=5",
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYURHT21LWWw2RW5tNHpxUmJyRWs1NGp5ekR3QTlhTGtEZmRXWURoS3AxbGRsVGZPZFlLZEowbDJiLWhUMHY4ZkJCckt5STJrUzBrNzdBSTdoZ01fUWN0dmZob0FkUFV0VXdrMUlHM051aW9GOWNvVVRsMmo5QjI4NUJheDRiMmZ2NUpVTVlYbllmdW8?oc=5"
+   ]
+  },
+  {
+   "title": "NASA sent a spacecraft to Mars from Florida in 2001, and 25 years later, it was still sending back data a",
+   "heat": 5.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 2,
+   "signals": [
+    "news",
+    "trends"
+   ],
+   "keywords": [
+    "2001",
+    "25",
+    "back",
+    "data",
+    "florida",
+    "later",
+    "mark",
+    "mars",
+    "odyssey",
+    "sending",
+    "sent",
+    "spacecraft",
+    "still",
+    "year"
+   ],
+   "newest": "2026-12-07T10:20-08:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNdHpfdEQ0YVp6T3VTMGxLWmFrYzdTUmd2UU5SN3h3cnRhb1dJZFNqcHhsZFRXTzBZekpKenJtVGhlcXhKakRnMUxiNUVSVUZobGJvSDlNSTRXY1dKWGhOUVZnMGVIWXo3dGs5WjUwMEd6SF9IM0pLYTZFdGtuUkRLNXNCdldRdkNtdFlDU05qQzlhbGVsQ01saWpHRHpPU0R4VHdRZ19ITmRuYlBLN0g5U0lZTVlMcmgxX1NHSVd6VUI5aGJTTk8tMXFaOW9yeWhlalQ1LVdOdkUyN1g5RFlOOFNBUlBqY2xkZjMyVEZXYk9rSXUyNEd6dXF4eG13R2VUaHFJamNWTXExdHBVcHR0Ync2UnJyUjhzWEtPRkFFdmJnVW9WN1BidVNPUXpiWHVVX0ZDVFE4VmVEdTjSAcACQVVfeXFMTzBROVRDUlZjR0lBVTNQbUNfLTVTdDhnX2hWZVpjNVVUYVZCNHVXRkdMWWhJcHNIaWtJa2lzM0M2VXV2NEdGTV9FTW1FeTdsOVZDM1NCTjVPZXBSbUhkckx0Nk1WcEN2NGViVDdaTzNuUkNQVW1wLXNsR3RYT29PWFJTWjExMFkwYkkySDM5X2ZRWUUwd1ZvNlFEaTNiSlVUZUgyYW5pMG5XUGczYmttT2RneFJCcDFaN2w2QVdyejdTRFlIVWpPcE5jclg2a3hJdkFUamhBVzZCVWhCb2E0Q3Y0MHl3YVBQcDA3dDA0MWI4Z041WWhlZS1EXzZFanBWRWw2SjUzWFRWYWRiRVBkRmhoeUZmazFMd2pfeVJ6LVA0ekh5ZDNRdEs2c3RidVlJRzF2TlZ3Y3JuLXdweE1Ta0o?oc=5",
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE8zQi0wcFFXWENRR3l1RDA0TGpOVDNoVkdaWkZmWGUwLXA5cWlXTEQ0c0xjZzVEMG03eGU2emwxazhOWmhUa1pKc3ExaDAwdTVlTzhyTlZhMFVlMzB2alVOdmxmSTBTQmgxd0dxQ2djazBadnNP?oc=5",
+    "https://trends.google.com/trending/rss?geo=US"
+   ]
+  },
+  {
+   "title": "East Lothian astronomer leading UK's contribution to James Webb Telescope retires",
+   "heat": 5.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 3,
+   "signals": [
+    "news",
+    "wiki"
+   ],
+   "keywords": [
+    "astronomer",
+    "before",
+    "contribution",
+    "dramatic",
+    "east",
+    "exploded",
+    "jame",
+    "leading",
+    "lothian",
+    "retire",
+    "star",
+    "telescope",
+    "transformation",
+    "uncover"
+   ],
+   "newest": "2026-12-06T18:54+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSkxTOTJrdXhWX0hEZEUtZ1IzYVpRandIb3ZiSFBUek5qc090VjlBbVgwZFRMTGZBNldLUDZaRTNVVGpta2p2Qk5Sc2kwakpteEVOWlFubFlaN1FzN3N1R0JBelVYMk5RUldabkl2bUNtWHFoTnR0UWg5Ykk4OHU0b2NMX29jYTUzSFNWWkM3QlZ3azdhdEZBYUdNdUdjTUlGVE9STXg2VEpNTjUtRDlhXw?oc=5",
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZ3VvZWd0NUtwb194dXY5OWEzejB5dW8yM2E5QVM5TkdoRFoyV2Q2MjQ2M1ZfMlFLNG5za3B6RWpTZFl0dDhqTTMwcEphZDU2d0NRanBUWXlvajgtd001ZTRkeUhkVDdNVWNiRElvV2k2X3UzUHhtcEhsX3BYMTNHQkpEQ3MwMU5pZ1RLS1FuMnBoaXQ4Z0VfU19MVlY0U1lFUkhyQ0JtMVFib3JiWklHQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLOHZQMlZycXBTb3BZcmxzdVBQTHhKSldYLXAyby1uaFFWZmVOSkJOeGRYNFdXNkR0WHN2VnFxYUFnTWk1WGV2dXNidDlrb0lFUFBpb0szRWI4NWs0Rl9CTzdVNjNOMlBfNlEzREV1dmQ5QVNwV0RWeDRWSjdMa28?oc=5",
+    "https://en.wikipedia.org/wiki/James_Marsden"
+   ]
+  },
+  {
+   "title": "Closest black hole to Earth uncovered in Gaia telescope's map of 2.8 billion Milky Way stars",
+   "heat": 4.07,
+   "sky": false,
+   "primary": null,
+   "outlets": 2,
+   "signals": [
+    "news",
+    "wiki"
+   ],
+   "keywords": [
+    "2.8",
+    "billion",
+    "black",
+    "closest",
+    "confirmed",
+    "earth",
+    "find",
+    "gaia",
+    "hole",
+    "milky",
+    "science",
+    "star",
+    "telescope",
+    "uncovered"
+   ],
+   "newest": "2026-12-06T18:54+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbE5UZE5TRGJiTWJMRkhtbWtQRFNwcmdSdllDVFQxanlnNEUyeUdaTjNaUFNFV0hsclFCd3l6T29wcmhvaDVzd0JyNHFZcmlId0Q3WGtNblg4MmVvQVYtRk44WE1tUmNXdENPZk5Ma1ROYVNFTVg2NWJ4d3Z3ckVfWktZRDV3andDWGlsenFRQUFJOFM0Q3BTRy1SSVhDWlJnUWZ6aEdBeWdUcm5fX2Z6QXZDRnJubW5uZ1M2XzhwaW1lTEVZX2RUV2xJMVEwVnZ6bmN0dnlSV2JsTmc4TzhWRG9WRQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTkktME4xUjVFRHB2SWxWZ2VmSDBnaGVxS1pJOS1vN0hVR1ZEQW1SWTJiQlFPQjZ2Mll5LUJrU1Y1ZUdxNmVNV0xaUDJlMWVmTE10Z3lTbFI1dmZiektxNWVoekRvc0d4SmR1aXdDeFJ6bVpnOC1ZdXJXdmxFcS14MnpEMHhHMm80SVBNaFpOMkdlUVRYSDhMa0p4LXJKbGVYTE9wZFZ4aXNNUWhyRTJRejBKTnhldk1IY090Wm5yVVMxSWs?oc=5",
+    "https://en.wikipedia.org/wiki/Guarding_Stars"
+   ]
+  },
+  {
+   "title": "On this day in 1972: Apollo 17 launched on NASA’s final crewed Moon landing mission",
+   "heat": 4.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 1,
+   "signals": [
+    "news",
+    "trends"
+   ],
+   "keywords": [
+    "17",
+    "1972",
+    "apollo",
+    "crewed",
+    "final",
+    "landing",
+    "launched",
+    "mission",
+    "moon"
+   ],
+   "newest": "2026-12-07T10:00-08:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtdlN5Wl95NzVnTWFBUjZ4TEFNRm4xSEJqWHdIYWdXV1VwSS1lTFhjdXc0b3JxWkhNOUpYcFNTZTNFMFl6ZWpmbElpb1pfM2FjZnFVRnc1R0tJV1pzcXdjRmNZc29pMjlP?oc=5",
+    "https://trends.google.com/trending/rss?geo=US"
+   ]
+  },
+  {
+   "title": "ESA's Hera reveals enormous crater NASA left on asteroid Dimorphos",
+   "heat": 4.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 4,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "approache",
+    "asteroid",
+    "crater",
+    "dart",
+    "dimorpho",
+    "enormou",
+    "europe",
+    "face",
+    "hera",
+    "left",
+    "reveal",
+    "show",
+    "spacecraft",
+    "struck"
+   ],
+   "newest": "2026-12-06T23:29+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE5NM3FEOWdHNXlmajYwNlJRRkhOMkhxODYtWnEwX1NyeTRrbTdTZGlSOWM3RTlCZERQU0xqV3dtaE5RWVNoWVJodTBYQnVObmpuZ1BkQ3VNS3lsdjQyZE11YThrSEpTMDRoX3Zwa1VnaHhMcUk?oc=5",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxON1BBcnM1bGREU0JBRXNFdHZ3a2w1NG9zdU5TcldmRTIxSUtDRl95TjFGdEdBcEZzZUhjV2ZXU0xhTnE3Q25jU1UyV2dKb3ptQzkxNzRXOHFaYnJmd0pCRFRpZ0VFcTFrSHBOMnota0FsTDVjOWNGT3k4Mi1LT01lRnlLRHI3VndBbThDTkhEMHlpTm9URzVoZ0dzVlJ6azVrUDhTMUFzYnZpQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxPVGRQNWtNdndWc2JleVhXczZwdDRnTFNRaTFKU2hkUFU5VF80bGRsU3p4Y2ljZ1ZpbUNIcE9uMklwTkNac2lzT1paZ01CSHdrQnAwenFWeUVIUjRxaVhjUzVDYlM3b29TR0UySi00RFQ1VEJ4dDdGTkpySjByQVpPT0FGODV5dHZxbEg3UzRMTm9SUEhCOTE3VDJTUXYzUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5BYzA1RGR6R2R0N29VZE1tWW9PVVdVWTBqVFNjWGhwM3BnYWhyd3IyQk9hbUhWVW9JWUJNU21kVXpTTzNzek53SjVHaEpCRWJXLWY4QV8ydw?oc=5"
+   ]
+  },
+  {
+   "title": "Mission to Mars: Rome theatre in English for kids",
+   "heat": 4.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 1,
+   "signals": [
+    "news",
+    "trends"
+   ],
+   "keywords": [
+    "english",
+    "kids",
+    "mars",
+    "mission",
+    "rome",
+    "theatre"
+   ],
+   "newest": "2026-12-07T10:10-08:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxObU5HakdMVDZGUTZ3MVhWS2FtNVNEM2pNRTFTWDYtX0REQ3BTT2xWZ016WmdXQkR4ODdreUdQRXVPYmNzQ211UGFrWUJzY2FjRnFoZm4zaGJhY1AtN05QOExWY2lKVXlmc202VzF1SmZjcmdSTzJEWjMya1JEOS1VYkYweVlhR0l0MG5HVWlZaXloUGVs?oc=5",
+    "https://trends.google.com/trending/rss?geo=GB"
+   ]
+  },
+  {
+   "title": "What to know about NASA's Artemis II moon mission including how to watch, who are the astronauts - ABC News",
+   "heat": 3.9,
+   "sky": true,
+   "primary": null,
+   "outlets": 3,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "1",
+    "50",
+    "artemi",
+    "astronaut",
+    "including",
+    "join",
+    "know",
+    "long",
+    "luca",
+    "mission",
+    "moon",
+    "parmitano",
+    "pilot",
+    "return"
+   ],
+   "newest": "2026-12-07T14:58+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLTExWmUxaHJxUUdNZUZNY0N1UGNBVFgzd21LQWRCNTg0MUlqeXBBMUNDY3IwSGw3MFVOdFRhMG5OUkFEZFJDMTRyXzM3RGVYRGpGbDktcUo2TDl5X0ExLUUxeEFSS0p2a2VUOGQydmhjWnZmV0FxQTFCeFJTejVqbUxjNWt6bkVma1ZnNHBRdDQ0LTlwQWFLNTY1b21mTmZwYlVtUFdvTzA3Z9IBrwFBVV95cUxNS3ViVmV3Q1pZbDE2M0RLdmM3YUVsRlh5a0otMUFtVXBPR1NmLWlYOTNCZ3lndE1KbU5lbEhMUzZjSTdnN3FWVU9EYlhrMGpjM0dIXzVEVzdxRlZjX3dWMzRjUG9jYjB0UnpWT0tlTjUweFl6OG5TTU1FdWI3NDhZclA0cVl5cDdBakctQXdIdjZsWWRJZDZYWmd4REx6NXoxTS0xbjZ2VTdqb0pLMU44?oc=5",
+    "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNZHRmemhVaThyZGoxb0dVVzBDTWQ0Y2NmbkxTXzRzdndaczY3QUpiVTdyQlNGa05mVnFMN19OODhTTU03QXp5UEJsbGNBcGxOV3pHcFA5Y01veEQ1RGxrNVZzWnhtRE42WU02eGktdWpmYVBjVXY3TXNOcWdEQzBYUlJGOEMwTDU5Q0F5WmRFaW8xNlgwVVBYOEp6N1dpY3U0NFhiSlhGSFpkQ1kxNDNnaFJLMm1sZGt6dmN0TjB1aDZzQU9GaEt6NFB5ZzZLYlF2T1Y2TDVzOU9lRmxSRnZaNzc0U3FGMER4dElOYWwzazVTWklrZ1hyQnBOSQ?oc=5",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxNN20ybDNmeUlTRG1FZ3hNaGVQdzNjeFFKcU1OcTdtWDdhWVhIWklFemZDTGNRVFVmOEk3Qk5aTmZ5a2JESVdFRG1lUHJHb1lTU1dFOWhNYlB4ZjJKcU1FamNwV3RHV1R6SnJKRVdjUV9DMHA3Zkt4UUZEYnRuaXFpRGtKTU9SdWJZbGNzQlFySnJIREtZ0gGaAUFVX3lxTE9IcXhYcDNiSmVWeXpnVzVOWFJGXy1vbDh5WG5iT0lWc0JFNUNJdGdpMDBVQnU1Qjl0YkR0UThiMDNWZ042RVpROU8xRmJGQjAyaEQzNURGbzVjUUxrS1JOQTZxcWdkNWxXdWNzVUJsQzBJSWdUSjh0enRMaGpUNml0ZlgzNkdKazNmZVVWc1VERE5ONXE1ZFI3Nnc?oc=5",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQnZTWUFNMm1mN3EwemNvbERvY2g5WXFMV0xQNEtDS2t1dEduelpjeHh3ZFNfUjRCTkNzRHdBZ0JtaFZhZzVEOFZja1dFYk9SOTVpQUl2cTlDc1hFR1I2NC1QaUwzaVBCWVJfUlpsUzV3cGQ2ak5jWjUxMFJHcER0c19rOGRJWWZtelVkbNIBkgFBVV95cUxPZkMwNXB1QWFRRGpTSUg0OGloRTFtS2JZaGZyYUp2eFVVWFI5R3czOWFMTTRZUFl6SHJLZ1ZmcjZCZnVjTzNZdTU4bWNISGdYaS1vdUJ2OVEtMWRlMmpqdlNpdWY3OVlOT3NRZTBjUV9Nem05aGVuUnZYWFhsaURUZmNlVWhGczdHcTFXWTl2WTlGZw?oc=5"
+   ]
+  },
+  {
+   "title": "NASA Heliophysics Prize",
+   "heat": 3.0,
+   "sky": false,
+   "primary": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-heliophysics-prize/",
+   "outlets": 2,
+   "signals": [
+    "agency",
+    "news"
+   ],
+   "keywords": [
+    "heliophysic",
+    "prize"
+   ],
+   "newest": "2026-12-07T15:32+00:00",
+   "links": [
+    "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-heliophysics-prize/",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNR1BhYnZxZHpjQURjU2FyMEtQSDctMHMtSWN4UGxudmNXUEVzWEtRRDhiZ0JXcFFhVm1MZ2Q2cnpJOTYtSUdONlJoUFNaQUg4N3cwSkJaenBlMG5NM2ZuMTQ3cWN4NjkzMUZMbVFmemNscG80SmFoQ2g5UHhjVFo2UzM3SkZMa19VSkhhRDQwY2t0QkxnZkhqSDFHNWN1QmJZaThZcW1n?oc=5",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE9mYjZGa1RlOUtmc3BzNzRna29DWVBFbkJUY3c3cXI2YkpZSEZzaUJRQ29ybVd2dmFVVk1GdnJqT2MzZDFMUHJXbXI5TWx5MERDdG1DT3FSMEpLbXpyOHBBMlVleTRzTm1yQ0xF?oc=5"
+   ]
+  },
+  {
+   "title": "NASA, Italy to Provide Update on Moon Base Plans",
+   "heat": 3.0,
+   "sky": false,
+   "primary": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+   "outlets": 2,
+   "signals": [
+    "agency",
+    "news"
+   ],
+   "keywords": [
+    "241",
+    "advance",
+    "base",
+    "build",
+    "detail",
+    "heating",
+    "italy",
+    "moon",
+    "oklo",
+    "plan",
+    "project",
+    "provide",
+    "reveal",
+    "zeno"
+   ],
+   "newest": "2026-12-07T12:36+00:00",
+   "links": [
+    "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSThmQ0lGLXV0X2lyNG5QdVBfZXFTcndrUEV3aENmZGFqYXNtd2c2c1FBV3FKdmVWM2dITkZYUUhFSm5kLVl3elVNZ2VDRy1QaWcxYUpZUzhybllia3hYd0I5UW5JcUU0WEItcmExZFd0NVdCcnQ4T0x5Ny12OGl4LUxIZi1IMXJGYTZoT08xVHZWLXhoTkdUOFBvMVR0Zzd0Y2E1X1FfeGo2QW1UN3Nv?oc=5",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcGs2TDk1cWpDX1p6WnlVajlBZVVKbllHQW8tTXlyTFJmckxTSUl6V3kyTmxBbDFKQ1pCQ3E4cWNMcU1pU1AwWFRST3hjWmQ3dzhWemNLZnBaSllDZEFJaUx5YWRxcUZzLTBUaU8xbzBZUXZYVmdLVnNXYzRpQW9wbWZ1cGh0U2FOVk1NSlV1XzdpcmVKMUEyUXB0SdIBoAFBVV95cUxOb1dLTEk5cDAydjFJR0RwRV9YR0l1aVJ2MEtfSXlwTS1ybG9XX01TYmZoUXJaaEN3Z1Z4dnpDTW9JNzBrMUF5c2hVQjhxd3ZCQ2I5SmJjckRQbE1MVUJaV2FoaVg5bGZrT0oxMmc2SnVhR1FHUFNncC1qNUVMTGEwTkQ5V0Y1SXVCODZkQ0M0R1JLRjFURW5Ual9xcE1WZGx2?oc=5"
+   ]
+  },
+  {
+   "title": "NASA astronaut prepares to run a marathon on the space station",
+   "heat": 3.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 3,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "21",
+    "astronaut",
+    "during",
+    "gear",
+    "hurricane",
+    "lucid",
+    "marathon",
+    "mission",
+    "prepare",
+    "russian",
+    "seen",
+    "shannon",
+    "station"
+   ],
+   "newest": "2026-12-07T12:05+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbGVPOUxiby1zU3FHLUsxYzZaYTdXczF1ZWJ6Y0VQTWQ1ZkdpMlZuckNHdVJnM3VjLXZ1WEpXVDA0dVFKa0p4czE2UF9pOEp6TXRseE5lUlB0WERhTWV6T25JVVNQdEIzNkd3ZkFTTnBacXpTQkNYeWpXZ1k0Sy1fT0VMWDZvemJLdHZlVzdhS0hxeXNmZjlsODlNMA?oc=5",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTnJjSTJadldOUEdpSFNiZ0pISS0zb0ZFc1MtUkYxMW1wLXBrck1LU3RLeGZ3elZpd3pQTEl6OXpvNHZVUGJYRFZZaHJSUWNSOFZMa0xwNE5xVnBnemxDZmZuRGhhbXNncEdHcnRyOFI1U1U3aERfOVBIaUhPUXpSREpFeGRRSkkxTnJoUDczM2E2UG9IQlV0cA?oc=5",
+    "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQeDZKNEsxTVpPU3NwM0V1QUFvOWtQREZMcU51UlpzUXVTeVIxb0tlQUl1RHRNZDRUMk9PQU1EWTE1d3ZXd2JkQkhraFhFMFdCaTE0U2xBRXNjMWZmZkRMZUZMc0lINVU4RnBxakZGbGN1NjgzeHQxZklfUGFucE14U1UxXzNyYzBKWkNwellrX090ZWtzbUQ4MkJNMTFZR0t4R1dWeHBVWHBNd3laS3dfaFhhVFBKM05zNkNhSU4yTnhpMUVYTjg4ZDZveDB1MXpWWm85YjZQaXcwc2JJanc0eG9CYWQ4cDBnb2Fn?oc=5"
+   ]
+  },
+  {
+   "title": "Record-Breaking Black Hole Discovery Challenges Our Understanding of the Early Universe",
+   "heat": 3.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 3,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "13.1",
+    "billion",
+    "black",
+    "breaking",
+    "challenge",
+    "discovered",
+    "discovery",
+    "early",
+    "going",
+    "hole",
+    "hundred",
+    "light",
+    "object",
+    "record"
+   ],
+   "newest": "2026-12-06T21:05+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT3oxWm02Z1VJZlE3SG1xTlVyVHlkNFoxNVc5aXJZSnpMaHdZVHN2eTFXWmFfWXVhS0wwZ25mVkZhMXJyVW9zN093eTZ4SzdDd04xa1ZJSjZNbFNxQWhEbzhkMjQxR0hZNFRmem5NN3NndXA5NC1BREdYblJZS0lWdmt1c1JNOWdiWFpqakVCRzJld3pHcHNmSk0wWnB3OEhEemZsUHFMXzRwSjJranZBa2NNMA?oc=5",
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE40eEN1ZGZjTEpEWlp1X0JVbUtIc05feWlueEFXUWpxMHNxRXk3bHdlYnRJSHVxTG1rb0N1d2puc01DWFppTTliWndlYWlGQVgwb2FaaW5oZjhTZ1NNSzlfNExwbWlsWTkwM2dsZEdqNHM4dkNzeWRSNXNTUkdTUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQUmNVU1hLTDgzZF80SmJNS1ZxM3FNU2pMMGY4MUp6R3VvdXBkTWhaaGw1WXhndmt5WkJMcGY2WHZLV2ZFdzFCRkhjX2hqLW9XaF95TE9UdTFBd3VXb05tWEJ5azlUWG1iakd0YW5MTFFhaGhFb1c3c1BfZnJVZjl3WVhZaWxiR1lUUm5IRXVGVEdYTTNkVkVXYjVLMWhJOUpqM01Tb0NnZjhzQ0xzTzJqUVE0WXkwZVR4TW9vTnlUSXplRVljMmpyemxYYlY1MjZ0SnBncG9sX1YwY3E1M0tGZG9KU1RTYURpUHl0Nm1RV1_SAfQBQVVfeXFMT3VERjJQaTZjVWhsSUZkR1ZxS2NXOG5YSHhrLU5hYVdGZjZpNVRGRXFEX2dvVUVfUkdyZVRpbS02Sm1GS1lWUHgteXdkYTdwS0E0N1RNLWtnMnQtN3NjUXVYYVh1NWh1Z0h4dVpHR0RQcU1uMVY5SWlmME9nMVhhSTZiSUI2RGtENlQ1cUVGMHUyeV9oWUoxdU9WWk5KYnFyd1hIQzVOaldVUWhfODY4dE1lWlRvWWpJOHJLdC1BOWNySkdXeVlEc0NoeXFVVEY3b2VULWpjYXF6QUVwZm4xSEVFdWpHNFdSRENTUUpWZXQxOTVpcw?oc=5"
+   ]
+  },
+  {
+   "title": "SpaceX will land uncrewed Starship on Mars within five to six years, says Musk",
+   "heat": 3.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 3,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "aims",
+    "expect",
+    "five",
+    "land",
+    "mars",
+    "musk",
+    "send",
+    "spacecraft",
+    "spacex",
+    "starship",
+    "uncrewed",
+    "within",
+    "year"
+   ],
+   "newest": "2026-12-07T14:47+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNGF4aS1jUURSZlU5YjB3ZUZLeGcyV2xTdDdRVzluUWJHQy1zUDBadXp5Q1c5bWluVVBHYjB1RnNCTjBWZ3FrYWl1QkZCZzlsdHhpQjZ5Rk9wUEFES2x0WVk3eUN6b0kxLUhPb0FfU2pYc3ZiRWk4UmxTT2ozSjlsWDdzT2tSM3E5MU1FYTltN29JTUhlbnFpWWxaSVYzWEJKZW5sQmRkZ2N6SXdmTmNnV1RR?oc=5",
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9rYlZEVlFzLU5ZYVRfUXEzQUVJbjl1V0ViT1pEM09uWWhXcDFwTHBmQXh3M29sVk50RTFXRE1sNkhOUnlXc1FESlhwTnB1M3dLbElrLUpwb1Y?oc=5",
+    "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9MODA1Y0NBT2JLcDBvbjAtVXFtcXdtb0NSeXg3eFF6djliQ2NqU3h6UTdiTk5NMzlyWGxhSjZESlAzVldYMkY3UA?oc=5"
+   ]
+  },
+  {
+   "title": "Viewing the 2026 Geminid Meteor Shower",
+   "heat": 2.6,
+   "sky": true,
+   "primary": null,
+   "outlets": 2,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "12",
+    "2026",
+    "geminid",
+    "herald",
+    "local",
+    "meteor",
+    "review",
+    "shower",
+    "viewing"
+   ],
+   "newest": "2026-12-07T13:03+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyQnowUEdzMVRuZ0w0ZXBTSFZXcFRENWpYTWxJQnhoYVZrNHd5RkZaMWMzTk5yRmdpc2lmcFpfenJtLV8zUUZSNHhvMXhKRnFOenpKLThBUFNlVTBMXzdiMWRNNjFnWmJEQVlUTWU4bUNzbEtVZzlMaTNwYkdqVkU?oc=5",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQld1bHVTVy1RRnRUYlZhai12NWlyOUZmQzZnMFN1ZG5ZLUZldDRzbzhSMEtGT0tkcGU0Nmd6U1c4ZmVGR1djeGt0R3JhZTJrX045TV9Kc3pkSnV5ZGtqN2o2RDJjb2dPaGdSUGVldlk0SFJNM1IybS1pc2NOVVNxRUR5NVBuQUJzcHk1NVRtM0t6dlZKNVhRNkxTSi1ob1FKR2hZSUIzMjVHMUE?oc=5"
+   ]
+  },
+  {
+   "title": "Data centers in space don't work",
+   "heat": 2.5,
+   "sky": false,
+   "primary": null,
+   "outlets": 0,
+   "signals": [
+    "hn"
+   ],
+   "keywords": [
+    "center",
+    "data",
+    "work"
+   ],
+   "newest": "2026-12-07T00:02+00:00",
+   "links": [
+    "https://postquantum.com/quantum-computing/quantum-ai-data-centers-space/"
+   ]
+  },
+  {
+   "title": "TTEK Wins $1.4B Enterprise Logistics Services Contract From NASA",
+   "heat": 2.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 2,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "1.4",
+    "contract",
+    "enterprise",
+    "logistic",
+    "service",
+    "ttek",
+    "wins"
+   ],
+   "newest": "2026-12-07T08:52+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcE0tUmlHZTdRS0ZSMC1aQWpUanJXaG1rVFhqQy1XaC1YUkNOYjdiRDFUbUQ0T1F6R185YU81clcwNEJEaVprM0FIVHMwR1dvMGswb1RBeXlmRklXT3RNUWFfTXc1Q3hfWm9BTkpYUDRiT1paNHRDS2I1NVlBbkE0YUlTSWNLd21veURFYVZ5OG1tRHU4YXZCSHU1dWhjejBMa2ktSVVB?oc=5",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaE5ST2ZRLTlqUXRUbUhzQnF4YnpPYXBrVmxPVzhDQzBCTktzRE95aWdJUmdkNVJ1V0dQQWUtZi02MUJfSk5qLUl2UExiV2NzNjRqbmtScHV2dWxSMnpaa00tV2hKdHIwbV9Wa01RUnhOeGNWQndRQmpVRkFvdjZpUVptS1lYYlFXTXo3ZVJuRXlZSDBFUms5clI2a3F6MVN6MkdLN0J5dVZ4QUVjdjV4NEJ3THYwaXdaUHNV?oc=5"
+   ]
+  },
+  {
+   "title": "NASA astronaut runs 26.2-mile Memphis marathon 250 miles above Earth aboard ISS",
+   "heat": 2.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 2,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "250",
+    "26.2",
+    "aboard",
+    "above",
+    "anil",
+    "astronaut",
+    "earth",
+    "marathon",
+    "memphi",
+    "menon",
+    "mile",
+    "runs",
+    "station"
+   ],
+   "newest": "2026-12-07T16:27+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOFZGVFVBYVhwcTBmdHdRZUpMWEpvTkFTYVNMNGRwN0FVRS1QMmRVN0E1R190MGI5VkxsME1zVW1nMEhXaFRTa3VqRVF5WjIxWVBZbHY5NUZpRlNYYklFQ0ZjYjlYbDNMVHlaVWhETUtvdDlDcDBDdXltS3RrdW85bms0Z2lfdw?oc=5",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaWk1X2ppNlVCR0VCYnMyd3d6YXBVVjF1ZGlSTFRXOGdONUJwTzJ3OUtaa1lKdEhQNTZ5QTk2aTVUSjRnc0dGSWtIcUlNTkVEeE9LWEhSa0ZqeVA3Q0xMUV9pZlRxUkJaNlY5NU5ZVXZiZklPVDlnNmg0RktiVGJROTRKVmZ3dE42MkdUQmVzeUxIaWRJMzU1eA?oc=5"
+   ]
+  }
+ ]
+}

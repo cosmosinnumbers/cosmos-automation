@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "items": 61,
- "posts": 148,
+ "posts": 151,
  "channels": {
   "youtube:short": {
    "posts": 57,
    "median_views": 169
   },
   "youtube:long": {
-   "posts": 5,
-   "median_views": 21
+   "posts": 6,
+   "median_views": 20.0
   },
   "instagram:reel": {
-   "posts": 26,
-   "median_views": 130.0
+   "posts": 27,
+   "median_views": 130
   },
   "facebook:reel": {
-   "posts": 32,
-   "median_views": 1.0
+   "posts": 33,
+   "median_views": 1
   },
   "threads:video": {
    "posts": 28,
@@ -43,7 +43,7 @@
   },
   {
    "title": "What a light-year really is",
-   "score": 4.385,
+   "score": 4.387,
    "views": 1187,
    "channels": {
     "instagram": 4.85,
@@ -62,10 +62,10 @@
   },
   {
    "title": "Curiosity Explores Mars for 5,091 Days",
-   "score": 4.26,
-   "views": 720,
+   "score": 3.023,
+   "views": 859,
    "channels": {
-    "youtube": 4.26
+    "youtube": 3.02
    },
    "themes": [
     "Record e missioni",
@@ -77,42 +77,6 @@
    ],
    "published": "2026-12-05",
    "hour": 15
-  },
-  {
-   "title": "The most common planet size in the galaxy doesn't exist in our solar system. 🪐 Bigger tha",
-   "score": 4.129,
-   "views": 64,
-   "channels": {
-    "threads": 4.13
-   },
-   "themes": [
-    "Scala e dimensioni",
-    "Galassie, nebulose, stelle",
-    "Pianeti e lune"
-   ],
-   "themes_en": [
-    "scale and size comparisons",
-    "galaxies, nebulae, stars",
-    "planets and moons"
-   ],
-   "published": "2026-10-22",
-   "hour": null
-  },
-  {
-   "title": "NASA's Roman Telescope Got Sharper by Moving a Mirror",
-   "score": 3.222,
-   "views": 938,
-   "channels": {
-    "youtube": 3.22
-   },
-   "themes": [
-    "Telescopi"
-   ],
-   "themes_en": [
-    "telescopes"
-   ],
-   "published": "2026-10-22",
-   "hour": 20
   },
   {
    "title": "NASA's Perseverance rover has now driven 45.22 km on Mars: the longest drive ever on anoth",
@@ -131,6 +95,46 @@
    ],
    "published": "2026-10-24",
    "hour": null
+  },
+  {
+   "title": "The Sun you see is 8 minutes old",
+   "score": 2.879,
+   "views": 546,
+   "channels": {
+    "threads": 6.0,
+    "youtube": 1.32
+   },
+   "themes": [
+    "Luce, distanze e anni luce",
+    "Pianeti e lune"
+   ],
+   "themes_en": [
+    "light, distances and light-years",
+    "planets and moons"
+   ],
+   "published": "2026-11-06",
+   "hour": 21
+  },
+  {
+   "title": "Webb Found the Home of the Farthest Radio Burst Ever Seen",
+   "score": 2.716,
+   "views": 382,
+   "channels": {
+    "threads": 5.36,
+    "youtube": 1.4
+   },
+   "themes": [
+    "Luce, distanze e anni luce",
+    "Galassie, nebulose, stelle",
+    "Telescopi"
+   ],
+   "themes_en": [
+    "light, distances and light-years",
+    "galaxies, nebulae, stars",
+    "telescopes"
+   ],
+   "published": "2026-10-24",
+   "hour": 12
   }
  ],
  "bottom": [
@@ -153,8 +157,24 @@
    "hour": 21
   },
   {
+   "title": "5 Things You Can See Tonight Without a Telescope",
+   "score": 0.5,
+   "views": 8,
+   "channels": {
+    "youtube": 0.5
+   },
+   "themes": [
+    "Telescopi"
+   ],
+   "themes_en": [
+    "telescopes"
+   ],
+   "published": "2026-11-22",
+   "hour": 16
+  },
+  {
    "title": "Has anyone actually seen Europa's ocean?",
-   "score": 0.561,
+   "score": 0.562,
    "views": 156,
    "channels": {
     "youtube": 0.19,
@@ -174,27 +194,11 @@
    "hour": 21
   },
   {
-   "title": "5 Things You Can See Tonight Without a Telescope",
-   "score": 0.57,
-   "views": 8,
-   "channels": {
-    "youtube": 0.57
-   },
-   "themes": [
-    "Telescopi"
-   ],
-   "themes_en": [
-    "telescopes"
-   ],
-   "published": "2026-11-22",
-   "hour": 16
-  },
-  {
    "title": "This Star Spins 261 Times Every Second",
-   "score": 0.575,
+   "score": 0.576,
    "views": 95,
    "channels": {
-    "youtube": 0.57
+    "youtube": 0.58
    },
    "themes": [
     "Galassie, nebulose, stelle"
@@ -208,178 +212,178 @@
  ],
  "features": {
   "theme": {
-   "scale_size": {
-    "mean": 1.727,
-    "n": 8,
-    "lift": 0.116
-   },
-   "telescopes": {
-    "mean": 1.623,
-    "n": 5,
-    "lift": 0.035
-   },
-   "planets": {
-    "mean": 1.604,
-    "n": 32,
-    "lift": 0.039
-   },
    "light_distance": {
-    "mean": 1.568,
+    "mean": 1.572,
     "n": 13,
-    "lift": -0.005
+    "lift": 0.102
    },
    "extremes": {
-    "mean": 1.506,
+    "mean": 1.507,
     "n": 2,
-    "lift": -0.046
+    "lift": 0.034
    },
-   "records_missions": {
-    "mean": 1.48,
-    "n": 16,
-    "lift": -0.082
+   "planets": {
+    "mean": 1.5,
+    "n": 32,
+    "lift": 0.058
    },
    "news": {
-    "mean": 1.466,
+    "mean": 1.48,
     "n": 7,
-    "lift": -0.079
+    "lift": 0.015
    },
-   "deep_sky": {
-    "mean": 1.39,
-    "n": 11,
-    "lift": -0.143
+   "scale_size": {
+    "mean": 1.457,
+    "n": 7,
+    "lift": -0.003
+   },
+   "telescopes": {
+    "mean": 1.365,
+    "n": 4,
+    "lift": -0.071
    },
    "explainer": {
-    "mean": 1.376,
+    "mean": 1.361,
     "n": 7,
-    "lift": -0.144
+    "lift": -0.078
+   },
+   "records_missions": {
+    "mean": 1.359,
+    "n": 17,
+    "lift": -0.096
+   },
+   "deep_sky": {
+    "mean": 1.168,
+    "n": 10,
+    "lift": -0.235
    }
   },
   "format": {
    "scale_zoom": {
-    "mean": 1.733,
-    "n": 12,
-    "lift": 0.132
+    "mean": 1.564,
+    "n": 11,
+    "lift": 0.09
    },
    "news_angle": {
-    "mean": 1.477,
+    "mean": 1.45,
     "n": 3,
-    "lift": -0.067
+    "lift": -0.008
    },
    "survive_x": {
-    "mean": 1.414,
-    "n": 2,
-    "lift": -0.108
+    "mean": 1.364,
+    "n": 3,
+    "lift": -0.071
    },
    "countdown_top": {
-    "mean": 1.27,
+    "mean": 1.257,
     "n": 1,
-    "lift": -0.201
+    "lift": -0.145
    },
    "audience_question": {
     "mean": 1.235,
     "n": 5,
-    "lift": -0.236
+    "lift": -0.17
    },
    "mission_glitch": {
-    "mean": 1.232,
+    "mean": 1.233,
     "n": 5,
-    "lift": -0.238
+    "lift": -0.172
    },
    "quiz_guess": {
     "mean": 1.055,
     "n": 1,
-    "lift": -0.341
+    "lift": -0.287
    },
    "myth_number": {
     "mean": 0.854,
     "n": 1,
-    "lift": -0.47
+    "lift": -0.427
    },
    "sky_tonight": {
-    "mean": 0.811,
-    "n": 4,
-    "lift": -0.509
+    "mean": 0.791,
+    "n": 5,
+    "lift": -0.487
    }
   },
   "hook": {
    "extreme_number": {
-    "mean": 1.648,
-    "n": 37,
-    "lift": 0.126
-   },
-   "comparison": {
-    "mean": 1.636,
-    "n": 3,
-    "lift": 0.043
+    "mean": 1.573,
+    "n": 39,
+    "lift": 0.241
    },
    "you": {
     "mean": 1.286,
     "n": 2,
-    "lift": -0.193
-   },
-   "question": {
-    "mean": 1.262,
-    "n": 9,
-    "lift": -0.23
+    "lift": -0.126
    },
    "paradox": {
-    "mean": 1.23,
+    "mean": 1.251,
     "n": 4,
-    "lift": -0.236
+    "lift": -0.156
+   },
+   "question": {
+    "mean": 1.225,
+    "n": 9,
+    "lift": -0.188
+   },
+   "comparison": {
+    "mean": 1.014,
+    "n": 2,
+    "lift": -0.32
    }
   },
   "hour": {
    "12": {
     "mean": 1.572,
     "n": 1,
-    "lift": -0.002
-   },
-   "20": {
-    "mean": 1.541,
-    "n": 10,
-    "lift": -0.026
+    "lift": 0.08
    },
    "13": {
     "mean": 1.435,
     "n": 4,
-    "lift": -0.097
+    "lift": -0.019
    },
-   "15": {
-    "mean": 1.421,
-    "n": 10,
-    "lift": -0.117
+   "20": {
+    "mean": 1.384,
+    "n": 9,
+    "lift": -0.062
    },
    "21": {
-    "mean": 1.368,
+    "mean": 1.361,
     "n": 25,
-    "lift": -0.206
+    "lift": -0.111
+   },
+   "15": {
+    "mean": 1.28,
+    "n": 10,
+    "lift": -0.148
    },
    "18": {
-    "mean": 1.27,
+    "mean": 1.257,
     "n": 1,
-    "lift": -0.201
+    "lift": -0.145
    },
    "16": {
-    "mean": 1.235,
-    "n": 4,
-    "lift": -0.233
+    "mean": 1.164,
+    "n": 5,
+    "lift": -0.222
    },
    "22": {
-    "mean": 1.041,
+    "mean": 1.042,
     "n": 3,
-    "lift": -0.357
+    "lift": -0.304
    }
   },
   "short_headline": {
    "no": {
-    "mean": 1.708,
+    "mean": 1.539,
     "n": 32,
-    "lift": 0.196
+    "lift": 0.12
    },
    "yes": {
-    "mean": 1.429,
+    "mean": 1.375,
     "n": 29,
-    "lift": -0.164
+    "lift": -0.107
    }
   }
  },
@@ -388,101 +392,77 @@
    "dim": "format",
    "value": "sky_tonight",
    "label": "Cielo stasera",
-   "lift": -0.509,
-   "n": 4,
+   "lift": -0.487,
+   "n": 5,
    "do": false
   },
   {
    "dim": "hour",
    "value": "22",
    "label": "ore 22",
-   "lift": -0.357,
+   "lift": -0.304,
    "n": 3,
    "do": false
   },
   {
-   "dim": "format",
-   "value": "mission_glitch",
-   "label": "Missione + intoppo concreto",
-   "lift": -0.238,
-   "n": 5,
-   "do": false
-  },
-  {
-   "dim": "format",
-   "value": "audience_question",
-   "label": "Risposta a una domanda vera",
-   "lift": -0.236,
-   "n": 5,
-   "do": false
-  },
-  {
    "dim": "hook",
-   "value": "paradox",
-   "label": "Paradosso",
-   "lift": -0.236,
-   "n": 4,
+   "value": "extreme_number",
+   "label": "Numero estremo",
+   "lift": 0.241,
+   "n": 39,
+   "do": true
+  },
+  {
+   "dim": "theme",
+   "value": "deep_sky",
+   "label": "Galassie, nebulose, stelle",
+   "lift": -0.235,
+   "n": 10,
    "do": false
   },
   {
    "dim": "hour",
    "value": "16",
    "label": "ore 16",
-   "lift": -0.233,
-   "n": 4,
-   "do": false
-  },
-  {
-   "dim": "hook",
-   "value": "question",
-   "label": "Domanda",
-   "lift": -0.23,
-   "n": 9,
-   "do": false
-  },
-  {
-   "dim": "hour",
-   "value": "21",
-   "label": "ore 21",
-   "lift": -0.206,
-   "n": 25,
+   "lift": -0.222,
+   "n": 5,
    "do": false
   }
  ],
  "prefer": [
-  "Scala e dimensioni",
-  "Telescopi",
-  "Pianeti e lune",
   "Luce, distanze e anni luce",
   "Estremi (temperatura, velocità)",
-  "Record e missioni",
+  "Pianeti e lune",
   "Notizia del giorno",
-  "Galassie, nebulose, stelle",
-  "Spiegone di un concetto"
+  "Scala e dimensioni",
+  "Telescopi",
+  "Spiegone di un concetto",
+  "Record e missioni",
+  "Galassie, nebulose, stelle"
  ],
  "avoid": [],
  "prefer_en": [
-  "scale and size comparisons",
-  "telescopes",
-  "planets and moons",
   "light, distances and light-years",
   "extremes (temperature, speed)",
-  "records and missions",
+  "planets and moons",
   "news of the day",
-  "galaxies, nebulae, stars",
-  "explaining a familiar concept for real"
+  "scale and size comparisons",
+  "telescopes",
+  "explaining a familiar concept for real",
+  "records and missions",
+  "galaxies, nebulae, stars"
  ],
  "avoid_en": [],
  "next_long": {
   "from": "Curiosity Explores Mars for 5,091 Days",
-  "score": 4.26,
+  "score": 3.023,
   "channels": {
-   "youtube": 4.26
+   "youtube": 3.02
   },
   "themes": [
    "records_missions",
    "planets"
   ],
-  "hint": "Our clip 'Curiosity Explores Mars for 5,091 Days' was a hit (4.26x our median across channels: youtube 4.26x). Make the next long video in the same vein (records and missions, planets and moons): a question with a surprising, measurable answer, explained step by step with animated numbers, built so every chapter works as a 30-50 s clip on its own. New topic and NEW measured numbers, never the same facts."
+  "hint": "Our clip 'Curiosity Explores Mars for 5,091 Days' was a hit (3.023x our median across channels: youtube 3.02x). Make the next long video in the same vein (records and missions, planets and moons): a question with a surprising, measurable answer, explained step by step with animated numbers, built so every chapter works as a 30-50 s clip on its own. New topic and NEW measured numbers, never the same facts."
  }
 }

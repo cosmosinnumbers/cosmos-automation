@@ -1441,5 +1441,40 @@
    "Source: APOD: 2026 December 7 – Deep Andromeda: https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/"
   ],
   "short": "a1207-250-hours-andromeda-photo"
+ },
+ {
+  "ref": "th-news-1208-nasa-roman-sees",
+  "at": "2026-12-08 12:00",
+  "tag": "Astronomy",
+  "text": "NASA’s Roman Sees Stellar Melting Pot in Carina Nebula Complex\n\nExplore this billion-pixel image taken by NASA’s Nancy Grace Roman Space Telescope, capturing a star-studded section of the Carina Nebula Complex. Roman assembled this high-resolution mini mosaic in just 9 hours.\n\nSource: NASA (07 Dec 2026).",
+  "replies": [
+   "Near the center of the image, massive stars blasting high-energy radiation have sculpted a bubble, called Gum 31.\n\nhttps://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/"
+  ],
+  "news_title": "NASA’s Roman Sees Stellar Melting Pot in Carina Nebula Complex"
+ },
+ {
+  "ref": "th-geminids-1208",
+  "at": "2026-12-08 16:00",
+  "tag": "Astronomy",
+  "poll": [
+   "Yes, alarm set ⏰",
+   "Only if it's clear",
+   "Too cloudy here",
+   "What are Geminids?"
+  ],
+  "text": "☄️ 5 nights to the Geminid peak: the night of Dec 13-14. Up to 120 shooting stars an hour under dark skies.\n\nGeminids are slower and brighter than most meteors, often yellowish, and some leave a short glowing trail.\n\nAre you going out to watch?",
+  "replies": [
+   "Data: IMO and NASA meteor shower guides; Moon phase computed with PyEphem."
+  ]
+ },
+ {
+  "ref": "th-c1208-261202-clip-h",
+  "at": "2026-12-08 21:00",
+  "tag": "Asteroids",
+  "text": "Each Geminid is a 4.6 billion‑year piece\n\nEvery year, Earth passes through Phaethon's debris trail, and the bits collide with our atmosphere and disintegrate. Each one becomes a fiery, colorful streak, which is why the Geminids return every December.\n\nSources: in the full video's description on YouTube.\nNarration: synthetic voice; script AI-assisted, checked by a human. Full videos on YouTube: @CosmosinNumbers",
+  "replies": [
+   "Full video: Geminids 2026: Up to 120 Meteors an Hour From an Asteroid: https://youtu.be/A5kpC1HqzAI"
+  ],
+  "short": "c1208-261202-clip-h"
  }
 ]

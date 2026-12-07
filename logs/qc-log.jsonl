@@ -127,3 +127,9 @@
 {"stage": "build", "p": "threads", "ref": "th-news-1207-apod-northern-mercury-from", "ok": false, "score": 74, "errors": ["numbers not found in the source ['3.0']"]}
 {"stage": "build", "p": "threads", "ref": "th-geminids-1207", "ok": true, "score": 68, "errors": []}
 {"stage": "build", "p": "threads", "ref": "th-a1207-250-hours-andromeda-photo", "ok": true, "score": 83, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-news-1208-nasa-roman-reveals", "ok": true, "score": 64, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-news-1208-nasa-roman-sees", "ok": true, "score": 69, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-news-1208-nasa-roman-image", "ok": true, "score": 53, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-news-1208-single-new-image", "ok": true, "score": 53, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-geminids-1208", "ok": true, "score": 75, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-c1208-261202-clip-h", "ok": true, "score": 80, "errors": []}

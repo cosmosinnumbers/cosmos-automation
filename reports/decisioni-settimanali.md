@@ -1,5 +1,22 @@
 # Decisioni settimanali (GitHub Actions)
 
+## 07/12/2026: scorecard `reports/scorecard-2026-12-07.md`
+### Interpretazione
+- Nel periodo 2026-11-30 -> 2026-12-07, le visite e le vendite del prodotto LOOK UP su Gumroad non sono misurate dall'API, mentre i clic sui link misurati su Threads (0 clic su 51 link) e su Instagram (0 clic sul sito) sono pari a 0.
+- YouTube short è il formato con le maggiori visualizzazioni nella settimana (+2.938 su 45 post totali, 9 nuovi, mediana 168), seguito da Instagram reel (+513 su 32 post totali, 5 nuovi, mediana 129,5).
+- I formati YouTube long (5 post totali, 1 nuovo), Instagram carousel (9 totali, 2 nuovi), Facebook carousel (6 totali, 0 nuovi) e Facebook photo (1 post totale) sono campioni piccoli e non consentono confronti solidi.
+- Le metriche di reach e visualizzazioni per Instagram e i clic sui link per YouTube non sono misurati a causa di restrizioni o errori delle rispettive API.
+
+### Decisioni (ipotesi da testare)
+- Nessuna decisione: I dati sul business (visite e vendite su Gumroad) non sono misurati e i clic sui link esterni misurati su Threads e Instagram nel periodo 2026-11-30 -> 2026-12-07 sono 0, quindi le prove per guidare scelte di business sono insufficienti.
+
+### Prossimo test utile
+- Testare su Threads per 7 giorni l'inserimento di una call to action diretta alla guida LOOK UP nei post di testo a tema astronomia, modificando solo la presenza della chiamata all'azione per misurare se acct_link_clicks_7d sale oltre quota 0.
+
+### Idee dai competitor
+- Inserire un contatore numerico a schermo che confronta dimensioni o distanze astronomiche a ogni taglio visivo, adattato al formato YouTube short (ispirato a Quantum Slice).
+- Mostrare nei primi 3 secondi di Reel o Short un fatto scientifico in formato testo sovrapposto prima dell'immagine dello spazio, per creare un effetto curiosità (ispirato a UNIVERSIA).
+
 ## 30/11/2026: scorecard `reports/scorecard-2026-11-30.md`
 ### Interpretazione
 - Tra il 2026-11-23 e il 2026-11-30, i click sui link registrati su Threads (acct_link_clicks_7d) e su Instagram (acct_website_clicks) sono stati pari a 0. Le visite e le vendite su Gumroad non sono misurate dall'API.

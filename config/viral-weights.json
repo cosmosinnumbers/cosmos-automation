@@ -1,47 +1,47 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-07",
  "winners": [
+  {
+   "title": "How a 12,800-Pound Spacecraft Flew 550 Miles Over Mars (NASA data)",
+   "kind": "short",
+   "score": 5.18,
+   "views": 67,
+   "view_pct": 593.6
+  },
   {
    "title": "11 Earths Fit Across Jupiter (NASA data)",
    "kind": "short",
-   "score": 3.55,
+   "score": 3.3,
    "views": 960,
    "view_pct": 59.1
   },
   {
    "title": "Apollo 17 Returned 110 Kilograms of Moon Rocks (NASA data)",
    "kind": "short",
-   "score": 3.52,
-   "views": 962,
-   "view_pct": 55.0
-  },
-  {
-   "title": "NASA's Roman Telescope Got Sharper by Moving a Mirror",
-   "kind": "short",
-   "score": 3.43,
-   "views": 938,
+   "score": 3.28,
+   "views": 969,
    "view_pct": 53.2
   },
   {
    "title": "Every Type of Planet We've Actually Found Beyond Our Solar System",
    "kind": "long",
-   "score": 1.98,
+   "score": 2.47,
    "views": 95,
    "view_pct": 13.2
   },
   {
-   "title": "The Sun Will Swell 200 Times Wider: How It All Ends",
-   "kind": "long",
-   "score": 1.52,
-   "views": 13,
-   "view_pct": 55.0
-  },
-  {
    "title": "The 5 Spacecraft Leaving Our Solar System — Where Are They Right Now?",
    "kind": "long",
-   "score": 1.51,
+   "score": 1.75,
    "views": 45,
    "view_pct": 30.9
+  },
+  {
+   "title": "The 10 Largest Moons, Ranked by JPL's Real Measurements",
+   "kind": "long",
+   "score": 1.75,
+   "views": 55,
+   "view_pct": 21.2
   }
  ],
  "losers": [
@@ -55,90 +55,92 @@
   {
    "title": "Has anyone actually seen Europa's ocean?",
    "kind": "short",
-   "score": 0.2,
+   "score": 0.19,
    "views": 32,
    "view_pct": 11.4
   },
   {
    "title": "How Far Is a Light-Year? From the Moon to the Edge of the Universe, in Real Numbers",
    "kind": "long",
-   "score": 0.81,
+   "score": 0.92,
    "views": 21,
    "view_pct": 18.8
   },
   {
    "title": "5 Things You Can See Tonight Without a Telescope",
    "kind": "long",
-   "score": 0.52,
+   "score": 0.56,
    "views": 8,
    "view_pct": 16.1
   }
  ],
  "rules": [
+  "put a concrete number in the title",
+  "longer titles did better: allow up to 70 characters",
   "avoid question titles"
  ],
  "features": {
   "short:number_in_title": {
    "kind": "short",
-   "with": 1.3,
-   "without": 1.16,
-   "n_with": 28,
-   "n_without": 22,
-   "lift": 0.12,
-   "rule": null
+   "with": 1.41,
+   "without": 1.11,
+   "n_with": 36,
+   "n_without": 23,
+   "lift": 0.27,
+   "rule": "put a concrete number in the title"
   },
   "short:scale_comparison": {
    "kind": "short",
-   "with": 1.22,
-   "without": 1.24,
+   "with": 1.16,
+   "without": 1.31,
    "n_with": 7,
-   "n_without": 43,
-   "lift": -0.02,
+   "n_without": 52,
+   "lift": -0.11,
    "rule": null
   },
   "short:short_title": {
    "kind": "short",
    "with": 1.17,
-   "without": 1.38,
-   "n_with": 33,
-   "n_without": 17,
-   "lift": -0.15,
-   "rule": null
+   "without": 1.53,
+   "n_with": 40,
+   "n_without": 19,
+   "lift": -0.23,
+   "rule": "longer titles did better: allow up to 70 characters"
   },
   "short:question_title": {
    "kind": "short",
-   "with": 0.82,
-   "without": 1.28,
+   "with": 0.79,
+   "without": 1.34,
    "n_with": 5,
-   "n_without": 45,
-   "lift": -0.36,
+   "n_without": 54,
+   "lift": -0.41,
    "rule": "avoid question titles"
   },
   "short:under_35s": {
    "kind": "short",
-   "with": 1.58,
-   "without": 1.06,
-   "n_with": 17,
-   "n_without": 33,
-   "lift": 0.49,
+   "with": 1.48,
+   "without": 1.2,
+   "n_with": 19,
+   "n_without": 40,
+   "lift": 0.24,
    "rule": "keep the Short at 35 seconds or fewer"
   },
   "long:number_in_title": {
    "kind": "long",
-   "with": 1.23,
-   "without": 1.29,
-   "n_with": 5,
+   "with": 1.35,
+   "without": 1.55,
+   "n_with": 6,
    "n_without": 3,
-   "lift": -0.05,
+   "lift": -0.13,
    "rule": null
   },
   "long:short_title": {
    "kind": "long",
-   "with": 1.16,
-   "without": 1.35,
+   "with": 1.29,
+   "without": 1.52,
    "n_with": 4,
-   "n_without": 4,
-   "lift": -0.14,
+   "n_without": 5,
+   "lift": -0.15,
    "rule": null
   }
  }

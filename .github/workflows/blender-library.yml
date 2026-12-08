@@ -4,7 +4,8 @@
 # planet / scale comparison / solar system / galaxy / light-year trip in 4 looks and 6 camera moves, vertical first,
 # then 16:9 for the long videos), uploads them to the release "b3d-library" and lists them in config/b3d-library.json.
 # The daily builds only download a clip and draw the sentence's title on it (video/ytf/blender3d.py): seconds.
-# Twice a day until the library is full (260 clips), then it stops by itself (plan returns nothing).
+# Twice a day, forever (owner 08/12/2026): up to 260 clips it adds new ones, then every run replaces the clips that
+# score worst (or were never used) with new variants, so the 3D material keeps changing.
 # Off switch: repository variable B3D_LIBRARY_ENABLED=false (B3D_ENABLED=false turns the 3D scenes off in the videos).
 name: blender-library
 
@@ -61,6 +62,7 @@ jobs:
           gh release view b3d-library >/dev/null 2>&1 || gh release create b3d-library --title "3D clip library (Blender)" \
             --notes "Clips without text rendered by blender-library.yml, used by video/ytf/blender3d.py. Do not delete." --latest=false
           gh release upload b3d-library build/b3d/*.mp4 --clobber
+          ls build/b3d/*.json 2>/dev/null | grep -v manifest.json | grep -v job.json | xargs -r gh release upload b3d-library --clobber
           python motion3d/library.py index
           git config user.name "cosmos-bot"
           git config user.email "cosmos-bot@users.noreply.github.com"
@@ -68,6 +70,9 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -q -m "b3d: $(ls build/b3d/*.mp4 | wc -l) clips in the 3D library"
           bash tools/git_sync.sh
+          # replaced clips: their files leave the release only once the new index is pushed
+          [ -s build/b3d/retired.txt ] && while read -r a; do [ -n "$a" ] && gh release delete-asset b3d-library "$a" -y || true; done < build/b3d/retired.txt
+          true
       - name: Contact sheet of this run (artifact, for a look)
         if: steps.todo.outputs.n != '0'
         continue-on-error: true

@@ -27,12 +27,14 @@ fotogramma a 670x1190, 8 campioni + denoise OIDN). Eevee con OpenGL software è 
 Quindi:
 1. `blender-library.yml` (02:15 e 13:15) renderizza ~12 clip **senza testo** per giro con `motion3d/library.py build`:
    prima ogni pianeta/confronto/scena in verticale con look e movimenti diversi, poi le versioni 16:9 per i lunghi.
-   Si ferma da solo a 260 clip. Le clip vanno negli asset della release `b3d-library`, l'elenco in
+   A 260 clip non si ferma: ogni giro sostituisce le clip che rendono peggio (o mai usate da 21 giorni) con varianti nuove. Le clip vanno negli asset della release `b3d-library`, l'elenco in
    `config/b3d-library.json`.
 2. Nel build dello Short / del lungo `video/ytf/blender3d.py` scarica la clip, la adatta alla durata dello slot
    (tutta la mossa di camera si vede, velocità 0,6-2,2x con fusione dei fotogrammi) e ci scrive sopra il titolo
    preso dalla frase (il numero o il nome del corpo) a piena risoluzione: pochi secondi, niente Blender.
 3. A schermo c'è sempre **"3D ANIMATION"** (regola del brand: un'illustrazione non passa mai per foto).
+
+Regole di stile per scrivere nuove scene: `docs/PROMPT-blender-motion-design.md`.
 
 ## Chi decide
 - **Regista** (`director.b3d_insert`): una scena 3D per Short (al posto di nulla: si aggiunge alle altre, rispettando

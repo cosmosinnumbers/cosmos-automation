@@ -636,7 +636,61 @@ def camera_path(cam, move: str, target, dist: float, frames: int, seed: int = 0,
             d, az, el = dist * (0.4 + 0.75 * q), az0 + side * (8 * q), el0 + 8 * q
         else:
             d, az, el = dist, az0 + drift, el0
+        # hand-held breathing on top of the move (+-0.4 deg): no frame is ever fully still
+        ph = seed * 0.37
+        az += 0.4 * math.sin(f * 0.05 + ph)
+        el += 0.3 * math.sin(f * 0.037 + 2 * ph)
+        roll += 0.3 * math.sin(f * 0.043 + 3 * ph)
         look(cam, sph(target, d, az, el), target, roll)
         cam.keyframe_insert("location", frame=f)
         cam.keyframe_insert("rotation_euler", frame=f)
     _linear(cam)
+
+
+# ---------- motion design in 3D (owner 08/12/2026: "motion graphics come un vero developer grafico") ----------
+def pop_in(o, start: int, dur: int = 16, from_s: float = 0.92, curve: str = "land", frames: int = 120):
+    """The object settles in: from `from_s` of its size to 1 with a small overshoot (never from 0, never popping
+    out of nothing). Keyed every frame from `start`; before it, the object holds at from_s."""
+    base = tuple(o.scale)
+    for f in range(1, min(frames, start + dur) + 1):
+        q = ease((f - start) / dur, curve) if f >= start else 0.0
+        k = from_s + (1 - from_s) * q
+        o.scale = tuple(b * k for b in base)
+        o.keyframe_insert("scale", frame=f)
+    _linear(o)
+
+
+def draw_on(o, start: int, dur: int = 18, frames: int = 120):
+    """A curve (orbit ring, measuring bar) draws itself from 0 to 100% with the entry curve."""
+    for f in (1, start) + tuple(range(start, start + dur + 1)):
+        o.data.bevel_factor_end = ease((f - start) / dur, "enter") if f >= start else 0.0
+        o.data.keyframe_insert("bevel_factor_end", frame=f)
+    try:
+        _linear(o.data)
+    except AttributeError:
+        pass
+
+
+def bar(x0, x1, z, y=0.0, color=SRGB["amber"], width=0.01, name="bar"):
+    """A thin glowing measuring line from x0 to x1 (with end ticks), to be drawn on."""
+    cu = bpy.data.curves.new(name, "CURVE")
+    cu.dimensions = "3D"
+    cu.bevel_depth = width
+    sp = cu.splines.new("POLY")
+    t = width * 6
+    pts = [(x0, y, z + t), (x0, y, z), (x1, y, z), (x1, y, z + t)]
+    sp.points.add(len(pts) - 1)
+    for p, c in zip(sp.points, pts):
+        p.co = (*c, 1)
+    o = bpy.data.objects.new(name, cu)
+    bpy.context.collection.objects.link(o)
+    o.data.materials.append(emission(name, color, 2.0))
+    o.visible_shadow = False
+    return o
+
+
+def set_track(o, r: float):
+    """The subject the 2D callouts follow (render3d writes its screen position per frame next to the clip)."""
+    s = bpy.context.scene
+    s["track_obj"] = o.name
+    s["track_r"] = float(r)

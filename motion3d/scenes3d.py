@@ -29,6 +29,8 @@ def planet(p: dict):
     name = p.get("body", "earth")
     L.world(style, seed)
     o = L.body(name, style, 1.0, (0, 0, 0), seed, spin=0.04 if name != "sun" else 0.02, frames=frames)
+    L.pop_in(o, 1, 20, 0.94, "land", frames)   # settles while the camera arrives: cause and effect, not a block
+    L.set_track(o, 1.0)
     L.sun_light(style=style, seed=seed)
     cam = L.camera(lens=50 if p.get("height", 1920) > p.get("width", 1080) else 40)
     dist = 5.6 if not L.BODIES.get(name, {}).get("rings") else 8.0
@@ -50,8 +52,16 @@ def scale(p: dict):
     for k, r in enumerate(rs):
         x += (rs[k - 1] if k else 0) + r + (0.15 * r if k else 0)
         xs.append(x)
-    for n, r, xx in zip(names, rs, xs):
-        L.body(n, style, r, (xx, 0, r - rs[-1]), seed, spin=0.03, frames=frames)   # bottoms aligned
+    bar_col = L.SRGB["amber"] if style != "neon" else L.SRGB["cyan"]
+    for k, (n, r, xx) in enumerate(zip(names, rs, xs)):
+        o = L.body(n, style, r, (xx, 0, r - rs[-1]), seed, spin=0.03, frames=frames)   # bottoms aligned
+        # each body settles in turn (stagger 8 frames), then its diameter is measured by a line drawn under it
+        L.pop_in(o, 1 + 8 * k, 18, 0.9, "land", frames)
+        b = L.bar(xx - r, xx + r, -rs[-1] - 0.06 * rs[-1], y=-r * 0.2, color=bar_col, width=0.006 * rs[-1],
+                  name=f"bar_{n}")
+        L.draw_on(b, 10 + 14 * k + int(frames * 0.35 * k / max(1, len(names) - 1)), 20, frames)
+        if k == len(names) - 1:
+            L.set_track(o, r)
     cam = L.camera(lens=35)
     portrait = p.get("height", 1920) > p.get("width", 1080)
     fov_fit = 2.4 if portrait else 1.5
@@ -93,6 +103,7 @@ def orbits(p: dict):
         c.data.bevel_depth = 0.008 if n != hi else 0.016
         c.data.materials.append(L.emission("orbit_" + n, ring_col, 1.2 if style != "toon" else 0.9))
         c.visible_shadow = False
+        L.draw_on(c, 1 + 3 * k, 22, frames)   # rings draw themselves from the inside out, 3 frames apart
         ang0 = rnd.uniform(0, 2 * math.pi)
         turns = 0.9 / PERIOD_Y[n] ** 0.5 * frames / 90   # real ordering of speeds, compressed
         o = L.body(n, style, r, (a * math.cos(ang0), a * math.sin(ang0), 0), seed, spin=0.2, frames=frames)
@@ -106,6 +117,9 @@ def orbits(p: dict):
             o.location = (a * math.cos(ang), a * math.sin(ang), 0)
             o.keyframe_insert("location", frame=f)
         L._linear(o)
+        L.pop_in(o, 8 + 3 * k, 14, 0.85, "land", frames)   # the planet lands on its ring once it is drawn
+        if n == hi or (not hi and n == "earth"):
+            L.set_track(o, r)
     cam = L.camera(lens=30)
     portrait = p.get("height", 1920) > p.get("width", 1080)
     L.camera_path(cam, p.get("camera", "crane"), Vector((0, 0, 0)), 15.0 if portrait else 11.0, frames, seed, el0=18)
@@ -171,6 +185,7 @@ def galaxy(p: dict):
     sm.inputs["Material"].default_value = m
     mod = o.modifiers.new("pts", "NODES")
     mod.node_group = ng
+    L.set_track(o, 1.2)
     o.rotation_euler.z = 0
     o.keyframe_insert("rotation_euler", index=2, frame=1)
     o.rotation_euler.z = -0.25
@@ -207,9 +222,10 @@ def warp(p: dict):
     o.data.materials.append(L.emission("streak", col, 5.0))
     dest = p.get("body", "")
     if dest:
-        L.body(dest, style, 6.0, (0, 470, 0), seed, frames=frames)
+        L.set_track(L.body(dest, style, 6.0, (0, 470, 0), seed, frames=frames), 6.0)
     else:   # no destination body: we arrive at a star
-        L.body("sun", style, 2.2, (0, 480, 0), seed, frames=frames)
+        dest_o = L.body("sun", style, 2.2, (0, 480, 0), seed, frames=frames)
+        L.set_track(dest_o, 2.2)
         L.sun_light(direction=(-0.7, 0.3, 0.4), style=style)
     cam = L.camera(lens=28)
     # stretch: the streak length grows (scale along Y about each star would need per-star pivots: we scale

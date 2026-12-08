@@ -110,9 +110,16 @@ def available(text: str, orient: str = "p") -> dict | None:
     if not enabled():
         return None
     want = scene_for(text)
-    if not want or not candidates(want, orient):
+    if not want:
         return None
-    return want
+    if candidates(want, orient):
+        return want
+    # no clip for the best scene yet (library still filling): the hero shot of the first body named, if we have it
+    m = BODY.search(text)
+    alt = {"scene": "planet", "body": m.group(1).lower(), "bodies": []} if m else None
+    if alt and alt != want and candidates(alt, orient):
+        return alt
+    return None
 
 
 def use_probability() -> float:

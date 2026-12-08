@@ -4,7 +4,7 @@
 # planet / scale comparison / solar system / galaxy / light-year trip in 4 looks and 6 camera moves, vertical first,
 # then 16:9 for the long videos), uploads them to the release "b3d-library" and lists them in config/b3d-library.json.
 # The daily builds only download a clip and draw the sentence's title on it (video/ytf/blender3d.py): seconds.
-# Twice a day, forever (owner 08/12/2026): up to 260 clips it adds new ones, then every run replaces the clips that
+# Four times a day, forever (owner 08/12/2026): up to 260 clips it adds new ones, then every run replaces the clips that
 # score worst (or were never used) with new variants, so the 3D material keeps changing.
 # Off switch: repository variable B3D_LIBRARY_ENABLED=false (B3D_ENABLED=false turns the 3D scenes off in the videos).
 name: blender-library
@@ -12,7 +12,9 @@ name: blender-library
 on:
   schedule:
     - cron: "15 1 * * *"    # 02:15 Italian time (winter), far from the Short builds
+    - cron: "15 7 * * *"    # 08:15
     - cron: "15 12 * * *"   # 13:15
+    - cron: "15 18 * * *"   # 19:15  (4 runs a day: a runner renders ~5-8 clips in 55 min)
   workflow_dispatch:
     inputs:
       n:

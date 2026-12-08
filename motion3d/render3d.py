@@ -73,7 +73,7 @@ def run(job: dict) -> float:
                                                                                  compress_level=1)
         Path(job["out"]).parent.mkdir(parents=True, exist_ok=True)
         subprocess.run([overlay.ffmpeg(), "-y", "-loglevel", "error", "-framerate", str(p.get("fps", 30)), "-i",
-                        str(tmp / "p_%04d.png"), "-c:v", "libx264", "-crf", "15", "-preset", "slow", "-pix_fmt",
+                        str(tmp / "p_%04d.png"), "-c:v", "libx264", "-crf", "17", "-preset", "slow", "-pix_fmt",
                         "yuv420p", job["out"]], check=True, timeout=900)
     finally:
         shutil.rmtree(tmp, ignore_errors=True)

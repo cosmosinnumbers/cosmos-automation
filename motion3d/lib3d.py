@@ -62,7 +62,7 @@ def ease(p: float, curve: str = "move") -> float:
 
 # ---------- scene ----------
 QUALITY = {   # render scale of the final size, Cycles samples
-    "draft": (0.34, 4), "library": (0.62, 8), "hq": (1.0, 32),
+    "draft": (0.34, 4), "library": (0.6, 6), "hq": (1.0, 32),   # library: ~11-18 min/clip on runners at 8
 }
 
 

@@ -1,0 +1,77 @@
+{
+ "threshold": 1.8,
+ "max_variants": 4,
+ "max_pending": 8,
+ "visual_weight": 0.539,
+ "updated": "2026-12-08",
+ "visual_pays": {
+  "all": {
+   "n": 51,
+   "rho": -0.078
+  },
+  "youtube": {
+   "n": 48,
+   "rho": 0.03
+  },
+  "instagram": {
+   "n": 24,
+   "rho": 0.327
+  }
+ },
+ "feedback": {
+  "n": 0,
+  "mean": null,
+  "shorts": [],
+  "action": "dati insufficienti o nella media: invariato"
+ },
+ "top_visual": [
+  {
+   "title": "What a light-year really is",
+   "score": 4.385,
+   "vis": 0.74,
+   "views": 1187
+  },
+  {
+   "title": "Curiosity Explores Mars for 5,091 Days",
+   "score": 3.03,
+   "vis": 0.75,
+   "views": 859
+  },
+  {
+   "title": "The Sun you see is 8 minutes old",
+   "score": 2.88,
+   "vis": 0.65,
+   "views": 546
+  },
+  {
+   "title": "Webb Found the Home of the Farthest Radio Burst Ever Seen",
+   "score": 2.716,
+   "vis": 0.557,
+   "views": 382
+  },
+  {
+   "title": "The Moon Swings 295 °C in One Day. Here's Why",
+   "score": 2.652,
+   "vis": 0.71,
+   "views": 752
+  },
+  {
+   "title": "The Sun will swell 200 times wider",
+   "score": 2.555,
+   "vis": 0.958,
+   "views": 254
+  },
+  {
+   "title": "Apollo 17 Returned 110 Kilograms of Moon Rocks",
+   "score": 2.516,
+   "vis": 0.662,
+   "views": 983
+  },
+  {
+   "title": "How a 12,800-Pound Spacecraft Flew 550 Miles Over Mars",
+   "score": 2.283,
+   "vis": 0.858,
+   "views": 74
+  }
+ ]
+}

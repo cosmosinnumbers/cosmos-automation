@@ -302,7 +302,7 @@ def planet_material(name: str, style: str, seed: int = 0):
             nt.links.new(e.outputs[0], out.inputs["Surface"])
             return m
         toon = nt.nodes.new("ShaderNodeBsdfToon")
-        toon.inputs["Size"].default_value = 0.42
+        toon.inputs["Size"].default_value = 0.8
         toon.inputs["Smooth"].default_value = 0.02
         nt.links.new(ramp.outputs[0], toon.inputs["Color"])
         # flat colour fill so the night side stays a darker version of the colour, not black
@@ -396,7 +396,11 @@ def clouds(parent, r, style):
     nt.links.new(vec, nz.inputs["Vector"])
     ramp = _ramp(nt, [(0.5, (0, 0, 0)), (0.62, (255, 255, 255))], constant=(style == "toon"))
     nt.links.new(nz.outputs["Fac"], ramp.inputs[0])
-    d = nt.nodes.new("ShaderNodeBsdfDiffuse")
+    if style == "toon":   # flat white cartoon clouds
+        d = nt.nodes.new("ShaderNodeEmission")
+        d.inputs["Strength"].default_value = 0.9
+    else:
+        d = nt.nodes.new("ShaderNodeBsdfDiffuse")
     d.inputs["Color"].default_value = lin((250, 250, 255))
     tr = nt.nodes.new("ShaderNodeBsdfTransparent")
     mix = nt.nodes.new("ShaderNodeMixShader")
@@ -526,8 +530,17 @@ def outline(o, thickness: float):
         e = nt.nodes.new("ShaderNodeEmission")
         e.inputs["Color"].default_value = lin((8, 10, 24))
         tr = nt.nodes.new("ShaderNodeBsdfTransparent")
+        lp = nt.nodes.new("ShaderNodeLightPath")   # only camera rays see the ink: no shadows, no reflections
+        notcam = nt.nodes.new("ShaderNodeMath")
+        notcam.operation = "SUBTRACT"
+        notcam.inputs[0].default_value = 1.0
+        nt.links.new(lp.outputs["Is Camera Ray"], notcam.inputs[1])
+        mx = nt.nodes.new("ShaderNodeMath")
+        mx.operation = "MAXIMUM"
+        nt.links.new(geo.outputs["Backfacing"], mx.inputs[0])
+        nt.links.new(notcam.outputs[0], mx.inputs[1])
         mix = nt.nodes.new("ShaderNodeMixShader")
-        nt.links.new(geo.outputs["Backfacing"], mix.inputs["Fac"])
+        nt.links.new(mx.outputs[0], mix.inputs["Fac"])
         nt.links.new(e.outputs[0], mix.inputs[1])
         nt.links.new(tr.outputs[0], mix.inputs[2])
         nt.links.new(mix.outputs[0], out.inputs["Surface"])
@@ -549,7 +562,7 @@ def sun_light(direction=None, strength=4.0, style="realistic", seed: int = 0):
         direction = (rnd.choice((-1.0, 1.0)), -rnd.uniform(0.05, 0.6), rnd.uniform(0.15, 0.4))
     bpy.ops.object.light_add(type="SUN")
     lt = bpy.context.object
-    lt.data.energy = {"toon": 3.0, "clay": 2.4, "neon": 0.4}.get(style, strength)
+    lt.data.energy = {"toon": 1.3, "clay": 2.4, "neon": 0.4}.get(style, strength)
     lt.data.angle = math.radians(0.6 if style == "realistic" else 6)
     d = Vector(direction).normalized()
     lt.rotation_euler = (-d).to_track_quat("-Z", "Y").to_euler()

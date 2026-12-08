@@ -1,0 +1,270 @@
+{
+ "date": "2026-12-08",
+ "made_at": "2026-12-08T18:01+00:00",
+ "hours": 48,
+ "sources": {
+  "hn": 4,
+  "wiki": 8,
+  "trends": 16,
+  "agency": 19
+ },
+ "skipped": {
+  "news": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=James+Webb+when%3A2d&hl=en-US&gl=US&ce",
+  "reddit": "RuntimeError: no subreddit readable"
+ },
+ "stories": [
+  {
+   "title": "Tesla, SpaceX Call Off Merger Talks",
+   "heat": 7.4,
+   "sky": false,
+   "primary": null,
+   "outlets": 0,
+   "signals": [
+    "hn"
+   ],
+   "keywords": [
+    "call",
+    "merger",
+    "spacex",
+    "talk",
+    "tesla"
+   ],
+   "newest": "2026-12-07T12:18+00:00",
+   "links": [
+    "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV",
+    "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2"
+   ]
+  },
+  {
+   "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+   "heat": 3.0,
+   "sky": false,
+   "primary": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+   "outlets": 0,
+   "signals": [
+    "agency",
+    "wiki"
+   ],
+   "keywords": [
+    "grace",
+    "nancy",
+    "release",
+    "roman",
+    "telescope"
+   ],
+   "newest": "2026-12-07T20:37+00:00",
+   "links": [
+    "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+    "https://en.wikipedia.org/wiki/Nancy_Grace_Roman_Space_Telescope"
+   ]
+  },
+  {
+   "title": "Webb’s Near-infrared View Highlights Heavyweight Stars",
+   "heat": 2.66,
+   "sky": false,
+   "primary": "https://www.nasa.gov/image-article/webbs-near-infrared-view-highlights-heavyweight-stars/",
+   "outlets": 0,
+   "signals": [
+    "agency",
+    "wiki"
+   ],
+   "keywords": [
+    "heavyweight",
+    "highlight",
+    "infrared",
+    "near",
+    "star",
+    "view",
+    "webb"
+   ],
+   "newest": "2026-12-08T17:39+00:00",
+   "links": [
+    "https://www.nasa.gov/image-article/webbs-near-infrared-view-highlights-heavyweight-stars/",
+    "https://en.wikipedia.org/wiki/Guarding_Stars"
+   ]
+  },
+  {
+   "title": "Data centers in space don't work",
+   "heat": 2.64,
+   "sky": false,
+   "primary": null,
+   "outlets": 0,
+   "signals": [
+    "hn"
+   ],
+   "keywords": [
+    "center",
+    "data",
+    "work"
+   ],
+   "newest": "2026-12-07T00:02+00:00",
+   "links": [
+    "https://postquantum.com/quantum-computing/quantum-ai-data-centers-space/"
+   ]
+  },
+  {
+   "title": "APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope",
+   "heat": 1.82,
+   "sky": false,
+   "primary": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
+   "outlets": 0,
+   "signals": [
+    "agency",
+    "hn"
+   ],
+   "keywords": [
+    "2026",
+    "8",
+    "apod",
+    "carina",
+    "complex",
+    "december",
+    "nebula",
+    "revealed",
+    "roman",
+    "telescope"
+   ],
+   "newest": "2026-12-08T08:16+00:00",
+   "links": [
+    "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
+    "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
+    "https://science.nasa.gov/mission/roman-space-telescope/first-images/"
+   ]
+  },
+  {
+   "title": "NASA’s Mars Rovers Close Out Year of Records, New Science",
+   "heat": 1.0,
+   "sky": false,
+   "primary": "https://www.nasa.gov/solar-system/planets/mars/nasas-mars-rovers-close-out-year-of-records-new-science/",
+   "outlets": 0,
+   "signals": [
+    "agency"
+   ],
+   "keywords": [
+    "close",
+    "mars",
+    "record",
+    "rover",
+    "science",
+    "year"
+   ],
+   "newest": "2026-12-08T16:58+00:00",
+   "links": [
+    "https://www.nasa.gov/solar-system/planets/mars/nasas-mars-rovers-close-out-year-of-records-new-science/"
+   ]
+  },
+  {
+   "title": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
+   "heat": 1.0,
+   "sky": false,
+   "primary": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
+   "outlets": 0,
+   "signals": [
+    "agency"
+   ],
+   "keywords": [
+    "birth",
+    "nebula",
+    "orion",
+    "roman",
+    "showcase",
+    "star",
+    "widespread"
+   ],
+   "newest": "2026-12-07T20:36+00:00",
+   "links": [
+    "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/"
+   ]
+  },
+  {
+   "title": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
+   "heat": 1.0,
+   "sky": false,
+   "primary": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+   "outlets": 0,
+   "signals": [
+    "agency"
+   ],
+   "keywords": [
+    "black",
+    "heart",
+    "hole",
+    "home",
+    "milky",
+    "monster",
+    "reveal",
+    "roman"
+   ],
+   "newest": "2026-12-07T20:36+00:00",
+   "links": [
+    "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/"
+   ]
+  },
+  {
+   "title": "NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster",
+   "heat": 1.0,
+   "sky": false,
+   "primary": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/",
+   "outlets": 0,
+   "signals": [
+    "agency"
+   ],
+   "keywords": [
+    "cluster",
+    "confetti",
+    "cosmic",
+    "distant",
+    "galaxy",
+    "reveal",
+    "roman",
+    "sprinkled"
+   ],
+   "newest": "2026-12-07T20:34+00:00",
+   "links": [
+    "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/"
+   ]
+  },
+  {
+   "title": "In Single New Image, NASA’s Roman Captures Galaxy in Flux",
+   "heat": 1.0,
+   "sky": false,
+   "primary": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/",
+   "outlets": 0,
+   "signals": [
+    "agency"
+   ],
+   "keywords": [
+    "capture",
+    "flux",
+    "galaxy",
+    "roman",
+    "single"
+   ],
+   "newest": "2026-12-07T20:32+00:00",
+   "links": [
+    "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/"
+   ]
+  },
+  {
+   "title": "Organization Release: Exploring the Hidden Universe",
+   "heat": 1.0,
+   "sky": false,
+   "primary": "http://noirlab.edu/public/news/noirlab2630/",
+   "outlets": 0,
+   "signals": [
+    "agency"
+   ],
+   "keywords": [
+    "exploring",
+    "hidden",
+    "organization",
+    "release",
+    "universe"
+   ],
+   "newest": "2026-12-01T14:30-07:00",
+   "links": [
+    "http://noirlab.edu/public/news/noirlab2630/"
+   ]
+  }
+ ]
+}

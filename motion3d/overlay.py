@@ -22,6 +22,7 @@ TITLE_FONT = ROOT / "assets" / "fonts" / "Inter-Bold.ttf"
 LABEL_FONT = ROOT / "assets" / "fonts" / "Inter-SemiBold.ttf"
 COL = {"star": (247, 250, 252), "amber": (246, 173, 85), "dust": (170, 180, 198), "ink": (8, 10, 24)}
 LABEL = "3D ANIMATION"
+_run = subprocess.run   # bound at import: a test that swaps subprocess.run elsewhere does not reach the decoder
 
 
 def ffmpeg() -> str:
@@ -231,7 +232,7 @@ def finish(frame: Image.Image, k: int, titles: "Titles | None", label: str = LAB
 
 def read_frames(path: Path, size: tuple[int, int]) -> list[np.ndarray]:
     w, h = size
-    r = subprocess.run([ffmpeg(), "-loglevel", "error", "-i", str(path), "-vf", f"scale={w}:{h}", "-f", "rawvideo",
+    r = _run([ffmpeg(), "-nostdin", "-loglevel", "error", "-i", str(path), "-vf", f"scale={w}:{h}", "-f", "rawvideo",
                         "-pix_fmt", "rgb24", "-"], capture_output=True, timeout=300, check=True)
     n = len(r.stdout) // (w * h * 3)
     return [np.frombuffer(r.stdout, np.uint8, w * h * 3, i * w * h * 3).reshape(h, w, 3) for i in range(n)]
@@ -270,7 +271,8 @@ def compose(raw: Path, out: Path, props: dict, track: list | None = None) -> Non
     trk = remap_track(track or [], n)
     p = subprocess.Popen([ffmpeg(), "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s",
                           f"{size[0]}x{size[1]}", "-r", str(props.get("fps", 30)), "-i", "-", "-c:v", "libx264", "-crf",
-                          "16", "-preset", "medium", "-pix_fmt", "yuv420p", str(out)], stdin=subprocess.PIPE)
+                          "16", "-preset", "medium", "-pix_fmt", "yuv420p", str(out)], stdin=subprocess.PIPE,
+                         stdout=subprocess.DEVNULL)
     try:
         for k, fr in enumerate(frames):
             img = finish(Image.fromarray(fr), k, titles, props.get("label", LABEL), trk, props.get("style", "realistic"))

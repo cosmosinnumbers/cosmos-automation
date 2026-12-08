@@ -99,7 +99,7 @@ def test_full_library_keeps_rotating():
 
 def _tiny_clip(path: Path, n=12, size=(108, 192)):
     ff = overlay.ffmpeg()
-    subprocess.run([ff, "-loglevel", "error", "-y", "-f", "lavfi", "-i", f"testsrc=size={size[0]}x{size[1]}:rate=30",
+    overlay._run([ff, "-loglevel", "error", "-y", "-f", "lavfi", "-i", f"testsrc=size={size[0]}x{size[1]}:rate=30",
                     "-frames:v", str(n), "-pix_fmt", "yuv420p", str(path)], check=True)
 
 

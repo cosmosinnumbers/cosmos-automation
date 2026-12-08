@@ -175,6 +175,26 @@ def fetch(clip: dict) -> Path | None:
         return None
 
 
+def fetch_track(clip: dict) -> list:
+    """Screen track of the clip's subject (written by render3d next to the clip), [] if the clip has none."""
+    if not clip.get("track"):
+        return []
+    name = clip["asset"][:-4] + ".json"
+    for path in (CACHE / name, ROOT / "build" / "b3d" / name):
+        if path.exists():
+            return _load(path, {}).get("track", [])
+    url = f"https://github.com/{REPO}/releases/download/{_load(INDEX, {}).get('release', 'b3d-library')}/{name}"
+    try:
+        r = requests.get(url, timeout=60)
+        if r.status_code == 200:
+            CACHE.mkdir(parents=True, exist_ok=True)
+            (CACHE / name).write_bytes(r.content)
+            return r.json().get("track", [])
+    except (requests.RequestException, ValueError):
+        pass
+    return []
+
+
 def render_jobs(jobs: list[dict]) -> dict[str, bool]:
     """Jobs of effect b3d_*: props carry `clip` (library key) + title/sub/frames/size. Never raises."""
     import sys
@@ -193,8 +213,9 @@ def render_jobs(jobs: list[dict]) -> dict[str, bool]:
         if not raw:
             print(f"  b3d: {j['effect']} skipped (no clip)")
             continue
+        track = fetch_track(c)
         try:
-            overlay.compose(raw, Path(j["out"]), {**p, "style": c["style"]})
+            overlay.compose(raw, Path(j["out"]), {**p, "style": c["style"]}, track)
             done[j["out"]] = True
             print(f"  b3d: {j['effect']} {c['key']}")
         except Exception as e:  # noqa: BLE001 - the footage stays if a 3D scene fails

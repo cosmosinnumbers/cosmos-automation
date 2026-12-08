@@ -8,7 +8,9 @@
                                                           look -> config/b3d-weights.json + reports/b3d-<date>.md
 
 Plan: coverage first (every scene/body gets clips in different looks and camera moves, vertical first, then 16:9
-for the long videos), then more clips of the looks that score best. Clips: 4 s (120 frames) vertical, 5 s 16:9,
+for the long videos). At MAX_CLIPS the library never stops (owner 08/12/2026): every run replaces the clips that do
+worst (per-clip YouTube score < 0.9 after 2+ Shorts, then clips never used for 21 days, then the oldest) with new
+variants of the same subject, in the look the data prefers, with a new seed (light, bands, arms) and camera move. Clips: 4 s (120 frames) vertical, 5 s 16:9,
 no text (the title is added per video). Learn: success of a look = mean YouTube score (views and % viewed over the
 median, tools/experiments.scored_shorts) of the Shorts that used it, shrunk ((sum + 2) / (n + 2)); use_p (how
 often a Short that could have a 3D scene gets one) moves by 0.1 when Shorts with 3D score >= 15% better or worse
@@ -79,12 +81,50 @@ def job_for(scene, body, bodies, style, cam, orient, seed) -> dict:
                       "body": body, "bodies": list(bodies), "seed": seed, "quality": "library"}}
 
 
-def plan(n: int = 8, index: dict | None = None, weights: dict | None = None) -> list[dict]:
+def retire_order(have: list[dict], wts: dict, today: date) -> list[dict]:
+    """Clips to replace first: proven losers, then unused for 21 days, then the oldest."""
+    per = wts.get("clips", {})
+
+    def rank(c):
+        d = per.get(c.get("key", ""), {})
+        if d.get("n", 0) >= 2 and d.get("mean", 1.0) < 0.9:
+            return (0, d["mean"], c.get("rendered", ""))
+        old = c.get("rendered", "") <= (today - timedelta(days=21)).isoformat()
+        if not d and old:
+            return (1, 0.0, c.get("rendered", ""))
+        return (2, 0.0, c.get("rendered", ""))
+    return sorted(have, key=rank)
+
+
+def replacements(n: int, have: list[dict], wts: dict, today: date) -> list[dict]:
+    styles = wts.get("styles", {})
+    jobs = []
+    for old in retire_order(have, wts, today)[:n]:
+        scene, body, bodies = old["scene"], old.get("body", ""), tuple(old.get("bodies", []))
+        mine = [c for c in have if c["scene"] == scene and c.get("body", "") == body
+                and tuple(c.get("bodies", [])) == bodies and c["orient"] == old["orient"] and c["key"] != old["key"]]
+        # the look the data prefers, the least represented among the good ones (exploration stays: 1 in 4 any look)
+        good = sorted(STYLES, key=lambda s_: -float(styles.get(s_, {}).get("mean", 1.0)))
+        pool = good[:2] if zlib.crc32(old["key"].encode()) % 4 else list(STYLES)
+        style = min(pool, key=lambda s_: (sum(c["style"] == s_ for c in mine), good.index(s_)))
+        cams = CAMS[scene]
+        cam = min(cams, key=lambda c_: (sum(m.get("camera") == c_ for m in mine), zlib.crc32(f"{old['key']}{c_}".encode())))
+        seed = zlib.crc32(f"{old['key']}{today.isoformat()}".encode()) % 997
+        j = job_for(scene, body, bodies, style, cam, old["orient"], seed)
+        if j["key"] == old["key"] or any(c["key"] == j["key"] for c in have):
+            continue
+        j["meta"]["replaces"] = old["key"]
+        jobs.append(j)
+    return jobs
+
+
+def plan(n: int = 8, index: dict | None = None, weights: dict | None = None, today: date | None = None) -> list[dict]:
     idx = index if index is not None else jload(INDEX, {"clips": []})
     have = list(idx.get("clips", []))
+    wts = weights if weights is not None else jload(WEIGHTS, {})
     if len(have) >= MAX_CLIPS:
-        return []
-    w = (weights if weights is not None else jload(WEIGHTS, {})).get("styles", {})
+        return replacements(n, have, wts, today or date.today())
+    w = wts.get("styles", {})
     jobs = []
     for _ in range(n):
         best = None
@@ -132,7 +172,8 @@ def build(n: int, budget_min: float) -> list[dict]:
         except ValueError:
             res = {"fail": j["out"], "error": (r.stderr or "")[-300:]}
         if res.get("ok") and Path(j["out"]).exists():
-            manifest.append({**j["meta"], "rendered": date.today().isoformat(), "s": res.get("s")})
+            manifest.append({**j["meta"], "rendered": date.today().isoformat(), "s": res.get("s"),
+                             "track": Path(j["out"]).with_suffix(".json").exists()})
             print(f"ok {j['key']} {res.get('s')} s", flush=True)
         else:
             print(f"FAILED {j['key']}: {res.get('error', '')[:300]}", flush=True)
@@ -145,7 +186,12 @@ def merge_index() -> int:
     idx = jload(INDEX, {"release": "b3d-library", "clips": []})
     keys = {c["key"] for c in idx["clips"]}
     new = [m for m in manifest if m["key"] not in keys and (OUT / m["asset"]).exists()]
-    idx["clips"] += new
+    gone = {m["replaces"] for m in new if m.get("replaces")}
+    retired = [c for c in idx["clips"] if c["key"] in gone]
+    idx["clips"] = [c for c in idx["clips"] if c["key"] not in gone] + [{k: v for k, v in m.items() if k != "replaces"}
+                                                                       for m in new]
+    # assets of the replaced clips: deleted from the release by the workflow after the index is pushed
+    (OUT / "retired.txt").write_text("".join(f"{c['asset']}\n{c['asset'][:-4]}.json\n" for c in retired), "utf-8")
     idx["updated"] = date.today().isoformat()
     INDEX.write_text(json.dumps(idx, indent=1) + "\n", "utf-8")
     return len(new)
@@ -160,6 +206,7 @@ def learn(today: date, dry: bool = False) -> dict:
     rows = [r for r in rows if r.get("ref") and r["published"] >= since.isoformat()]
     fx = {e["id"]: e.get("effects", []) for e in jl(FX) if e.get("kind") == "short"}
     styles: dict[str, list[float]] = {}
+    per_clip: dict[str, list[float]] = {}
     with3d, without = [], []
     for r in rows:
         eff = fx.get(r["ref"])
@@ -169,6 +216,9 @@ def learn(today: date, dry: bool = False) -> dict:
         (with3d if st else without).append(r["score"])
         for s in st:
             styles.setdefault(s, []).append(r["score"])
+        for e in eff:
+            if e.startswith("clip:"):
+                per_clip.setdefault(e[5:], []).append(r["score"])
     old = jload(WEIGHTS, {})
     use_p = float(old.get("use_p", 0.7))
     verdict = "pochi dati"
@@ -182,7 +232,8 @@ def learn(today: date, dry: bool = False) -> dict:
             verdict = f"pari ({a:.2f} vs {b:.2f})"
     state = {"updated": today.isoformat(), "use_p": round(use_p, 2), "verdict": verdict,
              "n_with": len(with3d), "n_without": len(without),
-             "styles": {s: {"n": len(v), "mean": round((sum(v) + 2) / (len(v) + 2), 3)} for s, v in styles.items()}}
+             "styles": {s: {"n": len(v), "mean": round((sum(v) + 2) / (len(v) + 2), 3)} for s, v in styles.items()},
+             "clips": {k: {"n": len(v), "mean": round(statistics.mean(v), 3)} for k, v in per_clip.items()}}
     if not dry:
         WEIGHTS.write_text(json.dumps(state, indent=1) + "\n", "utf-8")
         rep = ROOT / "reports" / f"b3d-{today.isoformat()}.md"

@@ -84,13 +84,22 @@ def test_library_plan_covers_targets_and_looks():
     assert len({m["style"] for m in metas}) == 4            # every look early
     assert all(m["orient"] == "p" for m in metas)            # vertical first
     assert metas[0]["scene"] == "planet" and metas[0]["body"] == "earth"
-    full = library.plan(1, index={"clips": [{}] * library.MAX_CLIPS}, weights={})
-    assert full == []
+
+
+
+def test_full_library_keeps_rotating():
+    have = [dict(m["meta"], rendered="2026-12-01") for m in library.plan(library.MAX_CLIPS, index={"clips": []}, weights={})]
+    assert len(have) == library.MAX_CLIPS
+    bad = have[5]["key"]
+    w = {"clips": {bad: {"n": 3, "mean": 0.4}}, "styles": {"toon": {"mean": 1.5}}}
+    jobs = library.plan(2, index={"clips": have}, weights=w, today=date(2026, 12, 9))
+    assert jobs and jobs[0]["meta"]["replaces"] == bad
+    assert jobs[0]["meta"]["scene"] == have[5]["scene"] and jobs[0]["key"] not in {c["key"] for c in have}
 
 
 def _tiny_clip(path: Path, n=12, size=(108, 192)):
     ff = overlay.ffmpeg()
-    subprocess.run([ff, "-loglevel", "error", "-y", "-f", "lavfi", "-i", f"testsrc=size={size[0]}x{size[1]}:rate=30",
+    overlay._run([ff, "-loglevel", "error", "-y", "-f", "lavfi", "-i", f"testsrc=size={size[0]}x{size[1]}:rate=30",
                     "-frames:v", str(n), "-pix_fmt", "yuv420p", str(path)], check=True)
 
 
@@ -98,8 +107,9 @@ def test_compose_remaps_and_titles(tmp_path):
     raw = tmp_path / "raw.mp4"
     _tiny_clip(raw)
     out = tmp_path / "out.mp4"
-    overlay.compose(raw, out, {"width": 108, "height": 192, "frames": 20, "title": "JUPITER", "sub": "1,321 Earths",
-                               "style": "realistic"})
+    track = [[0.5, 0.6, 0.2]] * 12
+    overlay.compose(raw, out, {"width": 108, "height": 192, "frames": 20, "title": "1,321 EARTHS", "sub": "fit inside",
+                               "accent": "amber", "style": "realistic"}, track)
     frames = overlay.read_frames(out, (108, 192))
     assert len(frames) == 20
 
@@ -128,3 +138,8 @@ def test_learn(tmp_path, monkeypatch):
     monkeypatch.setattr(library, "WEIGHTS", tmp_path / "w.json")
     st = library.learn(today, dry=True)
     assert st["use_p"] == 0.8 and st["styles"]["toon"]["n"] == 5 and st["styles"]["toon"]["mean"] > 1.5
+
+
+def test_count_up():
+    assert overlay._count("1,321", 0.0) == "0" and overlay._count("1,321", 1.0) == "1,321"
+    assert overlay._count("4.2", 0.5) == "2.1" and overlay._count("EARTHS", 0.3) == "EARTHS"

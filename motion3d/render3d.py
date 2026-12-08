@@ -26,6 +26,29 @@ from PIL import Image  # noqa: E402
 import overlay  # noqa: E402
 
 
+def subject_track(s) -> list:
+    """Screen position of the scene's subject on every frame: [[x, y, r]] with x, y in 0..1 from the top-left and r
+    its apparent radius as a fraction of the frame width. The 2D callouts of overlay.compose follow it."""
+    import bpy
+    from bpy_extras.object_utils import world_to_camera_view
+    name = s.get("track_obj")
+    o = bpy.data.objects.get(name) if name else None
+    if o is None or s.camera is None:
+        return []
+    r = float(s.get("track_r", 1.0))
+    out = []
+    for f in range(s.frame_start, s.frame_end + 1):
+        s.frame_set(f)
+        c = o.matrix_world.translation
+        right = s.camera.matrix_world.to_3x3().col[0].normalized()
+        k = max(o.matrix_world.to_scale())
+        a = world_to_camera_view(s, s.camera, c)
+        b = world_to_camera_view(s, s.camera, c + right * r * k)
+        out.append([round(a.x, 4), round(1 - a.y, 4), round(abs(b.x - a.x), 4) if a.z > 0 else 0.0])
+    s.frame_set(s.frame_start)
+    return out
+
+
 def run(job: dict) -> float:
     import bpy
     import lib3d
@@ -35,6 +58,9 @@ def run(job: dict) -> float:
     s = lib3d.setup(job)
     scenes3d.BUILDERS[job["effect"].removeprefix("b3d_")](p)
     size = (int(p.get("width", 1080)), int(p.get("height", 1920)))
+    track = subject_track(s)
+    if track:
+        Path(job["out"]).with_suffix(".json").write_text(json.dumps({"track": track}), "utf-8")
     tmp = Path(tempfile.mkdtemp(prefix="b3d_"))
     try:
         s.render.filepath = str(tmp / "f_")

@@ -9,6 +9,7 @@ Titles enter from 0.94 scale with a small rise (bezier 0.16, 1, 0.3, 1 over 14 f
 """
 from __future__ import annotations
 
+import re
 import shutil
 import subprocess
 from pathlib import Path
@@ -21,6 +22,7 @@ TITLE_FONT = ROOT / "assets" / "fonts" / "Inter-Bold.ttf"
 LABEL_FONT = ROOT / "assets" / "fonts" / "Inter-SemiBold.ttf"
 COL = {"star": (247, 250, 252), "amber": (246, 173, 85), "dust": (170, 180, 198), "ink": (8, 10, 24)}
 LABEL = "3D ANIMATION"
+_run = subprocess.run   # bound at import: a test that swaps subprocess.run elsewhere does not reach the decoder
 
 
 def ffmpeg() -> str:
@@ -50,15 +52,22 @@ def grade(img: Image.Image, size: tuple[int, int], style: str, k: int) -> Image.
     return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
 
 
-def _enter(k: int, at: int, n: int = 14) -> float:
-    p = min(1.0, max(0.0, (k - at) / n))
+def _curve(p: float, c=(0.16, 1, 0.3, 1)) -> float:
+    p = min(1.0, max(0.0, p))
     lo, hi = 0.0, 1.0
     for _ in range(30):
         m = (lo + hi) / 2
-        x = 3 * 0.16 * m * (1 - m) ** 2 + 3 * 0.3 * m * m * (1 - m) + m ** 3
+        x = 3 * c[0] * m * (1 - m) ** 2 + 3 * c[2] * m * m * (1 - m) + m ** 3
         lo, hi = (m, hi) if x < p else (lo, m)
     t = (lo + hi) / 2
-    return 3 * t * (1 - t) ** 2 + 3 * t * t * (1 - t) + t ** 3
+    return 3 * c[1] * t * (1 - t) ** 2 + 3 * c[3] * t * t * (1 - t) + t ** 3
+
+
+ENTER, EXIT, LAND = (0.16, 1, 0.3, 1), (0.6, 0, 0.9, 0.35), (0.55, 0, 0.2, 1.12)
+
+
+def _enter(k: int, at: int, n: int = 14) -> float:
+    return _curve((k - at) / n, ENTER) if k >= at else 0.0
 
 
 def _fit(text: str, size: int, max_w: int) -> ImageFont.FreeTypeFont:
@@ -69,49 +78,145 @@ def _fit(text: str, size: int, max_w: int) -> ImageFont.FreeTypeFont:
         size = int(size * 0.92)
 
 
-def text_layers(size: tuple[int, int], props: dict) -> list:
-    """Title + sub as ready RGBA images: [(img, centre_y, enter_frame)]."""
-    w, h = size
-    style = props.get("style", "realistic")
-    portrait = h > w
-    ty = 0.19 if portrait else 0.16
-    lines = [(props.get("title", ""), ty, 0.062 if portrait else 0.09,
-              "amber" if props.get("accent") == "amber" else "star", 3),
-             (props.get("sub", ""), ty + (0.055 if portrait else 0.085), 0.026 if portrait else 0.04,
-              "dust" if style != "toon" else "star", 7)]
-    out = []
-    for text, rel_y, rel_size, color, at in lines:
-        if not text:
-            continue
-        f = _fit(text, round(h * rel_size), round(w * 0.86))
-        b = f.getbbox(text)
-        tw, th = b[2] - b[0], b[3] - b[1]
-        pad = round(th * 0.8)
-        img = Image.new("RGBA", (tw + 2 * pad, th + 2 * pad), (0, 0, 0, 0))
-        d = ImageDraw.Draw(img)
-        stroke = max(2, round(th * (0.12 if style == "toon" else 0.05)))
-        d.text((pad - b[0], pad - b[1]), text, font=f, fill=COL[color] + (255,), stroke_width=stroke,
-               stroke_fill=COL["ink"] + (255 if style == "toon" else 150,))
-        if style in ("realistic", "neon"):   # soft glow behind the letters
-            glow = img.split()[3].filter(ImageFilter.GaussianBlur(th * 0.25))
-            g = Image.new("RGBA", img.size, COL[color] + (0,))
-            g.putalpha(glow.point(lambda v: int(v * 0.55)))
-            img = Image.alpha_composite(g, img)
-        out.append((img, round(h * rel_y), at))
-    return out
+NUM = re.compile(r"^(\d[\d,]*(?:\.\d+)?)(.*)$")
 
 
-def finish(frame: Image.Image, k: int, texts: list, label: str = LABEL) -> Image.Image:
+def _count(word: str, q: float) -> str:
+    """The number of a word counted up to its value (q 0->1, the landing curve may overshoot: clamp)."""
+    m = NUM.match(word)
+    if not m:
+        return word
+    tok, rest = m.group(1), m.group(2)
+    v = float(tok.replace(",", ""))
+    dec = len(tok.split(".")[1]) if "." in tok else 0
+    x = v * min(1.0, max(0.0, q))
+    txt = f"{x:,.{dec}f}" if "," in tok else f"{x:.{dec}f}"
+    return txt + rest
+
+
+def _word_img(text, f, color, style):
+    b = f.getbbox(text)
+    tw, th = b[2] - b[0], max(1, b[3] - b[1])
+    pad = round(f.size * 0.45)
+    img = Image.new("RGBA", (tw + 2 * pad, f.size + 2 * pad), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    stroke = max(2, round(f.size * (0.09 if style == "toon" else 0.035)))
+    d.text((pad - b[0], pad), text, font=f, fill=COL[color] + (255,), stroke_width=stroke,
+           stroke_fill=COL["ink"] + (255 if style == "toon" else 150,))
+    if style in ("realistic", "neon"):   # soft glow behind the letters
+        glow = img.split()[3].filter(ImageFilter.GaussianBlur(f.size * 0.18))
+        g = Image.new("RGBA", img.size, COL[color] + (0,))
+        g.putalpha(glow.point(lambda v: int(v * 0.55)))
+        img = Image.alpha_composite(g, img)
+    return img
+
+
+class Titles:
+    """Kinetic title: the words land one after the other (3 frames apart, 0.94 -> 1 with a small rise), a leading
+    number counts up to its value with the landing curve (the one hero moment of the scene), the accent colour goes
+    on the number only; the sub line follows 4 frames after the last word. Everything holds still while it is read
+    and leaves fast in the last frames (exit curve, 60% of the entry time)."""
+
+    def __init__(self, size, props):
+        self.w, self.h = size
+        self.style = props.get("style", "realistic")
+        portrait = self.h > self.w
+        self.ty = round(self.h * (0.19 if portrait else 0.16))
+        self.sy = round(self.h * ((0.19 + 0.055) if portrait else (0.16 + 0.085)))
+        title = props.get("title", "")
+        self.words = title.split()
+        self.f = _fit(title, round(self.h * (0.062 if portrait else 0.09)), round(self.w * 0.86)) if title else None
+        self.sub = props.get("sub", "")
+        self.fs = _fit(self.sub, round(self.h * (0.026 if portrait else 0.04)), round(self.w * 0.8)) if self.sub else None
+        self.accent = props.get("accent") == "amber"
+        self.total = int(props.get("frames", 90))
+        self.count = bool(self.words) and bool(NUM.match(self.words[0])) and self.accent
+        self.cache = {}
+        if self.f:
+            space = self.f.getlength(" ")
+            widths = [self.f.getlength(wd) for wd in self.words]
+            x = (self.w - (sum(widths) + space * (len(widths) - 1))) / 2
+            self.xs = []
+            for wd in widths:
+                self.xs.append(x + wd / 2)
+                x += wd + space
+        self.sub_at = 3 + 3 * len(self.words) + 4
+
+    def color(self, k):
+        return "amber" if self.accent and k == 0 else "star"
+
+    def img(self, k, text):
+        key = (k, text)
+        if key not in self.cache:
+            self.cache[key] = _word_img(text, self.f, self.color(k), self.style)
+        return self.cache[key]
+
+    def draw(self, out: Image.Image, fr: int):
+        leave = _curve((fr - (self.total - 8)) / 8, EXIT) if fr >= self.total - 8 else 0.0
+        if self.f:
+            for k, wd in enumerate(self.words):
+                at = 3 + 3 * k
+                q = _enter(fr, at)
+                if q <= 0:
+                    continue
+                text = _count(wd, _curve((fr - at) / 20, LAND)) if (k == 0 and self.count) else wd
+                self._paste(out, self.img(k, text), self.xs[k], self.ty, q, leave)
+        if self.fs:
+            q = _enter(fr, self.sub_at)
+            if q > 0:
+                if ("sub", self.sub) not in self.cache:
+                    self.cache[("sub", self.sub)] = _word_img(self.sub, self.fs, "dust" if self.style != "toon" else "star",
+                                                              self.style)
+                self._paste(out, self.cache[("sub", self.sub)], self.w / 2, self.sy, q, leave)
+
+    def _paste(self, out, img, cx, cy, q, leave):
+        s = 0.94 + 0.06 * q
+        t = img.resize((max(1, round(img.width * s)), max(1, round(img.height * s))), Image.BILINEAR)
+        a = min(1.0, q * 1.4) * (1 - leave)
+        if a <= 0.01:
+            return
+        t.putalpha(t.split()[3].point(lambda v: int(v * a)))
+        dy = round(self.h * (0.02 * (1 - q) - 0.015 * leave))
+        out.alpha_composite(t, (round(cx - t.width / 2), round(cy + dy - t.height / 2)))
+
+
+def callout(out: Image.Image, fr: int, track: list, start: int, total: int, style: str, label_y: int):
+    """A ring that follows the subject on screen (tracked from Blender), drawn on clockwise, then a thin leader line
+    from the ring up towards the title: the callout of an explainer, locked to the 3D object."""
+    if not track or fr >= len(track):
+        return
+    w, h = out.size
+    x, y, r = track[fr]
+    if r <= 0 or not (0.08 < x < 0.92 and 0.25 < y < 0.95) or not 0.03 < r < 0.36:
+        return
+    leave = _curve((fr - (total - 8)) / 8, EXIT) if fr >= total - 8 else 0.0
+    q = _enter(fr, start, 16)
+    if q <= 0 or leave >= 1:
+        return
+    col = COL["amber"] if style != "neon" else (79, 209, 197)
+    a = int(255 * (1 - leave) * 0.9)
+    layer = Image.new("RGBA", out.size, (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    cx, cy, rr = x * w, y * h, r * w * 1.14
+    lw = max(2, round(w * 0.0032))
+    d.arc((cx - rr, cy - rr, cx + rr, cy + rr), -90, -90 + 360 * q, fill=col + (a,), width=lw)
+    ql = _enter(fr, start + 10, 12)
+    if ql > 0:   # leader: from the top of the ring towards the title, drawn on upwards
+        y0, y1 = cy - rr, label_y + h * 0.03
+        if y0 - y1 > h * 0.04:
+            d.line((cx, y0, cx, y0 - (y0 - y1) * ql), fill=col + (a,), width=lw)
+            d.ellipse((cx - lw * 2, y0 - lw * 2, cx + lw * 2, y0 + lw * 2), fill=col + (a,))
+    out.alpha_composite(layer)
+
+
+def finish(frame: Image.Image, k: int, titles: "Titles | None", label: str = LABEL, track=None,
+           style: str = "realistic") -> Image.Image:
     out = frame.convert("RGBA")
     w, h = out.size
-    for timg, cy, at in texts:
-        q = _enter(k, at)
-        if q <= 0:
-            continue
-        s = 0.94 + 0.06 * q
-        t = timg.resize((max(1, round(timg.width * s)), max(1, round(timg.height * s))), Image.BILINEAR)
-        t.putalpha(t.split()[3].point(lambda v: int(v * min(1.0, q * 1.4))))
-        out.alpha_composite(t, ((w - t.width) // 2, cy + round(h * 0.02 * (1 - q)) - t.height // 2))
+    if track and titles is not None:
+        callout(out, k, track, titles.sub_at + 2, titles.total, style, titles.sy)
+    if titles is not None:
+        titles.draw(out, k)
     out = out.convert("RGB")
     if label:
         d = ImageDraw.Draw(out)
@@ -127,7 +232,7 @@ def finish(frame: Image.Image, k: int, texts: list, label: str = LABEL) -> Image
 
 def read_frames(path: Path, size: tuple[int, int]) -> list[np.ndarray]:
     w, h = size
-    r = subprocess.run([ffmpeg(), "-loglevel", "error", "-i", str(path), "-vf", f"scale={w}:{h}", "-f", "rawvideo",
+    r = _run([ffmpeg(), "-nostdin", "-loglevel", "error", "-i", str(path), "-vf", f"scale={w}:{h}", "-f", "rawvideo",
                         "-pix_fmt", "rgb24", "-"], capture_output=True, timeout=300, check=True)
     n = len(r.stdout) // (w * h * 3)
     return [np.frombuffer(r.stdout, np.uint8, w * h * 3, i * w * h * 3).reshape(h, w, 3) for i in range(n)]
@@ -151,16 +256,27 @@ def remap(frames: list[np.ndarray], n: int) -> list[np.ndarray]:
     return out
 
 
-def compose(raw: Path, out: Path, props: dict) -> None:
+def remap_track(track: list, n: int) -> list:
+    m = len(track)
+    if not m:
+        return []
+    return [track[min(m - 1, round(i * (m - 1) / max(1, n - 1)))] for i in range(n)]
+
+
+def compose(raw: Path, out: Path, props: dict, track: list | None = None) -> None:
     size = (int(props.get("width", 1080)), int(props.get("height", 1920)))
-    frames = remap(read_frames(raw, size), int(props.get("frames", 90)))
-    texts = text_layers(size, props)
+    n = int(props.get("frames", 90))
+    frames = remap(read_frames(raw, size), n)
+    titles = Titles(size, {**props, "frames": n}) if (props.get("title") or props.get("sub")) else None
+    trk = remap_track(track or [], n)
     p = subprocess.Popen([ffmpeg(), "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s",
                           f"{size[0]}x{size[1]}", "-r", str(props.get("fps", 30)), "-i", "-", "-c:v", "libx264", "-crf",
-                          "16", "-preset", "medium", "-pix_fmt", "yuv420p", str(out)], stdin=subprocess.PIPE)
+                          "16", "-preset", "medium", "-pix_fmt", "yuv420p", str(out)], stdin=subprocess.PIPE,
+                         stdout=subprocess.DEVNULL)
     try:
         for k, fr in enumerate(frames):
-            p.stdin.write(np.asarray(finish(Image.fromarray(fr), k, texts, props.get("label", LABEL))).tobytes())
+            img = finish(Image.fromarray(fr), k, titles, props.get("label", LABEL), trk, props.get("style", "realistic"))
+            p.stdin.write(np.asarray(img).tobytes())
     finally:
         p.stdin.close()
         p.wait(timeout=300)

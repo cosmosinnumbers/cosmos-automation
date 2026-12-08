@@ -702,7 +702,9 @@ def motion_plan(script: dict, video: Path, assets: dict, shots: list[dict], timi
     fx = {str(j["k"]): {"type": "fx", "file": j["out"], "effect": j["effect"]} for j in jobs if j["k"] >= 0 and j["out"] in done}
     events = list(p["events"]) if done else [e for e in p["events"] if e[1] in ("glitch", "whoosh", "impact")]
     if done:
-        director.record(vid, "long", sorted({j["effect"] for j in jobs if j["out"] in done} | set(p["transitions"].values())))
+        director.record(vid, "long", sorted({j["effect"] for j in jobs if j["out"] in done} | set(p["transitions"].values())
+                                            | {f"b3d:{j['props'].get('style')}" for j in jobs
+                                               if j["out"] in done and j["effect"].startswith("b3d_")}))
     save_json(build / "motion_plan.json", {"events": events, "fx": fx, "transitions": p["transitions"]})
     hook = VideoReader(Path(hook_out), W, H, 0.0, grade=False) if hook_out in done else None
     return {"fx": fx, "transitions": {str(k): v for k, v in p["transitions"].items()}, "hook": hook,

@@ -58,6 +58,11 @@ jobs:
           TYPESAFE_API_KEY: ${{ secrets.TYPESAFE_API_KEY }}
           JEV_ENABLED: ${{ vars.JEV_ENABLED }}
         run: python tools/variants.py run
+      # 3D scenes (Blender, owner 08/12/2026): Shorts with / without a 3D scene and per look -> config/b3d-weights.json
+      # (how often the director uses a 3D scene, which look it prefers) + reports/b3d-<date>.md
+      - name: Learn from the 3D scenes
+        continue-on-error: true
+        run: python motion3d/library.py learn
       # Sales funnel of the last 7 days in one page (sales review 13/11/2026): reports/funnel.md
       - name: Sales funnel
         continue-on-error: true
@@ -70,6 +75,7 @@ jobs:
           git add reports/apprendimento-canali-*.md 2>/dev/null || true
           git add reports/funnel.md 2>/dev/null || true
           git add config/variants-state.json config/visual-cache.json reports/varianti-*.md logs/jev-log.jsonl 2>/dev/null || true
+          git add config/b3d-weights.json reports/b3d-*.md 2>/dev/null || true
           [ -f queues/ideas.json ] && git add queues/ideas.json
           git diff --cached --quiet && exit 0
           git commit -q -m "metrics: daily snapshot $(date +%F)"

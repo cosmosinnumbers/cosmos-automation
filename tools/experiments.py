@@ -159,15 +159,19 @@ def plan(today: date, evergreen: bool = False, seed: str | None = None, hot: boo
         todo = [i for i in ideas if not i.get("used") and i.get("format") in allowed]
         if todo:
             i = sorted(todo, key=lambda i: (-i.get("priority", 0), i.get("created", "")))[0]
-            out.update(format=i["format"], topic=i.get("hint", ""), source="replica", why=f"seguito di {i.get('from')}", idea=i["id"])
+            out.update(format=i["format"], topic=i.get("hint", ""), source="variante" if str(i["id"]).startswith("vv-") else "replica",
+                       why=f"{'variante visual' if str(i['id']).startswith('vv-') else 'seguito'} di {i.get('from')}", idea=i["id"])
+            if i.get("hook") in lib["hooks"]:   # a visual variant (tools/variants.py) fixes its own hook too
+                out.update(hook=i["hook"], hook_why=f"hook scelto per la variante ({i.get('picked_by', '')})")
     # 3. Thompson sampling with the trend bonus
     if "format" not in out:
         f, why = thompson(allowed, fstate, trend_bonus(trends, "formats"), rng, losers)
         out.update(format=f, why=why)
         if f == "audience_question":
             out["topic"] = "Answer this real question from viewers: " + rng.choice(questions)
-    h, hwhy = thompson(list(lib["hooks"]), hstate, trend_bonus(trends, "hooks"), rng, set())
-    out.update(hook=h, hook_why=hwhy)
+    if "hook" not in out:
+        h, hwhy = thompson(list(lib["hooks"]), hstate, trend_bonus(trends, "hooks"), rng, set())
+        out.update(hook=h, hook_why=hwhy)
     return out
 
 

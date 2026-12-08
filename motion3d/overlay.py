@@ -47,9 +47,17 @@ def grade(img: Image.Image, size: tuple[int, int], style: str, k: int) -> Image.
     yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
     r = np.sqrt(((xx - w / 2) / (w / 2)) ** 2 + ((yy - h / 2) / (h / 2)) ** 2)
     a *= (1 - 0.28 * np.clip(r - 0.55, 0, 1) ** 1.6)[..., None]
-    if style != "toon":   # moving film grain, light (flat cartoon colours stay clean)
-        a += np.random.default_rng(k).normal(0, 255 * 0.035, (h, w, 1))
+    # film grain is added per video in finish(): baked in, it made library clips 60+ MB (noise does not compress)
     return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
+
+
+def grain(img: Image.Image, k: int, style: str) -> Image.Image:
+    """Moving film grain, light (flat cartoon colours stay clean)."""
+    if style == "toon":
+        return img
+    a = np.asarray(img).astype(np.int16)
+    n = np.random.default_rng(k).normal(0, 255 * 0.035, (a.shape[0], a.shape[1], 1)).astype(np.int16)
+    return Image.fromarray(np.clip(a + n, 0, 255).astype(np.uint8))
 
 
 def _curve(p: float, c=(0.16, 1, 0.3, 1)) -> float:
@@ -217,7 +225,7 @@ def finish(frame: Image.Image, k: int, titles: "Titles | None", label: str = LAB
         callout(out, k, track, titles.sub_at + 2, titles.total, style, titles.sy)
     if titles is not None:
         titles.draw(out, k)
-    out = out.convert("RGB")
+    out = grain(out.convert("RGB"), k, style)
     if label:
         d = ImageDraw.Draw(out)
         fs = max(14, round(w * 0.022))

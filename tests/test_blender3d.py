@@ -143,3 +143,9 @@ def test_learn(tmp_path, monkeypatch):
 def test_count_up():
     assert overlay._count("1,321", 0.0) == "0" and overlay._count("1,321", 1.0) == "1,321"
     assert overlay._count("4.2", 0.5) == "2.1" and overlay._count("EARTHS", 0.3) == "EARTHS"
+
+
+def test_falls_back_to_planet_while_library_fills(tmp_path, monkeypatch):
+    _lib(tmp_path, monkeypatch, [clip("planet", "mars", style="toon")])
+    got = blender3d.available("Mars has the tallest volcano in the solar system.")   # orbits scene not rendered yet
+    assert got == {"scene": "planet", "body": "mars", "bodies": []}

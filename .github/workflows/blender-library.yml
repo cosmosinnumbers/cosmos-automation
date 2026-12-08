@@ -1,0 +1,87 @@
+# 3D clip library made with Blender (owner 08/12/2026: "integriamo Blender per animazioni, camera, angolazioni,
+# cartoni di vari stili, realistico"). GitHub runners have no GPU: Cycles on CPU needs ~4 min per 4 s clip, too slow
+# for the daily Short. So this workflow renders clips WITHOUT text a few at a time (motion3d/library.py plan: every
+# planet / scale comparison / solar system / galaxy / light-year trip in 4 looks and 6 camera moves, vertical first,
+# then 16:9 for the long videos), uploads them to the release "b3d-library" and lists them in config/b3d-library.json.
+# The daily builds only download a clip and draw the sentence's title on it (video/ytf/blender3d.py): seconds.
+# Twice a day until the library is full (260 clips), then it stops by itself (plan returns nothing).
+# Off switch: repository variable B3D_LIBRARY_ENABLED=false (B3D_ENABLED=false turns the 3D scenes off in the videos).
+name: blender-library
+
+on:
+  schedule:
+    - cron: "15 1 * * *"    # 02:15 Italian time (winter), far from the Short builds
+    - cron: "15 12 * * *"   # 13:15
+  workflow_dispatch:
+    inputs:
+      n:
+        description: "How many clips to render"
+        type: string
+        default: "10"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: blender-library
+  cancel-in-progress: false
+
+jobs:
+  render:
+    if: vars.B3D_LIBRARY_ENABLED != 'false'
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    env:
+      TZ: Europe/Rome
+      PYTHONIOENCODING: utf-8
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+        with: {ref: "${{ github.ref }}"}
+      - name: Anything left to render?
+        id: todo
+        run: |
+          n=$(python3 motion3d/library.py plan --n 1 | python3 -c "import json,sys;print(len(json.load(sys.stdin)))")
+          echo "n=$n" >> "$GITHUB_OUTPUT"; echo "clips still to plan: $n"
+      - uses: actions/setup-python@v7
+        if: steps.todo.outputs.n != '0'
+        with:
+          python-version: "3.13"   # bpy 5.x wheels are built for Python 3.13
+          cache: pip
+      - name: Blender as a Python module
+        if: steps.todo.outputs.n != '0'
+        run: pip install -q bpy numpy pillow imageio-ffmpeg requests
+      - name: Render
+        if: steps.todo.outputs.n != '0'
+        run: python motion3d/library.py build --n "${{ inputs.n || '10' }}" --budget 55
+      - name: Upload to the release and update the index
+        if: steps.todo.outputs.n != '0'
+        run: |
+          ls build/b3d/*.mp4 >/dev/null 2>&1 || { echo "nothing rendered"; exit 0; }
+          gh release view b3d-library >/dev/null 2>&1 || gh release create b3d-library --title "3D clip library (Blender)" \
+            --notes "Clips without text rendered by blender-library.yml, used by video/ytf/blender3d.py. Do not delete." --latest=false
+          gh release upload b3d-library build/b3d/*.mp4 --clobber
+          python motion3d/library.py index
+          git config user.name "cosmos-bot"
+          git config user.email "cosmos-bot@users.noreply.github.com"
+          git add config/b3d-library.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m "b3d: $(ls build/b3d/*.mp4 | wc -l) clips in the 3D library"
+          bash tools/git_sync.sh
+      - name: Contact sheet of this run (artifact, for a look)
+        if: steps.todo.outputs.n != '0'
+        continue-on-error: true
+        run: |
+          python - <<'PY'
+          import glob, subprocess, imageio_ffmpeg
+          ff = imageio_ffmpeg.get_ffmpeg_exe()
+          for f in glob.glob("build/b3d/*.mp4"):
+              subprocess.run([ff, "-loglevel", "error", "-y", "-sseof", "-1", "-i", f, "-frames:v", "1", "-vf", "scale=360:-2", f[:-4] + ".jpg"])
+          PY
+      - uses: actions/upload-artifact@v7
+        if: steps.todo.outputs.n != '0'
+        continue-on-error: true
+        with:
+          name: b3d-stills
+          path: build/b3d/*.jpg
+          retention-days: 14

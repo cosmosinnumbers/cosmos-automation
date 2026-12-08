@@ -36,7 +36,9 @@ DEFAULT_FRAMES = {"orbit": 54, "vertigo": 75, "zoomthrough": 10, "headlines": 90
                   # rapid flash-cut montage
                   "katanatype": 75, "impactframe": 66, "lightsweep": 84, "flashcuts": 75,
                   # 16 (15/11/2026): "N times heavier than the Sun" as a pile of dots
-                  "scalecompare": 90}
+                  "scalecompare": 90,
+                  # 08/12/2026: 3D scenes from the Blender library (video/ytf/blender3d.py), no Remotion needed
+                  "b3d_planet": 90, "b3d_scale": 90, "b3d_orbits": 90, "b3d_galaxy": 90, "b3d_warp": 90}
 EFFECTS = tuple(DEFAULT_FRAMES)
 
 
@@ -48,7 +50,22 @@ def available() -> bool:
 
 def render_jobs(jobs: list[dict], workdir: Path, timeout: int = 1500) -> dict[str, bool]:
     """jobs: [{effect, out, props}] (props carry width/height/fps/frames). Returns {out: True} for the ones that
-    rendered. Never raises."""
+    rendered. Never raises. b3d_* jobs (3D scenes) are finished by blender3d from the clip library, without Node."""
+    b3d = [j for j in jobs if j["effect"].startswith("b3d_")]
+    jobs = [j for j in jobs if not j["effect"].startswith("b3d_")]
+    done3d = {}
+    if b3d:
+        try:
+            import blender3d
+            done3d = blender3d.render_jobs(b3d)
+        except Exception as e:  # noqa: BLE001 - footage stays
+            print("  b3d: failed", type(e).__name__, e)
+    if not jobs:
+        return done3d
+    return {**_render_remotion(jobs, workdir, timeout), **done3d}
+
+
+def _render_remotion(jobs: list[dict], workdir: Path, timeout: int) -> dict[str, bool]:
     if not jobs or not available():
         if jobs:
             print("  motion: Remotion not available, effects skipped")

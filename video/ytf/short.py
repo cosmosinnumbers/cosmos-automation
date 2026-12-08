@@ -348,7 +348,9 @@ def main():
         events = [e for e in events if e[1] in ("glitch", "whoosh", "impact")]
     if inserts and "--dry-run" not in sys.argv:
         director.record(spec.get("id", sd.name), "short",
-                        [i["effect"] for i in inserts] + sorted({e for _, e in plan["transitions"]}))
+                        [i["effect"] for i in inserts] + sorted({e for _, e in plan["transitions"]})
+                        + [f"{k}:{i['props'][v]}" for i in inserts if i["effect"].startswith("b3d_")
+                           for k, v in (("b3d", "style"), ("cam", "camera"))])
     save_json(build / "motion_plan.json", {"inserts": [{k: v for k, v in i.items() if k != "props"} for i in inserts],
                                            "transitions": plan["transitions"], "tail": tail, "events": events})
     total = dur + tail

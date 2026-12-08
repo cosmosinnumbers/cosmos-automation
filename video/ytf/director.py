@@ -21,6 +21,12 @@ Katana kit (owner 06/11/2026: "the motion graphics of Higgsfield Katana in my vi
   15 Flash Cuts    the second big-picture line (after Pullback): rapid-fire montage of our own stills
   whip / dither    two more live-frame transitions at the cuts, rotating with Zoom-through and Glitch
 
+3D scenes made with Blender (owner 08/12/2026), video/ytf/blender3d.py + motion3d/:
+  b3d_planet / b3d_scale / b3d_orbits / b3d_galaxy / b3d_warp   a sentence about a planet, two bodies compared, the
+  solar system, a galaxy or a trip across light-years, when the clip library has that scene: one per Short (taken
+  with the learned probability use_p so the 3D effect stays measured), one per ~90 s of a long video. Look chosen
+  by learned weight x Jev fit x rotation; the title is the sentence's own number or body name.
+
 Rotation (owner 02/12/2026: "use all the animations, not only 5, rotate them so it is never monotonous"): every
 slot above has a pool of effects that do the same job (POOLS). Rotation picks, for each slot, the effect used least
 in this video and in the last videos (logs/fx-history.jsonl, written after every render), ties broken by the video
@@ -282,6 +288,10 @@ TRANS_LEAD = {"glitch": 4 / FPS, "dither": 4 / FPS, "whip": 5 / FPS, "zoomthroug
 
 # ---------- sound events of each effect (seconds from the start of the effect) ----------
 def effect_sounds(effect: str, dur: float, props: dict) -> list[tuple[float, str]]:
+    if effect == "b3d_warp":
+        return [(0.0, "riser"), (min(dur * 0.8, dur - 0.3), "impact"), (min(dur * 0.8, dur - 0.3) + 0.05, "shimmer")]
+    if effect.startswith("b3d_"):   # the camera move lands, the title pops in
+        return [(0.0, "whoosh"), (3 / FPS, "pop"), (min(0.9, dur * 0.4), "shimmer")]
     if effect == "katanatype":
         acc = {str(a).upper().strip(".,!?") for a in props.get("accent", [])}
         hot = lambda w: w.upper().strip(".,!?;:") in acc or any(c.isdigit() for c in w)   # noqa: E731
@@ -336,6 +346,34 @@ def effect_sounds(effect: str, dur: float, props: dict) -> list[tuple[float, str
 
 
 # ---------- Shorts ----------
+def b3d_insert(text: str, orient: str, rot: "Rotation", vid: str = "") -> tuple[str, dict] | None:
+    """(effect, props) of the 3D scene for this sentence, or None (no scene type fits / no clip in the library)."""
+    try:
+        import blender3d
+    except ImportError:
+        return None
+    want = blender3d.available(text, orient)
+    if not want:
+        return None
+    clip = blender3d.choose(want, text, orient, recent=rot.recent, vid=vid)
+    if not clip:
+        return None
+    info = number_info(text)
+    name = {"galaxy": (re.search(r"milky way|andromeda", text, re.I) or [""])[0],
+            "orbits": "solar system" if "solar system" in text.lower() else want["body"],
+            "scale": " vs ".join(want["bodies"]), "warp": want["body"]}.get(want["scene"], want["body"])
+    name = (name or "").upper()
+    if info and not trivial(info):
+        title, sub, accent = info["display"], name.title() if name else info.get("sub", ""), "amber"
+    else:
+        title, sub, accent = name, "", ""
+    if not title:
+        return None
+    rot.used[f"b3d:{clip['style']}"] += 1
+    return f"b3d_{want['scene']}", {"clip": clip["key"], "title": title, "sub": sub, "accent": accent,
+                                     "style": clip["style"], "camera": clip.get("camera", "")}
+
+
 def trivial(info: dict) -> bool:
     """A bare "1" or "0" with no unit: nothing to count up to (a dashboard of "1" looks broken)."""
     return info["value"] < 2 and not info["decimals"] and not info["suffix"].strip() and "from" not in info
@@ -378,6 +416,29 @@ def plan_short(spec: dict, timings: dict, brand: str = "cosmos", n_cuts: int = 0
                     add(eff, t0, t1, number_props(eff, info, agency(src) + " data"))
                 used.add(i)
                 break
+    # 3D scene (Blender library, 08/12/2026): the first sentence that one of the 5 scenes can show, with the
+    # learned probability (both arms measured by the learning loop)
+    try:
+        import blender3d
+        use3d = blender3d.enabled() and (zlib.crc32(f"{rot.vid}:3d".encode()) % 1000) / 1000 < blender3d.use_probability()
+    except ImportError:
+        use3d = False
+    for i, s in enumerate(sents) if use3d else ():
+        if i in used or s["start"] < 3 or s["end"] > dur - 3.5:
+            continue
+        # start with the sentence, or a little later if the scene before is still too close
+        t0 = next((s["start"] + 0.05 + k * 0.25 for k in range(7)
+                   if s["start"] + 0.05 + k * 0.25 < s["end"] - 1.0
+                   and min(s["start"] + 3.05 + k * 0.25, dur - 3.5) - (s["start"] + 0.05 + k * 0.25) >= 2.2
+                   and free(s["start"] + 0.05 + k * 0.25, min(s["start"] + 3.05 + k * 0.25, dur - 3.5))), None)
+        if t0 is None:
+            continue
+        t1 = min(t0 + 3.0, dur - 3.5)
+        got = b3d_insert(s["text"], "p", rot, rot.vid)
+        if got:
+            add(got[0], t0, t1, got[1])
+            used.add(i)
+            break
     # middle: one or two scenes, by content
     for i, s in enumerate(sents):
         if i in used or s["start"] < 4 or s["end"] > dur - 3.5 or len(inserts) >= 4:
@@ -480,7 +541,7 @@ def plan_long(script: dict, shots: list[dict], timings: dict, brand: str = "cosm
     say = {}
     for seg in script.get("segments", []):
         say[seg["id"]] = seg.get("narration", "")
-    counters = chapters = pullbacks = shocks = kinetics = 0
+    counters = chapters = pullbacks = shocks = kinetics = b3d_n = 0
     mid_done = False
     shown = script.get("chapters", True) is not False   # owner 03/11/2026: no chapters for the viewer
     for i, sh in enumerate(shots):
@@ -552,6 +613,11 @@ def plan_long(script: dict, shots: list[dict], timings: dict, brand: str = "cosm
             eff = rot.pick(POOLS["big"])
             pick = (eff, {"text": _short_title(text.split(".")[0], 46 if eff == "pullback" else 28)})
             pullbacks += 1
+        elif kind in ("image", "video") and 2.4 <= d <= 7.5 and b3d_n < max(1, int(dur // 90)):
+            got = b3d_insert(text.split(".")[0] if len(text) > 200 else text, "l", rot, rot.vid)
+            if got:
+                pick = got
+                b3d_n += 1
         if pick:
             fx[i] = {"effect": pick[0], "props": pick[1], "src": v.get("src")}
             last = t0

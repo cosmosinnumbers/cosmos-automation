@@ -93,3 +93,7 @@ suono al posto della musica generata. YouTube prende sempre e solo il file princ
     python video/ytf/short.py <cartella_short> --reuse-voice
 Anteprima delle scene: `cd motion && npx remotion studio src/index.jsx` (serve `@remotion/cli`).
 Licenza Remotion: gratuita per persone singole e aziende fino a 3 dipendenti.
+
+## Scene 3D con Blender (08/12/2026)
+Cinque scene 3D (pianeta, scala reale, orbite, galassia, salto in anni luce), 6 movimenti di camera e 4 look
+(realistico, cartone, plastilina, neon) da una libreria di clip pre-renderizzate: vedi `docs/blender-3d.md`.

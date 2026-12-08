@@ -118,7 +118,7 @@ def galaxy(p: dict):
     n_arm, n_bulge, arms = 60000, 14000, 2 + int(rng.integers(0, 3))
     t = rng.uniform(0.05, 1.0, n_arm) ** 0.8
     arm = rng.integers(0, arms, n_arm)
-    theta = t * 3.6 * math.pi + arm * 2 * math.pi / arms + rng.normal(0, 0.16, n_arm)
+    theta = t * 2.4 * math.pi + arm * 2 * math.pi / arms + rng.normal(0, 0.32, n_arm) * (0.6 + t)
     rad = t * 6.0 + rng.normal(0, 0.18, n_arm)
     xa, ya = rad * np.cos(theta), rad * np.sin(theta)
     za = rng.normal(0, 0.12, n_arm) * (1.2 - t)
@@ -189,7 +189,7 @@ def warp(p: dict):
     # stars in a long tube ahead of the camera, as thin boxes along Y (the travel axis)
     ang = rng.uniform(0, 2 * math.pi, n)
     rad = rng.uniform(0.6, 9.0, n)
-    ys = rng.uniform(0, 400, n)
+    ys = rng.uniform(0, 560, n)   # the tube goes past the arrival: the frame never empties
     me = bpy.data.meshes.new("streaks")
     verts, faces = [], []
     w = 0.007
@@ -208,6 +208,8 @@ def warp(p: dict):
     dest = p.get("body", "")
     if dest:
         L.body(dest, style, 6.0, (0, 470, 0), seed, frames=frames)
+    else:   # no destination body: we arrive at a star
+        L.body("sun", style, 2.2, (0, 480, 0), seed, frames=frames)
         L.sun_light(direction=(-0.7, 0.3, 0.4), style=style)
     cam = L.camera(lens=28)
     # stretch: the streak length grows (scale along Y about each star would need per-star pivots: we scale

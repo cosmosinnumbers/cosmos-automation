@@ -316,7 +316,7 @@ def planet_material(name: str, style: str, seed: int = 0):
         return m
     cols = info["cols"]
     if kind == "earth":
-        stops = [(0.0, cols[0]), (0.53, cols[0]), (0.545, cols[2]), (0.6, cols[1]), (0.75, cols[2])]
+        stops = [(0.0, cols[0]), (0.49, cols[0]), (0.505, cols[2]), (0.56, cols[1]), (0.72, cols[2])]
     else:
         stops = [(0.18 + 0.64 * i / max(1, len(cols) - 1), c) for i, c in enumerate(cols)]
     ramp = _ramp(nt, stops)
@@ -391,10 +391,10 @@ def clouds(parent, r, style):
     m, nt, out = _mat(parent.name + "_clouds")
     vec = _coords(nt)
     nz = nt.nodes.new("ShaderNodeTexNoise")
-    nz.inputs["Scale"].default_value = 4.0
-    nz.inputs["Detail"].default_value = 6
+    nz.inputs["Scale"].default_value = 7.0
+    nz.inputs["Detail"].default_value = 8
     nt.links.new(vec, nz.inputs["Vector"])
-    ramp = _ramp(nt, [(0.5, (0, 0, 0)), (0.62, (255, 255, 255))], constant=(style == "toon"))
+    ramp = _ramp(nt, [(0.54, (0, 0, 0)), (0.66, (255, 255, 255))], constant=(style == "toon"))
     nt.links.new(nz.outputs["Fac"], ramp.inputs[0])
     if style == "toon":   # flat white cartoon clouds
         d = nt.nodes.new("ShaderNodeEmission")

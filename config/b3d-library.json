@@ -1,4 +1,76 @@
 {
  "release": "b3d-library",
- "clips": []
+ "clips": [
+  {
+   "key": "planet-earth-realistic-orbit-p-15",
+   "scene": "planet",
+   "body": "earth",
+   "bodies": [],
+   "style": "realistic",
+   "camera": "orbit",
+   "orient": "p",
+   "frames": 120,
+   "seed": 15,
+   "asset": "planet-earth-realistic-orbit-p-15.mp4",
+   "rendered": "2026-12-08",
+   "s": 1085.9
+  },
+  {
+   "key": "planet-mars-toon-whip_settle-p-130",
+   "scene": "planet",
+   "body": "mars",
+   "bodies": [],
+   "style": "toon",
+   "camera": "whip_settle",
+   "orient": "p",
+   "frames": 120,
+   "seed": 130,
+   "asset": "planet-mars-toon-whip_settle-p-130.mp4",
+   "rendered": "2026-12-08",
+   "s": 703.2
+  },
+  {
+   "key": "planet-jupiter-clay-dutch_push-p-894",
+   "scene": "planet",
+   "body": "jupiter",
+   "bodies": [],
+   "style": "clay",
+   "camera": "dutch_push",
+   "orient": "p",
+   "frames": 120,
+   "seed": 894,
+   "asset": "planet-jupiter-clay-dutch_push-p-894.mp4",
+   "rendered": "2026-12-08",
+   "s": 634.1
+  },
+  {
+   "key": "planet-saturn-neon-whip_settle-p-534",
+   "scene": "planet",
+   "body": "saturn",
+   "bodies": [],
+   "style": "neon",
+   "camera": "whip_settle",
+   "orient": "p",
+   "frames": 120,
+   "seed": 534,
+   "asset": "planet-saturn-neon-whip_settle-p-534.mp4",
+   "rendered": "2026-12-08",
+   "s": 674.9
+  },
+  {
+   "key": "planet-moon-realistic-dolly_in-p-649",
+   "scene": "planet",
+   "body": "moon",
+   "bodies": [],
+   "style": "realistic",
+   "camera": "dolly_in",
+   "orient": "p",
+   "frames": 120,
+   "seed": 649,
+   "asset": "planet-moon-realistic-dolly_in-p-649.mp4",
+   "rendered": "2026-12-08",
+   "s": 808.9
+  }
+ ],
+ "updated": "2026-12-08"
 }

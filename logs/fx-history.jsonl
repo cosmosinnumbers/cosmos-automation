@@ -9,3 +9,4 @@
 {"at": 1796749570, "id": "a1208-rover-drives-28-miles", "kind": "short", "effects": ["lightsweep", "impactframe", "katanatype", "phonescreens", "typewriter", "dither", "glitch", "whip", "zoomthrough"]}
 {"at": 1796769523, "id": "b1208-perseverance-sol-1999", "kind": "short", "effects": ["charts", "flashcuts", "b3d_planet", "phonescreens", "typewriter", "dither", "glitch", "whip", "zoomthrough", "b3d:toon", "cam:whip_settle", "clip:planet-mars-toon-whip_settle-p-130"]}
 {"at": 1796777800, "id": "a1209-perseverance-sol-1764-idubi", "kind": "short", "effects": ["vertigo", "b3d_planet", "pullback", "phonescreens", "typewriter", "dither", "glitch", "whip", "zoomthrough", "b3d:toon", "cam:whip_settle", "clip:planet-mars-toon-whip_settle-p-130"]}
+{"at": 1796816363, "id": "b1209-gaia-9600-potential-planets", "kind": "short", "effects": ["lightsweep", "impactframe", "framebreak", "phonescreens", "typewriter", "dither", "glitch", "whip", "zoomthrough"]}

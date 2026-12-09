@@ -777,6 +777,20 @@
   "video_url": "media/shorts/a1206-volunteers-track-orion_story.mp4"
  },
  {
+  "ref": "car-b1205-curiosity-sol-5091",
+  "at": "2026-12-08 19:00",
+  "action": "ig-carousel",
+  "images": [
+   "https://cosmosinnumbers.github.io/media/carousels/b1205-curiosity-sol-5091/01.jpg",
+   "https://cosmosinnumbers.github.io/media/carousels/b1205-curiosity-sol-5091/02.jpg",
+   "https://cosmosinnumbers.github.io/media/carousels/b1205-curiosity-sol-5091/03.jpg",
+   "https://cosmosinnumbers.github.io/media/carousels/b1205-curiosity-sol-5091/04.jpg",
+   "https://cosmosinnumbers.github.io/media/carousels/b1205-curiosity-sol-5091/05.jpg",
+   "https://cosmosinnumbers.github.io/media/carousels/b1205-curiosity-sol-5091/06.jpg"
+  ],
+  "caption": "Curiosity Explores Mars for 5,091 Days (NASA data) Which number surprised you most?\n\nFull video on YouTube: @CosmosinNumbers (link in bio)\n📘 LOOK UP stargazing guide: link in bio\n\nData: Sols 5091-5096: The Little Camera That Could.\n\nText from our fact-checked Short, AI-assisted and checked by code against the sources. Images: NASA Image Library (public domain), credited on each slide.\n\n#space #astronomy #nasa #science #universe"
+ },
+ {
   "ref": "sf-a1206-volunteers-track-orion",
   "at": "2026-12-08 20:48",
   "action": "fb-story",
@@ -835,17 +849,29 @@
   "video_url": "media/shorts/c1208-261202-clip-h_story.mp4"
  },
  {
-  "ref": "car-b1205-curiosity-sol-5091",
-  "at": "2026-12-08 19:00",
-  "action": "ig-carousel",
-  "images": [
-   "https://cosmosinnumbers.github.io/media/carousels/b1205-curiosity-sol-5091/01.jpg",
-   "https://cosmosinnumbers.github.io/media/carousels/b1205-curiosity-sol-5091/02.jpg",
-   "https://cosmosinnumbers.github.io/media/carousels/b1205-curiosity-sol-5091/03.jpg",
-   "https://cosmosinnumbers.github.io/media/carousels/b1205-curiosity-sol-5091/04.jpg",
-   "https://cosmosinnumbers.github.io/media/carousels/b1205-curiosity-sol-5091/05.jpg",
-   "https://cosmosinnumbers.github.io/media/carousels/b1205-curiosity-sol-5091/06.jpg"
-  ],
-  "caption": "Curiosity Explores Mars for 5,091 Days (NASA data) Which number surprised you most?\n\nFull video on YouTube: @CosmosinNumbers (link in bio)\n📘 LOOK UP stargazing guide: link in bio\n\nData: Sols 5091-5096: The Little Camera That Could.\n\nText from our fact-checked Short, AI-assisted and checked by code against the sources. Images: NASA Image Library (public domain), credited on each slide.\n\n#space #astronomy #nasa #science #universe"
+  "ref": "sr-a1209-perseverance-sol-1764-idubi",
+  "at": "2026-12-11 20:48",
+  "action": "ig-reel",
+  "video_url": "media/shorts/a1209-perseverance-sol-1764-idubi.mp4",
+  "caption": "A Rover Captures 88 Images of Ancient Mars (NASA data)\n\nFull video on YouTube: @CosmosinNumbers (link in bio)\n☄️ 4 nights to the Geminid peak (Dec 13-14): up to 120 meteors an hour. When and where to look, free: link in bio\n\nSources in the YouTube description. Synthetic voice; script drafted with AI assistance and fact-checked.\n#space #astronomy #science"
+ },
+ {
+  "ref": "fr-a1209-perseverance-sol-1764-idubi",
+  "at": "2026-12-11 20:52",
+  "action": "fb-reel",
+  "video_url": "media/shorts/a1209-perseverance-sol-1764-idubi.mp4",
+  "caption": "A Rover Captures 88 Images of Ancient Mars (NASA data)\n\nFull video on YouTube: @CosmosinNumbers\n☄️ Want to see up to 120 shooting stars an hour with no telescope? 4 nights to the Geminid peak (Dec 13-14). Exactly when and where to look, free: https://gum.co/u/p5up3vuy\nThe full beginner's guide to the night sky: https://gum.co/u/5lo91i50\n\nSources in the YouTube description. Synthetic voice; script drafted with AI assistance and fact-checked.\n#space #astronomy #science"
+ },
+ {
+  "ref": "si-a1209-perseverance-sol-1764-idubi",
+  "at": "2026-12-11 20:52",
+  "action": "ig-story",
+  "video_url": "media/shorts/a1209-perseverance-sol-1764-idubi_story.mp4"
+ },
+ {
+  "ref": "sf-a1209-perseverance-sol-1764-idubi",
+  "at": "2026-12-11 20:54",
+  "action": "fb-story",
+  "video_url": "media/shorts/a1209-perseverance-sol-1764-idubi_story.mp4"
  }
 ]

@@ -70,7 +70,52 @@
    "asset": "planet-moon-realistic-dolly_in-p-649.mp4",
    "rendered": "2026-12-08",
    "s": 808.9
+  },
+  {
+   "key": "planet-sun-toon-whip_settle-p-815",
+   "scene": "planet",
+   "body": "sun",
+   "bodies": [],
+   "style": "toon",
+   "camera": "whip_settle",
+   "orient": "p",
+   "frames": 120,
+   "seed": 815,
+   "asset": "planet-sun-toon-whip_settle-p-815.mp4",
+   "rendered": "2026-12-09",
+   "s": 1210.6,
+   "track": true
+  },
+  {
+   "key": "planet-venus-clay-whip_settle-p-56",
+   "scene": "planet",
+   "body": "venus",
+   "bodies": [],
+   "style": "clay",
+   "camera": "whip_settle",
+   "orient": "p",
+   "frames": 120,
+   "seed": 56,
+   "asset": "planet-venus-clay-whip_settle-p-56.mp4",
+   "rendered": "2026-12-09",
+   "s": 1183.4,
+   "track": true
+  },
+  {
+   "key": "planet-neptune-neon-crane-p-216",
+   "scene": "planet",
+   "body": "neptune",
+   "bodies": [],
+   "style": "neon",
+   "camera": "crane",
+   "orient": "p",
+   "frames": 120,
+   "seed": 216,
+   "asset": "planet-neptune-neon-crane-p-216.mp4",
+   "rendered": "2026-12-09",
+   "s": 1225.1,
+   "track": true
   }
  ],
- "updated": "2026-12-08"
+ "updated": "2026-12-09"
 }

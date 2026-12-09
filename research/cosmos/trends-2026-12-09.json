@@ -1,0 +1,623 @@
+{
+ "videos": [
+  {
+   "id": "DZTgLBZ9Zuc",
+   "title": "NAZA | Watch the official documentary",
+   "channel": "The Guardian",
+   "published": "2026-12-07",
+   "seconds": 4674,
+   "views": 4163851,
+   "views_per_day": 2081925,
+   "engagement": 0.0309,
+   "acceleration": null,
+   "format": "other",
+   "hook": "other",
+   "theme": "other",
+   "emoji": false
+  },
+  {
+   "id": "kLsDD3MvOWY",
+   "title": "How fast does Jupiter spin? 🪐 #space #facts #astronomy",
+   "channel": "voidverse",
+   "published": "2026-12-05",
+   "seconds": 12,
+   "views": 2686368,
+   "views_per_day": 671592,
+   "engagement": 0.0002,
+   "acceleration": -0.021,
+   "format": "audience_question",
+   "hook": "question",
+   "theme": "jupiter",
+   "emoji": true
+  },
+  {
+   "id": "QsHQxRlBy6Y",
+   "title": "Something Weird is Happening Inside Earth | Dhruv Rathee",
+   "channel": "Dhruv Rathee",
+   "published": "2026-11-13",
+   "seconds": 1360,
+   "views": 17158960,
+   "views_per_day": 659960,
+   "engagement": 0.0125,
+   "acceleration": -0.036,
+   "format": "other",
+   "hook": "other",
+   "theme": "earth",
+   "emoji": false
+  },
+  {
+   "id": "qNZ0eAEoZLE",
+   "title": "When Monster Stars Swallow Our Entire Solar System 💥 #space #universe #solarballs.",
+   "channel": "THSC Prime",
+   "published": "2026-12-08",
+   "seconds": 105,
+   "views": 600240,
+   "views_per_day": 600240,
+   "engagement": 0.0228,
+   "acceleration": null,
+   "format": "other",
+   "hook": "other",
+   "theme": "galaxy",
+   "emoji": true
+  },
+  {
+   "id": "rtHfuxzvelY",
+   "title": "Real Story #facts #factshorts #shorts",
+   "channel": "Mahesh Malle",
+   "published": "2026-12-07",
+   "seconds": 72,
+   "views": 1128790,
+   "views_per_day": 564395,
+   "engagement": 0.0,
+   "acceleration": null,
+   "format": "other",
+   "hook": "other",
+   "theme": "other",
+   "emoji": false
+  },
+  {
+   "id": "eKRdjG4Cwoc",
+   "title": "Cutting the Universe in Half Until the Planck Length",
+   "channel": "Quantum Slice",
+   "published": "2026-11-25",
+   "seconds": 525,
+   "views": 7278867,
+   "views_per_day": 519919,
+   "engagement": 0.0068,
+   "acceleration": -0.046,
+   "format": "other",
+   "hook": "other",
+   "theme": "galaxy",
+   "emoji": false
+  },
+  {
+   "id": "nVRrtW7EsqY",
+   "title": "NASA Again Did the IMPOSSIBLE! 1 Light Day in Space By Humans! Astronauts HAPPY! #shorts",
+   "channel": "FactTechz",
+   "published": "2026-11-22",
+   "seconds": 52,
+   "views": 8621977,
+   "views_per_day": 507175,
+   "engagement": 0.0312,
+   "acceleration": null,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "light_speed",
+   "emoji": false
+  },
+  {
+   "id": "hadbTV6p5ik",
+   "title": "NASA Reveals First Images from The Nancy Grace Roman Space Telescope",
+   "channel": "The Space Race",
+   "published": "2026-12-08",
+   "seconds": 613,
+   "views": 426660,
+   "views_per_day": 426660,
+   "engagement": 0.0117,
+   "acceleration": null,
+   "format": "news_angle",
+   "hook": "other",
+   "theme": "telescope",
+   "emoji": false
+  },
+  {
+   "id": "8V-FvfBiIJE",
+   "title": "The TRUTH about Jupiter Incident 2011..",
+   "channel": "KreekCraft",
+   "published": "2026-11-23",
+   "seconds": 32,
+   "views": 5648797,
+   "views_per_day": 353049,
+   "engagement": 0.0168,
+   "acceleration": null,
+   "format": "myth_number",
+   "hook": "extreme_number",
+   "theme": "jupiter",
+   "emoji": false
+  },
+  {
+   "id": "uiiSWRsRI8Q",
+   "title": "The Man Who Jumped From Space😱",
+   "channel": "Seren Explains",
+   "published": "2026-11-12",
+   "seconds": 92,
+   "views": 8273354,
+   "views_per_day": 306420,
+   "engagement": 0.0156,
+   "acceleration": 0.008,
+   "format": "other",
+   "hook": "other",
+   "theme": "other",
+   "emoji": true
+  },
+  {
+   "id": "xvTcNkieLoc",
+   "title": "This Is How Astronauts Escape Zero Gravity 🤯🚀",
+   "channel": "Play Toss",
+   "published": "2026-11-30",
+   "seconds": 55,
+   "views": 1955814,
+   "views_per_day": 217312,
+   "engagement": 0.0132,
+   "acceleration": -0.093,
+   "format": "other",
+   "hook": "other",
+   "theme": "spaceflight",
+   "emoji": true
+  },
+  {
+   "id": "5icgX2jJ5uM",
+   "title": "What Would Earth Look Like Without Humans? #space #cosmicexploration #earth #facts",
+   "channel": "Cosmic science infinite",
+   "published": "2026-12-01",
+   "seconds": 23,
+   "views": 1681940,
+   "views_per_day": 210242,
+   "engagement": 0.0159,
+   "acceleration": -0.071,
+   "format": "other",
+   "hook": "question",
+   "theme": "earth",
+   "emoji": false
+  },
+  {
+   "id": "wc8IGVn_bBI",
+   "title": "제임스웹과는 또 다른 경이로움! 로먼 우주망원경, 드디어 첫 이미지 공개! NASA 생중계 하이라이트",
+   "channel": "안될과학 Unrealscience",
+   "published": "2026-12-08",
+   "seconds": 547,
+   "views": 196301,
+   "views_per_day": 196301,
+   "engagement": 0.0071,
+   "acceleration": null,
+   "format": "other",
+   "hook": "other",
+   "theme": "other",
+   "emoji": false
+  },
+  {
+   "id": "rkwTnQvIz9Y",
+   "title": "The 2011 Jupiter Incident Is Fake. What Really Hit Jupiter Isn't #shorts #jupiterincident",
+   "channel": "Outer Meridian",
+   "published": "2026-12-02",
+   "seconds": 68,
+   "views": 1204374,
+   "views_per_day": 172053,
+   "engagement": 0.0089,
+   "acceleration": null,
+   "format": "myth_number",
+   "hook": "extreme_number",
+   "theme": "jupiter",
+   "emoji": false
+  },
+  {
+   "id": "QbQRLBK2YOk",
+   "title": "What If We Launched All Earth's Trash Into Space? 🚀🌍😳 #shorts #facts",
+   "channel": "The Lake facto",
+   "published": "2026-11-28",
+   "seconds": 39,
+   "views": 1891447,
+   "views_per_day": 171949,
+   "engagement": 0.0,
+   "acceleration": -0.064,
+   "format": "other",
+   "hook": "question",
+   "theme": "earth",
+   "emoji": true
+  },
+  {
+   "id": "NiVGpee8M7s",
+   "title": "What Voyager 1 Found Beyond the Edge of Our Solar System",
+   "channel": "Astrum",
+   "published": "2026-11-18",
+   "seconds": 1885,
+   "views": 3399504,
+   "views_per_day": 161881,
+   "engagement": 0.0067,
+   "acceleration": -0.04,
+   "format": "news_angle",
+   "hook": "extreme_number",
+   "theme": "solar_system",
+   "emoji": false
+  },
+  {
+   "id": "wbDkGEufCZ8",
+   "title": "The Leaf on the Spaceship Window",
+   "channel": "Past the Blue",
+   "published": "2026-11-22",
+   "seconds": 69,
+   "views": 2729797,
+   "views_per_day": 160576,
+   "engagement": 0.0242,
+   "acceleration": -0.054,
+   "format": "other",
+   "hook": "other",
+   "theme": "other",
+   "emoji": false
+  },
+  {
+   "id": "YXbvCatmvIE",
+   "title": "6 Rare Space Events in December 2026! 😱🌌 #shorts #space #astronomy #voicekabi #december #fyp #viral",
+   "channel": "VOICEKABI",
+   "published": "2026-11-30",
+   "seconds": 37,
+   "views": 1413608,
+   "views_per_day": 157067,
+   "engagement": 0.0294,
+   "acceleration": -0.056,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "other",
+   "emoji": true
+  },
+  {
+   "id": "RrLa_4tJZGE",
+   "title": "😱 चाँद की 3 सबसे अजीब घटनाएँ! #MoonFacts #SpaceMysteries #AmazingFacts #SpaceFacts #Shorts",
+   "channel": "JayDoc",
+   "published": "2026-11-14",
+   "seconds": 69,
+   "views": 3333405,
+   "views_per_day": 133336,
+   "engagement": 0.0001,
+   "acceleration": -0.011,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "other",
+   "emoji": true
+  },
+  {
+   "id": "wls9nP1Eu1w",
+   "title": "JUPITER vs STEPHENSON 2-18 vs TON 618! 💀 / Size Comparison #space #jupiter #ton618 #universe #earth",
+   "channel": "Dark Explain",
+   "published": "2026-11-27",
+   "seconds": 29,
+   "views": 1480683,
+   "views_per_day": 123390,
+   "engagement": 0.0106,
+   "acceleration": -0.082,
+   "format": "scale_zoom",
+   "hook": "extreme_number",
+   "theme": "jupiter",
+   "emoji": true
+  },
+  {
+   "id": "_GcbCHFa_qE",
+   "title": "Voyager 1 Is Now So Far, You'd See Earth as It Was 24 Hours Ago",
+   "channel": "Bulb to Big Bang",
+   "published": "2026-11-18",
+   "seconds": 178,
+   "views": 2550033,
+   "views_per_day": 121430,
+   "engagement": 0.0295,
+   "acceleration": -0.089,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "earth",
+   "emoji": false
+  },
+  {
+   "id": "zWl2pvypUi4",
+   "title": "What happens in space without a spacesuit? | Agar… ep 2",
+   "channel": "Dev",
+   "published": "2026-11-28",
+   "seconds": 88,
+   "views": 1075146,
+   "views_per_day": 97740,
+   "engagement": 0.0313,
+   "acceleration": null,
+   "format": "survive_x",
+   "hook": "extreme_number",
+   "theme": "other",
+   "emoji": false
+  },
+  {
+   "id": "2GfvEWiy4J8",
+   "title": "Nasa crashed a spacecraft into an asteroid to veer it off course. Did it work? | BBC News",
+   "channel": "BBC News",
+   "published": "2026-11-25",
+   "seconds": 184,
+   "views": 1282964,
+   "views_per_day": 91640,
+   "engagement": 0.0039,
+   "acceleration": -0.071,
+   "format": "mission_glitch",
+   "hook": "question",
+   "theme": "small_bodies",
+   "emoji": false
+  },
+  {
+   "id": "LR91hK_smqY",
+   "title": "Someone Drilled a Hole in a Spaceship",
+   "channel": "Past the Blue",
+   "published": "2026-11-12",
+   "seconds": 71,
+   "views": 2286998,
+   "views_per_day": 84703,
+   "engagement": 0.0192,
+   "acceleration": -0.031,
+   "format": "other",
+   "hook": "other",
+   "theme": "other",
+   "emoji": false
+  },
+  {
+   "id": "d4wwK7OsF9I",
+   "title": "We Saw Alien Weather (First Time Ever)",
+   "channel": "Cleo Abram",
+   "published": "2026-11-23",
+   "seconds": 49,
+   "views": 1278885,
+   "views_per_day": 79930,
+   "engagement": 0.0447,
+   "acceleration": -0.055,
+   "format": "news_angle",
+   "hook": "paradox",
+   "theme": "other",
+   "emoji": false
+  }
+ ],
+ "formats": {
+  "audience_question": {
+   "score": 3.42,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0002,
+   "ours_7d": 0,
+   "examples": [
+    "How fast does Jupiter spin? 🪐 #space #facts #astronomy"
+   ]
+  },
+  "other": {
+   "score": 2.81,
+   "videos": 16,
+   "accelerating": false,
+   "engagement": 0.0162,
+   "ours_7d": 8,
+   "examples": [
+    "NAZA | Watch the official documentary",
+    "Something Weird is Happening Inside Earth | Dhruv Rathee"
+   ]
+  },
+  "myth_number": {
+   "score": 2.67,
+   "videos": 2,
+   "accelerating": false,
+   "engagement": 0.0129,
+   "ours_7d": 1,
+   "examples": [
+    "The TRUTH about Jupiter Incident 2011..",
+    "The 2011 Jupiter Incident Is Fake. What Really Hit Jupiter Isn't #shorts #jupiterincident"
+   ]
+  },
+  "news_angle": {
+   "score": 1.67,
+   "videos": 3,
+   "accelerating": false,
+   "engagement": 0.021,
+   "ours_7d": 3,
+   "examples": [
+    "NASA Reveals First Images from The Nancy Grace Roman Space Telescope",
+    "What Voyager 1 Found Beyond the Edge of Our Solar System"
+   ]
+  },
+  "scale_zoom": {
+   "score": 0.63,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0106,
+   "ours_7d": 0,
+   "examples": [
+    "JUPITER vs STEPHENSON 2-18 vs TON 618! 💀 / Size Comparison #space #jupiter #ton618 #universe #earth"
+   ]
+  },
+  "survive_x": {
+   "score": 0.5,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0313,
+   "ours_7d": 0,
+   "examples": [
+    "What happens in space without a spacesuit? | Agar… ep 2"
+   ]
+  },
+  "mission_glitch": {
+   "score": 0.47,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0039,
+   "ours_7d": 0,
+   "examples": [
+    "Nasa crashed a spacecraft into an asteroid to veer it off course. Did it work? | BBC News"
+   ]
+  }
+ },
+ "hooks": {
+  "other": {
+   "score": 29.64,
+   "videos": 11,
+   "accelerating": false,
+   "engagement": 0.0149,
+   "ours_7d": null,
+   "examples": [
+    "NAZA | Watch the official documentary",
+    "Something Weird is Happening Inside Earth | Dhruv Rathee"
+   ]
+  },
+  "extreme_number": {
+   "score": 9.31,
+   "videos": 9,
+   "accelerating": false,
+   "engagement": 0.0183,
+   "ours_7d": null,
+   "examples": [
+    "NASA Again Did the IMPOSSIBLE! 1 Light Day in Space By Humans! Astronauts HAPPY! #shorts",
+    "The TRUTH about Jupiter Incident 2011.."
+   ]
+  },
+  "question": {
+   "score": 5.84,
+   "videos": 4,
+   "accelerating": false,
+   "engagement": 0.005,
+   "ours_7d": null,
+   "examples": [
+    "How fast does Jupiter spin? 🪐 #space #facts #astronomy",
+    "What Would Earth Look Like Without Humans? #space #cosmicexploration #earth #facts"
+   ]
+  },
+  "paradox": {
+   "score": 0.41,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0447,
+   "ours_7d": null,
+   "examples": [
+    "We Saw Alien Weather (First Time Ever)"
+   ]
+  }
+ },
+ "themes": {
+  "other": {
+   "score": 19.68,
+   "videos": 10,
+   "accelerating": false,
+   "engagement": 0.0203,
+   "ours_7d": null,
+   "examples": [
+    "NAZA | Watch the official documentary",
+    "Real Story #facts #factshorts #shorts"
+   ]
+  },
+  "jupiter": {
+   "score": 6.72,
+   "videos": 4,
+   "accelerating": false,
+   "engagement": 0.0091,
+   "ours_7d": null,
+   "examples": [
+    "How fast does Jupiter spin? 🪐 #space #facts #astronomy",
+    "The TRUTH about Jupiter Incident 2011.."
+   ]
+  },
+  "earth": {
+   "score": 5.93,
+   "videos": 4,
+   "accelerating": false,
+   "engagement": 0.0145,
+   "ours_7d": null,
+   "examples": [
+    "Something Weird is Happening Inside Earth | Dhruv Rathee",
+    "What Would Earth Look Like Without Humans? #space #cosmicexploration #earth #facts"
+   ]
+  },
+  "galaxy": {
+   "score": 5.71,
+   "videos": 2,
+   "accelerating": false,
+   "engagement": 0.0148,
+   "ours_7d": null,
+   "examples": [
+    "When Monster Stars Swallow Our Entire Solar System 💥 #space #universe #solarballs.",
+    "Cutting the Universe in Half Until the Planck Length"
+   ]
+  },
+  "light_speed": {
+   "score": 2.58,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0312,
+   "ours_7d": null,
+   "examples": [
+    "NASA Again Did the IMPOSSIBLE! 1 Light Day in Space By Humans! Astronauts HAPPY! #shorts"
+   ]
+  },
+  "telescope": {
+   "score": 2.17,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0117,
+   "ours_7d": null,
+   "examples": [
+    "NASA Reveals First Images from The Nancy Grace Roman Space Telescope"
+   ]
+  },
+  "spaceflight": {
+   "score": 1.11,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0132,
+   "ours_7d": null,
+   "examples": [
+    "This Is How Astronauts Escape Zero Gravity 🤯🚀"
+   ]
+  },
+  "solar_system": {
+   "score": 0.82,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0067,
+   "ours_7d": null,
+   "examples": [
+    "What Voyager 1 Found Beyond the Edge of Our Solar System"
+   ]
+  },
+  "small_bodies": {
+   "score": 0.47,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0039,
+   "ours_7d": null,
+   "examples": [
+    "Nasa crashed a spacecraft into an asteroid to veer it off course. Did it work? | BBC News"
+   ]
+  }
+ },
+ "short_share": 0.72,
+ "audience_questions": [
+  "Is this the pulsar?",
+  "What could that be?",
+  "I have a suggestion. How can we listen to your videos in other Indian regional languages ?",
+  "Thoughts on planet 9 being a primordial black hole, and the existence and implications of primordial black holes in general?",
+  "Notice the relatively huge number of slices between the quark and the plank length?",
+  "So you're telling me that if I start with the smallest thing possible and double its size 615 times, it'll fill the whole observable universe?",
+  "-\"Sir, what dish would you like?",
+  "Ye voyager ka redio signal limit kitnay km ?"
+ ],
+ "instagram_median_likes": {
+  "IMAGE": 13548,
+  "CAROUSEL_ALBUM": 12604
+ },
+ "median_views_per_day": 196301,
+ "niche": "cosmos",
+ "date": "2026-12-09",
+ "source": "2026-W50.json",
+ "sky": [
+  {
+   "date": "2026-12-14",
+   "name": "Geminids peak",
+   "hint": "the Geminids meteor shower peak around 14 December 2026, debris of asteroid 3200 Phaethon: when and where to look and how many to expect",
+   "computed": true,
+   "in_days": 5
+  }
+ ]
+}

@@ -21,4 +21,6 @@ jobs:
       - env:
           META_JSON: ${{ secrets.META_JSON }}
         run: python video/ci_secrets.py
-      - run: python -m tools.ig_peek "${{ github.event.inputs.code }}"
+      - env:
+          META_JSON: ${{ secrets.META_JSON }}
+        run: python -m tools.ig_peek "${{ github.event.inputs.code }}"

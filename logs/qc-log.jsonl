@@ -134,3 +134,5 @@
 {"stage": "build", "p": "threads", "ref": "th-geminids-1208", "ok": true, "score": 75, "errors": []}
 {"stage": "build", "p": "threads", "ref": "th-c1208-261202-clip-h", "ok": true, "score": 80, "errors": []}
 {"stage": "build", "p": "threads", "ref": "th-a1209-perseverance-sol-1764-idubi", "ok": true, "score": 80, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-news-1209-nasa-selects-first", "ok": true, "score": 60, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-geminids-1209", "ok": true, "score": 75, "errors": []}

@@ -1,0 +1,24 @@
+# Read-only: print the caption of an Instagram post by shortcode (tools/ig_peek.py). Manual.
+name: ig-peek
+on:
+  workflow_dispatch:
+    inputs:
+      code:
+        description: "Instagram shortcode"
+        default: "DguovgwkfmN"
+permissions:
+  contents: read
+jobs:
+  peek:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: pip install -q requests PyYAML tzdata
+      - env:
+          META_JSON: ${{ secrets.META_JSON }}
+        run: python video/ci_secrets.py
+      - run: python -m tools.ig_peek "${{ github.event.inputs.code }}"

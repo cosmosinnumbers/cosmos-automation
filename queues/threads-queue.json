@@ -1478,6 +1478,31 @@
   "short": "c1208-261202-clip-h"
  },
  {
+  "ref": "th-news-1209-nasa-selects-first",
+  "at": "2026-12-09 12:00",
+  "tag": "NASA",
+  "text": "NASA Selects First Vendors for Space Weather Constellation\n\nThe first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday.\n\nSource: NASA (08 Dec 2026).",
+  "replies": [
+   "One of the newly awarded contractors will support GDC Sword, planned for launch no earlier than late 2027, followed by subsequent launches for GDC Shield.\n\nhttps://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/"
+  ],
+  "news_title": "NASA Selects First Vendors for Space Weather Constellation"
+ },
+ {
+  "ref": "th-geminids-1209",
+  "at": "2026-12-09 17:55",
+  "tag": "Astronomy",
+  "poll": [
+   "Yes, alarm set ⏰",
+   "Only if it's clear",
+   "Too cloudy here",
+   "What are Geminids?"
+  ],
+  "text": "☄️ 4 nights to the Geminid peak: the night of Dec 13-14. Up to 120 shooting stars an hour under dark skies.\n\nLie back, face roughly east or straight up, and give it 30 minutes: they come in bursts, then pauses.\n\nAre you going out to watch?",
+  "replies": [
+   "Data: IMO and NASA meteor shower guides; Moon phase computed with PyEphem."
+  ]
+ },
+ {
   "ref": "th-a1209-perseverance-sol-1764-idubi",
   "at": "2026-12-09 21:00",
   "tag": "Mars",

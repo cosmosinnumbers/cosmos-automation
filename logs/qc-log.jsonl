@@ -136,3 +136,4 @@
 {"stage": "build", "p": "threads", "ref": "th-a1209-perseverance-sol-1764-idubi", "ok": true, "score": 80, "errors": []}
 {"stage": "build", "p": "threads", "ref": "th-news-1209-nasa-selects-first", "ok": true, "score": 60, "errors": []}
 {"stage": "build", "p": "threads", "ref": "th-geminids-1209", "ok": true, "score": 75, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-a1210-black-holes-570-light-years", "ok": true, "score": 93, "errors": []}

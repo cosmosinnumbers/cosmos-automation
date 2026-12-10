@@ -1,10 +1,20 @@
-# Recreate the LOOK UP offer code COSMOS9 with a new discount (tools/gumroad_offer.py). Manual only: it changes a
+# Create, replace or delete a Gumroad offer code (tools/gumroad_offer.py). Manual only: it changes a
 # public price, so it runs only from the Actions tab after the owner chose the amount. Default = dry run.
 name: gumroad-offer
 
 on:
   workflow_dispatch:
     inputs:
+      code:
+        description: "Offer code (letters/digits), e.g. XMAS10"
+        default: "XMAS10"
+      permalink:
+        description: "Product permalink (look-up, night-sky-2027...)"
+        default: "look-up"
+      delete:
+        description: "Delete the code instead of creating it"
+        type: boolean
+        default: false
       off_cents:
         description: "Discount in cents (500 = $5 off: $14 -> $9)"
         default: "500"
@@ -29,4 +39,10 @@ jobs:
       - env:
           OFF: ${{ inputs.off_cents }}
           DRY: ${{ inputs.dry_run }}
-        run: python tools/gumroad_offer.py --off-cents "$OFF" $([ "$DRY" = "true" ] && echo --dry-run)
+          CODE: ${{ inputs.code }}
+          PERMA: ${{ inputs.permalink }}
+          DEL: ${{ inputs.delete }}
+        run: >-
+          python tools/gumroad_offer.py --code "$CODE" --permalink "$PERMA"
+          $([ "$DEL" = "true" ] && echo --delete || echo --off-cents "$OFF")
+          $([ "$DRY" = "true" ] && echo --dry-run)

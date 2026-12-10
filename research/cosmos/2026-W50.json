@@ -7,47 +7,23 @@
     "channel": "The Guardian",
     "published": "2026-12-07",
     "duration": "PT1H17M54S",
-    "views": 4163851,
-    "views_per_day": 2081925,
-    "likes": 128670,
+    "views": 5289620,
+    "views_per_day": 1763206,
+    "likes": 156324,
     "comments": 1,
-    "engagement": 0.0309
+    "engagement": 0.0296
    },
    {
-    "id": "kLsDD3MvOWY",
-    "title": "How fast does Jupiter spin? 🪐 #space #facts #astronomy",
-    "channel": "voidverse",
-    "published": "2026-12-05",
-    "duration": "PT12S",
-    "views": 2686368,
-    "views_per_day": 671592,
-    "likes": 0,
-    "comments": 546,
-    "engagement": 0.0002
-   },
-   {
-    "id": "QsHQxRlBy6Y",
-    "title": "Something Weird is Happening Inside Earth | Dhruv Rathee",
-    "channel": "Dhruv Rathee",
-    "published": "2026-11-13",
-    "duration": "PT22M40S",
-    "views": 17158960,
-    "views_per_day": 659960,
-    "likes": 206808,
-    "comments": 7016,
-    "engagement": 0.0125
-   },
-   {
-    "id": "qNZ0eAEoZLE",
-    "title": "When Monster Stars Swallow Our Entire Solar System 💥 #space #universe #solarballs.",
-    "channel": "THSC Prime",
-    "published": "2026-12-08",
-    "duration": "PT1M45S",
-    "views": 600240,
-    "views_per_day": 600240,
-    "likes": 12641,
-    "comments": 1069,
-    "engagement": 0.0228
+    "id": "6kL_SHjZ6YI",
+    "title": "GTA 6 Hidden Facts",
+    "channel": "Facts' Mine",
+    "published": "2026-11-22",
+    "duration": "PT42S",
+    "views": 15020758,
+    "views_per_day": 834486,
+    "likes": 343064,
+    "comments": 1028,
+    "engagement": 0.0229
    },
    {
     "id": "rtHfuxzvelY",
@@ -55,23 +31,35 @@
     "channel": "Mahesh Malle",
     "published": "2026-12-07",
     "duration": "PT1M12S",
-    "views": 1128790,
-    "views_per_day": 564395,
+    "views": 2110630,
+    "views_per_day": 703543,
     "likes": 0,
-    "comments": 42,
+    "comments": 64,
     "engagement": 0.0
    },
    {
-    "id": "eKRdjG4Cwoc",
-    "title": "Cutting the Universe in Half Until the Planck Length",
-    "channel": "Quantum Slice",
-    "published": "2026-11-25",
-    "duration": "PT8M45S",
-    "views": 7278867,
-    "views_per_day": 519919,
-    "likes": 45187,
-    "comments": 4365,
-    "engagement": 0.0068
+    "id": "OnOQDyq0Ok4",
+    "title": "JH: NASA divulga primeiras imagens do supertelescópio Nancy Grace Roman; veja registros do espaço",
+    "channel": "g1",
+    "published": "2026-12-08",
+    "duration": "PT3M42S",
+    "views": 1315760,
+    "views_per_day": 657880,
+    "likes": 10884,
+    "comments": 763,
+    "engagement": 0.0089
+   },
+   {
+    "id": "kLsDD3MvOWY",
+    "title": "How fast does Jupiter spin? 🪐 #space #facts #astronomy",
+    "channel": "voidverse",
+    "published": "2026-12-05",
+    "duration": "PT12S",
+    "views": 2831070,
+    "views_per_day": 566214,
+    "likes": 0,
+    "comments": 603,
+    "engagement": 0.0002
    },
    {
     "id": "nVRrtW7EsqY",
@@ -79,10 +67,10 @@
     "channel": "FactTechz",
     "published": "2026-11-22",
     "duration": "PT52S",
-    "views": 8621977,
-    "views_per_day": 507175,
-    "likes": 268420,
-    "comments": 685,
+    "views": 8627220,
+    "views_per_day": 479290,
+    "likes": 268530,
+    "comments": 686,
     "engagement": 0.0312
    },
    {
@@ -91,11 +79,23 @@
     "channel": "The Space Race",
     "published": "2026-12-08",
     "duration": "PT10M13S",
-    "views": 426660,
-    "views_per_day": 426660,
-    "likes": 4744,
-    "comments": 241,
-    "engagement": 0.0117
+    "views": 863072,
+    "views_per_day": 431536,
+    "likes": 7499,
+    "comments": 434,
+    "engagement": 0.0092
+   },
+   {
+    "id": "qNZ0eAEoZLE",
+    "title": "When Monster Stars Swallow Our Entire Solar System 💥 #space #universe #solarballs.",
+    "channel": "THSC Prime",
+    "published": "2026-12-08",
+    "duration": "PT1M45S",
+    "views": 782100,
+    "views_per_day": 391050,
+    "likes": 15557,
+    "comments": 1228,
+    "engagement": 0.0215
    },
    {
     "id": "8V-FvfBiIJE",
@@ -103,11 +103,11 @@
     "channel": "KreekCraft",
     "published": "2026-11-23",
     "duration": "PT32S",
-    "views": 5648797,
-    "views_per_day": 353049,
-    "likes": 89349,
-    "comments": 5660,
-    "engagement": 0.0168
+    "views": 5775296,
+    "views_per_day": 339723,
+    "likes": 90765,
+    "comments": 5829,
+    "engagement": 0.0167
    },
    {
     "id": "uiiSWRsRI8Q",
@@ -115,11 +115,11 @@
     "channel": "Seren Explains",
     "published": "2026-11-12",
     "duration": "PT1M32S",
-    "views": 8273354,
-    "views_per_day": 306420,
-    "likes": 128749,
-    "comments": 144,
-    "engagement": 0.0156
+    "views": 8596970,
+    "views_per_day": 307034,
+    "likes": 132709,
+    "comments": 150,
+    "engagement": 0.0155
    },
    {
     "id": "xvTcNkieLoc",
@@ -127,35 +127,35 @@
     "channel": "Play Toss",
     "published": "2026-11-30",
     "duration": "PT55S",
-    "views": 1955814,
-    "views_per_day": 217312,
-    "likes": 25582,
-    "comments": 157,
-    "engagement": 0.0132
+    "views": 2296581,
+    "views_per_day": 229658,
+    "likes": 28488,
+    "comments": 172,
+    "engagement": 0.0125
    },
    {
-    "id": "5icgX2jJ5uM",
-    "title": "What Would Earth Look Like Without Humans? #space #cosmicexploration #earth #facts",
-    "channel": "Cosmic science infinite",
-    "published": "2026-12-01",
-    "duration": "PT23S",
-    "views": 1681940,
-    "views_per_day": 210242,
-    "likes": 26424,
-    "comments": 312,
-    "engagement": 0.0159
+    "id": "pfBAUjIG0XU",
+    "title": "Put the Other 7 Planets Inside Jupiter: They Fill Only 67%",
+    "channel": "Bulb to Big Bang",
+    "published": "2026-12-07",
+    "duration": "PT2M59S",
+    "views": 636573,
+    "views_per_day": 212191,
+    "likes": 16009,
+    "comments": 211,
+    "engagement": 0.0255
    },
    {
-    "id": "wc8IGVn_bBI",
-    "title": "제임스웹과는 또 다른 경이로움! 로먼 우주망원경, 드디어 첫 이미지 공개! NASA 생중계 하이라이트",
-    "channel": "안될과학 Unrealscience",
-    "published": "2026-12-08",
-    "duration": "PT9M7S",
-    "views": 196301,
-    "views_per_day": 196301,
-    "likes": 1334,
-    "comments": 55,
-    "engagement": 0.0071
+    "id": "d0_Shenm8dQ",
+    "title": "Curiosity #facts #factshorts #shorts",
+    "channel": "Mahesh Malle",
+    "published": "2026-12-05",
+    "duration": "PT1M5S",
+    "views": 911479,
+    "views_per_day": 182295,
+    "likes": 0,
+    "comments": 22,
+    "engagement": 0.0
    },
    {
     "id": "rkwTnQvIz9Y",
@@ -163,10 +163,10 @@
     "channel": "Outer Meridian",
     "published": "2026-12-02",
     "duration": "PT1M8S",
-    "views": 1204374,
-    "views_per_day": 172053,
-    "likes": 9395,
-    "comments": 1290,
+    "views": 1404779,
+    "views_per_day": 175597,
+    "likes": 11035,
+    "comments": 1413,
     "engagement": 0.0089
    },
    {
@@ -175,10 +175,10 @@
     "channel": "The Lake facto",
     "published": "2026-11-28",
     "duration": "PT39S",
-    "views": 1891447,
-    "views_per_day": 171949,
+    "views": 1932666,
+    "views_per_day": 161055,
     "likes": 0,
-    "comments": 30,
+    "comments": 31,
     "engagement": 0.0
    },
    {
@@ -187,10 +187,10 @@
     "channel": "Astrum",
     "published": "2026-11-18",
     "duration": "PT31M25S",
-    "views": 3399504,
-    "views_per_day": 161881,
-    "likes": 21666,
-    "comments": 1052,
+    "views": 3416146,
+    "views_per_day": 155279,
+    "likes": 21744,
+    "comments": 1055,
     "engagement": 0.0067
    },
    {
@@ -199,11 +199,11 @@
     "channel": "Past the Blue",
     "published": "2026-11-22",
     "duration": "PT1M9S",
-    "views": 2729797,
-    "views_per_day": 160576,
-    "likes": 65320,
-    "comments": 610,
-    "engagement": 0.0242
+    "views": 2742953,
+    "views_per_day": 152386,
+    "likes": 65570,
+    "comments": 615,
+    "engagement": 0.0241
    },
    {
     "id": "YXbvCatmvIE",
@@ -211,11 +211,11 @@
     "channel": "VOICEKABI",
     "published": "2026-11-30",
     "duration": "PT37S",
-    "views": 1413608,
-    "views_per_day": 157067,
-    "likes": 39736,
-    "comments": 1894,
-    "engagement": 0.0294
+    "views": 1460920,
+    "views_per_day": 146092,
+    "likes": 40849,
+    "comments": 1948,
+    "engagement": 0.0293
    },
    {
     "id": "RrLa_4tJZGE",
@@ -223,23 +223,11 @@
     "channel": "JayDoc",
     "published": "2026-11-14",
     "duration": "PT1M9S",
-    "views": 3333405,
-    "views_per_day": 133336,
+    "views": 3496465,
+    "views_per_day": 134479,
     "likes": 0,
-    "comments": 303,
+    "comments": 316,
     "engagement": 0.0001
-   },
-   {
-    "id": "wls9nP1Eu1w",
-    "title": "JUPITER vs STEPHENSON 2-18 vs TON 618! 💀 / Size Comparison #space #jupiter #ton618 #universe #earth",
-    "channel": "Dark Explain",
-    "published": "2026-11-27",
-    "duration": "PT29S",
-    "views": 1480683,
-    "views_per_day": 123390,
-    "likes": 15246,
-    "comments": 431,
-    "engagement": 0.0106
    },
    {
     "id": "_GcbCHFa_qE",
@@ -247,23 +235,35 @@
     "channel": "Bulb to Big Bang",
     "published": "2026-11-18",
     "duration": "PT2M58S",
-    "views": 2550033,
-    "views_per_day": 121430,
-    "likes": 74597,
-    "comments": 691,
+    "views": 2558388,
+    "views_per_day": 116290,
+    "likes": 74740,
+    "comments": 694,
     "engagement": 0.0295
    },
    {
-    "id": "zWl2pvypUi4",
-    "title": "What happens in space without a spacesuit? | Agar… ep 2",
-    "channel": "Dev",
-    "published": "2026-11-28",
-    "duration": "PT1M28S",
-    "views": 1075146,
-    "views_per_day": 97740,
-    "likes": 33444,
-    "comments": 246,
-    "engagement": 0.0313
+    "id": "wls9nP1Eu1w",
+    "title": "JUPITER vs STEPHENSON 2-18 vs TON 618! 💀 / Size Comparison #space #jupiter #ton618 #universe #earth",
+    "channel": "Dark Explain",
+    "published": "2026-11-27",
+    "duration": "PT29S",
+    "views": 1481957,
+    "views_per_day": 113996,
+    "likes": 15250,
+    "comments": 432,
+    "engagement": 0.0106
+   },
+   {
+    "id": "wc8IGVn_bBI",
+    "title": "제임스웹과는 또 다른 경이로움! 로먼 우주망원경, 드디어 첫 이미지 공개! NASA 생중계 하이라이트",
+    "channel": "안될과학 Unrealscience",
+    "published": "2026-12-08",
+    "duration": "PT9M7S",
+    "views": 211391,
+    "views_per_day": 105695,
+    "likes": 1397,
+    "comments": 56,
+    "engagement": 0.0069
    },
    {
     "id": "2GfvEWiy4J8",
@@ -271,8 +271,8 @@
     "channel": "BBC News",
     "published": "2026-11-25",
     "duration": "PT3M4S",
-    "views": 1282964,
-    "views_per_day": 91640,
+    "views": 1283565,
+    "views_per_day": 85571,
     "likes": 4034,
     "comments": 1006,
     "engagement": 0.0039
@@ -283,11 +283,11 @@
     "channel": "Past the Blue",
     "published": "2026-11-12",
     "duration": "PT1M11S",
-    "views": 2286998,
-    "views_per_day": 84703,
-    "likes": 43166,
-    "comments": 632,
-    "engagement": 0.0192
+    "views": 2301156,
+    "views_per_day": 82184,
+    "likes": 43360,
+    "comments": 638,
+    "engagement": 0.0191
    },
    {
     "id": "d4wwK7OsF9I",
@@ -295,48 +295,48 @@
     "channel": "Cleo Abram",
     "published": "2026-11-23",
     "duration": "PT49S",
-    "views": 1278885,
-    "views_per_day": 79930,
-    "likes": 56622,
-    "comments": 548,
-    "engagement": 0.0447
+    "views": 1290402,
+    "views_per_day": 75906,
+    "likes": 56882,
+    "comments": 549,
+    "engagement": 0.0445
    }
   ],
-  "comments_analyzed": 332,
+  "comments_analyzed": 350,
   "sentiment": {
-   "n": 332,
-   "pos": 0.47,
-   "neu": 0.38,
-   "neg": 0.15
+   "n": 350,
+   "pos": 0.44,
+   "neu": 0.45,
+   "neg": 0.11
   },
   "top_words": [
-   "video",
-   "universe",
    "star",
-   "light",
-   "than",
+   "bhai",
    "stars",
+   "light",
    "pulsar",
-   "dhruv",
-   "earth",
+   "voyager",
+   "deus",
+   "before",
+   "video",
+   "images",
+   "universo",
+   "pulsars",
    "when",
    "really",
-   "length",
-   "voyager",
-   "images",
-   "black"
+   "earth"
   ],
   "audience_questions": [
-   "Is this the pulsar?",
+   "Sabe o que é pior?",
+   "Ninguém vai comentar sobre o cenário sensacional do início da reportagem???",
    "Holy moly that’s a big massive one why?",
    "What could that be?",
-   "I have a suggestion. How can we listen to your videos in other Indian regional languages ?",
-   "Thoughts on planet 9 being a primordial black hole, and the existence and implications of primordial black holes in general?",
-   "Notice the relatively huge number of slices between the quark and the plank length?",
-   "So you're telling me that if I start with the smallest thing possible and double its size 615 times, it'll fill the whole observable universe?",
-   "-\"Sir, what dish would you like?",
    "Ye voyager ka redio signal limit kitnay km ?",
-   "Nahi😂\n\n kitana light years dur tak ka range bata sakta hai?"
+   "Nahi😂\n\n kitana light years dur tak ka range bata sakta hai?",
+   "Mere chomu bhai, is mein Einstein aur Hawking ki aatma ko rulane wali kya baat thi?",
+   "How did you get connection from that far distance?",
+   "Communication kaise hua Etna dur se..???",
+   "It's incredible!   How is this even possible?"
   ]
  },
  "reddit": {
@@ -345,125 +345,111 @@
  "instagram": {
   "space": [
    {
-    "type": "IMAGE",
-    "likes": 229951,
-    "comments": 831,
-    "url": "https://www.instagram.com/p/DfPwMUfl2zd/",
-    "caption": "Calm on the outside, chaotic on the inside. 😵‍💫\n\nAt the center of this serene scene, stars bulge out at an unusual angle. Astronomers think this is be"
+    "type": "CAROUSEL_ALBUM",
+    "likes": 174302,
+    "comments": 971,
+    "url": "https://www.instagram.com/p/DfVLt90jS3Q/",
+    "caption": "POV: you're looking at Earth from the ISS\n\nThe \"cupola\" of the International Space Station allows astronauts to track arriving spacecraft and operate "
    },
    {
     "type": "CAROUSEL_ALBUM",
-    "likes": 77491,
+    "likes": 77490,
     "comments": 0,
     "url": "https://www.instagram.com/p/DfhrznDiNUd/",
     "caption": "Die NASA sucht wieder neue Astronaut:innen. Bewerbungen können bis zum 3. Dezember eingereicht werden, wie die US-Raumfahrtbehörde mitteilte. Wer die "
    },
    {
-    "type": "IMAGE",
-    "likes": 32374,
-    "comments": 372,
-    "url": "https://www.instagram.com/p/DfRstxrSwnv/",
-    "caption": "Salib di Kosmos?!?! ❤‍🔥🤍\n.\nDibaca sampe abis captionnya yaa.. \nbisa kamu cek sumbernya juga...😁\n.\nPada tahun 2005, Teleskop Luar Angkasa Hubble NASA d"
-   },
-   {
     "type": "CAROUSEL_ALBUM",
-    "likes": 17161,
-    "comments": 74,
+    "likes": 18748,
+    "comments": 76,
     "url": "https://www.instagram.com/p/DgsFZvZjWTG/",
     "caption": "What does 300 million stars look like? 🔭✨ Swipe left to take a look at the first breathtaking images from nasa ‘s Nancy Grace #Roman #Space #Telescope"
    },
    {
     "type": "IMAGE",
-    "likes": 14617,
-    "comments": 68,
+    "likes": 16045,
+    "comments": 71,
     "url": "https://www.instagram.com/p/DgdhgNrjIo-/",
     "caption": "Everything is not what it seems 👀\n\nNGC 4258, also known as Messier 106, is a spiral galaxy famous for having two unusual \"anomalous\" arms that don't c"
    },
    {
+    "type": "IMAGE",
+    "likes": 14029,
+    "comments": 88,
+    "url": "https://www.instagram.com/p/De5ozgjyyuV/",
+    "caption": "ब्रह्मांड का सबसे बड़ा रहस्य टूटा! विशाल ब्लैक होल डार्क मैटर नहीं हैं? \n\nक्या आप जानते हैं कि ब्रह्मांड का ज्यादातर हिस्सा हमें दिखता ही नहीं? वैज्ञा"
+   },
+   {
     "type": "CAROUSEL_ALBUM",
-    "likes": 8885,
-    "comments": 24,
+    "likes": 11233,
+    "comments": 31,
     "url": "https://www.instagram.com/p/Dgq98ONkSlz/",
     "caption": "Starlight Highway Through the Years\n\nWithin the Aoraki Mackenzie International Dark Sky Reserve, there are several “Starlight Highway” signs along the"
    },
    {
     "type": "CAROUSEL_ALBUM",
-    "likes": 6080,
-    "comments": 98,
+    "likes": 6243,
+    "comments": 102,
     "url": "https://www.instagram.com/p/DgqXLOrj0bW/",
     "caption": "NASA has released the first set of images from the Nancy Grace Roman Space Telescope, showcasing the Orion Nebula, the center of the Milky Way Galaxy,"
    },
    {
     "type": "CAROUSEL_ALBUM",
-    "likes": 4234,
-    "comments": 21,
-    "url": "https://www.instagram.com/p/DgnF9vmiLO2/",
-    "caption": "Exercise is essential even in space! Astronaut Shubhanshu Shukla shares a video of his workout aboard the International Space Station, explaining why "
+    "likes": 4650,
+    "comments": 167,
+    "url": "https://www.instagram.com/p/DgsXWh6lBJR/",
+    "caption": "One of my favorite beauty secrets from Taiwan? Pretty much all of T-Beauty. Less is more. But what you use matters 🇹🇼💕\n\nBeing back in Taiwan recently "
    },
    {
     "type": "CAROUSEL_ALBUM",
-    "likes": 3314,
-    "comments": 110,
-    "url": "https://www.instagram.com/p/De998zLEYv7/",
-    "caption": "Blacktron Minotaur - Here is my latest LEGO MOC, a mech! After posting the Blacktron Hovercar a few months ago and realizing I’ve only been building B"
+    "likes": 4471,
+    "comments": 47,
+    "url": "https://www.instagram.com/p/DfxdZMmmjU4/",
+    "caption": "Spoiler alert for the movie Arrival, directed by Denis Villeneuve. My favorite movie featuring aliens. \n\n#Arrival #alien #space #timetravel"
    },
    {
     "type": "CAROUSEL_ALBUM",
-    "likes": 3264,
-    "comments": 52,
-    "url": "https://www.instagram.com/p/DgAa8P_AOr7/",
-    "caption": "Mesiac nás pomaly opúšťa. 🌕\n\nNASA potvrdzuje, že Mesiac sa od Zeme vzďaľuje približne o 3,8 centimetra ročne. Hoci ide o nenápadnú zmenu, tento prirod"
+    "likes": 3312,
+    "comments": 6,
+    "url": "https://www.instagram.com/p/DggMGNlG6JM/",
+    "caption": "La lluvia de meteoros Gemínidas alcanzará su máxima actividad entre el 13 y 14 de diciembre. La nubosidad podría dificultar su observación en Cuenca. "
    }
   ],
   "astronomy": [
    {
     "type": "CAROUSEL_ALBUM",
-    "likes": 44489,
+    "likes": 44485,
     "comments": 469,
     "url": "https://www.instagram.com/p/DeOO0FjlKrD/",
     "caption": "Today, we say goodbye to one of the most important and often overlooked figures of the Apollo era.\n\nMargaret Hamilton has passed away at the age of 90"
    },
    {
     "type": "CAROUSEL_ALBUM",
-    "likes": 15246,
+    "likes": 15341,
     "comments": 105,
     "url": "https://www.instagram.com/p/Dgnc2QSDPYG/",
     "caption": "Beautiful lights adorning houses and Christmas trees aren't the only twinkles to be had this December.\n \nFrom a multicoloured meteor shower to a rare "
    },
    {
-    "type": "CAROUSEL_ALBUM",
-    "likes": 11340,
-    "comments": 67,
-    "url": "https://www.instagram.com/p/DfKmjDrElt4/",
-    "caption": "Universe that exists beyond the limits of what our eyes can see ✨\n. \n.\nWhat we capture and what we eventually create in post-processing can look world"
-   },
-   {
     "type": "IMAGE",
-    "likes": 9656,
-    "comments": 58,
-    "url": "https://www.instagram.com/p/Dee3JzCpS3E/",
-    "caption": "A black hole and a treble clef walk into the universe...⚫🎼\n\nScientists using Chandra have discovered that the origin of an unusual source of radio wav"
-   },
-   {
-    "type": "IMAGE",
-    "likes": 9015,
-    "comments": 52,
+    "likes": 9948,
+    "comments": 55,
     "url": "https://www.instagram.com/p/Dgkxak0DDaV/",
     "caption": "A brilliant galaxy with a distinct galactic bar takes center stage in this NASA Hubble Space Telescope image. The galaxy, called NGC 4394, is about 55"
    },
    {
     "type": "CAROUSEL_ALBUM",
-    "likes": 7793,
-    "comments": 282,
+    "likes": 8150,
+    "comments": 291,
     "url": "https://www.instagram.com/p/Dgc1a0XDVq8/",
     "caption": "Are you as concerned as I am?\nOn November 25th, Elon Musk’s SpaceX was granted permission to deploy up to 1 million satellites into orbit by 2040.\nNot"
    },
    {
-    "type": "IMAGE",
-    "likes": 4307,
-    "comments": 24,
-    "url": "https://www.instagram.com/p/Dgi0VU5xyGh/",
-    "caption": "ONTARIO, GET READY TO LOOK UP! ONE OF THE BIGGEST METEOR SHOWERS OF THE YEAR IS RETURNING THIS DECEMBER!\n\nThe annual Geminid meteor shower is set to l"
+    "type": "CAROUSEL_ALBUM",
+    "likes": 5512,
+    "comments": 126,
+    "url": "https://www.instagram.com/p/DgsdCfmkn82/",
+    "caption": "Right place, right time ✨\n.\n.\n. \n#Astronomy #astrophotography #selenophile #stargazing #sonyalpha"
    },
    {
     "type": "CAROUSEL_ALBUM",
@@ -474,158 +460,172 @@
    },
    {
     "type": "CAROUSEL_ALBUM",
-    "likes": 3247,
+    "likes": 3256,
     "comments": 37,
     "url": "https://www.instagram.com/p/DfxHDxaCHTE/",
     "caption": "CLOUDS OF ANDROMEDA 🌌\nMy biggest and greatest deep sky project so far - Andromeda galaxy in HaRGB captured over 5 nights from my backyard with total i"
    },
    {
+    "type": "IMAGE",
+    "likes": 2625,
+    "comments": 17,
+    "url": "https://www.instagram.com/p/DgTLcwzoYaP/",
+    "caption": "Making Life Interplanetary 🚀✨.\n\nOne thing I've wanted to do for so long is combine my love of aviation/rocket photography with my astrophotography.\nHe"
+   },
+   {
+    "type": "IMAGE",
+    "likes": 2451,
+    "comments": 81,
+    "url": "https://www.instagram.com/p/DgcpQMStCVf/",
+    "caption": "Siamo abituati a guardare la Via Lattea dalla Terra, ammirando quella fascia luminosa che attraversa il cielo notturno. Ma vi siete mai chiesti dove c"
+   },
+   {
     "type": "CAROUSEL_ALBUM",
-    "likes": 2441,
-    "comments": 73,
-    "url": "https://www.instagram.com/p/De14DBCE6JV/",
-    "caption": "Karena banyak temen-temen online baruww, mari kita kenalan 👉👈 Aku dulu kuliah di Astronomi ITB. Slide pertama itu aku dan VGOS karena dulu Tugas Akhir"
+    "likes": 1725,
+    "comments": 27,
+    "url": "https://www.instagram.com/p/DgCE3qrDfdD/",
+    "caption": "Behind every astronomical discovery lies the power of mathematics. 🌌📐✨\n\nA Student’s Guide to the Mathematics of Astronomy is an accessible introductio"
    }
   ],
   "nasa": [
    {
-    "type": "IMAGE",
-    "likes": 321594,
-    "comments": 1283,
-    "url": "https://www.instagram.com/p/Df7keQHFxvw/",
-    "caption": "Over 40 billion stars call this galaxy home.\n\nThis barred spiral galaxy called Messier 95 is found 33 million light-years away in the constellation Le"
+    "type": "CAROUSEL_ALBUM",
+    "likes": 174302,
+    "comments": 971,
+    "url": "https://www.instagram.com/p/DfVLt90jS3Q/",
+    "caption": "POV: you're looking at Earth from the ISS\n\nThe \"cupola\" of the International Space Station allows astronauts to track arriving spacecraft and operate "
    },
    {
     "type": "CAROUSEL_ALBUM",
-    "likes": 104397,
-    "comments": 209,
+    "likes": 114050,
+    "comments": 214,
     "url": "https://www.instagram.com/p/DgrXk2OBeAO/",
     "caption": "Rund drei Monate nach dem Start des Weltraumteleskops „Nancy Grace Roman Space Telescope“ hat die US-Raumfahrtbehörde NASA erste von ihm gemachte Aufn"
    },
    {
     "type": "CAROUSEL_ALBUM",
-    "likes": 26217,
-    "comments": 1104,
+    "likes": 55558,
+    "comments": 670,
+    "url": "https://www.instagram.com/p/De6cbLsiH3S/",
+    "caption": "Badan Penerbangan dan Antariksa Amerika Serikat (NASA) menyoroti kebakaran hutan dan lahan (karhutla) di Pulau Papua yang menyebabkan lonjakan emisi k"
+   },
+   {
+    "type": "CAROUSEL_ALBUM",
+    "likes": 26397,
+    "comments": 1115,
     "url": "https://www.instagram.com/p/DgCzzDUkTsC/",
     "caption": "🚨 La NASA publicó algunas de las imágenes en movimiento más nítidas jamás tomadas en la superficie de Marte. Los videos se armaron a partir de las fot"
    },
    {
-    "type": "IMAGE",
-    "likes": 22588,
-    "comments": 126,
-    "url": "https://www.instagram.com/p/DgiMDfGvfZH/",
-    "caption": "Head into the weekend with a little cosmic sparkle ✨\n\nLocated around 25,000 light-years from Earth is Messier 5, a globular cluster consisting of hund"
-   },
-   {
-    "type": "IMAGE",
-    "likes": 13974,
-    "comments": 259,
-    "url": "https://www.instagram.com/p/Dghp4FsNb4i/",
-    "caption": "#HojeNaHistória No dia 4 de dezembro de 1959, no auge da Corrida Espacial entre Estados Unidos e União Soviética, a NASA realizava uma das missões mai"
-   },
-   {
     "type": "CAROUSEL_ALBUM",
-    "likes": 11106,
-    "comments": 82,
+    "likes": 12188,
+    "comments": 87,
     "url": "https://www.instagram.com/p/DgrqBwlm_TA/",
     "caption": "✨Die Nasa hat erste Bilder des neuen Weltraumteleskops \"Nancy Grace Roman Space Telescope\" veröffentlicht. Das Teleskop war im August ins All geschick"
    },
    {
     "type": "CAROUSEL_ALBUM",
-    "likes": 10998,
+    "likes": 11943,
+    "comments": 140,
+    "url": "https://www.instagram.com/p/DgtOWWgDVkf/",
+    "caption": "Capturou “mais do Universo do que qualquer outro equipamento já enviado ao espaço” 🌌⁠\n⁠\nEsse foi um dos feitos do Nancy Grace Roman, o novo telescópio"
+   },
+   {
+    "type": "CAROUSEL_ALBUM",
+    "likes": 11004,
     "comments": 107,
     "url": "https://www.instagram.com/p/DfgJPc5HIdo/",
     "caption": "Sun-kissed Lovebirds. As always the afthunderbirds were simply amazing and showing off their superhuman performance. 🤌 🫡\n\nshot in: Nikon Z8 / Nikkor 1"
    },
    {
-    "type": "CAROUSEL_ALBUM",
-    "likes": 9770,
-    "comments": 213,
-    "url": "https://www.instagram.com/p/DgHlztyCErm/",
-    "caption": "This is what it sounds like when stars are being born in a distant galaxy 🤯✨\n\nNASA has transformed observations of Messier 82 (M82), also known as the"
-   },
-   {
     "type": "IMAGE",
-    "likes": 9015,
-    "comments": 52,
+    "likes": 9948,
+    "comments": 55,
     "url": "https://www.instagram.com/p/Dgkxak0DDaV/",
     "caption": "A brilliant galaxy with a distinct galactic bar takes center stage in this NASA Hubble Space Telescope image. The galaxy, called NGC 4394, is about 55"
    },
    {
     "type": "IMAGE",
-    "likes": 8568,
-    "comments": 11,
-    "url": "https://www.instagram.com/p/DfSlN4KAygs/",
-    "caption": "🌟 🌟 ♡ ⭐️ ⭐️ \n\nHandcrafted felt props by #SoriideaS \n.\n#pusheen #feltart\n#fanart #nasa"
+    "likes": 9697,
+    "comments": 935,
+    "url": "https://www.instagram.com/p/DgvD62eho_j/",
+    "caption": "A Nasa e a Agência Espacial Italiana firmaram um acordo para desenvolver a primeira estrutura habitacional para astronautas na superfície da Lua. \n\nA "
+   },
+   {
+    "type": "CAROUSEL_ALBUM",
+    "likes": 8123,
+    "comments": 35,
+    "url": "https://www.instagram.com/p/DgtFLGkOsFQ/",
+    "caption": "✨ Um olhar fascinante sobre a nossa galáxia — e o que está para lá dela. O Nancy Grace Roman reuniu 300 milhões de estrelas numa única imagem do coraç"
    }
   ],
   "stargazing": [
    {
-    "type": "CAROUSEL_ALBUM",
-    "likes": 100045,
-    "comments": 185,
-    "url": "https://www.instagram.com/p/DbgHzEXlGq7/",
-    "caption": "The best Perseid viewing conditions until 2029 happen two weeks from now, and the peak lands midweek. New moon, no light pollution, and you can watch "
+    "type": "IMAGE",
+    "likes": 74605,
+    "comments": 109,
+    "url": "https://www.instagram.com/p/Db6GBQYyBLN/",
+    "caption": "Jis qadar jis ki qadar ki\nUs qadar be-qadar hue hum\n.\n.\n.\n#poetry #hanle #stargazing #poetic #mountains"
+   },
+   {
+    "type": "IMAGE",
+    "likes": 38218,
+    "comments": 87,
+    "url": "https://www.instagram.com/p/DbZdYK-CTsT/",
+    "caption": "There's just something special about a starry night. ⭐\n\nSkye and Lyra have gone out to stargaze! 🔭\n\nSkye is keen to teach Lyra some interesting facts "
    },
    {
     "type": "CAROUSEL_ALBUM",
-    "likes": 27359,
+    "likes": 27368,
     "comments": 94,
     "url": "https://www.instagram.com/p/DfiOaBPjqRc/",
     "caption": "The kind of nights that make you feel alive ✨\n\nDalej nie wierzę, że widziałam to na własne oczy i uchwyciłam telefonem… \n#sky #stars #stargazing #moun"
    },
    {
     "type": "CAROUSEL_ALBUM",
-    "likes": 15246,
+    "likes": 15341,
     "comments": 105,
     "url": "https://www.instagram.com/p/Dgnc2QSDPYG/",
     "caption": "Beautiful lights adorning houses and Christmas trees aren't the only twinkles to be had this December.\n \nFrom a multicoloured meteor shower to a rare "
    },
    {
-    "type": "CAROUSEL_ALBUM",
-    "likes": 12604,
-    "comments": 58,
-    "url": "https://www.instagram.com/p/DdJ4aWpErUs/",
-    "caption": "Make a wish 🌠✨ \n.\n.\n.\n#Shootingstars #stargazing #astrophile #astronomy #sonyalpha"
-   },
-   {
     "type": "IMAGE",
-    "likes": 11009,
-    "comments": 64,
-    "url": "https://www.instagram.com/p/Dbn5Nuxzm5d/",
-    "caption": "Stargazing In Mustang. \n\n#stargazing #milkyway #astrophotography #nightsky #stars"
-   },
-   {
-    "type": "IMAGE",
-    "likes": 9063,
+    "likes": 9069,
     "comments": 52,
     "url": "https://www.instagram.com/p/DaOwfmYzMke/",
     "caption": "Lost myself somewhere in galaxy..\n.\n.\n.\n.\n.\n.\n#milkyway #mountains #solotravel #himachal #stargazing"
    },
    {
+    "type": "CAROUSEL_ALBUM",
+    "likes": 5512,
+    "comments": 126,
+    "url": "https://www.instagram.com/p/DgsdCfmkn82/",
+    "caption": "Right place, right time ✨\n.\n.\n. \n#Astronomy #astrophotography #selenophile #stargazing #sonyalpha"
+   },
+   {
     "type": "IMAGE",
-    "likes": 4057,
+    "likes": 4056,
     "comments": 43,
     "url": "https://www.instagram.com/p/DfiBSn9tv5Y/",
     "caption": "Saturday night plans? Sorted. 🔭✨ Griffith Observatory is hosting a FREE Public Star Party this Saturday, November 14.\n\nExplore the sky through dozens "
    },
    {
     "type": "IMAGE",
-    "likes": 3932,
+    "likes": 3931,
     "comments": 14,
     "url": "https://www.instagram.com/p/DcQV089T8DJ/",
     "caption": "Not all treasure is silver and gold mate.\n- Captain Jack Sparrow.\n\n#lehladakhdiaries #bikersofınstagram #stargazing #lehladhak2026 #explore"
    },
    {
     "type": "CAROUSEL_ALBUM",
-    "likes": 2942,
+    "likes": 2941,
     "comments": 69,
     "url": "https://www.instagram.com/p/DahL-lxj7GU/",
     "caption": "ਕਾਰਗਿਲ ਵੱਲੋਂ ਸੁਰੂ ਵੈਲੀ ਚ ਦਾਖ਼ਲ ਹੁੰਦੇ ਸਾਰ ਉਰਦੂ ਚ ਲਿਖੇ ਬੋਰਡ ਦੇਖ ਕਿ ਬੰਦਾ ਇੱਕ ਵਾਰ ਹੈਰਾਨ ਹੁੰਦਾ ਤੇ ਥੋੜੀ ਦੇਰ ਲਈ ਮਨ ਚ ਓਹੀ ਡਰ ਜਾ ਆਉਂਦਾ, ਸਾਡਾ ਸਫ਼ਰ ਅੱਜ ਆਰੀਅਨ ਵੈਲੀ "
    },
    {
     "type": "IMAGE",
-    "likes": 2588,
+    "likes": 2585,
     "comments": 26,
     "url": "https://www.instagram.com/p/DbJHYVfTRW-/",
     "caption": "Ladakh skies are unreal, blessed to witness this 🥹❤️\n\n#ladakh #milkywaygalaxy #stargazing #explore #viralpost"
@@ -634,24 +634,31 @@
   "jameswebb": [
    {
     "type": "CAROUSEL_ALBUM",
-    "likes": 127185,
+    "likes": 127152,
     "comments": 412,
     "url": "https://www.instagram.com/p/DQMbJa9gukz/",
     "caption": "Our eyes see only a small slice of the universe. Hubble opened that window wider—and now James Webb has blown it open. Here’s the difference:\n\n🔹 Live "
    },
    {
     "type": "IMAGE",
-    "likes": 111442,
-    "comments": 3320,
+    "likes": 111419,
+    "comments": 3318,
     "url": "https://www.instagram.com/p/DIRxki8vuHb/",
     "caption": "¿UN MUNDO HABITABLE A 120 AÑOS LUZ?\n🌌🪐👽\n\nUn planeta llamado K2-18b, ubicado a 120 años luz de la Tierra, podría cambiarlo todo. Observado por el teles"
    },
    {
     "type": "CAROUSEL_ALBUM",
-    "likes": 63347,
+    "likes": 63333,
     "comments": 252,
     "url": "https://www.instagram.com/p/DTvk2wujClp/",
     "caption": "Webb has zoomed into the Helix Nebula to give an up-close view of the possible eventual fate of our own Sun and planetary system. In Webb’s high-resol"
+   },
+   {
+    "type": "CAROUSEL_ALBUM",
+    "likes": 41378,
+    "comments": 852,
+    "url": "https://www.instagram.com/p/DIi10CYtjqp/",
+    "caption": "Vida lá fora?📡👽️⁠\n⁠\nUma pesquisa da Universidade de Cambridge, no Reino Unido, utilizou o supertelescópio espacial James Webb, da Nasa, para detectar "
    },
    {
     "type": "CAROUSEL_ALBUM",
@@ -662,17 +669,10 @@
    },
    {
     "type": "CAROUSEL_ALBUM",
-    "likes": 34124,
+    "likes": 34115,
     "comments": 377,
     "url": "https://www.instagram.com/p/DJkceuexBxb/",
     "caption": "James Webb: o telescópio que olha com o coração ✨🔭💛\n\nO Telescópio Espacial James Webb não é só uma máquina incrível voando pelo espaço... ele é como o"
-   },
-   {
-    "type": "IMAGE",
-    "likes": 24913,
-    "comments": 429,
-    "url": "https://www.instagram.com/p/DIj968QOWIm/",
-    "caption": "🔭 En un descubrimiento potencialmente histórico, científicos que utilizan el telescopio espacial #JamesWebb han obtenido lo que llaman las señales más"
    },
    {
     "type": "CAROUSEL_ALBUM",
@@ -683,7 +683,7 @@
    },
    {
     "type": "IMAGE",
-    "likes": 14005,
+    "likes": 14004,
     "comments": 50,
     "url": "https://www.instagram.com/p/DLnDrNnP3ma/",
     "caption": "Cosmic gymnastics 🤸‍ \n\nAbout 400 million years ago, a high-speed galactic collision created the Cartwheel Galaxy, pictured here by NASAWebb. \n\nThe col"
@@ -697,7 +697,7 @@
    },
    {
     "type": "IMAGE",
-    "likes": 13548,
+    "likes": 13545,
     "comments": 144,
     "url": "https://www.instagram.com/p/DIaND07MAgR/",
     "caption": "O que acredita-se ser a primeira estrela observada \"engolindo\" um planeta foi registrado pelo telescópio espacial James Webb, da NASA. A estrela está "
@@ -718,12 +718,12 @@
    "change": 0
   },
   "meteor shower": {
-   "last_4w": 3,
-   "change": 0
+   "last_4w": 4,
+   "change": 1
   },
   "mars": {
-   "last_4w": 54,
-   "change": -8
+   "last_4w": 63,
+   "change": -1
   }
  }
 }

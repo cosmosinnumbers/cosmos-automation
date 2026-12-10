@@ -31,6 +31,10 @@ on:
         description: "Optional topic hint for Gemini (e.g. 'Europa Clipper')"
         type: string
         default: ""
+      spec:
+        description: "Hand-written Short (JSON in specs/shorts/, skips the writer, same fact check), e.g. specs/shorts/x.json"
+        type: string
+        default: ""
       dry_run:
         description: "Dry run: write and fact-check the script, no footage, no render, no release"
         type: boolean
@@ -145,6 +149,7 @@ jobs:
           GLM_MODELS: ${{ secrets.GLM_MODELS }}
           IN_TOPIC: ${{ inputs.topic || steps.plan.outputs.topic }}
           IN_DRY: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+          IN_SPEC: ${{ inputs.spec }}
           P_FORMAT: ${{ steps.plan.outputs.format }}
           P_HOOK: ${{ steps.plan.outputs.hook }}
           P_IDEA: ${{ steps.plan.outputs.idea }}
@@ -156,6 +161,7 @@ jobs:
           [ -n "$P_IDEA" ] && args+=(--idea "$P_IDEA")
           [ "$SECOND" = "true" ] && args+=(--hot --prefix b)
           [ "$IN_DRY" = "true" ] && args+=(--dry-run)
+          [ -n "$IN_SPEC" ] && args+=(--spec "$IN_SPEC")
           python video/ytf/auto_short.py "${args[@]}"
       # YouTube caption tracks (owner 02/12/2026: Hindi and Arabic too): English from the voice timings, the others
       # translated by the free writers; a failure only means fewer tracks (captions_backfill.py retries later)

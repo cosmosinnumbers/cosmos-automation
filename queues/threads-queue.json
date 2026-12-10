@@ -1513,6 +1513,28 @@
   "short": "a1209-perseverance-sol-1764-idubi"
  },
  {
+  "ref": "th-data-1210-venus-length-day",
+  "at": "2026-12-10 12:00",
+  "tag": "Space",
+  "text": "🕰️ Venus's day is 117 times Earth's.\n\nNASA lists 2802.0 hours for Venus and 24.0 hours for Earth. Measured from one sunrise to the next.\n\nData: NASA Planetary Fact Sheet.\nhttps://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+  "replies": []
+ },
+ {
+  "ref": "th-geminids-1210",
+  "at": "2026-12-10 17:55",
+  "tag": "Astronomy",
+  "poll": [
+   "Yes, alarm set ⏰",
+   "Only if it's clear",
+   "Too cloudy here",
+   "What are Geminids?"
+  ],
+  "text": "☄️ 3 nights to the Geminid peak: the night of Dec 13-14. Up to 120 shooting stars an hour under dark skies.\n\nThey don't come from a comet: the Geminids are dust from 3200 Phaethon, a rocky asteroid that swings closer to the Sun than Mercury does.\n\nAre you going out to watch?",
+  "replies": [
+   "Data: IMO and NASA meteor shower guides; Moon phase computed with PyEphem."
+  ]
+ },
+ {
   "ref": "th-a1210-black-holes-570-light-years",
   "at": "2026-12-10 21:00",
   "tag": "Astronomy",

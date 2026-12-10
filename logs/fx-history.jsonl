@@ -14,3 +14,4 @@
 {"at": 1796902622, "id": "b1210-dead-galaxy-fuel-cloud", "kind": "short", "effects": ["scalecompare", "framebreak", "glitch", "phonescreens", "typewriter", "dither", "glitch", "whip", "zoomthrough"]}
 {"at": 1796910736, "id": "b1210-300-million-stars-roman", "kind": "short", "effects": ["lightsweep", "papercut", "flashcuts", "phonescreens", "typewriter", "dither", "glitch", "whip", "zoomthrough"]}
 {"at": 1796911376, "id": "a1210-claude-dwarf-planet", "kind": "short", "effects": ["charts", "framebreak", "headlines", "phonescreens", "typewriter", "dither", "glitch", "whip", "zoomthrough"]}
+{"at": 1796911881, "id": "a1210-dwarf-planet-hidden-archive", "kind": "short", "effects": ["vertigo", "b3d_galaxy", "katanatype", "phonescreens", "typewriter", "dither", "glitch", "whip", "zoomthrough", "b3d:realistic", "cam:dutch_push", "clip:galaxy-any-realistic-dutch_push-p-767"]}

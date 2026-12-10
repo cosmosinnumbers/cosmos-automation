@@ -1,0 +1,24 @@
+{
+ "slug": "dwarf-planet-hidden-archive",
+ "title": "A Dwarf Planet Was Hiding in Public Telescope Data #shorts",
+ "headline": "Hidden in Public Data",
+ "narration": "Only about 20 strong dwarf planet candidates are bigger than 600 kilometers. Now there may be one more, hiding in public telescope images. It sits in the bright band of the Milky Way, where crowded stars hide faint objects. In four years it moved across the sky by about seven times the width of the Moon. Astronomers estimate it is 700 to 900 kilometers across. A team at MIT and a PhD student working with an AI found it separately. The measurements went to the Minor Planet Center. It is still a candidate, not confirmed.",
+ "description_intro": "Source: Nolan Koblischke, Anthropic research post, 8 December 2026, and Han et al., arXiv:2611.18452. The object is a candidate; measurements were sent to the Minor Planet Center.",
+ "sources": [
+  {
+   "title": "A new dwarf planet, hidden in public data (Anthropic, 8 Dec 2026)",
+   "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+  },
+  {
+   "title": "Eleven Trans-Neptunian Objects and Eight Candidates Discovered by TESS (arXiv:2611.18452)",
+   "url": "https://arxiv.org/abs/2611.18452"
+  }
+ ],
+ "footage_queries": [
+  "Milky Way",
+  "Neptune",
+  "Kuiper belt",
+  "TESS spacecraft"
+ ],
+ "image_query": "TESS telescope"
+}

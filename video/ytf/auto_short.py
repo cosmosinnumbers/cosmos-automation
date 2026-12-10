@@ -45,7 +45,7 @@ from common import ROOT, media_duration, save_yaml  # noqa: E402
 GEMINI = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 ALLOWED = ("nasa.gov", "esa.int", "esawebb.org", "esahubble.org", "eso.org", "stsci.edu", "noirlab.edu",
            "jpl.nasa.gov", "caltech.edu", "jaxa.jp", "cfa.harvard.edu", "nature.com", "science.org", "arxiv.org",
-           "iau.org", "aas.org", "usgs.gov", "noaa.gov")
+           "iau.org", "aas.org", "usgs.gov", "noaa.gov", "anthropic.com")
 UA = {"User-Agent": "Mozilla/5.0 (CosmosInNumbers fact check)"}
 OUT = ROOT / "build" / "auto"
 DRY = "--dry-run" in sys.argv

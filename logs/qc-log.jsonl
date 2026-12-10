@@ -137,3 +137,4 @@
 {"stage": "build", "p": "threads", "ref": "th-news-1209-nasa-selects-first", "ok": true, "score": 60, "errors": []}
 {"stage": "build", "p": "threads", "ref": "th-geminids-1209", "ok": true, "score": 75, "errors": []}
 {"stage": "build", "p": "threads", "ref": "th-a1210-black-holes-570-light-years", "ok": true, "score": 93, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-geminids-1210", "ok": true, "score": 77, "errors": []}

@@ -1578,5 +1578,30 @@
    "Full video: Geminids 2026: Up to 120 Meteors an Hour From an Asteroid: https://youtu.be/A5kpC1HqzAI"
   ],
   "short": "c1211-261202-clip-c"
+ },
+ {
+  "ref": "th-news-1212-nasa-europa-clipper",
+  "at": "2026-12-12 12:00",
+  "tag": "Moon",
+  "text": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon\n\nThe giant orbiter tested some of its science instruments and employed an engineering sensor for a unique purpose while using Earth’s gravity to slingshot toward its destination.\n\nSource: NASA/JPL (09 Dec 2026).",
+  "replies": [
+   "NASA’s Europa Clipper captured images of Earth as the spacecraft flew past on Dec.\n\nhttps://www.jpl.nasa.gov/news/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon"
+  ],
+  "news_title": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon"
+ },
+ {
+  "ref": "th-geminids-1212",
+  "at": "2026-12-12 16:00",
+  "tag": "Astronomy",
+  "poll": [
+   "Yes, alarm set ⏰",
+   "Only if it's clear",
+   "Too cloudy here",
+   "What are Geminids?"
+  ],
+  "text": "☄️ Tomorrow night is the Geminid peak: the night of Dec 13-14. Up to 120 shooting stars an hour under dark skies.\n\nYou don't need a telescope or binoculars: they would shrink your view. Just your eyes, 20 minutes in the dark to adapt, and no phone screen.\n\nAre you going out to watch?",
+  "replies": [
+   "Data: IMO and NASA meteor shower guides; Moon phase computed with PyEphem."
+  ]
  }
 ]

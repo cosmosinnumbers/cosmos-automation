@@ -141,3 +141,5 @@
 {"stage": "build", "p": "threads", "ref": "th-news-1211-replica-spacesuit-at", "ok": true, "score": 60, "errors": []}
 {"stage": "build", "p": "threads", "ref": "th-geminids-1211", "ok": true, "score": 68, "errors": []}
 {"stage": "build", "p": "threads", "ref": "th-c1211-261202-clip-c", "ok": true, "score": 73, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-news-1212-nasa-europa-clipper", "ok": true, "score": 62, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-geminids-1212", "ok": true, "score": 71, "errors": []}

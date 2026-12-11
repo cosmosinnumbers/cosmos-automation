@@ -140,3 +140,4 @@
 {"stage": "build", "p": "threads", "ref": "th-geminids-1210", "ok": true, "score": 77, "errors": []}
 {"stage": "build", "p": "threads", "ref": "th-news-1211-replica-spacesuit-at", "ok": true, "score": 60, "errors": []}
 {"stage": "build", "p": "threads", "ref": "th-geminids-1211", "ok": true, "score": 68, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-c1211-261202-clip-c", "ok": true, "score": 73, "errors": []}

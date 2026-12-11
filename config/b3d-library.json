@@ -898,6 +898,51 @@
    "rendered": "2026-12-11",
    "s": 290.4,
    "track": true
+  },
+  {
+   "key": "planet-mars-realistic-orbit-l-730",
+   "scene": "planet",
+   "body": "mars",
+   "bodies": [],
+   "style": "realistic",
+   "camera": "orbit",
+   "orient": "l",
+   "frames": 150,
+   "seed": 730,
+   "asset": "planet-mars-realistic-orbit-l-730.mp4",
+   "rendered": "2026-12-11",
+   "s": 1889.3,
+   "track": true
+  },
+  {
+   "key": "planet-jupiter-neon-crane-p-446",
+   "scene": "planet",
+   "body": "jupiter",
+   "bodies": [],
+   "style": "neon",
+   "camera": "crane",
+   "orient": "p",
+   "frames": 120,
+   "seed": 446,
+   "asset": "planet-jupiter-neon-crane-p-446.mp4",
+   "rendered": "2026-12-11",
+   "s": 1228.0,
+   "track": true
+  },
+  {
+   "key": "planet-jupiter-toon-whip_settle-l-718",
+   "scene": "planet",
+   "body": "jupiter",
+   "bodies": [],
+   "style": "toon",
+   "camera": "whip_settle",
+   "orient": "l",
+   "frames": 150,
+   "seed": 718,
+   "asset": "planet-jupiter-toon-whip_settle-l-718.mp4",
+   "rendered": "2026-12-11",
+   "s": 1536.9,
+   "track": true
   }
  ],
  "updated": "2026-12-11"

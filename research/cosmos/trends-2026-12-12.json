@@ -1,0 +1,655 @@
+{
+ "videos": [
+  {
+   "id": "vmTz_krLv5A",
+   "title": "NASA's Voyager Broke Out Of Our Solar System's Shield. This Is What It Found",
+   "channel": "SciCo",
+   "published": "2026-12-10",
+   "seconds": 1590,
+   "views": 2141824,
+   "views_per_day": 2141824,
+   "engagement": 0.0085,
+   "acceleration": null,
+   "format": "mission_glitch",
+   "hook": "other",
+   "theme": "solar_system",
+   "emoji": false
+  },
+  {
+   "id": "DZTgLBZ9Zuc",
+   "title": "NAZA | Watch the official documentary",
+   "channel": "The Guardian",
+   "published": "2026-12-07",
+   "seconds": 4674,
+   "views": 5943490,
+   "views_per_day": 1485872,
+   "engagement": 0.0288,
+   "acceleration": -0.157,
+   "format": "other",
+   "hook": "other",
+   "theme": "other",
+   "emoji": false
+  },
+  {
+   "id": "rtHfuxzvelY",
+   "title": "Real Story #facts #factshorts #shorts",
+   "channel": "Mahesh Malle",
+   "published": "2026-12-07",
+   "seconds": 72,
+   "views": 2593548,
+   "views_per_day": 648387,
+   "engagement": 0.0,
+   "acceleration": -0.078,
+   "format": "other",
+   "hook": "other",
+   "theme": "other",
+   "emoji": false
+  },
+  {
+   "id": "OnOQDyq0Ok4",
+   "title": "JH: NASA divulga primeiras imagens do supertelescópio Nancy Grace Roman; veja registros do espaço",
+   "channel": "g1",
+   "published": "2026-12-08",
+   "seconds": 222,
+   "views": 1656171,
+   "views_per_day": 552057,
+   "engagement": 0.0079,
+   "acceleration": -0.161,
+   "format": "other",
+   "hook": "other",
+   "theme": "telescope",
+   "emoji": false
+  },
+  {
+   "id": "kLsDD3MvOWY",
+   "title": "How fast does Jupiter spin? 🪐 #space #facts #astronomy",
+   "channel": "voidverse",
+   "published": "2026-12-05",
+   "seconds": 12,
+   "views": 2878679,
+   "views_per_day": 479779,
+   "engagement": 0.0002,
+   "acceleration": -0.153,
+   "format": "audience_question",
+   "hook": "question",
+   "theme": "jupiter",
+   "emoji": true
+  },
+  {
+   "id": "nVRrtW7EsqY",
+   "title": "NASA Again Did the IMPOSSIBLE! 1 Light Day in Space By Humans! Astronauts HAPPY! #shorts",
+   "channel": "FactTechz",
+   "published": "2026-11-22",
+   "seconds": 52,
+   "views": 8631171,
+   "views_per_day": 454272,
+   "engagement": 0.0312,
+   "acceleration": -0.052,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "light_speed",
+   "emoji": false
+  },
+  {
+   "id": "hadbTV6p5ik",
+   "title": "NASA Reveals First Images from The Nancy Grace Roman Space Telescope",
+   "channel": "The Space Race",
+   "published": "2026-12-08",
+   "seconds": 613,
+   "views": 1054643,
+   "views_per_day": 351547,
+   "engagement": 0.0088,
+   "acceleration": -0.185,
+   "format": "news_angle",
+   "hook": "other",
+   "theme": "telescope",
+   "emoji": false
+  },
+  {
+   "id": "qNZ0eAEoZLE",
+   "title": "When Monster Stars Swallow Our Entire Solar System 💥 #space #universe #solarballs.",
+   "channel": "THSC Prime",
+   "published": "2026-12-08",
+   "seconds": 105,
+   "views": 926022,
+   "views_per_day": 308674,
+   "engagement": 0.0205,
+   "acceleration": -0.211,
+   "format": "other",
+   "hook": "other",
+   "theme": "galaxy",
+   "emoji": true
+  },
+  {
+   "id": "xvTcNkieLoc",
+   "title": "This Is How Astronauts Escape Zero Gravity 🤯🚀",
+   "channel": "Play Toss",
+   "published": "2026-11-30",
+   "seconds": 55,
+   "views": 2507660,
+   "views_per_day": 227969,
+   "engagement": 0.012,
+   "acceleration": -0.007,
+   "format": "other",
+   "hook": "other",
+   "theme": "spaceflight",
+   "emoji": true
+  },
+  {
+   "id": "sdqmf-ZuWJ4",
+   "title": "First Images from NASA's Nancy Grace Roman Space Telescope (Official NASA Broadcast)",
+   "channel": "NASA",
+   "published": "2026-12-07",
+   "seconds": 2902,
+   "views": 871243,
+   "views_per_day": 217810,
+   "engagement": 0.027,
+   "acceleration": null,
+   "format": "news_angle",
+   "hook": "other",
+   "theme": "telescope",
+   "emoji": false
+  },
+  {
+   "id": "JjiDcdeJnCw",
+   "title": "14 दिसंबर की रात आसमान से तारों की बारिश! 🌠 Geminids 2026",
+   "channel": "Space UAi",
+   "published": "2026-12-05",
+   "seconds": 57,
+   "views": 1256064,
+   "views_per_day": 209344,
+   "engagement": 0.0189,
+   "acceleration": null,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "other",
+   "emoji": true
+  },
+  {
+   "id": "rkwTnQvIz9Y",
+   "title": "The 2011 Jupiter Incident Is Fake. What Really Hit Jupiter Isn't #shorts #jupiterincident",
+   "channel": "Outer Meridian",
+   "published": "2026-12-02",
+   "seconds": 68,
+   "views": 1667243,
+   "views_per_day": 185249,
+   "engagement": 0.0087,
+   "acceleration": 0.055,
+   "format": "myth_number",
+   "hook": "extreme_number",
+   "theme": "jupiter",
+   "emoji": false
+  },
+  {
+   "id": "pfBAUjIG0XU",
+   "title": "Put the Other 7 Planets Inside Jupiter: They Fill Only 67%",
+   "channel": "Bulb to Big Bang",
+   "published": "2026-12-07",
+   "seconds": 179,
+   "views": 678946,
+   "views_per_day": 169736,
+   "engagement": 0.0257,
+   "acceleration": -0.2,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "jupiter",
+   "emoji": false
+  },
+  {
+   "id": "QQUJT_qeQQE",
+   "title": "NASA ला जायला निघाला त्याचवेळी वडिलांचं निधन | संचित बारकडे | ZP marathi school",
+   "channel": "Knowledge Marathi",
+   "published": "2026-12-03",
+   "seconds": 73,
+   "views": 1289227,
+   "views_per_day": 161153,
+   "engagement": 0.0354,
+   "acceleration": null,
+   "format": "other",
+   "hook": "other",
+   "theme": "other",
+   "emoji": false
+  },
+  {
+   "id": "QbQRLBK2YOk",
+   "title": "What If We Launched All Earth's Trash Into Space? 🚀🌍😳 #shorts #facts",
+   "channel": "The Lake facto",
+   "published": "2026-11-28",
+   "seconds": 39,
+   "views": 1974386,
+   "views_per_day": 151875,
+   "engagement": 0.0,
+   "acceleration": -0.057,
+   "format": "other",
+   "hook": "question",
+   "theme": "earth",
+   "emoji": true
+  },
+  {
+   "id": "NiVGpee8M7s",
+   "title": "What Voyager 1 Found Beyond the Edge of Our Solar System",
+   "channel": "Astrum",
+   "published": "2026-11-18",
+   "seconds": 1885,
+   "views": 3429309,
+   "views_per_day": 149100,
+   "engagement": 0.0067,
+   "acceleration": -0.04,
+   "format": "news_angle",
+   "hook": "extreme_number",
+   "theme": "solar_system",
+   "emoji": false
+  },
+  {
+   "id": "wbDkGEufCZ8",
+   "title": "The Leaf on the Spaceship Window",
+   "channel": "Past the Blue",
+   "published": "2026-11-22",
+   "seconds": 69,
+   "views": 2754949,
+   "views_per_day": 144997,
+   "engagement": 0.0241,
+   "acceleration": -0.048,
+   "format": "other",
+   "hook": "other",
+   "theme": "other",
+   "emoji": false
+  },
+  {
+   "id": "RrLa_4tJZGE",
+   "title": "😱 चाँद की 3 सबसे अजीब घटनाएँ! #MoonFacts #SpaceMysteries #AmazingFacts #SpaceFacts #Shorts",
+   "channel": "JayDoc",
+   "published": "2026-11-14",
+   "seconds": 69,
+   "views": 3722526,
+   "views_per_day": 137871,
+   "engagement": 0.0001,
+   "acceleration": 0.025,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "other",
+   "emoji": true
+  },
+  {
+   "id": "YXbvCatmvIE",
+   "title": "6 Rare Space Events in December 2026! 😱🌌 #shorts #space #astronomy #voicekabi #december #fyp #viral",
+   "channel": "VOICEKABI",
+   "published": "2026-11-30",
+   "seconds": 37,
+   "views": 1488743,
+   "views_per_day": 135340,
+   "engagement": 0.0292,
+   "acceleration": -0.074,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "other",
+   "emoji": true
+  },
+  {
+   "id": "45UR5Rzg6ss",
+   "title": "X-15: The Fastest Aircraft Ever Flown | Mach 6.7 Explained!",
+   "channel": "AMIT K FACTS",
+   "published": "2026-11-30",
+   "seconds": 155,
+   "views": 1428657,
+   "views_per_day": 129877,
+   "engagement": 0.0204,
+   "acceleration": null,
+   "format": "concept_explainer",
+   "hook": "extreme_number",
+   "theme": "other",
+   "emoji": false
+  },
+  {
+   "id": "wls9nP1Eu1w",
+   "title": "JUPITER vs STEPHENSON 2-18 vs TON 618! 💀 / Size Comparison #space #jupiter #ton618 #universe #earth",
+   "channel": "Dark Explain",
+   "published": "2026-11-27",
+   "seconds": 29,
+   "views": 1483119,
+   "views_per_day": 105937,
+   "engagement": 0.0106,
+   "acceleration": -0.071,
+   "format": "scale_zoom",
+   "hook": "extreme_number",
+   "theme": "jupiter",
+   "emoji": true
+  },
+  {
+   "id": "mZfHn4lbQYE",
+   "title": "Earth vs Mars in a Solar Storm",
+   "channel": "Seekers of the Cosmos",
+   "published": "2026-11-16",
+   "seconds": 15,
+   "views": 2356325,
+   "views_per_day": 94253,
+   "engagement": 0.0062,
+   "acceleration": null,
+   "format": "scale_zoom",
+   "hook": "comparison",
+   "theme": "sun",
+   "emoji": false
+  },
+  {
+   "id": "VUQtqoTmoJs",
+   "title": "Are we be able to colonize Mars soon? 🚀 #SpaceX #Mars #ElonMusk",
+   "channel": "LarkyMotion",
+   "published": "2026-11-28",
+   "seconds": 70,
+   "views": 1130658,
+   "views_per_day": 86973,
+   "engagement": 0.0133,
+   "acceleration": null,
+   "format": "other",
+   "hook": "question",
+   "theme": "mars",
+   "emoji": true
+  },
+  {
+   "id": "VypwRN9P10k",
+   "title": "Which planet is the biggest? 🪐",
+   "channel": "Betelgose",
+   "published": "2026-12-02",
+   "seconds": 38,
+   "views": 731000,
+   "views_per_day": 81222,
+   "engagement": 0.0054,
+   "acceleration": null,
+   "format": "scale_zoom",
+   "hook": "question",
+   "theme": "solar_system",
+   "emoji": true
+  },
+  {
+   "id": "2GfvEWiy4J8",
+   "title": "Nasa crashed a spacecraft into an asteroid to veer it off course. Did it work? | BBC News",
+   "channel": "BBC News",
+   "published": "2026-11-25",
+   "seconds": 184,
+   "views": 1284177,
+   "views_per_day": 80261,
+   "engagement": 0.0039,
+   "acceleration": -0.062,
+   "format": "mission_glitch",
+   "hook": "question",
+   "theme": "small_bodies",
+   "emoji": false
+  }
+ ],
+ "formats": {
+  "mission_glitch": {
+   "score": 13.09,
+   "videos": 2,
+   "accelerating": false,
+   "engagement": 0.0062,
+   "ours_7d": 1,
+   "examples": [
+    "NASA's Voyager Broke Out Of Our Solar System's Shield. This Is What It Found",
+    "Nasa crashed a spacecraft into an asteroid to veer it off course. Did it work? | BBC News"
+   ]
+  },
+  "other": {
+   "score": 6.9,
+   "videos": 14,
+   "accelerating": false,
+   "engagement": 0.0176,
+   "ours_7d": 5,
+   "examples": [
+    "NAZA | Watch the official documentary",
+    "Real Story #facts #factshorts #shorts"
+   ]
+  },
+  "news_angle": {
+   "score": 2.96,
+   "videos": 3,
+   "accelerating": false,
+   "engagement": 0.0142,
+   "ours_7d": 2,
+   "examples": [
+    "NASA Reveals First Images from The Nancy Grace Roman Space Telescope",
+    "First Images from NASA's Nancy Grace Roman Space Telescope (Official NASA Broadcast)"
+   ]
+  },
+  "audience_question": {
+   "score": 2.83,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0002,
+   "ours_7d": 1,
+   "examples": [
+    "How fast does Jupiter spin? 🪐 #space #facts #astronomy"
+   ]
+  },
+  "myth_number": {
+   "score": 1.36,
+   "videos": 1,
+   "accelerating": true,
+   "engagement": 0.0087,
+   "ours_7d": 1,
+   "examples": [
+    "The 2011 Jupiter Incident Is Fake. What Really Hit Jupiter Isn't #shorts #jupiterincident"
+   ]
+  },
+  "scale_zoom": {
+   "score": 1.16,
+   "videos": 3,
+   "accelerating": false,
+   "engagement": 0.0074,
+   "ours_7d": 2,
+   "examples": [
+    "JUPITER vs STEPHENSON 2-18 vs TON 618! 💀 / Size Comparison #space #jupiter #ton618 #universe #earth",
+    "Earth vs Mars in a Solar Storm"
+   ]
+  },
+  "concept_explainer": {
+   "score": 0.77,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0204,
+   "ours_7d": 0,
+   "examples": [
+    "X-15: The Fastest Aircraft Ever Flown | Mach 6.7 Explained!"
+   ]
+  }
+ },
+ "hooks": {
+  "other": {
+   "score": 36.76,
+   "videos": 10,
+   "accelerating": false,
+   "engagement": 0.0173,
+   "ours_7d": null,
+   "examples": [
+    "NASA's Voyager Broke Out Of Our Solar System's Shield. This Is What It Found",
+    "NAZA | Watch the official documentary"
+   ]
+  },
+  "extreme_number": {
+   "score": 9.88,
+   "videos": 9,
+   "accelerating": false,
+   "engagement": 0.0168,
+   "ours_7d": null,
+   "examples": [
+    "NASA Again Did the IMPOSSIBLE! 1 Light Day in Space By Humans! Astronauts HAPPY! #shorts",
+    "14 दिसंबर की रात आसमान से तारों की बारिश! 🌠 Geminids 2026"
+   ]
+  },
+  "question": {
+   "score": 5.19,
+   "videos": 5,
+   "accelerating": false,
+   "engagement": 0.0046,
+   "ours_7d": null,
+   "examples": [
+    "How fast does Jupiter spin? 🪐 #space #facts #astronomy",
+    "What If We Launched All Earth's Trash Into Space? 🚀🌍😳 #shorts #facts"
+   ]
+  },
+  "comparison": {
+   "score": 0.56,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0062,
+   "ours_7d": null,
+   "examples": [
+    "Earth vs Mars in a Solar Storm"
+   ]
+  }
+ },
+ "themes": {
+  "other": {
+   "score": 17.99,
+   "videos": 8,
+   "accelerating": false,
+   "engagement": 0.0196,
+   "ours_7d": null,
+   "examples": [
+    "NAZA | Watch the official documentary",
+    "Real Story #facts #factshorts #shorts"
+   ]
+  },
+  "solar_system": {
+   "score": 13.98,
+   "videos": 3,
+   "accelerating": false,
+   "engagement": 0.0069,
+   "ours_7d": null,
+   "examples": [
+    "NASA's Voyager Broke Out Of Our Solar System's Shield. This Is What It Found",
+    "What Voyager 1 Found Beyond the Edge of Our Solar System"
+   ]
+  },
+  "telescope": {
+   "score": 6.61,
+   "videos": 3,
+   "accelerating": false,
+   "engagement": 0.0146,
+   "ours_7d": null,
+   "examples": [
+    "JH: NASA divulga primeiras imagens do supertelescópio Nancy Grace Roman; veja registros do espaço",
+    "NASA Reveals First Images from The Nancy Grace Roman Space Telescope"
+   ]
+  },
+  "jupiter": {
+   "score": 5.54,
+   "videos": 4,
+   "accelerating": false,
+   "engagement": 0.0113,
+   "ours_7d": null,
+   "examples": [
+    "How fast does Jupiter spin? 🪐 #space #facts #astronomy",
+    "The 2011 Jupiter Incident Is Fake. What Really Hit Jupiter Isn't #shorts #jupiterincident"
+   ]
+  },
+  "light_speed": {
+   "score": 2.68,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0312,
+   "ours_7d": null,
+   "examples": [
+    "NASA Again Did the IMPOSSIBLE! 1 Light Day in Space By Humans! Astronauts HAPPY! #shorts"
+   ]
+  },
+  "galaxy": {
+   "score": 1.82,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0205,
+   "ours_7d": null,
+   "examples": [
+    "When Monster Stars Swallow Our Entire Solar System 💥 #space #universe #solarballs."
+   ]
+  },
+  "spaceflight": {
+   "score": 1.34,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.012,
+   "ours_7d": null,
+   "examples": [
+    "This Is How Astronauts Escape Zero Gravity 🤯🚀"
+   ]
+  },
+  "earth": {
+   "score": 0.89,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0,
+   "ours_7d": null,
+   "examples": [
+    "What If We Launched All Earth's Trash Into Space? 🚀🌍😳 #shorts #facts"
+   ]
+  },
+  "sun": {
+   "score": 0.56,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0062,
+   "ours_7d": null,
+   "examples": [
+    "Earth vs Mars in a Solar Storm"
+   ]
+  },
+  "mars": {
+   "score": 0.51,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0133,
+   "ours_7d": null,
+   "examples": [
+    "Are we be able to colonize Mars soon? 🚀 #SpaceX #Mars #ElonMusk"
+   ]
+  },
+  "small_bodies": {
+   "score": 0.47,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0039,
+   "ours_7d": null,
+   "examples": [
+    "Nasa crashed a spacecraft into an asteroid to veer it off course. Did it work? | BBC News"
+   ]
+  }
+ },
+ "short_share": 0.72,
+ "audience_questions": [
+  "What happen, if the Aliens are also human beings from another solar system?",
+  "Kya insaan ke gyaan ki bhi koi seema hai, ya abhi bahut kuch jaan-na baaki hai?",
+  "Golden record ko Aliens play kaise karenge?",
+  "Unke pass konsa player he ye kaise malum pada?",
+  "Kotha story chepu bro. Inka very old stories se na?"
+ ],
+ "instagram_median_likes": {
+  "CAROUSEL_ALBUM": 13865,
+  "IMAGE": 9966
+ },
+ "median_views_per_day": 169736,
+ "niche": "cosmos",
+ "date": "2026-12-12",
+ "source": "2026-W50.json",
+ "sky": [
+  {
+   "date": "2026-12-14",
+   "name": "Geminids peak",
+   "hint": "the Geminids meteor shower peak around 14 December 2026, debris of asteroid 3200 Phaethon: when and where to look and how many to expect",
+   "computed": true,
+   "in_days": 2
+  },
+  {
+   "date": "2026-12-21",
+   "name": "December solstice",
+   "hint": "the December solstice of 21 December 2026: why it happens and what changes in the sky",
+   "computed": true,
+   "in_days": 9
+  },
+  {
+   "date": "2026-12-22",
+   "name": "Ursids peak",
+   "hint": "the Ursids meteor shower peak around 22 December 2026, debris of Comet Tuttle: when and where to look and how many to expect",
+   "computed": true,
+   "in_days": 10
+  }
+ ]
+}

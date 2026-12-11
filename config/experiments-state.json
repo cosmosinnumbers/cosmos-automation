@@ -1,38 +1,38 @@
 {
- "updated": "2026-12-09",
- "n_shorts": 60,
+ "updated": "2026-12-11",
+ "n_shorts": 62,
  "formats": {
   "audience_question": {
    "n": 7,
    "wins": 1.72,
-   "losses": 1.77,
-   "mean": 1.48,
+   "losses": 1.56,
+   "mean": 1.49,
    "decision": "vince"
   },
   "news_angle": {
    "n": 6,
-   "wins": 2.59,
+   "wins": 2.39,
    "losses": 1.05,
    "mean": 1.39,
    "decision": "vince"
   },
   "other": {
-   "n": 28,
-   "wins": 9.31,
-   "losses": 5.7,
-   "mean": 1.37,
+   "n": 30,
+   "wins": 8.55,
+   "losses": 7.06,
+   "mean": 1.33,
    "decision": "vince"
   },
   "scale_zoom": {
    "n": 10,
-   "wins": 1.06,
-   "losses": 2.85,
+   "wins": 0.9,
+   "losses": 2.54,
    "mean": 1.18,
    "decision": "esplora"
   },
   "myth_number": {
    "n": 2,
-   "wins": 0.8,
+   "wins": 0.64,
    "losses": 0.51,
    "mean": 1.04,
    "decision": "esplora"
@@ -47,7 +47,7 @@
   "sky_tonight": {
    "n": 4,
    "wins": 0.0,
-   "losses": 2.86,
+   "losses": 2.7,
    "mean": 0.71,
    "decision": "esplora"
   }
@@ -62,28 +62,28 @@
   },
   "you": {
    "n": 5,
-   "wins": 1.93,
-   "losses": 1.21,
+   "wins": 1.7,
+   "losses": 1.05,
    "mean": 1.44,
-   "decision": "vince"
-  },
-  "extreme_number": {
-   "n": 27,
-   "wins": 9.56,
-   "losses": 5.96,
-   "mean": 1.35,
    "decision": "vince"
   },
   "other": {
    "n": 10,
-   "wins": 2.07,
-   "losses": 1.96,
-   "mean": 1.34,
+   "wins": 2.01,
+   "losses": 1.86,
+   "mean": 1.33,
+   "decision": "vince"
+  },
+  "extreme_number": {
+   "n": 29,
+   "wins": 8.6,
+   "losses": 7.42,
+   "mean": 1.31,
    "decision": "vince"
   },
   "comparison": {
    "n": 4,
-   "wins": 0.47,
+   "wins": 0.43,
    "losses": 0.72,
    "mean": 1.06,
    "decision": "esplora"
@@ -91,7 +91,7 @@
   "question": {
    "n": 10,
    "wins": 0.92,
-   "losses": 4.64,
+   "losses": 4.11,
    "mean": 0.8,
    "decision": "esplora"
   }
@@ -100,27 +100,27 @@
   "mars": {
    "n": 4,
    "wins": 2.13,
-   "losses": 0.41,
+   "losses": 0.33,
    "mean": 2.61,
    "decision": "esplora"
   },
   "moon": {
    "n": 5,
    "wins": 1.65,
-   "losses": 0.8,
+   "losses": 0.64,
    "mean": 1.84,
    "decision": "vince"
   },
   "telescope": {
    "n": 3,
-   "wins": 0.52,
+   "wins": 0.47,
    "losses": 0.26,
-   "mean": 1.75,
+   "mean": 1.74,
    "decision": "esplora"
   },
   "mercury": {
    "n": 1,
-   "wins": 1.0,
+   "wins": 0.8,
    "losses": 0.0,
    "mean": 1.64,
    "decision": "esplora"
@@ -129,7 +129,7 @@
    "n": 1,
    "wins": 0.33,
    "losses": 0.0,
-   "mean": 1.58,
+   "mean": 1.57,
    "decision": "esplora"
   },
   "spaceflight": {
@@ -141,8 +141,8 @@
   },
   "jupiter": {
    "n": 11,
-   "wins": 2.34,
-   "losses": 4.46,
+   "wins": 2.13,
+   "losses": 4.1,
    "mean": 1.15,
    "decision": "esplora"
   },
@@ -155,36 +155,36 @@
   },
   "solar_system": {
    "n": 3,
-   "wins": 0.47,
+   "wins": 0.43,
    "losses": 0.26,
    "mean": 1.14,
    "decision": "esplora"
   },
-  "other": {
-   "n": 9,
-   "wins": 2.92,
-   "losses": 2.52,
-   "mean": 1.11,
-   "decision": "esplora"
-  },
   "galaxy": {
    "n": 3,
-   "wins": 0.8,
+   "wins": 0.64,
    "losses": 0.92,
    "mean": 1.11,
    "decision": "esplora"
   },
+  "other": {
+   "n": 11,
+   "wins": 2.45,
+   "losses": 4.32,
+   "mean": 1.06,
+   "decision": "esplora"
+  },
   "light_speed": {
    "n": 7,
-   "wins": 1.13,
-   "losses": 2.5,
+   "wins": 1.06,
+   "losses": 2.31,
    "mean": 1.02,
    "decision": "esplora"
   },
   "sun": {
    "n": 8,
-   "wins": 1.33,
-   "losses": 2.21,
+   "wins": 1.25,
+   "losses": 2.0,
    "mean": 0.89,
    "decision": "esplora"
   },
@@ -199,13 +199,13 @@
    "n": 1,
    "wins": 0.0,
    "losses": 0.33,
-   "mean": 0.8,
+   "mean": 0.81,
    "decision": "esplora"
   },
   "stars": {
    "n": 1,
    "wins": 0.0,
-   "losses": 0.64,
+   "losses": 0.51,
    "mean": 0.57,
    "decision": "esplora"
   }
@@ -214,36 +214,36 @@
   {
    "title": "How a 12,800-Pound Spacecraft Flew 550 Miles Over Mars (NASA data)",
    "id": "ERJcwuuZ0HQ",
-   "score": 5.17,
+   "score": 5.19,
    "views": 67,
    "pct": 593.6
   },
   {
    "title": "11 Earths Fit Across Jupiter (NASA data)",
    "id": "Z0e8oVP51bo",
-   "score": 3.29,
+   "score": 3.26,
    "views": 960,
    "pct": 59.1
   },
   {
    "title": "Apollo 17 Returned 110 Kilograms of Moon Rocks (NASA data)",
    "id": "6CU5mUoRABE",
-   "score": 3.27,
+   "score": 3.24,
    "views": 970,
    "pct": 53.2
   },
   {
    "title": "NASA's Roman Telescope Got Sharper by Moving a Mirror",
    "id": "fD8pNtTwvXs",
-   "score": 3.17,
+   "score": 3.15,
    "views": 938,
    "pct": 53.2
   },
   {
    "title": "Curiosity Explores Mars for 5,091 Days (NASA data)",
    "id": "et2cxYHOMsQ",
-   "score": 3.0,
-   "views": 862,
+   "score": 2.99,
+   "views": 863,
    "pct": 59.2
   }
  ]

@@ -350,5 +350,21 @@
   "jev": 0.715,
   "picked_by": "jev",
   "hint": "Our video 'The Milky Way Holds 13 Billion Years of Dust' did 1.934x our median and is a very visual subject. Make a VARIANT of it, not a copy: same subject, new way to show it. Show the subject side by side with something familiar (Earth, a city, a car) at true scale. NEW measured numbers from primary sources, never the same sentences or the same headline."
+ },
+ {
+  "id": "vv-A5kpC1HqzAI-1",
+  "from": "Geminids 2026: Up to 120 Meteors an Hour From an Asteroid",
+  "from_id": "A5kpC1HqzAI",
+  "variant_of": "A5kpC1HqzAI",
+  "format": "scale_zoom",
+  "hook": "paradox",
+  "angle": "zoom_out",
+  "priority": 3,
+  "created": "2026-12-11",
+  "score_from": 3.091,
+  "visual": 0.865,
+  "jev": null,
+  "picked_by": "regole",
+  "hint": "Our video 'Geminids 2026: Up to 120 Meteors an Hour From an Asteroid' did 3.091x our median and is a very visual subject. Make a VARIANT of it, not a copy: same subject, new way to show it. Start on something human-sized and zoom out step by step to the subject, each step a bigger scale. NEW measured numbers from primary sources, never the same sentences or the same headline."
  }
 ]

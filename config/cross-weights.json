@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-11",
- "items": 58,
- "posts": 143,
+ "updated": "2026-12-12",
+ "items": 59,
+ "posts": 146,
  "channels": {
   "youtube:short": {
-   "posts": 53,
+   "posts": 55,
    "median_views": 164
   },
   "youtube:long": {
@@ -12,11 +12,11 @@
    "median_views": 22
   },
   "instagram:reel": {
-   "posts": 27,
-   "median_views": 129
+   "posts": 26,
+   "median_views": 128.5
   },
   "facebook:reel": {
-   "posts": 29,
+   "posts": 31,
    "median_views": 1
   },
   "threads:video": {
@@ -27,7 +27,7 @@
  "top": [
   {
    "title": "What a light-year really is",
-   "score": 4.399,
+   "score": 4.405,
    "views": 1187,
    "channels": {
     "instagram": 4.87,
@@ -45,11 +45,23 @@
    "hour": 21
   },
   {
+   "title": "120 meteors per hour from a rock",
+   "score": 3.25,
+   "views": 321,
+   "channels": {
+    "youtube": 3.25
+   },
+   "themes": [],
+   "themes_en": [],
+   "published": "2026-12-06",
+   "hour": 16
+  },
+  {
    "title": "Curiosity Explores Mars for 5,091 Days",
-   "score": 3.138,
+   "score": 3.165,
    "views": 863,
    "channels": {
-    "youtube": 3.14
+    "youtube": 3.17
    },
    "themes": [
     "Record e missioni",
@@ -63,23 +75,11 @@
    "hour": 15
   },
   {
-   "title": "Geminids 2026: Up to 120 Meteors an Hour From an Asteroid",
-   "score": 3.091,
-   "views": 114,
-   "channels": {
-    "youtube": 3.09
-   },
-   "themes": [],
-   "themes_en": [],
-   "published": "2026-12-06",
-   "hour": 16
-  },
-  {
    "title": "The Moon Swings 295 °C in One Day. Here's Why",
-   "score": 2.721,
+   "score": 2.742,
    "views": 752,
    "channels": {
-    "youtube": 2.72
+    "youtube": 2.74
    },
    "themes": [
     "Estremi (temperatura, velocità)",
@@ -93,28 +93,11 @@
    "hour": 13
   },
   {
-   "title": "Apollo 17 Returned 110 Kilograms of Moon Rocks",
-   "score": 2.55,
-   "views": 984,
-   "channels": {
-    "youtube": 3.41,
-    "threads": 0.82
-   },
-   "themes": [
-    "Pianeti e lune"
-   ],
-   "themes_en": [
-    "planets and moons"
-   ],
-   "published": "2026-11-28",
-   "hour": 21
-  },
-  {
    "title": "The Sun will swell 200 times wider",
-   "score": 2.543,
+   "score": 2.664,
    "views": 254,
    "channels": {
-    "youtube": 1.33,
+    "youtube": 1.55,
     "facebook": 1.0,
     "threads": 6.0
    },
@@ -126,49 +109,67 @@
    ],
    "published": "2026-11-07",
    "hour": 16
+  },
+  {
+   "title": "Apollo 17 Returned 110 Kilograms of Moon Rocks",
+   "score": 2.565,
+   "views": 984,
+   "channels": {
+    "youtube": 3.44,
+    "threads": 0.82
+   },
+   "themes": [
+    "Pianeti e lune"
+   ],
+   "themes_en": [
+    "planets and moons"
+   ],
+   "published": "2026-11-28",
+   "hour": 21
   }
  ],
  "bottom": [
   {
-   "title": "One Telescope Found 9,600 Potential Planets (ESA data)",
-   "score": 0.396,
-   "views": 65,
+   "title": "This Dead Galaxy Holds Gas 40 Times Wider Than Its Stars (ESO data)",
+   "score": 0.229,
+   "views": 50,
    "channels": {
-    "youtube": 0.4
+    "youtube": 0.3,
+    "facebook": 0.0
    },
    "themes": [
-    "Pianeti e lune",
-    "Telescopi"
+    "Scala e dimensioni",
+    "Galassie, nebulose, stelle"
    ],
    "themes_en": [
-    "planets and moons",
-    "telescopes"
+    "scale and size comparisons",
+    "galaxies, nebulae, stars"
    ],
-   "published": "2026-12-09",
+   "published": "2026-12-10",
    "hour": 15
   },
   {
-   "title": "5 Things You Can See Tonight Without a Telescope",
-   "score": 0.484,
-   "views": 8,
+   "title": "An AI Searched for Planet 9 and Found This Instead",
+   "score": 0.476,
+   "views": 78,
    "channels": {
     "youtube": 0.48
    },
    "themes": [
-    "Telescopi"
+    "Pianeti e lune"
    ],
    "themes_en": [
-    "telescopes"
+    "planets and moons"
    ],
-   "published": "2026-11-22",
-   "hour": 16
+   "published": "2026-12-10",
+   "hour": 15
   },
   {
    "title": "The Nearest Star to the Sun Is Invisible to the Naked Eye",
-   "score": 0.493,
+   "score": 0.514,
    "views": 26,
    "channels": {
-    "youtube": 0.49
+    "youtube": 0.51
    },
    "themes": [
     "Luce, distanze e anni luce",
@@ -182,191 +183,191 @@
    "hour": 21
   },
   {
-   "title": "How far your eyes can see tonight",
-   "score": 0.524,
-   "views": 86,
+   "title": "5 Things You Can See Tonight Without a Telescope",
+   "score": 0.549,
+   "views": 8,
    "channels": {
-    "youtube": 0.52
+    "youtube": 0.55
    },
    "themes": [
-    "Luce, distanze e anni luce"
+    "Telescopi"
    ],
    "themes_en": [
-    "light, distances and light-years"
+    "telescopes"
    ],
-   "published": "2026-12-09",
-   "hour": 21
+   "published": "2026-11-22",
+   "hour": 16
   }
  ],
  "features": {
   "theme": {
    "extremes": {
-    "mean": 1.535,
+    "mean": 1.545,
     "n": 2,
-    "lift": 0.189
+    "lift": 0.21
    },
    "light_distance": {
-    "mean": 1.397,
+    "mean": 1.426,
     "n": 12,
-    "lift": 0.091
+    "lift": 0.135
    },
    "explainer": {
-    "mean": 1.363,
+    "mean": 1.386,
     "n": 7,
-    "lift": 0.051
-   },
-   "scale_size": {
-    "mean": 1.272,
-    "n": 5,
-    "lift": -0.03
+    "lift": 0.083
    },
    "records_missions": {
-    "mean": 1.244,
-    "n": 15,
-    "lift": -0.065
+    "mean": 1.24,
+    "n": 14,
+    "lift": -0.055
    },
    "planets": {
-    "mean": 1.241,
-    "n": 26,
-    "lift": -0.088
+    "mean": 1.234,
+    "n": 27,
+    "lift": -0.083
+   },
+   "scale_size": {
+    "mean": 1.174,
+    "n": 6,
+    "lift": -0.106
    },
    "news": {
-    "mean": 1.195,
-    "n": 4,
-    "lift": -0.094
+    "mean": 1.131,
+    "n": 3,
+    "lift": -0.136
    },
    "deep_sky": {
-    "mean": 0.944,
+    "mean": 0.906,
     "n": 9,
-    "lift": -0.319
+    "lift": -0.342
    },
    "telescopes": {
-    "mean": 0.868,
-    "n": 3,
-    "lift": -0.355
+    "mean": 0.863,
+    "n": 4,
+    "lift": -0.356
    }
   },
   "format": {
    "survive_x": {
-    "mean": 1.347,
+    "mean": 1.353,
     "n": 3,
-    "lift": 0.034
+    "lift": 0.049
    },
    "scale_zoom": {
-    "mean": 1.318,
+    "mean": 1.351,
     "n": 9,
-    "lift": 0.011
+    "lift": 0.054
    },
    "audience_question": {
-    "mean": 1.239,
+    "mean": 1.246,
     "n": 5,
-    "lift": -0.058
-   },
-   "mission_glitch": {
-    "mean": 1.234,
-    "n": 4,
-    "lift": -0.062
+    "lift": -0.042
    },
    "countdown_top": {
-    "mean": 1.216,
+    "mean": 1.245,
     "n": 1,
-    "lift": -0.073
+    "lift": -0.04
    },
    "sky_tonight": {
-    "mean": 1.101,
+    "mean": 1.141,
     "n": 5,
-    "lift": -0.174
+    "lift": -0.131
    },
    "quiz_guess": {
-    "mean": 1.065,
+    "mean": 1.072,
     "n": 1,
-    "lift": -0.193
+    "lift": -0.179
+   },
+   "mission_glitch": {
+    "mean": 1.017,
+    "n": 4,
+    "lift": -0.231
    },
    "news_angle": {
-    "mean": 0.985,
-    "n": 3,
-    "lift": -0.262
+    "mean": 0.955,
+    "n": 4,
+    "lift": -0.282
    },
    "myth_number": {
-    "mean": 0.853,
+    "mean": 0.854,
     "n": 1,
-    "lift": -0.359
+    "lift": -0.351
    }
   },
   "hook": {
    "extreme_number": {
-    "mean": 1.356,
+    "mean": 1.344,
     "n": 38,
-    "lift": 0.115
+    "lift": 0.113
    },
    "you": {
-    "mean": 1.286,
+    "mean": 1.294,
     "n": 2,
-    "lift": -0.017
+    "lift": -0.001
    },
    "question": {
-    "mean": 1.207,
+    "mean": 1.237,
     "n": 9,
-    "lift": -0.091
+    "lift": -0.054
    },
    "paradox": {
-    "mean": 1.016,
+    "mean": 1.02,
     "n": 2,
-    "lift": -0.235
+    "lift": -0.224
    },
    "comparison": {
-    "mean": 1.006,
+    "mean": 1.012,
     "n": 2,
-    "lift": -0.242
+    "lift": -0.23
    }
   },
   "hour": {
    "16": {
-    "mean": 1.538,
+    "mean": 1.617,
     "n": 4,
-    "lift": 0.2
+    "lift": 0.283
    },
    "13": {
-    "mean": 1.364,
-    "n": 2,
-    "lift": 0.047
+    "mean": 1.581,
+    "n": 1,
+    "lift": 0.235
    },
    "21": {
-    "mean": 1.267,
-    "n": 29,
-    "lift": -0.059
+    "mean": 1.272,
+    "n": 28,
+    "lift": -0.032
    },
    "20": {
-    "mean": 1.251,
+    "mean": 1.262,
     "n": 8,
-    "lift": -0.05
-   },
-   "15": {
-    "mean": 1.218,
-    "n": 10,
-    "lift": -0.083
+    "lift": -0.03
    },
    "18": {
-    "mean": 1.216,
+    "mean": 1.245,
     "n": 1,
-    "lift": -0.073
+    "lift": -0.04
+   },
+   "15": {
+    "mean": 1.084,
+    "n": 13,
+    "lift": -0.203
    },
    "22": {
-    "mean": 1.047,
+    "mean": 1.057,
     "n": 3,
-    "lift": -0.213
+    "lift": -0.197
    }
   },
   "short_headline": {
-   "no": {
-    "mean": 1.375,
-    "n": 27,
-    "lift": 0.103
-   },
    "yes": {
-    "mean": 1.247,
-    "n": 31,
-    "lift": -0.093
+    "mean": 1.328,
+    "n": 32,
+    "lift": 0.057
+   },
+   "no": {
+    "mean": 1.256,
+    "n": 27,
+    "lift": -0.054
    }
   }
  },
@@ -375,50 +376,58 @@
    "dim": "theme",
    "value": "telescopes",
    "label": "Telescopi",
-   "lift": -0.355,
-   "n": 3,
+   "lift": -0.356,
+   "n": 4,
    "do": false
   },
   {
    "dim": "theme",
    "value": "deep_sky",
    "label": "Galassie, nebulose, stelle",
-   "lift": -0.319,
+   "lift": -0.342,
    "n": 9,
-   "do": false
-  },
-  {
-   "dim": "format",
-   "value": "news_angle",
-   "label": "Notizia con un numero forte",
-   "lift": -0.262,
-   "n": 3,
-   "do": false
-  },
-  {
-   "dim": "hour",
-   "value": "22",
-   "label": "ore 22",
-   "lift": -0.213,
-   "n": 3,
    "do": false
   },
   {
    "dim": "hour",
    "value": "16",
    "label": "ore 16",
-   "lift": 0.2,
+   "lift": 0.283,
    "n": 4,
    "do": true
+  },
+  {
+   "dim": "format",
+   "value": "news_angle",
+   "label": "Notizia con un numero forte",
+   "lift": -0.282,
+   "n": 4,
+   "do": false
+  },
+  {
+   "dim": "format",
+   "value": "mission_glitch",
+   "label": "Missione + intoppo concreto",
+   "lift": -0.231,
+   "n": 4,
+   "do": false
+  },
+  {
+   "dim": "hour",
+   "value": "15",
+   "label": "ore 15",
+   "lift": -0.203,
+   "n": 13,
+   "do": false
   }
  ],
  "prefer": [
   "Estremi (temperatura, velocità)",
   "Luce, distanze e anni luce",
   "Spiegone di un concetto",
-  "Scala e dimensioni",
   "Record e missioni",
   "Pianeti e lune",
+  "Scala e dimensioni",
   "Notizia del giorno"
  ],
  "avoid": [],
@@ -426,19 +435,19 @@
   "extremes (temperature, speed)",
   "light, distances and light-years",
   "explaining a familiar concept for real",
-  "scale and size comparisons",
   "records and missions",
   "planets and moons",
+  "scale and size comparisons",
   "news of the day"
  ],
  "avoid_en": [],
  "next_long": {
-  "from": "Geminids 2026: Up to 120 Meteors an Hour From an Asteroid",
-  "score": 3.091,
+  "from": "120 meteors per hour from a rock",
+  "score": 3.25,
   "channels": {
-   "youtube": 3.09
+   "youtube": 3.25
   },
   "themes": [],
-  "hint": "Our clip 'Geminids 2026: Up to 120 Meteors an Hour From an Asteroid' was a hit (3.091x our median across channels: youtube 3.09x). Make the next long video in the same vein (same angle): a question with a surprising, measurable answer, explained step by step with animated numbers, built so every chapter works as a 30-50 s clip on its own. New topic and NEW measured numbers, never the same facts."
+  "hint": "Our clip '120 meteors per hour from a rock' was a hit (3.25x our median across channels: youtube 3.25x). Make the next long video in the same vein (same angle): a question with a surprising, measurable answer, explained step by step with animated numbers, built so every chapter works as a 30-50 s clip on its own. New topic and NEW measured numbers, never the same facts."
  }
 }

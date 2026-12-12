@@ -18,3 +18,4 @@
 {"at": 1796960811, "id": "a1211-moon-rocks-age", "kind": "short", "effects": ["lightsweep", "framebreak", "phonescreens", "typewriter", "dither", "glitch", "whip", "zoomthrough"]}
 {"at": 1796964097, "id": "b1211-voyager-1-glitch-fixed", "kind": "short", "effects": ["charts", "framebreak", "phonescreens", "typewriter", "dither", "glitch", "whip"]}
 {"at": 1797045032, "id": "a1212-rubin-50000-asteroids", "kind": "short", "effects": ["vertigo", "impactframe", "b3d_planet", "phonescreens", "typewriter", "dither", "glitch", "whip", "zoomthrough", "b3d:neon", "cam:dutch_push", "clip:planet-earth-neon-dutch_push-p-292"]}
+{"at": 1797049866, "id": "b1212-gaia-14-ab-b-mass", "kind": "short", "effects": ["lightsweep", "b3d_planet", "framebreak", "phonescreens", "typewriter", "dither", "glitch", "whip", "zoomthrough", "b3d:toon", "cam:whip_settle", "clip:planet-jupiter-toon-whip_settle-p-124"]}

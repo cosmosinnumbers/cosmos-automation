@@ -17,3 +17,4 @@
 {"at": 1796911881, "id": "a1210-dwarf-planet-hidden-archive", "kind": "short", "effects": ["vertigo", "b3d_galaxy", "katanatype", "phonescreens", "typewriter", "dither", "glitch", "whip", "zoomthrough", "b3d:realistic", "cam:dutch_push", "clip:galaxy-any-realistic-dutch_push-p-767"]}
 {"at": 1796960811, "id": "a1211-moon-rocks-age", "kind": "short", "effects": ["lightsweep", "framebreak", "phonescreens", "typewriter", "dither", "glitch", "whip", "zoomthrough"]}
 {"at": 1796964097, "id": "b1211-voyager-1-glitch-fixed", "kind": "short", "effects": ["charts", "framebreak", "phonescreens", "typewriter", "dither", "glitch", "whip"]}
+{"at": 1797045032, "id": "a1212-rubin-50000-asteroids", "kind": "short", "effects": ["vertigo", "impactframe", "b3d_planet", "phonescreens", "typewriter", "dither", "glitch", "whip", "zoomthrough", "b3d:neon", "cam:dutch_push", "clip:planet-earth-neon-dutch_push-p-292"]}

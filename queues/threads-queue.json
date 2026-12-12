@@ -1603,5 +1603,15 @@
   "replies": [
    "Data: IMO and NASA meteor shower guides; Moon phase computed with PyEphem."
   ]
+ },
+ {
+  "ref": "th-a1212-rubin-50000-asteroids",
+  "at": "2026-12-12 21:00",
+  "tag": "Asteroids",
+  "text": "This Camera Found 50,000 Asteroids Before Opening (NOIRLab data)\n\nA new telescope found almost 50,000 asteroids before it even officially opened. The secret is a camera built like no other on Earth. Perched on a Chilean mountain sits a powerful survey telescope. Inside rests a 3.2-gigapixel camera, the largest digital eye ever built.\n\nSource: NOIRLab.\nNarration: synthetic voice; script AI-assisted, checked by a human. Full videos on YouTube: @CosmosinNumbers",
+  "replies": [
+   "Source: Organization Release: DOE and NSF Mark Inauguration of Vera C. Rubin Observatory in Chile: http://noirlab.edu/public/news/noirlab2631/"
+  ],
+  "short": "a1212-rubin-50000-asteroids"
  }
 ]

@@ -143,3 +143,4 @@
 {"stage": "build", "p": "threads", "ref": "th-c1211-261202-clip-c", "ok": true, "score": 73, "errors": []}
 {"stage": "build", "p": "threads", "ref": "th-news-1212-nasa-europa-clipper", "ok": true, "score": 62, "errors": []}
 {"stage": "build", "p": "threads", "ref": "th-geminids-1212", "ok": true, "score": 71, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-a1212-rubin-50000-asteroids", "ok": true, "score": 85, "errors": []}

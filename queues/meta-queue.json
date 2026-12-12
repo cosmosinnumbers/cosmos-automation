@@ -939,5 +939,31 @@
   "at": "2026-12-13 20:58",
   "action": "fb-story",
   "video_url": "media/shorts/c1211-261202-clip-c_story.mp4"
+ },
+ {
+  "ref": "sr-a1212-rubin-50000-asteroids",
+  "at": "2026-12-14 20:54",
+  "action": "ig-reel",
+  "video_url": "media/shorts/a1212-rubin-50000-asteroids.mp4",
+  "caption": "This Camera Found 50,000 Asteroids Before Opening (NOIRLab data)\n\nFull video on YouTube: @CosmosinNumbers (link in bio)\n☄️ Tomorrow night is the Geminid peak (Dec 13-14): up to 120 meteors an hour. When and where to look, free: link in bio\n\nSources in the YouTube description. Synthetic voice; script drafted with AI assistance and fact-checked.\n#space #astronomy #science"
+ },
+ {
+  "ref": "fr-a1212-rubin-50000-asteroids",
+  "at": "2026-12-14 20:58",
+  "action": "fb-reel",
+  "video_url": "media/shorts/a1212-rubin-50000-asteroids.mp4",
+  "caption": "This Camera Found 50,000 Asteroids Before Opening (NOIRLab data)\n\nFull video on YouTube: @CosmosinNumbers\n☄️ Want to see up to 120 shooting stars an hour with no telescope? Tomorrow night is the Geminid peak (Dec 13-14). Exactly when and where to look, free: https://gum.co/u/p5up3vuy\nThe full beginner's guide to the night sky: https://gum.co/u/5lo91i50\n\nSources in the YouTube description. Synthetic voice; script drafted with AI assistance and fact-checked.\n#space #astronomy #science"
+ },
+ {
+  "ref": "si-a1212-rubin-50000-asteroids",
+  "at": "2026-12-14 20:58",
+  "action": "ig-story",
+  "video_url": "media/shorts/a1212-rubin-50000-asteroids_story.mp4"
+ },
+ {
+  "ref": "sf-a1212-rubin-50000-asteroids",
+  "at": "2026-12-14 21:00",
+  "action": "fb-story",
+  "video_url": "media/shorts/a1212-rubin-50000-asteroids_story.mp4"
  }
 ]

@@ -1138,6 +1138,69 @@
    "rendered": "2026-12-12",
    "s": 957.5,
    "track": true
+  },
+  {
+   "key": "planet-mercury-realistic-crane-l-3",
+   "scene": "planet",
+   "body": "mercury",
+   "bodies": [],
+   "style": "realistic",
+   "camera": "crane",
+   "orient": "l",
+   "frames": 150,
+   "seed": 3,
+   "asset": "planet-mercury-realistic-crane-l-3.mp4",
+   "rendered": "2026-12-12",
+   "s": 1123.5,
+   "track": true
+  },
+  {
+   "key": "planet-pluto-neon-orbit-p-450",
+   "scene": "planet",
+   "body": "pluto",
+   "bodies": [],
+   "style": "neon",
+   "camera": "orbit",
+   "orient": "p",
+   "frames": 120,
+   "seed": 450,
+   "asset": "planet-pluto-neon-orbit-p-450.mp4",
+   "rendered": "2026-12-12",
+   "s": 844.1,
+   "track": true
+  },
+  {
+   "key": "planet-pluto-toon-whip_settle-l-959",
+   "scene": "planet",
+   "body": "pluto",
+   "bodies": [],
+   "style": "toon",
+   "camera": "whip_settle",
+   "orient": "l",
+   "frames": 150,
+   "seed": 959,
+   "asset": "planet-pluto-toon-whip_settle-l-959.mp4",
+   "rendered": "2026-12-12",
+   "s": 1063.5,
+   "track": true
+  },
+  {
+   "key": "scale-earth+moon-realistic-pullback-p-582",
+   "scene": "scale",
+   "body": "",
+   "bodies": [
+    "earth",
+    "moon"
+   ],
+   "style": "realistic",
+   "camera": "pullback",
+   "orient": "p",
+   "frames": 120,
+   "seed": 582,
+   "asset": "scale-earth+moon-realistic-pullback-p-582.mp4",
+   "rendered": "2026-12-12",
+   "s": 1037.7,
+   "track": true
   }
  ],
  "updated": "2026-12-12"

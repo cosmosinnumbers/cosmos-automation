@@ -145,3 +145,4 @@
 {"stage": "build", "p": "threads", "ref": "th-geminids-1212", "ok": true, "score": 71, "errors": []}
 {"stage": "build", "p": "threads", "ref": "th-a1212-rubin-50000-asteroids", "ok": true, "score": 85, "errors": []}
 {"stage": "build", "p": "threads", "ref": "th-a1213-phaethon-geminids-orbit", "ok": true, "score": 84, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-geminids-1213", "ok": true, "score": 71, "errors": []}

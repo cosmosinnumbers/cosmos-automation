@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "use_p": 0.7,
  "verdict": "pochi dati",
  "n_with": 1,
- "n_without": 6,
+ "n_without": 7,
  "styles": {
   "realistic": {
    "n": 1,
-   "mean": 0.867
+   "mean": 0.88
   }
  },
  "clips": {
   "galaxy-any-realistic-dutch_push-p-767": {
    "n": 1,
-   "mean": 0.6
+   "mean": 0.64
   }
  }
 }

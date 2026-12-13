@@ -16,3 +16,4 @@
 {"wf": "shorts-build", "run": "47946345240", "at": 1796689591, "kind": "quota", "by": "", "day": "2026-12-08", "result": "no-fix"}
 {"wf": "shorts-build", "run": "47955697237", "at": 1796693291, "kind": "quota", "by": "", "day": "2026-12-08", "result": "no-fix"}
 {"wf": "shorts-build", "run": "47978757282", "at": 1796703210, "kind": "quota", "by": "", "day": "2026-12-08", "result": "no-fix"}
+{"wf": "longform-auto", "run": "49042798951", "at": 1797123195, "kind": "transient", "by": "gemini:gemini-3.8-flash", "day": "2026-12-13", "result": "no-fix"}

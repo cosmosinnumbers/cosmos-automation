@@ -1615,6 +1615,28 @@
   "short": "a1212-rubin-50000-asteroids"
  },
  {
+  "ref": "th-data-1213-saturn-diameter",
+  "at": "2026-12-13 12:00",
+  "tag": "Saturn",
+  "text": "📏 Saturn's diameter is 9.4 times Earth's.\n\nNASA lists 120,536 km for Saturn and 12,756 km for Earth. Measured across the equator.\n\nData: NASA Planetary Fact Sheet.\nhttps://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+  "replies": []
+ },
+ {
+  "ref": "th-geminids-1213",
+  "at": "2026-12-13 16:00",
+  "tag": "Astronomy",
+  "poll": [
+   "Yes, alarm set ⏰",
+   "Only if it's clear",
+   "Too cloudy here",
+   "What are Geminids?"
+  ],
+  "text": "☄️ TONIGHT is the Geminid peak: the night of Dec 13-14. Up to 120 shooting stars an hour under dark skies.\n\nThey seem to fly out of Gemini, near the bright star Castor. You don't have to look there: they cross the whole sky.\n\nAre you going out to watch?",
+  "replies": [
+   "Data: IMO and NASA meteor shower guides; Moon phase computed with PyEphem."
+  ]
+ },
+ {
   "ref": "th-a1213-phaethon-geminids-orbit",
   "at": "2026-12-13 21:00",
   "tag": "Sun",

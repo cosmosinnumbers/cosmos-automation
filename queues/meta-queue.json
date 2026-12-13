@@ -972,5 +972,31 @@
   "at": "2026-12-14 21:00",
   "action": "fb-story",
   "video_url": "media/shorts/a1212-rubin-50000-asteroids_story.mp4"
+ },
+ {
+  "ref": "sr-a1213-phaethon-geminids-orbit",
+  "at": "2026-12-15 20:56",
+  "action": "ig-reel",
+  "video_url": "media/shorts/a1213-phaethon-geminids-orbit.mp4",
+  "caption": "An Asteroid Circles the Sun Every 1.4 Years (NASA data)\n\nFull video on YouTube: @CosmosinNumbers (link in bio)\n☄️ TONIGHT is the Geminid peak (Dec 13-14): up to 120 meteors an hour. When and where to look, free: link in bio\n\nSources in the YouTube description. Synthetic voice; script drafted with AI assistance and fact-checked.\n#space #astronomy #science"
+ },
+ {
+  "ref": "fr-a1213-phaethon-geminids-orbit",
+  "at": "2026-12-15 21:00",
+  "action": "fb-reel",
+  "video_url": "media/shorts/a1213-phaethon-geminids-orbit.mp4",
+  "caption": "An Asteroid Circles the Sun Every 1.4 Years (NASA data)\n\nFull video on YouTube: @CosmosinNumbers\n☄️ Want to see up to 120 shooting stars an hour with no telescope? TONIGHT is the Geminid peak (Dec 13-14). Exactly when and where to look, free: https://gum.co/u/p5up3vuy\nThe full beginner's guide to the night sky: https://gum.co/u/5lo91i50\n\nSources in the YouTube description. Synthetic voice; script drafted with AI assistance and fact-checked.\n#space #astronomy #science"
+ },
+ {
+  "ref": "si-a1213-phaethon-geminids-orbit",
+  "at": "2026-12-15 21:00",
+  "action": "ig-story",
+  "video_url": "media/shorts/a1213-phaethon-geminids-orbit_story.mp4"
+ },
+ {
+  "ref": "sf-a1213-phaethon-geminids-orbit",
+  "at": "2026-12-15 21:02",
+  "action": "fb-story",
+  "video_url": "media/shorts/a1213-phaethon-geminids-orbit_story.mp4"
  }
 ]

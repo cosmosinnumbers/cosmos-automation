@@ -1645,5 +1645,41 @@
    "Source: APOD: 2026 December 12 – Phaethon’s Brood: https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/"
   ],
   "short": "a1213-phaethon-geminids-orbit"
+ },
+ {
+  "ref": "th-news-1214-apod-geminid-meteors-over",
+  "at": "2026-12-14 12:00",
+  "tag": "Sun",
+  "text": "What's crashing into Earth's atmosphere?\n\nLast December it was gamma rays from across the universe and asteroid dust from across our Solar System. The dust grains originated from asteroid 3200 Phaethon, which produced last year's remarkably active Geminid meteor shower.\n\nSource: NASA Astronomy Picture of the Day, \"Geminid Meteors over MAGIC Telescopes\" (13 Dec 2026).\nhttps://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
+  "replies": [
+   "This week, this year's Geminids should also be quite active. The featured composite wide-angle image collected meteors from thousands of exposures over five mid-December nights last year.\n\nImage: Marcin Rosadziński."
+  ],
+  "news_title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes"
+ },
+ {
+  "ref": "th-quiz-1214-diameter-max",
+  "at": "2026-12-14 16:00",
+  "tag": "Science",
+  "poll": [
+   "Mercury",
+   "Jupiter",
+   "Mars"
+  ],
+  "text": "Today's quiz 📏 Which of these planets is the widest?\n\nAnswer tomorrow.",
+  "replies": [
+   "Data: NASA Planetary Fact Sheet, https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+  ],
+  "quiz": "Diameter-0",
+  "answer": "Jupiter, 142,984 km across (NASA Planetary Fact Sheet)"
+ },
+ {
+  "ref": "th-c1214-261202-clip-e",
+  "at": "2026-12-14 21:00",
+  "tag": "Asteroids",
+  "text": "From 20 to 120 meteors per hour\n\nWhat do you think? The shower itself has changed over time as well. The Geminids first began appearing in the mid-1800s. Those first showers were not noteworthy, with only 10 to 20 meteors seen per hour. Today, under perfect conditions, the peak can reach 120.\n\nSources: in the full video's description on YouTube.\nNarration: synthetic voice; script AI-assisted, checked by a human. Full videos on YouTube: @CosmosinNumbers",
+  "replies": [
+   "Full video: Geminids 2026: Up to 120 Meteors an Hour From an Asteroid: https://youtu.be/A5kpC1HqzAI"
+  ],
+  "short": "c1214-261202-clip-e"
  }
 ]

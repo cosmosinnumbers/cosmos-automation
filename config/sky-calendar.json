@@ -52,6 +52,18 @@
    "name": "Moon near Jupiter",
    "hint": "the Moon passing close to Jupiter around 23 January 2027: how to use the Moon to find the planet with your own eyes, and Jupiter's real numbers",
    "computed": true
+  },
+  {
+   "date": "2027-02-20",
+   "name": "Moon near Jupiter",
+   "hint": "the Moon passing close to Jupiter around 20 February 2027: how to use the Moon to find the planet with your own eyes, and Jupiter's real numbers",
+   "computed": true
+  },
+  {
+   "date": "2027-02-20",
+   "name": "Full Moon",
+   "hint": "the full Moon of 20 February 2027: why the Moon looks huge near the horizon and how far it really is",
+   "computed": true
   }
  ]
 }

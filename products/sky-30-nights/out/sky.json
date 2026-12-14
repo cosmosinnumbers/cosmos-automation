@@ -1,6 +1,6 @@
 {
- "start": "2026-12-07",
- "end": "2027-01-05",
+ "start": "2026-12-14",
+ "end": "2027-01-12",
  "days": 30,
  "latitude": "40° N",
  "method": "Computed with PyEphem for 40° N. Meteor shower peaks and rates: IMO Meteor Shower Calendar. Dates are UTC and can shift by one day where you live.",
@@ -8,8 +8,8 @@
   {
    "name": "Mercury",
    "text": "hidden in the Sun's glare",
-   "mag": -0.5,
-   "constellation": "Scorpius",
+   "mag": -0.6,
+   "constellation": "Ophiuchus",
    "when": "hidden in the Sun's glare",
    "visible": false
   },
@@ -17,14 +17,14 @@
    "name": "Venus",
    "text": "before dawn, midway up in the south-east before sunrise",
    "mag": -4.4,
-   "constellation": "Virgo",
+   "constellation": "Libra",
    "when": "before dawn",
    "visible": true
   },
   {
    "name": "Mars",
-   "text": "before dawn, high in the south-west before sunrise; by the end of the period: before dawn, midway up in the south-west before sunrise",
-   "mag": 0.3,
+   "text": "before dawn, high in the south-west before sunrise; by the end of the period: before dawn, midway up in the west before sunrise",
+   "mag": 0.2,
    "constellation": "Leo",
    "when": "before dawn",
    "visible": true
@@ -32,14 +32,14 @@
   {
    "name": "Jupiter",
    "text": "before dawn, high in the south-west before sunrise; by the end of the period: before dawn, midway up in the west before sunrise",
-   "mag": -2.1,
+   "mag": -2.2,
    "constellation": "Leo",
    "when": "before dawn",
    "visible": true
   },
   {
    "name": "Saturn",
-   "text": "evening, midway up in the south-east after sunset; by the end of the period: evening, high in the south after sunset",
+   "text": "evening, high in the south-east after sunset; by the end of the period: evening, high in the south after sunset",
    "mag": 0.8,
    "constellation": "Cetus",
    "when": "evening",
@@ -47,13 +47,6 @@
   }
  ],
  "events": [
-  {
-   "at": "2026-12-09T00:51+00:00",
-   "date": "2026-12-09",
-   "kind": "moon",
-   "name": "New Moon",
-   "text": "New Moon: the darkest nights of the month, best for faint stars and the Milky Way."
-  },
   {
    "at": "2026-12-14T13:41+00:00",
    "date": "2026-12-14",
@@ -135,44 +128,16 @@
    "parent": "asteroid 2003 EH1",
    "moon_lit_pct": 12,
    "text": "Quadrantids peak: up to 80 meteors an hour under a perfect dark sky, debris of asteroid 2003 EH1. Moon 12% lit: a dark sky, the Moon is out of the way. Best after midnight."
+  },
+  {
+   "at": "2027-01-07T20:24+00:00",
+   "date": "2027-01-07",
+   "kind": "moon",
+   "name": "New Moon",
+   "text": "New Moon: the darkest nights of the month, best for faint stars and the Milky Way."
   }
  ],
  "moon": [
-  {
-   "date": "2026-12-07",
-   "lit": 2,
-   "waxing": false
-  },
-  {
-   "date": "2026-12-08",
-   "lit": 0,
-   "waxing": false
-  },
-  {
-   "date": "2026-12-09",
-   "lit": 1,
-   "waxing": true
-  },
-  {
-   "date": "2026-12-10",
-   "lit": 3,
-   "waxing": true
-  },
-  {
-   "date": "2026-12-11",
-   "lit": 7,
-   "waxing": true
-  },
-  {
-   "date": "2026-12-12",
-   "lit": 12,
-   "waxing": true
-  },
-  {
-   "date": "2026-12-13",
-   "lit": 19,
-   "waxing": true
-  },
   {
    "date": "2026-12-14",
    "lit": 27,
@@ -287,36 +252,71 @@
    "date": "2027-01-05",
    "lit": 4,
    "waxing": false
+  },
+  {
+   "date": "2027-01-06",
+   "lit": 1,
+   "waxing": false
+  },
+  {
+   "date": "2027-01-07",
+   "lit": 0,
+   "waxing": true
+  },
+  {
+   "date": "2027-01-08",
+   "lit": 1,
+   "waxing": true
+  },
+  {
+   "date": "2027-01-09",
+   "lit": 3,
+   "waxing": true
+  },
+  {
+   "date": "2027-01-10",
+   "lit": 8,
+   "waxing": true
+  },
+  {
+   "date": "2027-01-11",
+   "lit": 14,
+   "waxing": true
+  },
+  {
+   "date": "2027-01-12",
+   "lit": 21,
+   "waxing": true
   }
  ],
  "charts": {
-  "date": "2026-12-14",
+  "date": "2026-12-21",
   "evening": [
    {
     "name": "Saturn",
-    "az": 143,
-    "alt": 44,
+    "az": 152,
+    "alt": 48,
     "mag": 0.8
    }
   ],
   "morning": [
    {
     "name": "Venus",
-    "az": 140,
+    "az": 143,
     "alt": 29,
     "mag": -4.4
    },
    {
     "name": "Mars",
-    "az": 222,
-    "alt": 55,
-    "mag": 0.2
+    "az": 230,
+    "alt": 51,
+    "mag": 0.1
    },
    {
     "name": "Jupiter",
-    "az": 236,
-    "alt": 51,
-    "mag": -2.1
+    "az": 245,
+    "alt": 46,
+    "mag": -2.2
    }
   ]
  }

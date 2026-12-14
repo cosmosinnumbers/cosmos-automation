@@ -146,3 +146,6 @@
 {"stage": "build", "p": "threads", "ref": "th-a1212-rubin-50000-asteroids", "ok": true, "score": 85, "errors": []}
 {"stage": "build", "p": "threads", "ref": "th-a1213-phaethon-geminids-orbit", "ok": true, "score": 84, "errors": []}
 {"stage": "build", "p": "threads", "ref": "th-geminids-1213", "ok": true, "score": 71, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-news-1214-apod-geminid-meteors-over", "ok": true, "score": 87, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-quiz-1214-diameter-max", "ok": true, "score": 67, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-c1214-261202-clip-e", "ok": true, "score": 78, "errors": []}

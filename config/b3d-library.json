@@ -1951,7 +1951,52 @@
    "rendered": "2026-12-14",
    "s": 1432.7,
    "track": true
+  },
+  {
+   "key": "planet-mercury-neon-dolly_in-p-994",
+   "scene": "planet",
+   "body": "mercury",
+   "bodies": [],
+   "style": "neon",
+   "camera": "dolly_in",
+   "orient": "p",
+   "frames": 120,
+   "seed": 994,
+   "asset": "planet-mercury-neon-dolly_in-p-994.mp4",
+   "rendered": "2026-12-15",
+   "s": 1237.9,
+   "track": true
+  },
+  {
+   "key": "planet-mercury-toon-whip_settle-l-890",
+   "scene": "planet",
+   "body": "mercury",
+   "bodies": [],
+   "style": "toon",
+   "camera": "whip_settle",
+   "orient": "l",
+   "frames": 150,
+   "seed": 890,
+   "asset": "planet-mercury-toon-whip_settle-l-890.mp4",
+   "rendered": "2026-12-15",
+   "s": 1555.2,
+   "track": true
+  },
+  {
+   "key": "planet-pluto-realistic-dolly_in-p-767",
+   "scene": "planet",
+   "body": "pluto",
+   "bodies": [],
+   "style": "realistic",
+   "camera": "dolly_in",
+   "orient": "p",
+   "frames": 120,
+   "seed": 767,
+   "asset": "planet-pluto-realistic-dolly_in-p-767.mp4",
+   "rendered": "2026-12-15",
+   "s": 1359.5,
+   "track": true
   }
  ],
- "updated": "2026-12-14"
+ "updated": "2026-12-15"
 }

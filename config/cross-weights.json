@@ -1,36 +1,36 @@
 {
- "updated": "2026-12-14",
- "items": 63,
- "posts": 153,
+ "updated": "2026-12-15",
+ "items": 65,
+ "posts": 157,
  "channels": {
   "youtube:short": {
    "posts": 57,
-   "median_views": 153
+   "median_views": 136
   },
   "youtube:long": {
    "posts": 5,
    "median_views": 22
   },
   "instagram:reel": {
-   "posts": 27,
-   "median_views": 129
+   "posts": 28,
+   "median_views": 129.5
   },
   "facebook:reel": {
-   "posts": 34,
+   "posts": 36,
    "median_views": 0.0
   },
   "threads:video": {
-   "posts": 30,
-   "median_views": 16.0
+   "posts": 31,
+   "median_views": 16
   }
  },
  "top": [
   {
    "title": "What a light-year really is",
-   "score": 4.881,
+   "score": 4.873,
    "views": 1184,
    "channels": {
-    "instagram": 4.88
+    "instagram": 4.87
    },
    "themes": [
     "Luce, distanze e anni luce",
@@ -45,10 +45,10 @@
   },
   {
    "title": "Curiosity Explores Mars for 5,091 Days",
-   "score": 3.362,
+   "score": 3.557,
    "views": 863,
    "channels": {
-    "youtube": 3.36
+    "youtube": 3.56
    },
    "themes": [
     "Record e missioni",
@@ -91,11 +91,27 @@
    "hour": 16
   },
   {
+   "title": "Pleiades light is 445 years old",
+   "score": 2.884,
+   "views": 607,
+   "channels": {
+    "youtube": 2.88
+   },
+   "themes": [
+    "Luce, distanze e anni luce"
+   ],
+   "themes_en": [
+    "light, distances and light-years"
+   ],
+   "published": "2026-12-02",
+   "hour": 21
+  },
+  {
    "title": "Apollo 17 Returned 110 Kilograms of Moon Rocks",
-   "score": 2.616,
+   "score": 2.625,
    "views": 984,
    "channels": {
-    "youtube": 3.49,
+    "youtube": 3.5,
     "threads": 0.88
    },
    "themes": [
@@ -106,31 +122,15 @@
    ],
    "published": "2026-11-28",
    "hour": 21
-  },
-  {
-   "title": "Pleiades light is 445 years old",
-   "score": 2.615,
-   "views": 606,
-   "channels": {
-    "youtube": 2.62
-   },
-   "themes": [
-    "Luce, distanze e anni luce"
-   ],
-   "themes_en": [
-    "light, distances and light-years"
-   ],
-   "published": "2026-12-02",
-   "hour": 21
   }
  ],
  "bottom": [
   {
    "title": "A Rover Captures 88 Images of Ancient Mars",
-   "score": 0.346,
+   "score": 0.344,
    "views": 16,
    "channels": {
-    "instagram": 0.35
+    "instagram": 0.34
    },
    "themes": [
     "Record e missioni",
@@ -145,10 +145,10 @@
   },
   {
    "title": "Has anyone actually seen Europa's ocean?",
-   "score": 0.513,
+   "score": 0.518,
    "views": 155,
    "channels": {
-    "youtube": 0.21,
+    "youtube": 0.23,
     "threads": 0.44,
     "instagram": 0.85
    },
@@ -165,10 +165,10 @@
   },
   {
    "title": "This Dead Galaxy Holds Gas 40 Times Wider Than Its Stars (ESO data)",
-   "score": 0.514,
+   "score": 0.545,
    "views": 51,
    "channels": {
-    "youtube": 0.51
+    "youtube": 0.55
    },
    "themes": [
     "Scala e dimensioni",
@@ -201,167 +201,167 @@
  "features": {
   "theme": {
    "light_distance": {
-    "mean": 1.667,
+    "mean": 1.706,
     "n": 11,
-    "lift": 0.317
+    "lift": 0.31
    },
    "explainer": {
-    "mean": 1.408,
+    "mean": 1.441,
     "n": 8,
-    "lift": 0.057
+    "lift": 0.053
    },
    "scale_size": {
-    "mean": 1.305,
+    "mean": 1.322,
     "n": 6,
-    "lift": -0.033
-   },
-   "records_missions": {
-    "mean": 1.223,
-    "n": 15,
-    "lift": -0.116
+    "lift": -0.046
    },
    "news": {
-    "mean": 1.219,
+    "mean": 1.28,
     "n": 4,
-    "lift": -0.101
+    "lift": -0.078
+   },
+   "records_missions": {
+    "mean": 1.268,
+    "n": 15,
+    "lift": -0.104
    },
    "planets": {
-    "mean": 1.2,
+    "mean": 1.243,
     "n": 28,
-    "lift": -0.178
+    "lift": -0.162
    },
    "extremes": {
-    "mean": 1.173,
+    "mean": 1.222,
     "n": 1,
-    "lift": -0.132
+    "lift": -0.118
    },
    "deep_sky": {
-    "mean": 1.144,
+    "mean": 1.149,
     "n": 9,
-    "lift": -0.173
+    "lift": -0.192
    },
    "telescopes": {
-    "mean": 0.905,
+    "mean": 0.941,
     "n": 5,
-    "lift": -0.351
+    "lift": -0.341
    }
   },
   "format": {
    "scale_zoom": {
-    "mean": 1.512,
+    "mean": 1.529,
     "n": 10,
-    "lift": 0.157
+    "lift": 0.135
    },
    "survive_x": {
-    "mean": 1.394,
+    "mean": 1.415,
     "n": 3,
-    "lift": 0.041
+    "lift": 0.028
    },
    "sky_tonight": {
-    "mean": 1.257,
+    "mean": 1.278,
     "n": 4,
-    "lift": -0.07
+    "lift": -0.08
    },
    "countdown_top": {
     "mean": 1.247,
     "n": 1,
-    "lift": -0.075
+    "lift": -0.099
    },
    "audience_question": {
-    "mean": 1.206,
+    "mean": 1.235,
     "n": 6,
-    "lift": -0.115
+    "lift": -0.117
    },
    "quiz_guess": {
-    "mean": 1.093,
+    "mean": 1.13,
     "n": 1,
-    "lift": -0.194
+    "lift": -0.187
    },
    "mission_glitch": {
-    "mean": 1.088,
+    "mean": 1.109,
     "n": 4,
-    "lift": -0.205
+    "lift": -0.21
    },
    "news_angle": {
-    "mean": 1.002,
+    "mean": 1.047,
     "n": 5,
-    "lift": -0.275
+    "lift": -0.26
    },
    "myth_number": {
-    "mean": 0.838,
+    "mean": 0.839,
     "n": 1,
-    "lift": -0.387
+    "lift": -0.402
    }
   },
   "hook": {
    "extreme_number": {
-    "mean": 1.358,
-    "n": 41,
-    "lift": 0.031
+    "mean": 1.397,
+    "n": 42,
+    "lift": 0.037
    },
    "question": {
-    "mean": 1.296,
+    "mean": 1.314,
     "n": 9,
-    "lift": -0.041
+    "lift": -0.056
    },
    "you": {
-    "mean": 1.233,
+    "mean": 1.267,
     "n": 2,
-    "lift": -0.087
+    "lift": -0.086
    },
    "comparison": {
-    "mean": 1.099,
+    "mean": 1.114,
     "n": 2,
-    "lift": -0.191
+    "lift": -0.201
    },
    "paradox": {
-    "mean": 1.06,
+    "mean": 1.039,
     "n": 2,
-    "lift": -0.221
+    "lift": -0.258
    }
   },
   "hour": {
    "16": {
     "mean": 1.687,
     "n": 4,
-    "lift": 0.289
+    "lift": 0.251
    },
    "21": {
-    "mean": 1.352,
-    "n": 28,
-    "lift": 0.012
+    "mean": 1.412,
+    "n": 27,
+    "lift": 0.043
    },
    "20": {
-    "mean": 1.323,
-    "n": 10,
-    "lift": -0.018
+    "mean": 1.377,
+    "n": 11,
+    "lift": -0.001
    },
    "18": {
     "mean": 1.247,
     "n": 1,
-    "lift": -0.075
+    "lift": -0.099
    },
    "15": {
-    "mean": 1.178,
-    "n": 15,
-    "lift": -0.158
+    "mean": 1.212,
+    "n": 16,
+    "lift": -0.157
    },
    "22": {
-    "mean": 1.121,
+    "mean": 1.168,
     "n": 3,
-    "lift": -0.176
+    "lift": -0.163
    }
   },
   "short_headline": {
    "yes": {
-    "mean": 1.405,
-    "n": 34,
-    "lift": 0.105
+    "mean": 1.441,
+    "n": 35,
+    "lift": 0.104
    },
    "no": {
-    "mean": 1.272,
-    "n": 29,
-    "lift": -0.095
+    "mean": 1.306,
+    "n": 30,
+    "lift": -0.094
    }
   }
  },
@@ -370,7 +370,7 @@
    "dim": "theme",
    "value": "telescopes",
    "label": "Telescopi",
-   "lift": -0.351,
+   "lift": -0.341,
    "n": 5,
    "do": false
   },
@@ -378,31 +378,31 @@
    "dim": "theme",
    "value": "light_distance",
    "label": "Luce, distanze e anni luce",
-   "lift": 0.317,
+   "lift": 0.31,
    "n": 11,
-   "do": true
-  },
-  {
-   "dim": "hour",
-   "value": "16",
-   "label": "ore 16",
-   "lift": 0.289,
-   "n": 4,
    "do": true
   },
   {
    "dim": "format",
    "value": "news_angle",
    "label": "Notizia con un numero forte",
-   "lift": -0.275,
+   "lift": -0.26,
    "n": 5,
    "do": false
+  },
+  {
+   "dim": "hour",
+   "value": "16",
+   "label": "ore 16",
+   "lift": 0.251,
+   "n": 4,
+   "do": true
   },
   {
    "dim": "format",
    "value": "mission_glitch",
    "label": "Missione + intoppo concreto",
-   "lift": -0.205,
+   "lift": -0.21,
    "n": 4,
    "do": false
   }
@@ -411,8 +411,8 @@
   "Luce, distanze e anni luce",
   "Spiegone di un concetto",
   "Scala e dimensioni",
-  "Record e missioni",
   "Notizia del giorno",
+  "Record e missioni",
   "Pianeti e lune",
   "Galassie, nebulose, stelle"
  ],
@@ -421,8 +421,8 @@
   "light, distances and light-years",
   "explaining a familiar concept for real",
   "scale and size comparisons",
-  "records and missions",
   "news of the day",
+  "records and missions",
   "planets and moons",
   "galaxies, nebulae, stars"
  ],

@@ -367,5 +367,21 @@
   "jev": null,
   "picked_by": "regole",
   "hint": "Our video 'Geminids 2026: Up to 120 Meteors an Hour From an Asteroid' did 3.091x our median and is a very visual subject. Make a VARIANT of it, not a copy: same subject, new way to show it. Start on something human-sized and zoom out step by step to the subject, each step a bigger scale. NEW measured numbers from primary sources, never the same sentences or the same headline."
+ },
+ {
+  "id": "vv-nw2u0o3q9z8-1",
+  "from": "Pleiades light is 445 years old",
+  "from_id": "nw2u0o3q9z8",
+  "variant_of": "nw2u0o3q9z8",
+  "format": "scale_zoom",
+  "hook": "you",
+  "angle": "journey",
+  "priority": 3,
+  "created": "2026-12-15",
+  "score_from": 2.884,
+  "visual": 0.69,
+  "jev": null,
+  "picked_by": "regole",
+  "hint": "Our video 'Pleiades light is 445 years old' did 2.884x our median and is a very visual subject. Make a VARIANT of it, not a copy: same subject, new way to show it. Tell it as a journey or timelapse: the trip, the motion or the change over time, with a running counter. NEW measured numbers from primary sources, never the same sentences or the same headline."
  }
 ]

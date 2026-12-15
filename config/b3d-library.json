@@ -2101,6 +2101,60 @@
    "rendered": "2026-12-15",
    "s": 1180.3,
    "track": true
+  },
+  {
+   "key": "scale-earth+sun-clay-pullback-l-774",
+   "scene": "scale",
+   "body": "",
+   "bodies": [
+    "earth",
+    "sun"
+   ],
+   "style": "clay",
+   "camera": "pullback",
+   "orient": "l",
+   "frames": 150,
+   "seed": 774,
+   "asset": "scale-earth+sun-clay-pullback-l-774.mp4",
+   "rendered": "2026-12-15",
+   "s": 1229.8,
+   "track": true
+  },
+  {
+   "key": "scale-earth+mars-realistic-pullback-p-507",
+   "scene": "scale",
+   "body": "",
+   "bodies": [
+    "earth",
+    "mars"
+   ],
+   "style": "realistic",
+   "camera": "pullback",
+   "orient": "p",
+   "frames": 120,
+   "seed": 507,
+   "asset": "scale-earth+mars-realistic-pullback-p-507.mp4",
+   "rendered": "2026-12-15",
+   "s": 1229.4,
+   "track": true
+  },
+  {
+   "key": "scale-earth+mars-neon-pullback-l-243",
+   "scene": "scale",
+   "body": "",
+   "bodies": [
+    "earth",
+    "mars"
+   ],
+   "style": "neon",
+   "camera": "pullback",
+   "orient": "l",
+   "frames": 150,
+   "seed": 243,
+   "asset": "scale-earth+mars-neon-pullback-l-243.mp4",
+   "rendered": "2026-12-15",
+   "s": 1372.9,
+   "track": true
   }
  ],
  "updated": "2026-12-15"

@@ -150,3 +150,4 @@
 {"stage": "build", "p": "threads", "ref": "th-quiz-1214-diameter-max", "ok": true, "score": 67, "errors": []}
 {"stage": "build", "p": "threads", "ref": "th-c1214-261202-clip-e", "ok": true, "score": 78, "errors": []}
 {"stage": "build", "p": "threads", "ref": "th-a1215-roman-10-billion-pixels", "ok": true, "score": 87, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-quiz-1215-diameter-min", "ok": true, "score": 81, "errors": []}

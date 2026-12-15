@@ -1,5 +1,22 @@
 # Decisioni settimanali (GitHub Actions)
 
+## 15/12/2026: scorecard `reports/scorecard-2026-12-15.md`
+### Interpretazione
+- I dati mostrano un campione molto ridotto: solo 2 video long pubblicati su YouTube e 0 clic sul sito registrati da Instagram tra il 2026-12-08 e il 2026-12-15.
+- Nel periodo 2026-12-08 -> 2026-12-15 si è registrato 1 solo clic su link tracciato su Threads (verso https://gum.co/u/39bdcdob), a fronte di 0 clic da Instagram.
+- L'impatto sul business resta incerto perché le visite alla pagina Gumroad non sono esposte dalle API e non ci sono vendite tracciate.
+- I formati brevi accumulano la quota maggiore di attenzione: i YouTube Short hanno ottenuto +2.128 visualizzazioni nella settimana (48 post totali) e gli Instagram Reel +762 visualizzazioni (38 post totali).
+
+### Decisioni (ipotesi da testare)
+- **Inserire un commento fissato con link alla guida LOOK UP nei nuovi YouTube Short aumenterà le visite alla pagina del prodotto.** Variabile: Presenza del link Gumroad nel commento fissato dei YouTube Short.. Risultato atteso: Ottenere almeno 3 clic tracciati verso il link Gumroad nei 7 giorni di test.. Metrica: Clic sul link Gumroad da YouTube.. Durata: 7 giorni (dal 2026-12-15 al 2026-12-22).. Criterio: Generazione di traffico qualificato diretto alla pagina di vendita del prodotto LOOK UP..
+
+### Prossimo test utile
+- Inserire il link Gumroad della guida LOOK UP nel commento fissato dei nuovi YouTube Short per 7 giorni e misurare i clic.
+
+### Idee dai competitor
+- Confronto grafico di numeri e scale (ispirato a Hank Green): creare uno Short che confronta l'area di visione di un telescopio con la dimensione della Luna piena usando dati numerici a schermo.
+- Test numerico a progressione (ispirato a Extinct Odds): creare uno Short animato senza voce che mostra una scala di valori fisici o distanze cosmiche fino al limite di resistenza o dimensione di un oggetto spaziale.
+
 ## 07/12/2026: scorecard `reports/scorecard-2026-12-07.md`
 ### Interpretazione
 - Nel periodo 2026-11-30 -> 2026-12-07, le visite e le vendite del prodotto LOOK UP su Gumroad non sono misurate dall'API, mentre i clic sui link misurati su Threads (0 clic su 51 link) e su Instagram (0 clic sul sito) sono pari a 0.

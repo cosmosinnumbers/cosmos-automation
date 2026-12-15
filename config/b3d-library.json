@@ -1996,6 +1996,57 @@
    "rendered": "2026-12-15",
    "s": 1359.5,
    "track": true
+  },
+  {
+   "key": "planet-pluto-clay-dutch_push-l-831",
+   "scene": "planet",
+   "body": "pluto",
+   "bodies": [],
+   "style": "clay",
+   "camera": "dutch_push",
+   "orient": "l",
+   "frames": 150,
+   "seed": 831,
+   "asset": "planet-pluto-clay-dutch_push-l-831.mp4",
+   "rendered": "2026-12-15",
+   "s": 1243.3,
+   "track": true
+  },
+  {
+   "key": "scale-earth+moon-toon-pullback-p-362",
+   "scene": "scale",
+   "body": "",
+   "bodies": [
+    "earth",
+    "moon"
+   ],
+   "style": "toon",
+   "camera": "pullback",
+   "orient": "p",
+   "frames": 120,
+   "seed": 362,
+   "asset": "scale-earth+moon-toon-pullback-p-362.mp4",
+   "rendered": "2026-12-15",
+   "s": 1143.7,
+   "track": true
+  },
+  {
+   "key": "scale-earth+moon-neon-pullback-l-0",
+   "scene": "scale",
+   "body": "",
+   "bodies": [
+    "earth",
+    "moon"
+   ],
+   "style": "neon",
+   "camera": "pullback",
+   "orient": "l",
+   "frames": 150,
+   "seed": 0,
+   "asset": "scale-earth+moon-neon-pullback-l-0.mp4",
+   "rendered": "2026-12-15",
+   "s": 1352.5,
+   "track": true
   }
  ],
  "updated": "2026-12-15"

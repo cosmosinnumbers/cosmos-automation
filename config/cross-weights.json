@@ -1,36 +1,36 @@
 {
  "updated": "2026-12-16",
- "items": 63,
- "posts": 159,
+ "items": 65,
+ "posts": 163,
  "channels": {
   "youtube:short": {
-   "posts": 57,
-   "median_views": 153
+   "posts": 58,
+   "median_views": 144.5
   },
   "youtube:long": {
    "posts": 5,
    "median_views": 22
   },
   "instagram:reel": {
-   "posts": 28,
-   "median_views": 127.5
+   "posts": 29,
+   "median_views": 126
   },
   "facebook:reel": {
-   "posts": 38,
-   "median_views": 0.0
+   "posts": 39,
+   "median_views": 0
   },
   "threads:video": {
-   "posts": 31,
-   "median_views": 17
+   "posts": 32,
+   "median_views": 15.5
   }
  },
  "top": [
   {
    "title": "What a light-year really is",
-   "score": 4.89,
+   "score": 4.881,
    "views": 1184,
    "channels": {
-    "instagram": 4.89
+    "instagram": 4.88
    },
    "themes": [
     "Luce, distanze e anni luce",
@@ -45,10 +45,10 @@
   },
   {
    "title": "Curiosity Explores Mars for 5,091 Days",
-   "score": 3.37,
+   "score": 3.536,
    "views": 863,
    "channels": {
-    "youtube": 3.37
+    "youtube": 3.54
    },
    "themes": [
     "Record e missioni",
@@ -80,10 +80,10 @@
   },
   {
    "title": "Pleiades light is 445 years old",
-   "score": 2.627,
+   "score": 2.744,
    "views": 607,
    "channels": {
-    "youtube": 2.63
+    "youtube": 2.74
    },
    "themes": [
     "Luce, distanze e anni luce"
@@ -96,11 +96,11 @@
   },
   {
    "title": "Apollo 17 Returned 110 Kilograms of Moon Rocks",
-   "score": 2.603,
+   "score": 2.63,
    "views": 984,
    "channels": {
     "youtube": 3.49,
-    "threads": 0.82
+    "threads": 0.9
    },
    "themes": [
     "Pianeti e lune"
@@ -112,32 +112,31 @@
    "hour": 21
   },
   {
-   "title": "How a 12,800-Pound Spacecraft Flew 550 Miles Over Mars",
-   "score": 2.283,
-   "views": 74,
+   "title": "Two Supermassive Black Holes Orbit 570 Light-Years Apart Full video on YouTub",
+   "score": 2.361,
+   "views": 239,
    "channels": {
-    "youtube": 3.22,
-    "threads": 0.41
+    "instagram": 2.36
    },
    "themes": [
-    "Record e missioni",
-    "Pianeti e lune"
+    "Luce, distanze e anni luce",
+    "Galassie, nebulose, stelle"
    ],
    "themes_en": [
-    "records and missions",
-    "planets and moons"
+    "light, distances and light-years",
+    "galaxies, nebulae, stars"
    ],
-   "published": "2026-11-30",
-   "hour": 21
+   "published": "2026-12-12",
+   "hour": 20
   }
  ],
  "bottom": [
   {
    "title": "A Rover Captures 88 Images of Ancient Mars",
-   "score": 0.381,
+   "score": 0.43,
    "views": 16,
    "channels": {
-    "instagram": 0.38
+    "instagram": 0.43
    },
    "themes": [
     "Record e missioni",
@@ -151,11 +150,23 @@
    "hour": 20
   },
   {
+   "title": "This Space Image Holds More Than 10 Billion Pixels (ESA data) More than 10 billion pixels",
+   "score": 0.452,
+   "views": 7,
+   "channels": {
+    "threads": 0.45
+   },
+   "themes": [],
+   "themes_en": [],
+   "published": "2026-12-15",
+   "hour": null
+  },
+  {
    "title": "This Dead Galaxy Holds Gas 40 Times Wider Than Its Stars (ESO data)",
-   "score": 0.519,
+   "score": 0.529,
    "views": 51,
    "channels": {
-    "youtube": 0.52
+    "youtube": 0.53
    },
    "themes": [
     "Scala e dimensioni",
@@ -169,209 +180,186 @@
    "hour": 15
   },
   {
-   "title": "This Camera Found 50,000 Asteroids Before Opening (NOIRLab data)",
-   "score": 0.529,
-   "views": 35,
+   "title": "5 Things You Can See Tonight Without a Telescope",
+   "score": 0.555,
+   "views": 8,
    "channels": {
-    "threads": 1.0,
-    "instagram": 0.29
+    "youtube": 0.56
    },
    "themes": [
-    "Telescopi",
-    "Notizia del giorno"
+    "Telescopi"
    ],
    "themes_en": [
-    "telescopes",
-    "news of the day"
+    "telescopes"
    ],
-   "published": "2026-12-12",
-   "hour": 20
-  },
-  {
-   "title": "Has anyone actually seen Europa's ocean?",
-   "score": 0.531,
-   "views": 155,
-   "channels": {
-    "youtube": 0.21,
-    "threads": 0.41,
-    "instagram": 0.91
-   },
-   "themes": [
-    "Record e missioni",
-    "Pianeti e lune"
-   ],
-   "themes_en": [
-    "records and missions",
-    "planets and moons"
-   ],
-   "published": "2026-11-18",
-   "hour": 21
+   "published": "2026-11-22",
+   "hour": 16
   }
  ],
  "features": {
   "theme": {
    "light_distance": {
-    "mean": 1.745,
+    "mean": 1.807,
     "n": 10,
-    "lift": 0.412
+    "lift": 0.435
    },
    "explainer": {
-    "mean": 1.414,
+    "mean": 1.439,
     "n": 8,
-    "lift": 0.078
+    "lift": 0.074
    },
    "scale_size": {
-    "mean": 1.308,
+    "mean": 1.329,
     "n": 6,
-    "lift": -0.016
+    "lift": -0.021
    },
    "records_missions": {
-    "mean": 1.228,
+    "mean": 1.278,
     "n": 15,
-    "lift": -0.098
+    "lift": -0.074
    },
    "planets": {
-    "mean": 1.208,
+    "mean": 1.247,
     "n": 28,
-    "lift": -0.151
-   },
-   "extremes": {
-    "mean": 1.175,
-    "n": 1,
-    "lift": -0.119
-   },
-   "news": {
-    "mean": 1.152,
-    "n": 4,
-    "lift": -0.143
+    "lift": -0.132
    },
    "deep_sky": {
-    "mean": 1.151,
+    "mean": 1.214,
     "n": 8,
-    "lift": -0.152
+    "lift": -0.12
+   },
+   "extremes": {
+    "mean": 1.196,
+    "n": 1,
+    "lift": -0.121
+   },
+   "news": {
+    "mean": 1.189,
+    "n": 4,
+    "lift": -0.132
    },
    "telescopes": {
-    "mean": 0.848,
+    "mean": 0.867,
     "n": 5,
-    "lift": -0.387
+    "lift": -0.385
    }
   },
   "format": {
    "scale_zoom": {
-    "mean": 1.523,
+    "mean": 1.568,
     "n": 10,
-    "lift": 0.186
+    "lift": 0.197
    },
    "survive_x": {
-    "mean": 1.378,
+    "mean": 1.418,
     "n": 3,
-    "lift": 0.042
+    "lift": 0.051
    },
    "countdown_top": {
     "mean": 1.247,
     "n": 1,
-    "lift": -0.063
+    "lift": -0.083
    },
    "audience_question": {
-    "mean": 1.212,
+    "mean": 1.233,
     "n": 6,
-    "lift": -0.098
-   },
-   "quiz_guess": {
-    "mean": 1.095,
-    "n": 1,
-    "lift": -0.182
-   },
-   "sky_tonight": {
-    "mean": 1.089,
-    "n": 4,
-    "lift": -0.194
+    "lift": -0.1
    },
    "mission_glitch": {
-    "mean": 1.08,
+    "mean": 1.118,
     "n": 3,
-    "lift": -0.198
+    "lift": -0.186
+   },
+   "quiz_guess": {
+    "mean": 1.111,
+    "n": 1,
+    "lift": -0.187
+   },
+   "sky_tonight": {
+    "mean": 1.101,
+    "n": 4,
+    "lift": -0.202
    },
    "news_angle": {
-    "mean": 0.949,
+    "mean": 0.967,
     "n": 5,
-    "lift": -0.308
+    "lift": -0.309
    },
    "myth_number": {
-    "mean": 0.844,
+    "mean": 0.857,
     "n": 1,
-    "lift": -0.375
+    "lift": -0.377
    }
   },
   "hook": {
+   "you": {
+    "mean": 1.377,
+    "n": 2,
+    "lift": 0.018
+   },
    "extreme_number": {
-    "mean": 1.326,
-    "n": 41,
-    "lift": -0.002
+    "mean": 1.35,
+    "n": 42,
+    "lift": -0.008
    },
    "question": {
-    "mean": 1.306,
+    "mean": 1.332,
     "n": 9,
-    "lift": -0.019
-   },
-   "you": {
-    "mean": 1.305,
-    "n": 2,
-    "lift": -0.018
+    "lift": -0.02
    },
    "comparison": {
-    "mean": 1.103,
-    "n": 2,
-    "lift": -0.178
+    "mean": 1.085,
+    "n": 3,
+    "lift": -0.211
    },
    "paradox": {
-    "mean": 1.002,
+    "mean": 1.023,
     "n": 1,
-    "lift": -0.254
+    "lift": -0.253
    }
   },
   "hour": {
    "16": {
-    "mean": 1.515,
+    "mean": 1.516,
     "n": 4,
-    "lift": 0.158
+    "lift": 0.132
    },
    "21": {
-    "mean": 1.391,
-    "n": 25,
-    "lift": 0.083
+    "mean": 1.415,
+    "n": 26,
+    "lift": 0.078
    },
    "20": {
-    "mean": 1.32,
-    "n": 12,
-    "lift": -0.007
+    "mean": 1.34,
+    "n": 13,
+    "lift": -0.014
    },
    "18": {
     "mean": 1.247,
     "n": 1,
-    "lift": -0.063
+    "lift": -0.083
    },
    "15": {
-    "mean": 1.155,
+    "mean": 1.194,
     "n": 16,
-    "lift": -0.17
+    "lift": -0.154
    },
    "22": {
-    "mean": 1.123,
+    "mean": 1.158,
     "n": 3,
-    "lift": -0.164
+    "lift": -0.155
    }
   },
   "short_headline": {
    "yes": {
-    "mean": 1.397,
-    "n": 33,
-    "lift": 0.116
+    "mean": 1.424,
+    "n": 34,
+    "lift": 0.114
    },
    "no": {
-    "mean": 1.251,
-    "n": 30,
-    "lift": -0.104
+    "mean": 1.278,
+    "n": 31,
+    "lift": -0.103
    }
   }
  },
@@ -380,7 +368,7 @@
    "dim": "theme",
    "value": "light_distance",
    "label": "Luce, distanze e anni luce",
-   "lift": 0.412,
+   "lift": 0.435,
    "n": 10,
    "do": true
   },
@@ -388,7 +376,7 @@
    "dim": "theme",
    "value": "telescopes",
    "label": "Telescopi",
-   "lift": -0.387,
+   "lift": -0.385,
    "n": 5,
    "do": false
   },
@@ -396,8 +384,24 @@
    "dim": "format",
    "value": "news_angle",
    "label": "Notizia con un numero forte",
-   "lift": -0.308,
+   "lift": -0.309,
    "n": 5,
+   "do": false
+  },
+  {
+   "dim": "hook",
+   "value": "comparison",
+   "label": "Confronto",
+   "lift": -0.211,
+   "n": 3,
+   "do": false
+  },
+  {
+   "dim": "format",
+   "value": "sky_tonight",
+   "label": "Cielo stasera",
+   "lift": -0.202,
+   "n": 4,
    "do": false
   }
  ],
@@ -407,32 +411,28 @@
   "Scala e dimensioni",
   "Record e missioni",
   "Pianeti e lune",
-  "Notizia del giorno",
-  "Galassie, nebulose, stelle"
+  "Galassie, nebulose, stelle",
+  "Notizia del giorno"
  ],
- "avoid": [
-  "Telescopi"
- ],
+ "avoid": [],
  "prefer_en": [
   "light, distances and light-years",
   "explaining a familiar concept for real",
   "scale and size comparisons",
   "records and missions",
   "planets and moons",
-  "news of the day",
-  "galaxies, nebulae, stars"
+  "galaxies, nebulae, stars",
+  "news of the day"
  ],
- "avoid_en": [
-  "telescopes"
- ],
+ "avoid_en": [],
  "next_long": {
   "from": "From 20 to 120 meteors per hour",
-  "score": 2.241,
+  "score": 2.247,
   "channels": {
    "youtube": 3.27,
-   "threads": 0.18
+   "threads": 0.19
   },
   "themes": [],
-  "hint": "Our clip 'From 20 to 120 meteors per hour' was a hit (2.241x our median across channels: youtube 3.27x, threads 0.18x). Make the next long video in the same vein (same angle): a question with a surprising, measurable answer, explained step by step with animated numbers, built so every chapter works as a 30-50 s clip on its own. New topic and NEW measured numbers, never the same facts."
+  "hint": "Our clip 'From 20 to 120 meteors per hour' was a hit (2.247x our median across channels: youtube 3.27x, threads 0.19x). Make the next long video in the same vein (same angle): a question with a surprising, measurable answer, explained step by step with animated numbers, built so every chapter works as a 30-50 s clip on its own. New topic and NEW measured numbers, never the same facts."
  }
 }

@@ -153,3 +153,6 @@
 {"stage": "build", "p": "threads", "ref": "th-quiz-1215-diameter-min", "ok": true, "score": 81, "errors": []}
 {"stage": "build", "p": "threads", "ref": "th-news-1215-apod-filaments-rotating-sun", "ok": true, "score": 80, "errors": []}
 {"stage": "build", "p": "threads", "ref": "th-a1216-bepicolombo-mercury-separation", "ok": true, "score": 78, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-news-1216-nasa-sets-coverage", "ok": true, "score": 85, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-news-1216-hubble-reveals-darker", "ok": true, "score": 58, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-quiz-1216-number-moons-max", "ok": true, "score": 79, "errors": []}

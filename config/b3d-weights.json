@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "use_p": 0.7,
  "verdict": "pochi dati",
- "n_with": 2,
+ "n_with": 3,
  "n_without": 7,
  "styles": {
   "realistic": {
@@ -12,6 +12,10 @@
   "toon": {
    "n": 1,
    "mean": 0.93
+  },
+  "neon": {
+   "n": 1,
+   "mean": 0.9
   }
  },
  "clips": {
@@ -22,6 +26,10 @@
   "planet-jupiter-toon-whip_settle-p-124": {
    "n": 1,
    "mean": 0.79
+  },
+  "planet-jupiter-neon-crane-p-446": {
+   "n": 1,
+   "mean": 0.7
   }
  }
 }

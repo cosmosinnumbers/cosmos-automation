@@ -6,10 +6,10 @@
    "channel": "SciCo",
    "published": "2026-12-10",
    "seconds": 1590,
-   "views": 5188288,
-   "views_per_day": 1037657,
+   "views": 5302316,
+   "views_per_day": 883719,
    "engagement": 0.0071,
-   "acceleration": -0.155,
+   "acceleration": -0.28,
    "format": "mission_glitch",
    "hook": "other",
    "theme": "solar_system",
@@ -21,10 +21,10 @@
    "channel": "The Guardian",
    "published": "2026-12-07",
    "seconds": 4674,
-   "views": 7627950,
-   "views_per_day": 953493,
-   "engagement": 0.027,
-   "acceleration": -0.096,
+   "views": 7725549,
+   "views_per_day": 858394,
+   "engagement": 0.0269,
+   "acceleration": -0.186,
    "format": "other",
    "hook": "other",
    "theme": "other",
@@ -36,9 +36,9 @@
    "channel": "FactTechz",
    "published": "2026-12-13",
    "seconds": 53,
-   "views": 1576207,
-   "views_per_day": 525402,
-   "engagement": 0.0355,
+   "views": 1745541,
+   "views_per_day": 581847,
+   "engagement": 0.0344,
    "acceleration": null,
    "format": "other",
    "hook": "extreme_number",
@@ -51,10 +51,10 @@
    "channel": "Quantum Slice",
    "published": "2026-11-25",
    "seconds": 525,
-   "views": 8482311,
-   "views_per_day": 424115,
-   "engagement": 0.0065,
-   "acceleration": -0.024,
+   "views": 8592982,
+   "views_per_day": 409189,
+   "engagement": 0.0064,
+   "acceleration": -0.059,
    "format": "other",
    "hook": "other",
    "theme": "galaxy",
@@ -66,8 +66,8 @@
    "channel": "FactTechz",
    "published": "2026-11-22",
    "seconds": 52,
-   "views": 8644752,
-   "views_per_day": 360198,
+   "views": 8647573,
+   "views_per_day": 360315,
    "engagement": 0.0312,
    "acceleration": -0.083,
    "format": "other",
@@ -76,19 +76,19 @@
    "emoji": false
   },
   {
-   "id": "AlPhYyHYzX8",
-   "title": "Which Bite Breaks the Webb Telescope Mirror? Even the Megalodon Fails 🔭",
-   "channel": "Extinct Odds",
-   "published": "2026-12-13",
-   "seconds": 25,
-   "views": 703848,
-   "views_per_day": 351924,
-   "engagement": 0.0027,
-   "acceleration": -0.373,
+   "id": "OnOQDyq0Ok4",
+   "title": "JH: NASA divulga primeiras imagens do supertelescópio Nancy Grace Roman; veja registros do espaço",
+   "channel": "g1",
+   "published": "2026-12-08",
+   "seconds": 222,
+   "views": 2286320,
+   "views_per_day": 326617,
+   "engagement": 0.0065,
+   "acceleration": -0.091,
    "format": "other",
-   "hook": "question",
+   "hook": "other",
    "theme": "telescope",
-   "emoji": true
+   "emoji": false
   },
   {
    "id": "T8MTsjRQjnQ",
@@ -96,58 +96,13 @@
    "channel": "The Hidden Comet",
    "published": "2026-12-10",
    "seconds": 20,
-   "views": 1644975,
-   "views_per_day": 328995,
+   "views": 1803470,
+   "views_per_day": 300578,
    "engagement": 0.0,
-   "acceleration": 0.12,
+   "acceleration": 0.023,
    "format": "scale_zoom",
    "hook": "comparison",
    "theme": "small_bodies",
-   "emoji": true
-  },
-  {
-   "id": "OnOQDyq0Ok4",
-   "title": "JH: NASA divulga primeiras imagens do supertelescópio Nancy Grace Roman; veja registros do espaço",
-   "channel": "g1",
-   "published": "2026-12-08",
-   "seconds": 222,
-   "views": 2249679,
-   "views_per_day": 321382,
-   "engagement": 0.0066,
-   "acceleration": -0.106,
-   "format": "other",
-   "hook": "other",
-   "theme": "telescope",
-   "emoji": false
-  },
-  {
-   "id": "-NjQvGglc24",
-   "title": "Solar System's Biggest Lie!💀☝",
-   "channel": "Astrryy",
-   "published": "2026-12-12",
-   "seconds": 33,
-   "views": 890007,
-   "views_per_day": 296669,
-   "engagement": 0.0019,
-   "acceleration": null,
-   "format": "scale_zoom",
-   "hook": "paradox",
-   "theme": "solar_system",
-   "emoji": true
-  },
-  {
-   "id": "kLsDD3MvOWY",
-   "title": "How fast does Jupiter spin? 🪐 #space #facts #astronomy",
-   "channel": "voidverse",
-   "published": "2026-12-05",
-   "seconds": 12,
-   "views": 2910599,
-   "views_per_day": 291059,
-   "engagement": 0.0002,
-   "acceleration": -0.099,
-   "format": "audience_question",
-   "hook": "question",
-   "theme": "jupiter",
    "emoji": true
   },
   {
@@ -156,14 +111,29 @@
    "channel": "KreekCraft",
    "published": "2026-11-23",
    "seconds": 32,
-   "views": 6253823,
-   "views_per_day": 284264,
+   "views": 6279964,
+   "views_per_day": 285452,
    "engagement": 0.0163,
-   "acceleration": -0.035,
+   "acceleration": -0.031,
    "format": "myth_number",
    "hook": "extreme_number",
    "theme": "jupiter",
    "emoji": false
+  },
+  {
+   "id": "AlPhYyHYzX8",
+   "title": "Which Bite Breaks the Webb Telescope Mirror? Even the Megalodon Fails 🔭",
+   "channel": "Extinct Odds",
+   "published": "2026-12-13",
+   "seconds": 25,
+   "views": 834851,
+   "views_per_day": 278283,
+   "engagement": 0.0027,
+   "acceleration": -0.504,
+   "format": "other",
+   "hook": "question",
+   "theme": "telescope",
+   "emoji": true
   },
   {
    "id": "mfA_MOM94RU",
@@ -171,14 +141,29 @@
    "channel": "Hank Green",
    "published": "2026-12-09",
    "seconds": 2228,
-   "views": 1593847,
-   "views_per_day": 265641,
-   "engagement": 0.0144,
-   "acceleration": -0.132,
+   "views": 1621981,
+   "views_per_day": 270330,
+   "engagement": 0.0143,
+   "acceleration": -0.117,
    "format": "other",
    "hook": "other",
    "theme": "telescope",
    "emoji": false
+  },
+  {
+   "id": "kLsDD3MvOWY",
+   "title": "How fast does Jupiter spin? 🪐 #space #facts #astronomy",
+   "channel": "voidverse",
+   "published": "2026-12-05",
+   "seconds": 12,
+   "views": 2912288,
+   "views_per_day": 264753,
+   "engagement": 0.0002,
+   "acceleration": -0.18,
+   "format": "audience_question",
+   "hook": "question",
+   "theme": "jupiter",
+   "emoji": true
   },
   {
    "id": "hadbTV6p5ik",
@@ -186,10 +171,10 @@
    "channel": "The Space Race",
    "published": "2026-12-08",
    "seconds": 613,
-   "views": 1451851,
-   "views_per_day": 207407,
+   "views": 1477401,
+   "views_per_day": 211057,
    "engagement": 0.0079,
-   "acceleration": -0.106,
+   "acceleration": -0.09,
    "format": "news_angle",
    "hook": "other",
    "theme": "telescope",
@@ -201,14 +186,29 @@
    "channel": "Sarthak Virmani Explains",
    "published": "2026-12-10",
    "seconds": 69,
-   "views": 1027826,
-   "views_per_day": 205565,
+   "views": 1028595,
+   "views_per_day": 171432,
    "engagement": 0.0208,
-   "acceleration": -0.198,
+   "acceleration": -0.331,
    "format": "other",
    "hook": "extreme_number",
    "theme": "other",
    "emoji": false
+  },
+  {
+   "id": "vlTyXSrnneA",
+   "title": "How Earth Survives Deadly Solar Storms! ☀️🌌 #spacefacts #sun #earth #sciencefacts",
+   "channel": "Wonderwx",
+   "published": "2026-12-07",
+   "seconds": 16,
+   "views": 1443648,
+   "views_per_day": 160405,
+   "engagement": 0.0043,
+   "acceleration": -0.083,
+   "format": "mission_glitch",
+   "hook": "question",
+   "theme": "sun",
+   "emoji": true
   },
   {
    "id": "aX250wBxYP0",
@@ -216,10 +216,10 @@
    "channel": "Map Contest",
    "published": "2026-12-10",
    "seconds": 16,
-   "views": 887939,
-   "views_per_day": 177587,
+   "views": 954491,
+   "views_per_day": 159081,
    "engagement": 0.004,
-   "acceleration": -0.036,
+   "acceleration": -0.136,
    "format": "scale_zoom",
    "hook": "comparison",
    "theme": "moon",
@@ -231,28 +231,13 @@
    "channel": "THSC Prime",
    "published": "2026-12-08",
    "seconds": 105,
-   "views": 1224394,
-   "views_per_day": 174913,
+   "views": 1246193,
+   "views_per_day": 155774,
    "engagement": 0.0185,
-   "acceleration": -0.114,
+   "acceleration": -0.211,
    "format": "other",
    "hook": "other",
    "theme": "galaxy",
-   "emoji": true
-  },
-  {
-   "id": "vlTyXSrnneA",
-   "title": "How Earth Survives Deadly Solar Storms! ☀️🌌 #spacefacts #sun #earth #sciencefacts",
-   "channel": "Wonderwx",
-   "published": "2026-12-07",
-   "seconds": 16,
-   "views": 1431811,
-   "views_per_day": 159090,
-   "engagement": 0.0043,
-   "acceleration": -0.091,
-   "format": "mission_glitch",
-   "hook": "question",
-   "theme": "sun",
    "emoji": true
   },
   {
@@ -261,28 +246,13 @@
    "channel": "Cosmic Cartography",
    "published": "2026-12-06",
    "seconds": 138,
-   "views": 1294332,
-   "views_per_day": 143814,
-   "engagement": 0.059,
-   "acceleration": -0.007,
+   "views": 1367665,
+   "views_per_day": 151962,
+   "engagement": 0.0591,
+   "acceleration": 0.049,
    "format": "sky_tonight",
    "hook": "extreme_number",
    "theme": "other",
-   "emoji": false
-  },
-  {
-   "id": "rkwTnQvIz9Y",
-   "title": "The 2011 Jupiter Incident Is Fake. What Really Hit Jupiter Isn't #shorts #jupiterincident",
-   "channel": "Outer Meridian",
-   "published": "2026-12-02",
-   "seconds": 68,
-   "views": 1777117,
-   "views_per_day": 136701,
-   "engagement": 0.0087,
-   "acceleration": -0.068,
-   "format": "myth_number",
-   "hook": "extreme_number",
-   "theme": "jupiter",
    "emoji": false
   },
   {
@@ -291,13 +261,58 @@
    "channel": "AstroKobi",
    "published": "2026-12-10",
    "seconds": 71,
-   "views": 672698,
-   "views_per_day": 134539,
-   "engagement": 0.0687,
-   "acceleration": -0.131,
+   "views": 703791,
+   "views_per_day": 140758,
+   "engagement": 0.0686,
+   "acceleration": -0.091,
    "format": "news_angle",
    "hook": "other",
    "theme": "telescope",
+   "emoji": false
+  },
+  {
+   "id": "NiVGpee8M7s",
+   "title": "What Voyager 1 Found Beyond the Edge of Our Solar System",
+   "channel": "Astrum",
+   "published": "2026-11-18",
+   "seconds": 1885,
+   "views": 3492312,
+   "views_per_day": 129344,
+   "engagement": 0.0066,
+   "acceleration": -0.031,
+   "format": "news_angle",
+   "hook": "extreme_number",
+   "theme": "solar_system",
+   "emoji": false
+  },
+  {
+   "id": "s-X71qddkkM",
+   "title": "7 Rarest Photos in History You Must See 😱🎞️",
+   "channel": "Uttam Speaks",
+   "published": "2026-12-06",
+   "seconds": 102,
+   "views": 1283258,
+   "views_per_day": 128325,
+   "engagement": 0.0227,
+   "acceleration": null,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "other",
+   "emoji": true
+  },
+  {
+   "id": "rkwTnQvIz9Y",
+   "title": "The 2011 Jupiter Incident Is Fake. What Really Hit Jupiter Isn't #shorts #jupiterincident",
+   "channel": "Outer Meridian",
+   "published": "2026-12-02",
+   "seconds": 68,
+   "views": 1786498,
+   "views_per_day": 127607,
+   "engagement": 0.0087,
+   "acceleration": -0.13,
+   "format": "myth_number",
+   "hook": "extreme_number",
+   "theme": "jupiter",
    "emoji": false
   },
   {
@@ -306,44 +321,14 @@
    "channel": "The Lake facto",
    "published": "2026-11-28",
    "seconds": 39,
-   "views": 2254307,
-   "views_per_day": 132606,
+   "views": 2293168,
+   "views_per_day": 127398,
    "engagement": 0.0,
-   "acceleration": -0.034,
+   "acceleration": -0.072,
    "format": "other",
    "hook": "question",
    "theme": "earth",
    "emoji": true
-  },
-  {
-   "id": "8VHLYe9yVfA",
-   "title": "பிரம்மாண்டத்தின் உச்சம் 😱 Roman Space Telescope vs James Webb | Mr.GK",
-   "channel": "Mr. GK",
-   "published": "2026-12-12",
-   "seconds": 1034,
-   "views": 395044,
-   "views_per_day": 131681,
-   "engagement": 0.0115,
-   "acceleration": -0.282,
-   "format": "scale_zoom",
-   "hook": "comparison",
-   "theme": "telescope",
-   "emoji": true
-  },
-  {
-   "id": "NiVGpee8M7s",
-   "title": "What Voyager 1 Found Beyond the Edge of Our Solar System",
-   "channel": "Astrum",
-   "published": "2026-11-18",
-   "seconds": 1885,
-   "views": 3484486,
-   "views_per_day": 129055,
-   "engagement": 0.0066,
-   "acceleration": -0.034,
-   "format": "news_angle",
-   "hook": "extreme_number",
-   "theme": "solar_system",
-   "emoji": false
   },
   {
    "id": "sdqmf-ZuWJ4",
@@ -351,8 +336,8 @@
    "channel": "NASA",
    "published": "2026-12-07",
    "seconds": 2902,
-   "views": 940854,
-   "views_per_day": 117606,
+   "views": 944876,
+   "views_per_day": 118109,
    "engagement": 0.0258,
    "acceleration": null,
    "format": "news_angle",
@@ -366,19 +351,34 @@
    "channel": "Doctor Fisión",
    "published": "2026-12-08",
    "seconds": 583,
-   "views": 813524,
-   "views_per_day": 116217,
-   "engagement": 0.014,
+   "views": 821130,
+   "views_per_day": 117304,
+   "engagement": 0.0139,
    "acceleration": null,
    "format": "other",
    "hook": "other",
    "theme": "telescope",
    "emoji": true
+  },
+  {
+   "id": "wbDkGEufCZ8",
+   "title": "The Leaf on the Spaceship Window",
+   "channel": "Past the Blue",
+   "published": "2026-11-22",
+   "seconds": 69,
+   "views": 2785226,
+   "views_per_day": 116051,
+   "engagement": 0.024,
+   "acceleration": null,
+   "format": "other",
+   "hook": "other",
+   "theme": "other",
+   "emoji": false
   }
  ],
  "formats": {
   "mission_glitch": {
-   "score": 5.77,
+   "score": 6.09,
    "videos": 2,
    "accelerating": false,
    "engagement": 0.0057,
@@ -389,29 +389,18 @@
    ]
   },
   "other": {
-   "score": 4.44,
-   "videos": 11,
+   "score": 5.46,
+   "videos": 13,
    "accelerating": false,
-   "engagement": 0.0161,
+   "engagement": 0.0171,
    "ours_7d": 5,
    "examples": [
     "NAZA | Watch the official documentary",
     "NASA Needs 500,000 4K TVs For 1 Image! NASA's Roman Telescope Image #shorts"
    ]
   },
-  "scale_zoom": {
-   "score": 3.16,
-   "videos": 4,
-   "accelerating": false,
-   "engagement": 0.0043,
-   "ours_7d": 2,
-   "examples": [
-    "The Dinosaur-Killing Asteroid Looks Tiny Here 💀 | Size Comparison",
-    "Solar System's Biggest Lie!💀☝"
-   ]
-  },
   "news_angle": {
-   "score": 1.99,
+   "score": 2.45,
    "videos": 4,
    "accelerating": false,
    "engagement": 0.0272,
@@ -421,8 +410,19 @@
     "The First Photos From NASA’s New Space Telescope Are Insane"
    ]
   },
+  "scale_zoom": {
+   "score": 1.88,
+   "videos": 2,
+   "accelerating": false,
+   "engagement": 0.002,
+   "ours_7d": 2,
+   "examples": [
+    "The Dinosaur-Killing Asteroid Looks Tiny Here 💀 | Size Comparison",
+    "How Many Countries Fit on the Moon? (True Size) #shorts"
+   ]
+  },
   "myth_number": {
-   "score": 1.42,
+   "score": 1.69,
    "videos": 2,
    "accelerating": false,
    "engagement": 0.0125,
@@ -433,7 +433,7 @@
    ]
   },
   "audience_question": {
-   "score": 1.4,
+   "score": 1.54,
    "videos": 1,
    "accelerating": false,
    "engagement": 0.0002,
@@ -443,10 +443,10 @@
    ]
   },
   "sky_tonight": {
-   "score": 0.49,
+   "score": 0.78,
    "videos": 1,
-   "accelerating": false,
-   "engagement": 0.059,
+   "accelerating": true,
+   "engagement": 0.0591,
    "ours_7d": 2,
    "examples": [
     "2026 Christmas Eve Supermoon: The Midnight Viewing Trap Explained"
@@ -455,10 +455,10 @@
  },
  "hooks": {
   "other": {
-   "score": 18.09,
-   "videos": 10,
+   "score": 21.04,
+   "videos": 11,
    "accelerating": false,
-   "engagement": 0.0197,
+   "engagement": 0.02,
    "ours_7d": null,
    "examples": [
     "NASA's Voyager Broke Out Of Our Solar System's Shield. This Is What It Found",
@@ -466,10 +466,10 @@
    ]
   },
   "extreme_number": {
-   "score": 8.61,
-   "videos": 7,
+   "score": 11.29,
+   "videos": 8,
    "accelerating": false,
-   "engagement": 0.0254,
+   "engagement": 0.025,
    "ours_7d": null,
    "examples": [
     "NASA Needs 500,000 4K TVs For 1 Image! NASA's Roman Telescope Image #shorts",
@@ -477,7 +477,7 @@
    ]
   },
   "question": {
-   "score": 4.51,
+   "score": 4.85,
    "videos": 4,
    "accelerating": false,
    "engagement": 0.0018,
@@ -488,77 +488,67 @@
    ]
   },
   "comparison": {
-   "score": 3.08,
-   "videos": 3,
+   "score": 2.68,
+   "videos": 2,
    "accelerating": false,
-   "engagement": 0.0052,
+   "engagement": 0.002,
    "ours_7d": null,
    "examples": [
     "The Dinosaur-Killing Asteroid Looks Tiny Here 💀 | Size Comparison",
     "How Many Countries Fit on the Moon? (True Size) #shorts"
    ]
-  },
-  "paradox": {
-   "score": 1.43,
-   "videos": 1,
-   "accelerating": false,
-   "engagement": 0.0019,
-   "ours_7d": null,
-   "examples": [
-    "Solar System's Biggest Lie!💀☝"
-   ]
   }
  },
  "themes": {
   "telescope": {
-   "score": 10.47,
-   "videos": 9,
+   "score": 11.92,
+   "videos": 8,
    "accelerating": false,
-   "engagement": 0.0208,
+   "engagement": 0.0218,
    "ours_7d": null,
    "examples": [
     "NASA Needs 500,000 4K TVs For 1 Image! NASA's Roman Telescope Image #shorts",
-    "Which Bite Breaks the Webb Telescope Mirror? Even the Megalodon Fails 🔭"
-   ]
-  },
-  "solar_system": {
-   "score": 7.06,
-   "videos": 3,
-   "accelerating": false,
-   "engagement": 0.0052,
-   "ours_7d": null,
-   "examples": [
-    "NASA's Voyager Broke Out Of Our Solar System's Shield. This Is What It Found",
-    "Solar System's Biggest Lie!💀☝"
+    "JH: NASA divulga primeiras imagens do supertelescópio Nancy Grace Roman; veja registros do espaço"
    ]
   },
   "other": {
-   "score": 6.28,
-   "videos": 3,
+   "score": 8.32,
+   "videos": 5,
    "accelerating": false,
-   "engagement": 0.0356,
+   "engagement": 0.0307,
    "ours_7d": null,
    "examples": [
     "NAZA | Watch the official documentary",
     "Don't Miss the December 13 Sky!"
    ]
   },
+  "solar_system": {
+   "score": 5.91,
+   "videos": 2,
+   "accelerating": false,
+   "engagement": 0.0069,
+   "ours_7d": null,
+   "examples": [
+    "NASA's Voyager Broke Out Of Our Solar System's Shield. This Is What It Found",
+    "What Voyager 1 Found Beyond the Edge of Our Solar System"
+   ]
+  },
   "jupiter": {
-   "score": 3.43,
+   "score": 3.95,
    "videos": 3,
    "accelerating": false,
    "engagement": 0.0084,
    "ours_7d": null,
    "examples": [
-    "How fast does Jupiter spin? 🪐 #space #facts #astronomy",
-    "The TRUTH about Jupiter Incident 2011.."
+    "The TRUTH about Jupiter Incident 2011..",
+    "How fast does Jupiter spin? 🪐 #space #facts #astronomy"
    ]
   },
   "galaxy": {
-   "score": 2.89,
+   "score": 3.3,
    "videos": 2,
    "accelerating": false,
-   "engagement": 0.0125,
+   "engagement": 0.0124,
    "ours_7d": null,
    "examples": [
     "Cutting the Universe in Half Until the Planck Length",
@@ -566,7 +556,7 @@
    ]
   },
   "small_bodies": {
-   "score": 1.98,
+   "score": 2.19,
    "videos": 1,
    "accelerating": true,
    "engagement": 0,
@@ -576,7 +566,7 @@
    ]
   },
   "light_speed": {
-   "score": 1.74,
+   "score": 2.1,
    "videos": 1,
    "accelerating": false,
    "engagement": 0.0312,
@@ -585,18 +575,8 @@
     "NASA Again Did the IMPOSSIBLE! 1 Light Day in Space By Humans! Astronauts HAPPY! #shorts"
    ]
   },
-  "moon": {
-   "score": 0.86,
-   "videos": 1,
-   "accelerating": false,
-   "engagement": 0.004,
-   "ours_7d": null,
-   "examples": [
-    "How Many Countries Fit on the Moon? (True Size) #shorts"
-   ]
-  },
   "sun": {
-   "score": 0.77,
+   "score": 0.94,
    "videos": 1,
    "accelerating": false,
    "engagement": 0.0043,
@@ -605,8 +585,18 @@
     "How Earth Survives Deadly Solar Storms! ☀️🌌 #spacefacts #sun #earth #sciencefacts"
    ]
   },
+  "moon": {
+   "score": 0.93,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.004,
+   "ours_7d": null,
+   "examples": [
+    "How Many Countries Fit on the Moon? (True Size) #shorts"
+   ]
+  },
   "earth": {
-   "score": 0.64,
+   "score": 0.74,
    "videos": 1,
    "accelerating": false,
    "engagement": 0,
@@ -616,24 +606,23 @@
    ]
   }
  },
- "short_share": 0.6,
+ "short_share": 0.64,
  "audience_questions": [
   "What happen, if the Aliens are also human beings from another solar system?",
   "What is they were not friendly and they want to dostroy us?",
-  "Kya insaan ke gyaan ki bhi koi seema hai, ya abhi bahut kuch jaan-na baaki hai?",
-  "Golden record ko Aliens play kaise karenge?",
-  "Unke pass konsa player he ye kaise malum pada?",
   "Laptop mein photo khulega kya?",
-  "Bhai swarg aur narak bhi dikhega kya ?",
   "So you're telling me that if I start with the smallest thing possible and double its size 615 times, it'll fill the whole observable universe?",
   "Notice the relatively huge number of slices between the quark and the plank length?",
-  "-\"Sir, what dish would you like?"
+  "-\"Sir, what dish would you like?",
+  "3:19 where am I?",
+  "How come the video counts 3 cuts before the distance halves yet the video is entitled cutting the universe in half?",
+  "Ye voyager ka redio signal limit kitnay km ?"
  ],
  "instagram_median_likes": {
-  "IMAGE": 12656,
-  "CAROUSEL_ALBUM": 10968
+  "IMAGE": 13234,
+  "CAROUSEL_ALBUM": 11879
  },
- "median_views_per_day": 207407,
+ "median_views_per_day": 171432,
  "niche": "cosmos",
  "date": "2026-12-16",
  "source": "2026-W51.json",

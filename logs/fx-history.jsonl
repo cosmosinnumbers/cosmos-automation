@@ -25,3 +25,4 @@
 {"at": 1797289705, "id": "a1215-roman-10-billion-pixels", "kind": "short", "effects": ["charts", "papercut", "phonescreens", "typewriter", "dither", "glitch", "whip", "zoomthrough"]}
 {"at": 1797325065, "id": "b1215-sun-differential-rotation", "kind": "short", "effects": ["vertigo", "flashcuts", "katanatype", "phonescreens", "typewriter", "dither", "glitch", "whip", "zoomthrough"]}
 {"at": 1797384724, "id": "a1216-bepicolombo-mercury-separation", "kind": "short", "effects": ["lightsweep", "pullback", "phonescreens", "typewriter", "dither", "glitch", "whip", "zoomthrough"]}
+{"at": 1797398014, "id": "b1216-sun-coronal-heating", "kind": "short", "effects": ["charts", "impactframe", "b3d_planet", "phonescreens", "typewriter", "dither", "glitch", "whip", "zoomthrough", "b3d:realistic", "cam:orbit", "clip:planet-sun-realistic-orbit-p-386"]}

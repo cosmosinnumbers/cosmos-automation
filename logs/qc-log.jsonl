@@ -152,3 +152,4 @@
 {"stage": "build", "p": "threads", "ref": "th-a1215-roman-10-billion-pixels", "ok": true, "score": 87, "errors": []}
 {"stage": "build", "p": "threads", "ref": "th-quiz-1215-diameter-min", "ok": true, "score": 81, "errors": []}
 {"stage": "build", "p": "threads", "ref": "th-news-1215-apod-filaments-rotating-sun", "ok": true, "score": 80, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-a1216-bepicolombo-mercury-separation", "ok": true, "score": 78, "errors": []}

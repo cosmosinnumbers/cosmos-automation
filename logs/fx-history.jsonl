@@ -27,3 +27,4 @@
 {"at": 1797384724, "id": "a1216-bepicolombo-mercury-separation", "kind": "short", "effects": ["lightsweep", "pullback", "phonescreens", "typewriter", "dither", "glitch", "whip", "zoomthrough"]}
 {"at": 1797398014, "id": "b1216-sun-coronal-heating", "kind": "short", "effects": ["charts", "impactframe", "b3d_planet", "phonescreens", "typewriter", "dither", "glitch", "whip", "zoomthrough", "b3d:realistic", "cam:orbit", "clip:planet-sun-realistic-orbit-p-386"]}
 {"at": 1797502675, "id": "a1217-roman-telescope-terabytes", "kind": "short", "effects": ["vertigo", "flashcuts", "pullback", "phonescreens", "typewriter", "dither", "glitch", "whip", "zoomthrough"]}
+{"at": 1797528229, "id": "b1217-ocean-glint-10-million-miles", "kind": "short", "effects": ["lightsweep", "b3d_planet", "impactframe", "phonescreens", "typewriter", "dither", "glitch", "whip", "zoomthrough", "b3d:clay", "cam:pullback", "clip:planet-earth-clay-pullback-p-709"]}

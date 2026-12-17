@@ -1,0 +1,51 @@
+{
+ "id": "probe-supermoon",
+ "title": "probe",
+ "sources": [
+  {
+   "title": "NASA What's Up December 2026",
+   "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/"
+  },
+  {
+   "title": "NASA Supermoons",
+   "url": "https://science.nasa.gov/moon/supermoon/"
+  },
+  {
+   "title": "NASA Moon Facts",
+   "url": "https://science.nasa.gov/moon/facts/"
+  },
+  {
+   "title": "NASA Moon Illusion",
+   "url": "https://science.nasa.gov/moon/moon-illusion/"
+  },
+  {
+   "title": "NASA Apollo 17",
+   "url": "https://www.nasa.gov/mission/apollo-17/"
+  },
+  {
+   "title": "NASA Space Place: How far away is the Moon?",
+   "url": "https://spaceplace.nasa.gov/moon-distance/en/"
+  },
+  {
+   "title": "EarthSky: What is a supermoon",
+   "url": "https://earthsky.org/space/what-is-a-supermoon/"
+  },
+  {
+   "title": "Star Walk: December Full Moon 2026",
+   "url": "https://starwalk.space/en/news/full-moon-december-cold-moon"
+  },
+  {
+   "title": "BBC Sky at Night: Christmas Eve supermoon 2026",
+   "url": "https://skyatnightmagazine.com/news/christmas-eve-supermoon-2026"
+  },
+  {
+   "title": "NASA Moon Tides",
+   "url": "https://science.nasa.gov/moon/tides/"
+  },
+  {
+   "title": "NASA Moon Phases",
+   "url": "https://science.nasa.gov/moon/moon-phases/"
+  }
+ ],
+ "chapters": []
+}

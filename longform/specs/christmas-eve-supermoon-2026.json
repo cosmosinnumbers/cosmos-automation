@@ -689,34 +689,24 @@
      }
     },
     {
-     "say": "The temperature on the Moon reaches about 127 degrees Celsius in full Sun. In darkness, it plummets to about minus 173 degrees Celsius.",
+     "say": "It is also the most visited world beyond Earth. More than 105 robotic spacecraft have been launched to explore it.",
      "show": {
-      "type": "compare",
-      "title": "MOON SURFACE (°C)",
-      "items": [
-       {
-        "label": "In darkness",
-        "value": -173,
-        "suffix": " °C"
-       },
-       {
-        "label": "In full Sun",
-        "value": 127,
-        "suffix": " °C"
-       }
-      ]
+      "type": "counter",
+      "value": 105,
+      "suffix": "+",
+      "label": "ROBOTIC SPACECRAFT",
+      "sub": "sent to explore the Moon"
      }
     },
     {
-     "say": "That is a swing of about 300 degrees between day and night, on the same ground.",
+     "say": "And it is the only celestial body beyond Earth, so far, visited by human beings. Who do you think walks there next?",
      "show": {
-      "type": "counter",
-      "value": 300,
-      "suffix": " °C",
-      "label": "DAY–NIGHT SWING",
-      "sub": "127 + 173"
-     },
-     "calc": "127 + 173 = 300"
+      "type": "kinetic",
+      "text": "THE ONLY WORLD HUMANS VISITED",
+      "accent": [
+       "HUMANS"
+      ]
+     }
     },
     {
      "say": "Apollo astronauts brought back a total of 382 kilograms of lunar rocks and soil, and scientists are still studying them.",
@@ -754,7 +744,7 @@
    ],
    "beats": [
     {
-     "say": "So far: a spinning-locked face, seas of old lava, a 300 degree swing, and a Moon slowly drifting away.",
+     "say": "So far: a spinning-locked face, seas of old lava, more than 105 robotic visitors, and a Moon slowly drifting away.",
      "show": {
       "type": "image",
       "query": "full Moon close up"

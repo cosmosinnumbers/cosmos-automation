@@ -25,11 +25,7 @@ tags:
 - moon facts
 - stargazing for beginners
 - real space data
-description_intro: The Moon reaches full phase on December 23, 2026, and NASA calls it the Christmas Eve
-  Supermoon. Is it really bigger? Up to 14% bigger and 30% brighter than the faintest full Moon of the
-  year, but NASA also calls the difference subtle. Why the Moon's distance swings by about 42,200 km every
-  orbit, how big the Moon really is (a pea next to a nickel), why supermoons raise the tides, what you
-  are looking at on its face, and exactly when to step outside. Every number comes from NASA pages.
+description_intro: The Moon reaches full phase on December 23, 2026, and NASA calls it the Christmas Eve Supermoon. Is it really bigger? Up to 14% bigger and 30% brighter than the faintest full Moon of the year, but NASA also calls the difference subtle. Why the Moon's distance swings by about 42,200 km every orbit, how big the Moon really is (a pea next to a nickel), why supermoons raise the tides, what you are looking at on its face, and exactly when to step outside. Every number comes from NASA pages.
 progress_bar: true
 cut_sfx: true
 chapters: false
@@ -65,15 +61,7 @@ segments:
   - S1
   - S2
   - S7
-  narration: 'Will the Christmas Eve Moon really look bigger, or is it a trick of the headlines? NASA
-    calls it a special Christmas Eve Supermoon, the sky event that closes out 2026. Picture the scene:
-    cold air, bare trees, and and a full Moon lighting up the whole landscape. Have you ever walked outside
-    by moonlight alone? The Moon reaches full phase on December 23rd, the night before Christmas Eve,
-    and a full Moon appears full for a couple of days. At its closest, a full Moon can appear up to 14
-    percent bigger than the faintest Moon of the year. And up to 30 percent brighter. Those are NASA''s
-    numbers, not a tabloid''s. But the same NASA pages call the difference subtle. So which is it? Before
-    I tell you, guess: would you notice 14 percent? Write yes or no in the comments. By the end, you''ll
-    know why the Moon moves closer, how much bigger it really gets, and exactly when to step outside.'
+  narration: 'Will the Christmas Eve Moon really look bigger, or is it a trick of the headlines? NASA calls it a special Christmas Eve Supermoon, the sky event that closes out 2026. Picture the scene: cold air, bare trees, and and a full Moon lighting up the whole landscape. Have you ever walked outside by moonlight alone? The Moon reaches full phase on December 23rd, the night before Christmas Eve, and a full Moon appears full for a couple of days. At its closest, a full Moon can appear up to 14 percent bigger than the faintest Moon of the year. And up to 30 percent brighter. Those are NASA''s numbers, not a tabloid''s. But the same NASA pages call the difference subtle. So which is it? Before I tell you, guess: would you notice 14 percent? Write yes or no in the comments. By the end, you''ll know why the Moon moves closer, how much bigger it really gets, and exactly when to step outside.'
   visuals:
   - type: image
     src: img_1
@@ -115,13 +103,13 @@ segments:
     bg: img_1
     dim: 0.7
   - type: image
-    src: img_3
+    src: img_30
     motion: pan_left
   - type: kinetic
     text: WHY · HOW MUCH · WHEN
     accent:
     - WHEN
-    bg: img_3
+    bg: img_30
     dim: 0.7
   weights:
   - 16
@@ -137,25 +125,15 @@ segments:
   sources:
   - S2
   - S4
-  narration: 'Start with the strange part. The Moon does not travel around us on a perfect circle. Its
-    path is an ellipse, so sometimes the Moon is a little closer to Earth, and sometimes a little farther
-    away. The closest point has a name: perigee. NASA puts it at about 363,300 kilometers from Earth.
-    The farthest point is apogee, about 405,500 kilometers away. Subtract one from the other: the closest
-    and farthest points differ by about 42,200 kilometers. And one orbit around Earth takes only 27 days.
-    Every month, the Moon dives in and drifts out. Now, can you guess what happens when the closest point
-    lands on the night of a full Moon? That is a supermoon. It is not an official astronomical term, but
-    it is usually a full Moon within at least 90 percent of perigee. The exact distances change from orbit
-    to orbit, because the pull of the Sun and Earth makes the Moon''s path wobble. So some supermoons
-    come closer than others. Yet even the closest one still sits hundreds of thousands of kilometers away.
-    So in every orbit the Moon moves in toward us and back out again, and from the ground it is hard to
-    tell.'
+  narration: 'Start with the strange part. The Moon does not travel around us on a perfect circle. Its path is an ellipse, so sometimes the Moon is a little closer to Earth, and sometimes a little farther away. The closest point has a name: perigee. NASA puts it at about 363,300 kilometers from Earth. The farthest point is apogee, about 405,500 kilometers away. Subtract one from the other: the closest and farthest points differ by about 42,200 kilometers. And one orbit around Earth takes only 27 days. Every month, the Moon dives in and drifts out. Now, can you guess what happens when the closest point lands on the night of a full Moon? That is a supermoon. It is not an official astronomical term, but it is usually a full Moon within at least 90 percent of perigee. The exact distances change from orbit to orbit, because the pull of the Sun and Earth makes the Moon''s path wobble. So some supermoons come closer than others. Yet even the closest one still sits hundreds of thousands of kilometers
+    away. So in every orbit the Moon moves in toward us and back out again, and from the ground it is hard to tell.'
   visuals:
   - type: image
     src: img_4
     motion: zoom_in
-  - type: video
-    src: vid_5
-    start: 8.0
+  - type: image
+    src: img_28
+    motion: zoom_in
   - type: counter
     value: 363300.0
     suffix: ' km'
@@ -198,14 +176,14 @@ segments:
     - 90%
     bg: img_6
     dim: 0.7
-  - type: video
-    src: vid_7
-    start: 2.0
+  - type: image
+    src: img_22
+    motion: zoom_in
   - type: image
     src: img_8
     motion: pan_up
   - type: image
-    src: img_9
+    src: img_23
     motion: zoom_in
   weights:
   - 16
@@ -225,16 +203,7 @@ segments:
   - S2
   - S5
   - S1
-  narration: 'So far: an egg-shaped orbit, a swing of about 42,200 kilometers, and a supermoon when the
-    full Moon lands near the close end. Supermoons only happen three to four times a year, and they always
-    come in a row. And this December, a supermoon closes out the year. Here is the honest comparison.
-    The 14 percent is measured against the faintest Moon of the year, the one farthest from Earth. Against
-    an ordinary full Moon, the gap is much smaller. That is why NASA calls it subtle. Even 14 percent
-    doesn''t make a big difference in detectable size. Your eye has nothing next to the Moon to measure
-    it against. Brightness is different. A full supermoon is a bit brighter than other moons throughout
-    the year, and a bright night is easy to feel. So what would you trust more: your eyes, or a ruler?
-    Here''s a question for the comments. Space Place gives the extremes: 225,309 miles at the closest,
-    and 251,903 miles at the farthest. In Earths, that is between 28 and 29 Earths at the closest, and
+  narration: 'So far: an egg-shaped orbit, a swing of about 42,200 kilometers, and a supermoon when the full Moon lands near the close end. Supermoons only happen three to four times a year, and they always come in a row. And this December, a supermoon closes out the year. Here is the honest comparison. The 14 percent is measured against the faintest Moon of the year, the one farthest from Earth. Against an ordinary full Moon, the gap is much smaller. That is why NASA calls it subtle. Even 14 percent doesn''t make a big difference in detectable size. Your eye has nothing next to the Moon to measure it against. Brightness is different. A full supermoon is a bit brighter than other moons throughout the year, and a bright night is easy to feel. So what would you trust more: your eyes, or a ruler? Here''s a question for the comments. Space Place gives the extremes: 225,309 miles at the closest, and 251,903 miles at the farthest. In Earths, that is between 28 and 29 Earths at the closest, and
     almost 32 at the farthest.'
   visuals:
   - type: bars
@@ -271,7 +240,7 @@ segments:
     bg: img_10
     dim: 0.7
   - type: image
-    src: img_11
+    src: img_31
     motion: pan_up
     stickman:
       label: YOU
@@ -331,16 +300,8 @@ segments:
   - S4
   - S5
   - S6
-  narration: But how big is the Moon itself? NASA has a comparison you can build at home. Put a single
-    green pea next to a U.S. nickel. That is the Moon next to Earth. The Moon's radius is about 1,740
-    kilometers, so it is less than a third of the width of Earth. Double the radius and the Moon is about
-    3,480 kilometers across, from edge to edge. On average it sits 384,400 kilometers away. That is 30
-    Earth-sized planets lined up in the gap. Try this at home. If Earth were a basketball, the Moon would
-    be a tennis ball. Where would you put the tennis ball? Most people hold it a step away. The real answer
-    is 23 feet 9 inches. Picture yourself walking that far across a room with a tennis ball in your hand.
-    That empty space is what the Moon crosses. If you want help turning numbers like these into real nights
-    outside, our beginner's guide LOOK UP shows you what to find and when. Link in the description. Now,
-    back to that gap of 30 Earths, because the Moon reaches across it every day, and it moves the oceans.
+  narration: But how big is the Moon itself? NASA has a comparison you can build at home. Put a single green pea next to a U.S. nickel. That is the Moon next to Earth. The Moon's radius is about 1,740 kilometers, so it is less than a third of the width of Earth. Double the radius and the Moon is about 3,480 kilometers across, from edge to edge. On average it sits 384,400 kilometers away. That is 30 Earth-sized planets lined up in the gap. Try this at home. If Earth were a basketball, the Moon would be a tennis ball. Where would you put the tennis ball? Most people hold it a step away. The real answer is 23 feet 9 inches. Picture yourself walking that far across a room with a tennis ball in your hand. That empty space is what the Moon crosses. If you want help turning numbers like these into real nights outside, our beginner's guide LOOK UP shows you what to find and when. Link in the description. Now, back to that gap of 30 Earths, because the Moon reaches across it every day, and it moves
+    the oceans.
   visuals:
   - type: image
     src: img_14
@@ -420,16 +381,7 @@ segments:
   sources:
   - S6
   - S2
-  narration: 'Look at the tide rolling in on a beach. You''re seeing the main fingerprint of the Moon
-    on Earth. The Moon''s gravity tugs on the whole planet, and the oceans bulge out on the side facing
-    the Moon and on the far side too. As Earth spins through those two bulges, most shorelines get two
-    high tides a day. One high tide to the next takes a little over 12 hours, plus about 50 minutes, because
-    the Moon keeps moving along its orbit. What about the Sun? It has about 27 million times the mass
-    of the Moon. Yet it is about 390 times farther away, so it has a little less than half of the Moon''s
-    tide-raising force. Twice a month, at full and new Moon, the Sun, Moon and Earth line up and make
-    spring tides. Every full Moon does it. But a supermoon adds one thing: because the Moon is in its
-    closest approach to Earth, it can cause higher tides than usual. It works the other way too. Earth
-    has 80 times the Moon''s mass, and it squeezes the Moon. The Moon''s surface rises and falls by about
+  narration: 'Look at the tide rolling in on a beach. You''re seeing the main fingerprint of the Moon on Earth. The Moon''s gravity tugs on the whole planet, and the oceans bulge out on the side facing the Moon and on the far side too. As Earth spins through those two bulges, most shorelines get two high tides a day. One high tide to the next takes a little over 12 hours, plus about 50 minutes, because the Moon keeps moving along its orbit. What about the Sun? It has about 27 million times the mass of the Moon. Yet it is about 390 times farther away, so it has a little less than half of the Moon''s tide-raising force. Twice a month, at full and new Moon, the Sun, Moon and Earth line up and make spring tides. Every full Moon does it. But a supermoon adds one thing: because the Moon is in its closest approach to Earth, it can cause higher tides than usual. It works the other way too. Earth has 80 times the Moon''s mass, and it squeezes the Moon. The Moon''s surface rises and falls by about
     10 to 15 centimeters, enough for lasers to measure. So what exactly are you looking at up there?'
   visuals:
   - type: image
@@ -496,9 +448,9 @@ segments:
     decimals: 0
     bg: img_20
     dim: 0.7
-  - type: video
-    src: vid_21
-    start: 8.0
+  - type: image
+    src: img_12
+    motion: zoom_in
   weights:
   - 19
   - 25
@@ -514,18 +466,8 @@ segments:
   act: What you are looking at
   sources:
   - S4
-  narration: 'So far: a pea next to a nickel, 30 Earths of empty space, tides from a pull 390 times closer
-    than the Sun''s. The face you will see is always the same one. The Moon spins once for every orbit,
-    so one side always faces us. Humans didn''t see the far side until a Soviet spacecraft flew past in
-    1959. And no, the far side is not dark. It gets just as much sunlight as the near side, only at different
-    times. The dark patches are maria, Latin for seas. They are impact basins filled with lava between
-    4.2 and 1.2 billion years ago. One famous crater, Tycho, is more than 85 kilometers wide, a scar left
-    by one of those impacts. And it keeps getting visitors. More than 105 robotic spacecraft have been
-    launched to explore it. And it is the only celestial body beyond Earth, so far, visited by human beings.
-    Who do you think walks there next? Apollo astronauts brought back a total of 382 kilograms of lunar
-    rocks and soil, and scientists are still studying them. And the Moon is slowly leaving us, about an
-    inch farther away each year. Would you have guessed it was moving away? If numbers like these make
-    your day, follow the channel. There is a new one every day.'
+  narration: 'So far: a pea next to a nickel, 30 Earths of empty space, tides from a pull 390 times closer than the Sun''s. The face you will see is always the same one. The Moon spins once for every orbit, so one side always faces us. Humans didn''t see the far side until a Soviet spacecraft flew past in 1959. And no, the far side is not dark. It gets just as much sunlight as the near side, only at different times. The dark patches are maria, Latin for seas. They are impact basins filled with lava between 4.2 and 1.2 billion years ago. One famous crater, Tycho, is more than 85 kilometers wide, a scar left by one of those impacts. And it keeps getting visitors. More than 105 robotic spacecraft have been launched to explore it. And it is the only celestial body beyond Earth, so far, visited by human beings. Who do you think walks there next? Apollo astronauts brought back a total of 382 kilograms of lunar rocks and soil, and scientists are still studying them. And the Moon is slowly leaving
+    us, about an inch farther away each year. Would you have guessed it was moving away? If numbers like these make your day, follow the channel. There is a new one every day.'
   visuals:
   - type: kinetic
     text: PEA · 30 EARTHS · TIDES
@@ -614,28 +556,17 @@ segments:
   - S3
   - S7
   - S2
-  narration: 'So far: a spinning-locked face, seas of old lava, more than 105 robotic visitors, and a
-    Moon slowly drifting away. Now your plan. The Moon reaches full phase on December 23rd, and the Moon
-    will appear full for a couple of days. A full Moon rises around sunset and sets around sunrise. So
-    you don''t have to stay up late: look east as the Sun goes down. Moonlight is not the Moon''s own
-    light. It is sunlight reflected off that gray, dusty surface. Want to judge the size yourself? Catch
-    it low near the horizon, next to trees or rooftops, then again high in the sky. Take a phone photo
-    at the same zoom both times and compare. Do you see a difference, or does the Moon fool you? And if
-    the Moon looks huge, enjoy it. A full supermoon is a bit brighter than other moons throughout the
-    year. Kids will like NASA''s own joke: with this much light, Santa will have no trouble delivering
-    all his toys. Your last question for the comments: where will you watch the Christmas Eve supermoon
-    from? For the 2027 sky, month by month, our guide LOOK UP is in the description, and it makes a nice
-    gift for a curious mind. Step outside on the 23rd or Christmas Eve, look east at sunset, and see if
-    you can notice the difference.'
+  narration: 'So far: a spinning-locked face, seas of old lava, more than 105 robotic visitors, and a Moon slowly drifting away. Now your plan. The Moon reaches full phase on December 23rd, and the Moon will appear full for a couple of days. A full Moon rises around sunset and sets around sunrise. So you don''t have to stay up late: look east as the Sun goes down. Moonlight is not the Moon''s own light. It is sunlight reflected off that gray, dusty surface. Want to judge the size yourself? Catch it low near the horizon, next to trees or rooftops, then again high in the sky. Take a phone photo at the same zoom both times and compare. Do you see a difference, or does the Moon fool you? And if the Moon looks huge, enjoy it. A full supermoon is a bit brighter than other moons throughout the year. Kids will like NASA''s own joke: with this much light, Santa will have no trouble delivering all his toys. Your last question for the comments: where will you watch the Christmas Eve supermoon from?
+    For the 2027 sky, month by month, our guide LOOK UP is in the description, and it makes a nice gift for a curious mind. Step outside on the 23rd or Christmas Eve, look east at sunset, and see if you can notice the difference.'
   visuals:
   - type: image
-    src: img_26
+    src: img_1
     motion: zoom_in
   - type: kinetic
     text: DEC 23 → CHRISTMAS EVE
     accent:
     - '23'
-    bg: img_26
+    bg: img_1
     dim: 0.7
   - type: image
     src: img_27
@@ -647,7 +578,7 @@ segments:
       label: YOU
       size: tiny
   - type: image
-    src: img_29
+    src: img_6
     motion: pan_up
   - type: image
     src: img_30

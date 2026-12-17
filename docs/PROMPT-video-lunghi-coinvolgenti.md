@@ -1,4 +1,4 @@
-# Prompt: video lunghi coinvolgenti (03/11/2026)
+# Prompt: video lunghi coinvolgenti (03/11/2026, ottimizzato il 17/12/2026)
 
 Richiesta di simone del 03/11/2026: il video lungo deve intrattenere ed essere coinvolgente per chi guarda. Niente
 capitoli: non servono allo spettatore. Più immagini per ogni parte. La voce parla a chi guarda: fa domande, chiede
@@ -7,10 +7,51 @@ sono specifici e chiari, scritti come copywriting o nello stile dei video in tre
 GitHub Actions, mai sul PC.
 
 Valgono le regole già fissate: solo asset liberi su YouTube (NASA/ESA, CC0), ogni numero viene dalle fonti, mai un
-codice sconto a schermo (COSMOS9 solo in descrizione), caricamento solo via API YouTube, nessun ok umano su script e
+codice sconto (COSMOS9 tolto il 2/12/2026: nessun codice né a schermo né in descrizione), caricamento solo via API YouTube, nessun ok umano su script e
 video (contano i controlli automatici).
 
 Ogni step si fa in ordine, si verifica con test o con un controllo su Actions e solo dopo si passa al successivo.
+
+## Step 0. Procedura settimanale (aggiornata 17/12/2026, si rilegge e si migliora a ogni lungo)
+
+Simone (17/12/2026): "ottimizza prompt sempre". A ogni video lungo si parte da qui, si applica, e alla fine si aggiorna
+questa sezione con quello che i dati hanno insegnato (data + numero, mai opinioni).
+
+1. **Argomento dai dati, non dal gusto.** Leggi `07-analytics/metrics/youtube.jsonl` (ultime views per video),
+   `research/cosmos/trends-<oggi>.md` (formati, hook, temi in crescita, eventi del cielo) e l'offerta del momento
+   (`tools/offer.py`). Fai 3-5 candidati e falli valutare a Jev (`video/ytf/jev.py score_items`, livelli 0-4,
+   contesto = numeri del canale). Vince il punteggio più alto; a pari merito, l'evento del cielo più vicino.
+2. **Cosa dicono i dati finora (aggiornare ogni volta):**
+   - Lunghi: l'unico sopra 100 views è un evento datato e utile ("Geminids 2026", 122 views, uscito 8 giorni
+     prima del picco). Liste generiche e storie senza data restano a 8-55 views. → Preferire l'evento del cielo dei
+     prossimi 7-10 giorni, con data nel titolo, pubblicato 3-5 giorni prima.
+   - Short migliori: Luna (rocce Apollo 17 970, escursione 295 °C 752), scala di Giove (960), Curiosity (863).
+     Trend della nicchia (17/12): formato scale_zoom e tema moon in testa. → Mescolare evento + Luna + confronti
+     di scala visivi.
+   - 17/12/2026: Jev sceglie "Superluna della Vigilia" 0,82 contro Luna in numeri 0,68, scala 0,67, solstizio 0,48,
+     Voyager 0,29.
+3. **Chi scrive.** `longform-auto` dipende da LLM gratuiti: dal 21/11 fallisce quasi sempre (Gemini 429, Groq/
+   GitHub Models 429, GLM senza saldo; 12/12 di nuovo). Se il sabato fallisce o se Simone chiede il lungo, lo scrive
+   Claude a mano in `longform/specs/<id>.json` (stesso schema dei lunghi precedenti) e lo fa passare da
+   `longform-auto` con `spec` (stessi controlli: numeri nelle fonti, script_check, revisore).
+4. **Fonti leggibili prima di scrivere.** Il container non raggiunge nasa.gov: fai una prova a secco con una spec
+   che contiene solo `sources` (il log stampa i testi che vede il fact check) e scrivi SOLO con i numeri stampati.
+   Solo domini primari (`auto_short.ALLOWED`); EarthSky, Star Walk, riviste vengono rifiutati. Un numero che non è
+   in una fonte si ottiene con `calc` dagli operandi delle fonti, oppure non si dice.
+   Pagine NASA lette bene: science.nasa.gov/moon/facts, /moon/tides, /moon/moon-phases, spaceplace.nasa.gov/
+   moon-distance, What's Up del mese. 404: science.nasa.gov/moon/supermoon, /moon/moon-illusion.
+5. **Durata 8-10 minuti, mai sotto 8:00** (sotto 8 minuti niente annunci a metà: Geminidi 7:46). Parole 1.350-1.550.
+6. **Data giusta per lo spettatore.** Gli eventi si dicono con la data degli Stati Uniti e dell'Europa quando
+   cambiano (es. luna piena 23/12 sera negli USA = 24/12 in UTC/Europa).
+7. **Visual:** ogni atto ha almeno una scena di grafica dati che si capisce senza audio (scale/compare/bars) e, dove
+   il soggetto è un corpo celeste, la scena 3D Blender della libreria (regole in PROMPT-blender-motion-design.md).
+   Ricontrolla `assets.yaml` prima della build: la ricerca NASA porta spesso immagini fuori tema.
+8. **Dopo la build:** QC video almeno 90/100, durata, sottotitoli en + it, es, pt, de (`tools/srt_translate.py`;
+   se manca un LLM, tradurre a mano it ed es), miniature A/B, descrizione con fonti + link del negozio da
+   `config/stores.json` / offerta del momento. Caricamento solo via API (`youtube-long-upload`), slot del primo
+   pomeriggio europeo (16:00 Roma) 3-5 giorni prima dell'evento.
+9. **Chiusura:** aggiorna questa sezione (dati, cosa ha funzionato), la copia in
+   `/mnt/project-files/prompt/prompt-video-lunghi-coinvolgenti.md` e la memoria del progetto.
 
 ## Step 1. Una storia sola, senza capitoli a schermo
 

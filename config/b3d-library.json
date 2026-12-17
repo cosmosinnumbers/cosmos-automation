@@ -3091,7 +3091,73 @@
    "rendered": "2026-12-17",
    "s": 2184.1,
    "track": true
+  },
+  {
+   "key": "scale-earth+saturn-clay-pullback-p-950",
+   "scene": "scale",
+   "body": "",
+   "bodies": [
+    "earth",
+    "saturn"
+   ],
+   "style": "clay",
+   "camera": "pullback",
+   "orient": "p",
+   "frames": 120,
+   "seed": 950,
+   "asset": "scale-earth+saturn-clay-pullback-p-950.mp4",
+   "rendered": "2026-12-17",
+   "s": 858.4,
+   "track": true
+  },
+  {
+   "key": "scale-earth+saturn-clay-pullback-l-540",
+   "scene": "scale",
+   "body": "",
+   "bodies": [
+    "earth",
+    "saturn"
+   ],
+   "style": "clay",
+   "camera": "pullback",
+   "orient": "l",
+   "frames": 150,
+   "seed": 540,
+   "asset": "scale-earth+saturn-clay-pullback-l-540.mp4",
+   "rendered": "2026-12-17",
+   "s": 1226.0,
+   "track": true
+  },
+  {
+   "key": "orbits-any-clay-crane-p-881",
+   "scene": "orbits",
+   "body": "",
+   "bodies": [],
+   "style": "clay",
+   "camera": "crane",
+   "orient": "p",
+   "frames": 120,
+   "seed": 881,
+   "asset": "orbits-any-clay-crane-p-881.mp4",
+   "rendered": "2026-12-17",
+   "s": 694.1,
+   "track": true
+  },
+  {
+   "key": "orbits-any-toon-dolly_in-l-682",
+   "scene": "orbits",
+   "body": "",
+   "bodies": [],
+   "style": "toon",
+   "camera": "dolly_in",
+   "orient": "l",
+   "frames": 150,
+   "seed": 682,
+   "asset": "orbits-any-toon-dolly_in-l-682.mp4",
+   "rendered": "2026-12-18",
+   "s": 952.2,
+   "track": true
   }
  ],
- "updated": "2026-12-17"
+ "updated": "2026-12-18"
 }

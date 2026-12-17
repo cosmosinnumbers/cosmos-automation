@@ -3,48 +3,48 @@
  "title": "probe",
  "sources": [
   {
-   "title": "NASA What's Up December 2026",
-   "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/"
+   "title": "https://spaceplace.nasa.gov/supermoon/en/",
+   "url": "https://spaceplace.nasa.gov/supermoon/en/"
   },
   {
-   "title": "NASA Supermoons",
-   "url": "https://science.nasa.gov/moon/supermoon/"
+   "title": "https://science.nasa.gov/moon/supermoons/",
+   "url": "https://science.nasa.gov/moon/supermoons/"
   },
   {
-   "title": "NASA Moon Facts",
-   "url": "https://science.nasa.gov/moon/facts/"
+   "title": "https://www.nasa.gov/blogs/watch-the-skies/2026/01/16/most-notable-2026-astronomical-events-a-year-of-watching-the-skies/",
+   "url": "https://www.nasa.gov/blogs/watch-the-skies/2026/01/16/most-notable-2026-astronomical-events-a-year-of-watching-the-skies/"
   },
   {
-   "title": "NASA Moon Illusion",
-   "url": "https://science.nasa.gov/moon/moon-illusion/"
+   "title": "https://science.nasa.gov/solar-system/moon/supermoon/",
+   "url": "https://science.nasa.gov/solar-system/moon/supermoon/"
   },
   {
-   "title": "NASA Apollo 17",
-   "url": "https://www.nasa.gov/mission/apollo-17/"
+   "title": "https://moon.nasa.gov/moon-in-motion/supermoon/",
+   "url": "https://moon.nasa.gov/moon-in-motion/supermoon/"
   },
   {
-   "title": "NASA Space Place: How far away is the Moon?",
-   "url": "https://spaceplace.nasa.gov/moon-distance/en/"
+   "title": "https://science.nasa.gov/moon/moon-in-motion/",
+   "url": "https://science.nasa.gov/moon/moon-in-motion/"
   },
   {
-   "title": "EarthSky: What is a supermoon",
-   "url": "https://earthsky.org/space/what-is-a-supermoon/"
+   "title": "https://science.nasa.gov/mission/apollo-17/",
+   "url": "https://science.nasa.gov/mission/apollo-17/"
   },
   {
-   "title": "Star Walk: December Full Moon 2026",
-   "url": "https://starwalk.space/en/news/full-moon-december-cold-moon"
+   "title": "https://www.nasa.gov/history/apollo-17-the-last-lunar-landing/",
+   "url": "https://www.nasa.gov/history/apollo-17-the-last-lunar-landing/"
   },
   {
-   "title": "BBC Sky at Night: Christmas Eve supermoon 2026",
-   "url": "https://skyatnightmagazine.com/news/christmas-eve-supermoon-2026"
+   "title": "https://science.nasa.gov/moon/lunar-sample-collection/",
+   "url": "https://science.nasa.gov/moon/lunar-sample-collection/"
   },
   {
-   "title": "NASA Moon Tides",
-   "url": "https://science.nasa.gov/moon/tides/"
+   "title": "https://spaceplace.nasa.gov/moon-illusion/en/",
+   "url": "https://spaceplace.nasa.gov/moon-illusion/en/"
   },
   {
-   "title": "NASA Moon Phases",
-   "url": "https://science.nasa.gov/moon/moon-phases/"
+   "title": "https://science.nasa.gov/moon/moon-illusion-why-does-the-moon-look-so-big-near-the-horizon/",
+   "url": "https://science.nasa.gov/moon/moon-illusion-why-does-the-moon-look-so-big-near-the-horizon/"
   }
  ],
  "chapters": []

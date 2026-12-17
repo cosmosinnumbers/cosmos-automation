@@ -53,11 +53,15 @@ questa sezione con quello che i dati hanno insegnato (data + numero, mai opinion
 7. **Visual:** ogni atto ha almeno una scena di grafica dati che si capisce senza audio (scale/compare/bars) e, dove
    il soggetto è un corpo celeste, la scena 3D Blender della libreria (regole in PROMPT-blender-motion-design.md).
    Ricontrolla `assets.yaml` prima della build: la ricerca NASA porta spesso immagini fuori tema.
-8. **Dopo la build:** QC video almeno 90/100, durata, sottotitoli en + it, es, pt, de (`tools/srt_translate.py`;
-   se manca un LLM, tradurre a mano it ed es), miniature A/B, descrizione con fonti + link del negozio da
+8. **Prima della build:** cerca parole doppie e refusi nella narrazione (`grep -E "\b(\w+) \1\b"`): la voce li
+   legge così come sono (17/12: "and and" ha costretto a rifare 45 minuti di build). Ricontrolla le immagini con un
+   foglio di anteprime: al secondo giro di longform-auto la ricerca NASA riporta le stesse immagini sbagliate.
+9. **Dopo la build:** QC video almeno 90/100, durata, sottotitoli en + it, es, pt, de (`tools/srt_translate.py`;
+   lo step ha 25 minuti e di solito fa solo it: es a mano in `longform/<id>/captions/<id>.es.srt` e poi
+   `youtube-long-upload` con `captions=<videoId>`; pt/de li completa captions-backfill), miniature A/B, descrizione con fonti + link del negozio da
    `config/stores.json` / offerta del momento. Caricamento solo via API (`youtube-long-upload`), slot del primo
    pomeriggio europeo (16:00 Roma) 3-5 giorni prima dell'evento.
-9. **Chiusura:** aggiorna questa sezione (dati, cosa ha funzionato), la copia in
+10. **Chiusura:** aggiorna questa sezione (dati, cosa ha funzionato), la copia in
    `/mnt/project-files/prompt/prompt-video-lunghi-coinvolgenti.md` e la memoria del progetto.
 
 ## Step 1. Una storia sola, senza capitoli a schermo

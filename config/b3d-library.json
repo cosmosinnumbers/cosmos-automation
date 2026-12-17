@@ -2947,6 +2947,114 @@
    "rendered": "2026-12-17",
    "s": 1096.9,
    "track": true
+  },
+  {
+   "key": "scale-earth+mars-clay-pullback-p-685",
+   "scene": "scale",
+   "body": "",
+   "bodies": [
+    "earth",
+    "mars"
+   ],
+   "style": "clay",
+   "camera": "pullback",
+   "orient": "p",
+   "frames": 120,
+   "seed": 685,
+   "asset": "scale-earth+mars-clay-pullback-p-685.mp4",
+   "rendered": "2026-12-17",
+   "s": 475.9,
+   "track": true
+  },
+  {
+   "key": "scale-earth+mars-clay-pullback-l-822",
+   "scene": "scale",
+   "body": "",
+   "bodies": [
+    "earth",
+    "mars"
+   ],
+   "style": "clay",
+   "camera": "pullback",
+   "orient": "l",
+   "frames": 150,
+   "seed": 822,
+   "asset": "scale-earth+mars-clay-pullback-l-822.mp4",
+   "rendered": "2026-12-17",
+   "s": 734.4,
+   "track": true
+  },
+  {
+   "key": "scale-jupiter+sun-clay-pullback-p-581",
+   "scene": "scale",
+   "body": "",
+   "bodies": [
+    "jupiter",
+    "sun"
+   ],
+   "style": "clay",
+   "camera": "pullback",
+   "orient": "p",
+   "frames": 120,
+   "seed": 581,
+   "asset": "scale-jupiter+sun-clay-pullback-p-581.mp4",
+   "rendered": "2026-12-17",
+   "s": 444.2,
+   "track": true
+  },
+  {
+   "key": "scale-jupiter+sun-toon-pullback-l-617",
+   "scene": "scale",
+   "body": "",
+   "bodies": [
+    "jupiter",
+    "sun"
+   ],
+   "style": "toon",
+   "camera": "pullback",
+   "orient": "l",
+   "frames": 150,
+   "seed": 617,
+   "asset": "scale-jupiter+sun-toon-pullback-l-617.mp4",
+   "rendered": "2026-12-17",
+   "s": 769.0,
+   "track": true
+  },
+  {
+   "key": "scale-earth+neptune-clay-pullback-p-51",
+   "scene": "scale",
+   "body": "",
+   "bodies": [
+    "earth",
+    "neptune"
+   ],
+   "style": "clay",
+   "camera": "pullback",
+   "orient": "p",
+   "frames": 120,
+   "seed": 51,
+   "asset": "scale-earth+neptune-clay-pullback-p-51.mp4",
+   "rendered": "2026-12-17",
+   "s": 489.3,
+   "track": true
+  },
+  {
+   "key": "scale-earth+neptune-toon-pullback-l-929",
+   "scene": "scale",
+   "body": "",
+   "bodies": [
+    "earth",
+    "neptune"
+   ],
+   "style": "toon",
+   "camera": "pullback",
+   "orient": "l",
+   "frames": 150,
+   "seed": 929,
+   "asset": "scale-earth+neptune-toon-pullback-l-929.mp4",
+   "rendered": "2026-12-17",
+   "s": 1065.6,
+   "track": true
   }
  ],
  "updated": "2026-12-17"

@@ -1,7 +1,7 @@
-# Controlli automatici (2026-12-17 17:11)
+# Controlli automatici (2026-12-17 18:11)
 
 Script scritto a mano (longform/specs/christmas-eve-supermoon-2026.json), stessi controlli del codice.
-Parole: 1404; atti: 7; battute: 71
+Parole: 1566; atti: 7; battute: 78
 
 ## Fonti
 - S1 What's Up: December 2026 Skywatching Tips from NASA: https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/
@@ -12,6 +12,6 @@ Parole: 1404; atti: 7; battute: 71
 - S6 NASA Science: Tides: https://science.nasa.gov/moon/tides/
 - S7 NASA Science: Moon Phases: https://science.nasa.gov/moon/moon-phases/
 
-Punteggi del critico di ritenzione (0-10): hook 7, pacing 6, clarity 8, originality 5, payoff 7, engagement 8
+Punteggi del critico di ritenzione (0-10): hook 7, pacing 6, clarity 7, originality 6, payoff 8, engagement 8
 
 Approvato dal codice: ogni numero è nelle fonti, il revisore non ha trovato problemi gravi, struttura e ritmo nei limiti.

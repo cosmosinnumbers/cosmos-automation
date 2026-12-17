@@ -7,6 +7,15 @@ img_1:
   credit: NASA/HQ
   license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
   check: ok
+img_3:
+  file: assets/stock/nasa-img-PIA17936.jpg
+  type: image
+  kind: photo
+  title: Bright Evening Star Seen from Mars is Earth
+  source: https://images.nasa.gov/details/PIA17936
+  credit: NASA/JPL
+  license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
+  check: ok
 img_4:
   file: assets/stock/nasa-img-PIA21260.jpg
   type: image
@@ -14,6 +23,15 @@ img_4:
   title: Earth and Its Moon, as Seen From Mars
   source: https://images.nasa.gov/details/PIA21260
   credit: NASA/JPL
+  license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
+  check: ok
+vid_5:
+  file: assets/stock/nasa-GSFC_20170720_August_m12669_EPICEclipse.mp4
+  type: video
+  kind: footage
+  title: A New View of August's Total Solar Eclipse
+  source: https://images.nasa.gov/details/GSFC_20170720_August_m12669_EPICEclipse
+  credit: NASA/GSFC (Kathryn Mersmann, Kasha Patel, Rani Gran, Jay Herman)
   license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
   check: ok
 img_6:
@@ -25,7 +43,26 @@ img_6:
   credit: NASA/HQ
   license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
   check: ok
-img_8:
+vid_7:
+  file: assets/stock/nasa-JPL-20221116-TECHf-0001-Lunar Flashlight Animations Media Reel UHD.mp4
+  type: video
+  kind: illustration
+  title: NASA’s Lunar Flashlight (Mission Animations)
+  source: https://images.nasa.gov/details/JPL-20221116-TECHf-0001-Lunar Flashlight Animations Media Reel
+    UHD
+  credit: NASA/JPL
+  license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
+  check: ok
+vid_8:
+  file: assets/stock/nasa-GSFC_20170802_m12602_Dellingr_deploymentphotoseq.mp4
+  type: video
+  kind: footage
+  title: 'NASA Set To Launch Shoebox-sized Satellite Studying Earth''s Upper Atmosphere: B-Roll 1'
+  source: https://images.nasa.gov/details/GSFC_20170802_m12602_Dellingr_deploymentphotoseq
+  credit: NASA/GSFC (Joy Ng, Emil Lawrence Kepko, Charles E. Clagett, Lori J. Keesey, Kathalina Tran)
+  license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
+  check: ok
+img_9:
   file: assets/stock/nasa-img-as11-37-5545.jpg
   type: image
   kind: photo
@@ -35,6 +72,15 @@ img_8:
   license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
   check: ok
 img_10:
+  file: assets/stock/nasa-img-PIA01073.jpg
+  type: image
+  kind: photo
+  title: Io Plume Monitoring (frames 1-36)
+  source: https://images.nasa.gov/details/PIA01073
+  credit: NASA/JPL
+  license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
+  check: ok
+img_11:
   file: assets/stock/nasa-img-MAF_20230801_SturgeonSupermoon_1.jpg
   type: image
   kind: photo
@@ -44,6 +90,15 @@ img_10:
   license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
   check: ok
 img_12:
+  file: assets/stock/nasa-img-PIA10569.jpg
+  type: image
+  kind: photo
+  title: It Full of Moons!
+  source: https://images.nasa.gov/details/PIA10569
+  credit: NASA/JPL
+  license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
+  check: ok
+img_13:
   file: assets/stock/nasa-img-as11-44-6552.jpg
   type: image
   kind: photo
@@ -52,7 +107,7 @@ img_12:
   credit: NASA/JSC
   license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
   check: ok
-img_14:
+img_15:
   file: assets/stock/nasa-img-PIA17351.jpg
   type: image
   kind: illustration
@@ -61,7 +116,16 @@ img_14:
   credit: NASA/JPL
   license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
   check: ok
-vid_16:
+img_16:
+  file: assets/stock/nasa-img-PIA14667.jpg
+  type: image
+  kind: photo
+  title: Lumpy Janus
+  source: https://images.nasa.gov/details/PIA14667
+  credit: NASA/JPL
+  license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
+  check: ok
+vid_18:
   file: assets/stock/nasa-KSC-02032026-Artemis II_B Roll_and_Timelapes.mp4
   type: video
   kind: footage
@@ -70,7 +134,7 @@ vid_16:
   credit: NASA/MSFC
   license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
   check: ok
-img_17:
+img_19:
   file: assets/stock/nasa-img-S44-79-077.jpg
   type: image
   kind: photo
@@ -79,7 +143,7 @@ img_17:
   credit: NASA/JSC
   license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
   check: ok
-img_18:
+img_20:
   file: assets/stock/nasa-img-iss022e024557.jpg
   type: image
   kind: photo
@@ -88,7 +152,7 @@ img_18:
   credit: NASA/JSC
   license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
   check: ok
-img_19:
+img_21:
   file: assets/stock/nasa-img-s49-71-042.jpg
   type: image
   kind: photo
@@ -97,7 +161,7 @@ img_19:
   credit: NASA/JSC
   license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
   check: ok
-img_20:
+img_22:
   file: assets/stock/nasa-img-sts060-88-070.jpg
   type: image
   kind: photo
@@ -106,7 +170,16 @@ img_20:
   credit: NASA/JSC
   license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
   check: ok
-img_22:
+vid_23:
+  file: assets/stock/nasa-Dennis Harris NGLR.mp4
+  type: video
+  kind: footage
+  title: NASA Anticipates Lunar Findings from Artemis Retroreflector
+  source: https://images.nasa.gov/details/Dennis Harris NGLR
+  credit: NASA/MSFC
+  license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
+  check: ok
+img_24:
   file: assets/stock/nasa-img-art002e012216.jpg
   type: image
   kind: photo
@@ -115,7 +188,7 @@ img_22:
   credit: NASA/JSC
   license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
   check: ok
-img_23:
+img_25:
   file: assets/stock/nasa-img-PIA15515.jpg
   type: image
   kind: photo
@@ -124,7 +197,7 @@ img_23:
   credit: NASA/JPL
   license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
   check: ok
-img_24:
+img_26:
   file: assets/stock/nasa-img-6903159.jpg
   type: image
   kind: photo
@@ -133,7 +206,7 @@ img_24:
   credit: NASA/MSFC
   license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
   check: ok
-vid_25:
+vid_27:
   file: assets/stock/nasa-MAF_20230801_SupermoonTL.mp4
   type: video
   kind: footage
@@ -142,7 +215,16 @@ vid_25:
   credit: NASA/MAF
   license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
   check: ok
-img_27:
+img_28:
+  file: assets/stock/nasa-img-PIA19713.jpg
+  type: image
+  kind: photo
+  title: Close-Up of Charon’s ‘Mountain in a Moat’
+  source: https://images.nasa.gov/details/PIA19713
+  credit: NASA/JPL
+  license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
+  check: ok
+img_29:
   file: assets/stock/nasa-img-NHQ202105250001.jpg
   type: image
   kind: photo
@@ -151,7 +233,7 @@ img_27:
   credit: NASA/HQ
   license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
   check: ok
-img_28:
+img_30:
   file: assets/stock/nasa-img-GSFC_20171208_Archive_e000885.jpg
   type: image
   kind: photo
@@ -160,7 +242,16 @@ img_28:
   credit: NASA/GSFC
   license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
   check: ok
-img_30:
+img_31:
+  file: assets/stock/nasa-img-KSC-2011-6925.jpg
+  type: image
+  kind: photo
+  title: KSC-2011-6925
+  source: https://images.nasa.gov/details/KSC-2011-6925
+  credit: NASA/KSC
+  license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
+  check: ok
+img_32:
   file: assets/stock/nasa-img-as08-14-2506.jpg
   type: image
   kind: photo
@@ -169,7 +260,7 @@ img_30:
   credit: NASA/JSC
   license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
   check: ok
-img_31:
+img_33:
   file: assets/stock/nasa-img-201408100001HQ.jpg
   type: image
   kind: photo
@@ -178,7 +269,7 @@ img_31:
   credit: NASA/HQ
   license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
   check: ok
-img_33:
+img_35:
   file: assets/stock/nasa-img-KSC-20220612-PH-JBS01_0034.jpg
   type: image
   kind: photo

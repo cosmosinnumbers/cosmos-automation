@@ -38,8 +38,14 @@ questa sezione con quello che i dati hanno insegnato (data + numero, mai opinion
    che contiene solo `sources` (il log stampa i testi che vede il fact check) e scrivi SOLO con i numeri stampati.
    Solo domini primari (`auto_short.ALLOWED`); EarthSky, Star Walk, riviste vengono rifiutati. Un numero che non è
    in una fonte si ottiene con `calc` dagli operandi delle fonti, oppure non si dice.
+   Il revisore dei fatti vede solo i primi 6.000 caratteri di ogni fonte (gli atti ne ricevono anche meno): un
+   numero che compare dopo (es. temperature della Luna in /moon/facts, 17/12) viene bocciato anche se c'è. Usa i
+   numeri dell'inizio della pagina e metti in `sources` dell'atto tutte le fonti che la frase cita.
+   Il revisore boccia anche: frasi che collegano due fatti in modo non detto dalla fonte ("supermoon → spring tide"),
+   attribuzioni "NASA says/puts it", promesse numeriche nel finale non ripetute dalla fonte dell'atto.
    Pagine NASA lette bene: science.nasa.gov/moon/facts, /moon/tides, /moon/moon-phases, spaceplace.nasa.gov/
-   moon-distance, What's Up del mese. 404: science.nasa.gov/moon/supermoon, /moon/moon-illusion.
+   moon-distance, What's Up del mese. Supermoon: science.nasa.gov/moon/supermoons (14% / 30% / perigeo 363.300 km), nasa.gov/blogs/watch-the-skies/
+   2026/01/16/... (Christmas Eve Supermoon). 404: /moon/supermoon, /moon/moon-illusion, /mission/apollo-17.
 5. **Durata 8-10 minuti, mai sotto 8:00** (sotto 8 minuti niente annunci a metà: Geminidi 7:46). Parole 1.350-1.550.
 6. **Data giusta per lo spettatore.** Gli eventi si dicono con la data degli Stati Uniti e dell'Europa quando
    cambiano (es. luna piena 23/12 sera negli USA = 24/12 in UTC/Europa).

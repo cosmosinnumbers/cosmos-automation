@@ -407,7 +407,8 @@
    "title": "A pea and a nickel",
    "sources": [
     "S4",
-    "S5"
+    "S5",
+    "S6"
    ],
    "beats": [
     {
@@ -689,7 +690,7 @@
      }
     },
     {
-     "say": "It is also the most visited world beyond Earth. More than 105 robotic spacecraft have been launched to explore it.",
+     "say": "And it keeps getting visitors. More than 105 robotic spacecraft have been launched to explore it.",
      "show": {
       "type": "counter",
       "value": 105,

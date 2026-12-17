@@ -108,7 +108,7 @@
      }
     },
     {
-     "say": "Picture the scene: cold air, bare trees, and and a full Moon lighting up the whole landscape. Have you ever walked outside by moonlight alone?",
+     "say": "Picture the scene: cold air, bare trees, and a full Moon lighting up the whole landscape. Have you ever walked outside by moonlight alone?",
      "show": {
       "type": "image",
       "query": "moonlit winter night"

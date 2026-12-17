@@ -1,0 +1,288 @@
+img_1:
+  file: assets/stock/nasa-img-NHQ202501130002.jpg
+  type: image
+  kind: photo
+  title: Full “Wolf” Moon Rise
+  source: https://images.nasa.gov/details/NHQ202501130002
+  credit: NASA/HQ
+  license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
+  check: ok
+img_3:
+  file: assets/stock/nasa-img-PIA17936.jpg
+  type: image
+  kind: photo
+  title: Bright Evening Star Seen from Mars is Earth
+  source: https://images.nasa.gov/details/PIA17936
+  credit: NASA/JPL
+  license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
+  check: ok
+img_4:
+  file: assets/stock/nasa-img-PIA21260.jpg
+  type: image
+  kind: photo
+  title: Earth and Its Moon, as Seen From Mars
+  source: https://images.nasa.gov/details/PIA21260
+  credit: NASA/JPL
+  license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
+  check: ok
+vid_5:
+  file: assets/stock/nasa-GSFC_20170720_August_m12669_EPICEclipse.mp4
+  type: video
+  kind: footage
+  title: A New View of August's Total Solar Eclipse
+  source: https://images.nasa.gov/details/GSFC_20170720_August_m12669_EPICEclipse
+  credit: NASA/GSFC (Kathryn Mersmann, Kasha Patel, Rani Gran, Jay Herman)
+  license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
+  check: ok
+img_6:
+  file: assets/stock/nasa-img-NHQ201712030002.jpg
+  type: image
+  kind: photo
+  title: Supermoon
+  source: https://images.nasa.gov/details/NHQ201712030002
+  credit: NASA/HQ
+  license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
+  check: ok
+vid_7:
+  file: assets/stock/nasa-GSFC_20170802_m12602_Dellingr_deploymentphotoseq.mp4
+  type: video
+  kind: footage
+  title: 'NASA Set To Launch Shoebox-sized Satellite Studying Earth''s Upper Atmosphere: B-Roll 1'
+  source: https://images.nasa.gov/details/GSFC_20170802_m12602_Dellingr_deploymentphotoseq
+  credit: NASA/GSFC (Joy Ng, Emil Lawrence Kepko, Charles E. Clagett, Lori J. Keesey, Kathalina Tran)
+  license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
+  check: ok
+img_8:
+  file: assets/stock/nasa-img-as11-37-5545.jpg
+  type: image
+  kind: photo
+  title: Flag of the U.S. deployed on surface of the Moon
+  source: https://images.nasa.gov/details/as11-37-5545
+  credit: NASA/JSC
+  license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
+  check: ok
+img_9:
+  file: assets/stock/nasa-img-PIA01073.jpg
+  type: image
+  kind: photo
+  title: Io Plume Monitoring (frames 1-36)
+  source: https://images.nasa.gov/details/PIA01073
+  credit: NASA/JPL
+  license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
+  check: ok
+img_10:
+  file: assets/stock/nasa-img-MAF_20230801_SturgeonSupermoon_1.jpg
+  type: image
+  kind: photo
+  title: 'August Full Moon Rises Over City of New Orleans '
+  source: https://images.nasa.gov/details/MAF_20230801_SturgeonSupermoon 1
+  credit: NASA/MAF
+  license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
+  check: ok
+img_11:
+  file: assets/stock/nasa-img-PIA10569.jpg
+  type: image
+  kind: photo
+  title: It Full of Moons!
+  source: https://images.nasa.gov/details/PIA10569
+  credit: NASA/JPL
+  license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
+  check: ok
+img_12:
+  file: assets/stock/nasa-img-as11-44-6552.jpg
+  type: image
+  kind: photo
+  title: View of Earth rising over Moon's horizon taken from Apollo 11 spacecraft
+  source: https://images.nasa.gov/details/as11-44-6552
+  credit: NASA/JSC
+  license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
+  check: ok
+img_14:
+  file: assets/stock/nasa-img-PIA17351.jpg
+  type: image
+  kind: illustration
+  title: Illustration Comparing Apparent Sizes of Moons
+  source: https://images.nasa.gov/details/PIA17351
+  credit: NASA/JPL
+  license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
+  check: ok
+vid_16:
+  file: assets/stock/nasa-KSC-02032026-Artemis II_B Roll_and_Timelapes.mp4
+  type: video
+  kind: footage
+  title: Artemis II at Launch Pad 39B
+  source: https://images.nasa.gov/details/KSC-02032026-Artemis II_B Roll_and_Timelapes
+  credit: NASA/MSFC
+  license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
+  check: ok
+img_17:
+  file: assets/stock/nasa-img-S44-79-077.jpg
+  type: image
+  kind: photo
+  title: Internal Waves, Western Indian Ocean
+  source: https://images.nasa.gov/details/S44-79-077
+  credit: NASA/JSC
+  license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
+  check: ok
+img_18:
+  file: assets/stock/nasa-img-iss022e024557.jpg
+  type: image
+  kind: photo
+  title: Earth Observations taken by the Expedition 22 Crew
+  source: https://images.nasa.gov/details/iss022e024557
+  credit: NASA/JSC
+  license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
+  check: ok
+img_19:
+  file: assets/stock/nasa-img-s49-71-042.jpg
+  type: image
+  kind: photo
+  title: Collapsed Thunderstorm, Southwest Pacific Ocean
+  source: https://images.nasa.gov/details/s49-71-042
+  credit: NASA/JSC
+  license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
+  check: ok
+img_20:
+  file: assets/stock/nasa-img-sts060-88-070.jpg
+  type: image
+  kind: photo
+  title: Strait of Gibraltar as seen from STS-60
+  source: https://images.nasa.gov/details/sts060-88-070
+  credit: NASA/JSC
+  license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
+  check: ok
+vid_21:
+  file: assets/stock/nasa-Dennis Harris NGLR.mp4
+  type: video
+  kind: footage
+  title: NASA Anticipates Lunar Findings from Artemis Retroreflector
+  source: https://images.nasa.gov/details/Dennis Harris NGLR
+  credit: NASA/MSFC
+  license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
+  check: ok
+img_22:
+  file: assets/stock/nasa-img-art002e012216.jpg
+  type: image
+  kind: photo
+  title: Across the Moon’s Near Side and Far Side -- art002e012216
+  source: https://images.nasa.gov/details/art002e012216
+  credit: NASA/JSC
+  license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
+  check: ok
+img_23:
+  file: assets/stock/nasa-img-PIA15515.jpg
+  type: image
+  kind: photo
+  title: Far Side of Moon Imaged by MoonKAM
+  source: https://images.nasa.gov/details/PIA15515
+  credit: NASA/JPL
+  license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
+  check: ok
+img_24:
+  file: assets/stock/nasa-img-6903159.jpg
+  type: image
+  kind: photo
+  title: Saturn Apollo Program
+  source: https://images.nasa.gov/details/6903159
+  credit: NASA/MSFC
+  license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
+  check: ok
+vid_25:
+  file: assets/stock/nasa-MAF_20230801_SupermoonTL.mp4
+  type: video
+  kind: footage
+  title: 'August Full Moon Rises Over City of New Orleans '
+  source: https://images.nasa.gov/details/MAF_20230801_SupermoonTL
+  credit: NASA/MAF
+  license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
+  check: ok
+img_26:
+  file: assets/stock/nasa-img-PIA19713.jpg
+  type: image
+  kind: photo
+  title: Close-Up of Charon’s ‘Mountain in a Moat’
+  source: https://images.nasa.gov/details/PIA19713
+  credit: NASA/JPL
+  license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
+  check: ok
+img_27:
+  file: assets/stock/nasa-img-NHQ202105250001.jpg
+  type: image
+  kind: photo
+  title: Moonrise
+  source: https://images.nasa.gov/details/NHQ202105250001
+  credit: NASA/HQ
+  license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
+  check: ok
+img_28:
+  file: assets/stock/nasa-img-GSFC_20171208_Archive_e000885.jpg
+  type: image
+  kind: photo
+  title: NASA's SDO Shows Moon Transiting the Sun
+  source: https://images.nasa.gov/details/GSFC_20171208_Archive_e000885
+  credit: NASA/GSFC
+  license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
+  check: ok
+img_29:
+  file: assets/stock/nasa-img-KSC-2011-6925.jpg
+  type: image
+  kind: photo
+  title: KSC-2011-6925
+  source: https://images.nasa.gov/details/KSC-2011-6925
+  credit: NASA/KSC
+  license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
+  check: ok
+img_30:
+  file: assets/stock/nasa-img-as08-14-2506.jpg
+  type: image
+  kind: photo
+  title: Photograph of nearly full moon taken from Apollo 8
+  source: https://images.nasa.gov/details/as08-14-2506
+  credit: NASA/JSC
+  license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
+  check: ok
+img_31:
+  file: assets/stock/nasa-img-201408100001HQ.jpg
+  type: image
+  kind: photo
+  title: Supermoon
+  source: https://images.nasa.gov/details/201408100001HQ
+  credit: NASA/HQ
+  license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
+  check: ok
+img_33:
+  file: assets/stock/nasa-img-KSC-20220612-PH-JBS01_0034.jpg
+  type: image
+  kind: photo
+  title: Fulll Moon at KSC
+  source: https://images.nasa.gov/details/KSC-20220612-PH-JBS01_0034
+  credit: NASA/KSC
+  license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
+  check: ok
+thumb_A:
+  file: assets/stock/nasa-img-KSC-20240819-PH-JBS01_0022.jpg
+  type: image
+  kind: photo
+  title: Creative Photography - Full Blue Moon
+  source: https://images.nasa.gov/details/KSC-20240819-PH-JBS01_0022
+  credit: NASA/KSC
+  license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
+  check: ok
+thumb_B:
+  file: assets/stock/nasa-img-NHQ201712030001.jpg
+  type: image
+  kind: photo
+  title: Supermoon
+  source: https://images.nasa.gov/details/NHQ201712030001
+  credit: NASA/HQ
+  license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
+  check: ok
+thumb_C:
+  file: assets/stock/nasa-img-201103190002HQ.jpg
+  type: image
+  kind: photo
+  title: Super Moon Rises
+  source: https://images.nasa.gov/details/201103190002HQ
+  credit: NASA/HQ
+  license: NASA media usage guidelines (generally not copyrighted; no endorsement, no logos)
+  check: ok

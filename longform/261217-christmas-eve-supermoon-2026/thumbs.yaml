@@ -1,0 +1,40 @@
+A:
+  bg: img_6
+  lines:
+  - 14%
+  - BIGGER?
+  accent: amber
+  badge: REAL NASA DATA
+  side: left
+  focus:
+  - 0.5
+  - 0.5
+  highlight: 0
+  stickman: false
+B:
+  bg: thumb_B
+  lines:
+  - CHRISTMAS
+  - EVE
+  - SUPERMOON
+  accent: amber
+  badge: REAL NASA DATA
+  side: left
+  focus:
+  - 0.5
+  - 0.5
+  highlight: 0
+  stickman: true
+C:
+  bg: img_6
+  lines:
+  - 42,200 KM
+  - CLOSER
+  accent: amber
+  badge: REAL NASA DATA
+  side: left
+  focus:
+  - 0.5
+  - 0.5
+  highlight: 0
+  stickman: true

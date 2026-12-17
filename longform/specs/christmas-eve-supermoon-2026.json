@@ -5,7 +5,7 @@
   "The Moon Swings 42,200 km Closer: The Christmas Eve Supermoon",
   "Christmas Eve Supermoon: 30% Brighter Than the Faintest Moon"
  ],
- "description_intro": "The Moon reaches full phase on December 23, 2026, and NASA calls it the Christmas Eve Supermoon. Is it really bigger? Up to 14% bigger and 30% brighter than the faintest full Moon of the year, but NASA also calls the difference subtle. Why the Moon's distance swings by about 42,200 km every orbit, how big the Moon really is (a pea next to a nickel), why supermoons raise the tides, what you are looking at on its face, and exactly when to step outside. Every number comes from NASA pages.",
+ "description_intro": "The Moon reaches full phase on December 23, 2026, and NASA calls it the Christmas Eve Supermoon. Is it really bigger? Up to 14% bigger and 30% brighter than the faintest full Moon of the year, but NASA also calls the difference subtle. Why the Moon's closest and farthest points differ by about 42,200 km, how big the Moon really is (a pea next to a nickel), why supermoons raise the tides, what you are looking at on its face, and exactly when to step outside. Every number comes from NASA pages.",
  "tags": [
   "christmas eve supermoon",
   "supermoon 2026",
@@ -243,6 +243,13 @@
      }
     },
     {
+     "say": "So why don't you get a supermoon every month? Because through most of the year, perigee and the full Moon do not overlap.",
+     "show": {
+      "type": "footage",
+      "query": "Moon orbit animation"
+     }
+    },
+    {
      "say": "The exact distances change from orbit to orbit, because the pull of the Sun and Earth makes the Moon's path wobble.",
      "show": {
       "type": "footage",
@@ -270,7 +277,8 @@
    "sources": [
     "S2",
     "S5",
-    "S1"
+    "S1",
+    "S3"
    ],
    "beats": [
     {
@@ -349,6 +357,26 @@
      "show": {
       "type": "image",
       "query": "moonlit landscape"
+     }
+    },
+    {
+     "say": "Sometimes a supermoon can even be a blue moon. That has nothing to do with color: it is the second full Moon in one month.",
+     "show": {
+      "type": "kinetic",
+      "text": "BLUE MOON ≠ BLUE",
+      "accent": [
+       "≠"
+      ]
+     }
+    },
+    {
+     "say": "2026 already had one at the end of May, which gives the year a total of 13 full Moons.",
+     "show": {
+      "type": "counter",
+      "value": 13,
+      "suffix": "",
+      "label": "FULL MOONS IN 2026",
+      "sub": "thanks to May's Blue Moon"
      }
     },
     {
@@ -448,6 +476,23 @@
       "sub": "2 × 1,740"
      },
      "calc": "1740 * 2 = 3480"
+    },
+    {
+     "say": "How did something that big end up next to us? The Moon likely formed after a Mars-sized body collided with Earth several billion years ago.",
+     "show": {
+      "type": "image",
+      "query": "Moon formation impact"
+     }
+    },
+    {
+     "say": "The debris came together, and the young Moon was molten. Within about 100 million years, most of that magma ocean had crystallized.",
+     "show": {
+      "type": "counter",
+      "value": 100,
+      "suffix": " million years",
+      "label": "TO COOL THE MAGMA OCEAN",
+      "sub": "most of it"
+     }
     },
     {
      "say": "On average it sits 384,400 kilometers away. That is 30 Earth-sized planets lined up in the gap.",
@@ -591,6 +636,16 @@
      }
     },
     {
+     "say": "About a week later, the Sun and Moon sit at right angles, partly cancel each other out, and give the milder neap tides.",
+     "show": {
+      "type": "kinetic",
+      "text": "SPRING vs NEAP",
+      "accent": [
+       "NEAP"
+      ]
+     }
+    },
+    {
      "say": "But a supermoon adds one thing: because the Moon is in its closest approach to Earth, it can cause higher tides than usual.",
      "show": {
       "type": "kinetic",
@@ -648,6 +703,16 @@
      "show": {
       "type": "image",
       "query": "Moon far side"
+     }
+    },
+    {
+     "say": "Its name is older than that discovery. Nobody knew other moons existed until Galileo found four orbiting Jupiter in 1610, so ours stayed simply the Moon.",
+     "show": {
+      "type": "kinetic",
+      "text": "1610 · GALILEO · 4 MOONS",
+      "accent": [
+       "1610"
+      ]
      }
     },
     {

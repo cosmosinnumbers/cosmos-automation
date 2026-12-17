@@ -46,7 +46,8 @@ questa sezione con quello che i dati hanno insegnato (data + numero, mai opinion
    Pagine NASA lette bene: science.nasa.gov/moon/facts, /moon/tides, /moon/moon-phases, spaceplace.nasa.gov/
    moon-distance, What's Up del mese. Supermoon: science.nasa.gov/moon/supermoons (14% / 30% / perigeo 363.300 km), nasa.gov/blogs/watch-the-skies/
    2026/01/16/... (Christmas Eve Supermoon). 404: /moon/supermoon, /moon/moon-illusion, /mission/apollo-17.
-5. **Durata 8-10 minuti, mai sotto 8:00** (sotto 8 minuti niente annunci a metà: Geminidi 7:46). Parole 1.350-1.550.
+5. **Durata 8-10 minuti, mai sotto 8:00** (sotto 8 minuti niente annunci a metà: Geminidi 7:46). Con la voce a 1,1
+   servono almeno 1.550 parole: 1.404 parole = 7:35 (superluna, 17/12), 1.567 parole ≈ 8:25.
 6. **Data giusta per lo spettatore.** Gli eventi si dicono con la data degli Stati Uniti e dell'Europa quando
    cambiano (es. luna piena 23/12 sera negli USA = 24/12 in UTC/Europa).
 7. **Visual:** ogni atto ha almeno una scena di grafica dati che si capisce senza audio (scale/compare/bars) e, dove

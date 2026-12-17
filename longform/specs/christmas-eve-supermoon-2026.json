@@ -86,7 +86,8 @@
    "sources": [
     "S3",
     "S1",
-    "S2"
+    "S2",
+    "S7"
    ],
    "beats": [
     {
@@ -97,7 +98,7 @@
      }
     },
     {
-     "say": "NASA calls it a special Christmas Eve Supermoon, the last big sky event of 2026.",
+     "say": "NASA calls it a special Christmas Eve Supermoon, the sky event that closes out 2026.",
      "show": {
       "type": "kinetic",
       "text": "CHRISTMAS EVE SUPERMOON",
@@ -114,7 +115,7 @@
      }
     },
     {
-     "say": "The Moon reaches full phase on December 23rd, so the night before Christmas Eve and Christmas Eve itself both look full.",
+     "say": "The Moon reaches full phase on December 23rd, the night before Christmas Eve, and a full Moon appears full for a couple of days.",
      "show": {
       "type": "kinetic",
       "text": "FULL: DECEMBER 23",
@@ -204,12 +205,12 @@
      }
     },
     {
-     "say": "Subtract one from the other and the Moon swings through about 42,200 kilometers every single orbit.",
+     "say": "Subtract one from the other: the closest and farthest points differ by about 42,200 kilometers.",
      "show": {
       "type": "counter",
       "value": 42200,
       "suffix": " km",
-      "label": "THE SWING, EVERY ORBIT",
+      "label": "CLOSEST vs FARTHEST",
       "sub": "405,500 − 363,300"
      },
      "calc": "405500 - 363300 = 42200"
@@ -256,7 +257,7 @@
      }
     },
     {
-     "say": "Think of it as a tide in the sky: the Moon breathes in toward us and back out, about every four weeks, and we rarely notice.",
+     "say": "So in every orbit the Moon moves in toward us and back out again, and from the ground it is hard to tell.",
      "show": {
       "type": "footage",
       "query": "Moon phases time lapse"
@@ -268,7 +269,8 @@
    "title": "How much bigger",
    "sources": [
     "S2",
-    "S5"
+    "S5",
+    "S1"
    ],
    "beats": [
     {
@@ -299,7 +301,7 @@
      }
     },
     {
-     "say": "And this year, the NASA sky guide puts it plainly: a supermoon closes out the year.",
+     "say": "And this December, a supermoon closes out the year.",
      "show": {
       "type": "kinetic",
       "text": "3–4 SUPERMOONS A YEAR",
@@ -409,7 +411,7 @@
    ],
    "beats": [
     {
-     "say": "But how big is the Moon itself? NASA has a picture you can build on your kitchen table.",
+     "say": "But how big is the Moon itself? NASA has a comparison you can build at home.",
      "show": {
       "type": "image",
       "query": "Earth and Moon size comparison"
@@ -581,14 +583,14 @@
      }
     },
     {
-     "say": "Here is where your supermoon matters. At full Moon, the Sun, Moon and Earth line up, and that makes spring tides.",
+     "say": "Twice a month, at full and new Moon, the Sun, Moon and Earth line up and make spring tides. Every full Moon does it.",
      "show": {
       "type": "image",
       "query": "high tide coast"
      }
     },
     {
-     "say": "And because a supermoon is at its closest approach to Earth, it can cause higher tides than usual. Small, but real.",
+     "say": "But a supermoon adds one thing: because the Moon is in its closest approach to Earth, it can cause higher tides than usual.",
      "show": {
       "type": "kinetic",
       "text": "HIGHER TIDES THAN USUAL",
@@ -687,7 +689,7 @@
      }
     },
     {
-     "say": "In full Sun, that ground reaches about 127 degrees Celsius. In darkness, it drops to about minus 173.",
+     "say": "The temperature on the Moon reaches about 127 degrees Celsius in full Sun. In darkness, it plummets to about minus 173 degrees Celsius.",
      "show": {
       "type": "compare",
       "title": "MOON SURFACE (°C)",
@@ -747,7 +749,8 @@
    "sources": [
     "S1",
     "S3",
-    "S7"
+    "S7",
+    "S2"
    ],
    "beats": [
     {
@@ -832,7 +835,7 @@
      }
     },
     {
-     "say": "Step outside on the 23rd or Christmas Eve, look east at sunset, and see if you notice the 14 percent.",
+     "say": "Step outside on the 23rd or Christmas Eve, look east at sunset, and see if you can notice the difference.",
      "show": {
       "type": "footage",
       "query": "full Moon night sky"

@@ -192,8 +192,10 @@ def main():
             sys.exit(f"{ref}: QC video BLOCCATO in qc.md: not uploaded (fix and rebuild first).")
         title = section(md, "Title").splitlines()[0].strip()
         desc = clean_description(section(md, "Description"))
-        if not title or "LOOK UP" not in desc:
-            sys.exit(f"{ref}: upload.md without title or LOOK UP line: not uploaded.")
+        # the store line must be there; since 15/12/2026 the seasonal offer (tools/offer.py, gift) replaces the
+        # "LOOK UP" wording with the gift line and its gum.co/Amazon links, so any store link counts
+        if not title or not re.search(r"LOOK UP|gum\.co/|gumroad\.com|amazon\.", desc):
+            sys.exit(f"{ref}: upload.md without title or store link: not uploaded.")
         tags = tags_of(md)
         print(f"{ref}: '{title}', scheduled public {when:%a %d/%m %H:%M} (Rome), {len(tags)} tags")
         if DRY:

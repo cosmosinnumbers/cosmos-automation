@@ -3055,6 +3055,42 @@
    "rendered": "2026-12-17",
    "s": 1065.6,
    "track": true
+  },
+  {
+   "key": "scale-earth+venus-clay-pullback-p-458",
+   "scene": "scale",
+   "body": "",
+   "bodies": [
+    "earth",
+    "venus"
+   ],
+   "style": "clay",
+   "camera": "pullback",
+   "orient": "p",
+   "frames": 120,
+   "seed": 458,
+   "asset": "scale-earth+venus-clay-pullback-p-458.mp4",
+   "rendered": "2026-12-17",
+   "s": 1118.1,
+   "track": true
+  },
+  {
+   "key": "scale-earth+venus-toon-pullback-l-460",
+   "scene": "scale",
+   "body": "",
+   "bodies": [
+    "earth",
+    "venus"
+   ],
+   "style": "toon",
+   "camera": "pullback",
+   "orient": "l",
+   "frames": 150,
+   "seed": 460,
+   "asset": "scale-earth+venus-toon-pullback-l-460.mp4",
+   "rendered": "2026-12-17",
+   "s": 2184.1,
+   "track": true
   }
  ],
  "updated": "2026-12-17"

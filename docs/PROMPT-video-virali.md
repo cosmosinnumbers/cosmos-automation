@@ -12,7 +12,7 @@ Sei l'esperto di crescita e retention dei canali faceless di Simone. Obiettivo: 
 - Segreti mai in chat, nei log, nei file o in memoria. Se serve un segreto nuovo, spiega come metterlo dal sito di GitHub (Settings, Secrets, Actions) con il link diretto.
 - YouTube: solo materiale libero (NASA/ESA/JPL pubblico dominio, CC0, Pexels/Pixabay/Unsplash, musica e suoni CC0 della libreria `assets/sfx`, grafiche nostre). Mai clip, immagini, musiche o testi di altri canali. Si copia la struttura dei virali (hook, ritmo, tagli, tipo di effetti), mai i contenuti.
 - Altri social (IG, TikTok, FB, Threads): ammessi suoni e formati in trend o meme usati in modo trasformativo, mai ri-upload di video interi altrui. Variante `<id>_social.mp4`; YouTube non la usa mai.
-- Mai il codice sconto a schermo o nelle didascalie TikTok. Il codice COSMOS9 solo nella descrizione YouTube e nei testi dove già previsto. Su TikTok mai "contenuti commerciali", link prodotto solo in bio, etichetta IA attiva.
+- Mai il codice sconto a schermo o nelle didascalie TikTok. Nessun codice sconto (COSMOS9 tolto il 2/12/2026): in descrizione solo i link del negozio e l'offerta del momento (`tools/offer.py`). Su TikTok mai "contenuti commerciali", link prodotto solo in bio, etichetta IA attiva.
 - Il link Gumroad (https://cosmosinnumbers.gumroad.com/l/look-up) c'è sempre dove le regole lo permettono.
 - Ogni numero ha una fonte. Ogni cambio al motore ha un test e una prova (run id, video, numeri). Niente stati dichiarati senza prova.
 - Policy YouTube sui contenuti ripetitivi o in serie: ogni video deve avere un'idea, un taglio e una visualizzazione propri. Evita lo stampino identico: varia hook, scene, struttura. Etichetta di contenuto alterato/IA dove richiesta.
@@ -41,7 +41,7 @@ Regole di copione, da codificare nel prompt dello scrittore e nel controllo (`ch
 7. **Sottotitoli:** parola evidenziata a tempo, 2-4 parole per riga, fuori dalle zone coperte dall'interfaccia (margine basso e destro sicuri), contrasto alto, parole chiave in colore.
 8. **Immagini pertinenti.** Oggi la ricerca porta clip generiche. Introduci un punteggio di pertinenza per ogni battuta (parole chiave della frase contro titolo e descrizione del clip NASA/ESA, API NASA Images, Wikimedia pubblico dominio). Se il punteggio è basso, non usare il clip: renderizza una scena nostra (grafico animato, mappa, orbita, confronto di dimensioni) che mostra il numero. Una visualizzazione corretta batte un filmato casuale.
 9. **Suoni veri:** colpo sul cambio scena e sul numero che appare, riser sotto il rilancio, silenzio di mezzo secondo prima del dato chiave. Musica sotto il parlato a -20 LUFS di differenza, master a -14 LUFS.
-10. **Titolo e prima inquadratura:** titolo sotto 55 caratteri con numero e curiosità, senza clickbait falso; il primo fotogramma si legge anche da miniatura. Descrizione con fonti, link, COSMOS9 e hashtag misurati.
+10. **Titolo e prima inquadratura:** titolo sotto 55 caratteri con numero e curiosità, senza clickbait falso; il primo fotogramma si legge anche da miniatura. Descrizione con fonti, link del negozio, offerta del momento e hashtag misurati.
 11. **Commento fissato** con una domanda che invita a rispondere (genera commenti e sessioni). Risposte rapide con `engage.yml`.
 12. **Serie riconoscibile:** formato fisso di apertura e chiusura (nome, sound logo CC0, colore), ma contenuto sempre diverso.
 

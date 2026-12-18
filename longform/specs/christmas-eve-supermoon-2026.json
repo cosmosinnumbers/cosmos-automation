@@ -1,0 +1,903 @@
+{
+ "id": "christmas-eve-supermoon-2026",
+ "title": "Christmas Eve Supermoon 2026: Is It Really 14% Bigger?",
+ "alt_titles": [
+  "The Moon Swings 42,200 km Closer: The Christmas Eve Supermoon",
+  "Christmas Eve Supermoon: 30% Brighter Than the Faintest Moon"
+ ],
+ "description_intro": "The Moon reaches full phase on December 23, 2026, and NASA calls it the Christmas Eve Supermoon. Is it really bigger? Up to 14% bigger and 30% brighter than the faintest full Moon of the year, but NASA also calls the difference subtle. Why the Moon's closest and farthest points differ by about 42,200 km, how big the Moon really is (a pea next to a nickel), why supermoons raise the tides, what you are looking at on its face, and exactly when to step outside. Every number comes from NASA pages.",
+ "tags": [
+  "christmas eve supermoon",
+  "supermoon 2026",
+  "supermoon december 2026",
+  "full moon december 2026",
+  "cold moon 2026",
+  "how big is the moon",
+  "moon distance from earth",
+  "perigee and apogee",
+  "when is the full moon",
+  "moon facts",
+  "stargazing for beginners",
+  "real space data"
+ ],
+ "hashtags": [
+  "supermoon",
+  "fullmoon",
+  "moon"
+ ],
+ "thumbs": [
+  {
+   "lines": [
+    "14%",
+    "BIGGER?"
+   ],
+   "query": "full Moon"
+  },
+  {
+   "lines": [
+    "CHRISTMAS",
+    "EVE",
+    "SUPERMOON"
+   ],
+   "query": "supermoon",
+   "stickman": true
+  },
+  {
+   "lines": [
+    "42,200 KM",
+    "CLOSER"
+   ],
+   "query": "Moon rising"
+  }
+ ],
+ "sources": [
+  {
+   "title": "What's Up: December 2026 Skywatching Tips from NASA",
+   "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/"
+  },
+  {
+   "title": "NASA Science: Supermoons",
+   "url": "https://science.nasa.gov/moon/supermoons/"
+  },
+  {
+   "title": "NASA Watch the Skies: Most Notable 2026 Astronomical Events",
+   "url": "https://www.nasa.gov/blogs/watch-the-skies/2026/01/16/most-notable-2026-astronomical-events-a-year-of-watching-the-skies/"
+  },
+  {
+   "title": "NASA Science: Earth's Moon Facts",
+   "url": "https://science.nasa.gov/moon/facts/"
+  },
+  {
+   "title": "NASA Space Place: How Far Away Is the Moon?",
+   "url": "https://spaceplace.nasa.gov/moon-distance/en/"
+  },
+  {
+   "title": "NASA Science: Tides",
+   "url": "https://science.nasa.gov/moon/tides/"
+  },
+  {
+   "title": "NASA Science: Moon Phases",
+   "url": "https://science.nasa.gov/moon/moon-phases/"
+  }
+ ],
+ "chapters": [
+  {
+   "title": "The hook",
+   "sources": [
+    "S3",
+    "S1",
+    "S2",
+    "S7"
+   ],
+   "beats": [
+    {
+     "say": "Will the Christmas Eve Moon really look bigger, or is it a trick of the headlines?",
+     "show": {
+      "type": "image",
+      "query": "full Moon rising"
+     }
+    },
+    {
+     "say": "NASA calls it a special Christmas Eve Supermoon, the sky event that closes out 2026.",
+     "show": {
+      "type": "kinetic",
+      "text": "CHRISTMAS EVE SUPERMOON",
+      "accent": [
+       "SUPERMOON"
+      ]
+     }
+    },
+    {
+     "say": "Picture the scene: cold air, bare trees, and a full Moon lighting up the whole landscape. Have you ever walked outside by moonlight alone?",
+     "show": {
+      "type": "image",
+      "query": "moonlit winter night"
+     }
+    },
+    {
+     "say": "The Moon reaches full phase on December 23rd, the night before Christmas Eve, and a full Moon appears full for a couple of days.",
+     "show": {
+      "type": "kinetic",
+      "text": "FULL: DECEMBER 23",
+      "accent": [
+       "23"
+      ]
+     }
+    },
+    {
+     "say": "At its closest, a full Moon can appear up to 14 percent bigger than the faintest Moon of the year.",
+     "show": {
+      "type": "counter",
+      "value": 14,
+      "suffix": "%",
+      "label": "BIGGER, AT MOST",
+      "sub": "vs the faintest full Moon"
+     }
+    },
+    {
+     "say": "And up to 30 percent brighter. Those are NASA's numbers, not a tabloid's.",
+     "show": {
+      "type": "counter",
+      "value": 30,
+      "suffix": "%",
+      "label": "BRIGHTER, AT MOST",
+      "sub": "vs the faintest full Moon"
+     }
+    },
+    {
+     "say": "But the same NASA pages call the difference subtle. So which is it? Before I tell you, guess: would you notice 14 percent? Write yes or no in the comments.",
+     "show": {
+      "type": "footage",
+      "query": "Moon night sky"
+     }
+    },
+    {
+     "say": "By the end, you'll know why the Moon moves closer, how much bigger it really gets, and exactly when to step outside.",
+     "show": {
+      "type": "kinetic",
+      "text": "WHY · HOW MUCH · WHEN",
+      "accent": [
+       "WHEN"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "A wobbly orbit",
+   "sources": [
+    "S2",
+    "S4"
+   ],
+   "beats": [
+    {
+     "say": "Start with the strange part. The Moon does not travel around us on a perfect circle.",
+     "show": {
+      "type": "image",
+      "query": "Moon orbit Earth"
+     }
+    },
+    {
+     "say": "Its path is an ellipse, so sometimes the Moon is a little closer to Earth, and sometimes a little farther away.",
+     "show": {
+      "type": "footage",
+      "query": "Earth and Moon from space"
+     }
+    },
+    {
+     "say": "The closest point has a name: perigee. NASA puts it at about 363,300 kilometers from Earth.",
+     "show": {
+      "type": "counter",
+      "value": 363300,
+      "suffix": " km",
+      "label": "PERIGEE",
+      "sub": "closest point of the orbit"
+     }
+    },
+    {
+     "say": "The farthest point is apogee, about 405,500 kilometers away.",
+     "show": {
+      "type": "kinetic",
+      "text": "APOGEE ≈ 405,500 KM",
+      "accent": [
+       "405,500"
+      ]
+     }
+    },
+    {
+     "say": "Subtract one from the other: the closest and farthest points differ by about 42,200 kilometers.",
+     "show": {
+      "type": "counter",
+      "value": 42200,
+      "suffix": " km",
+      "label": "CLOSEST vs FARTHEST",
+      "sub": "405,500 − 363,300"
+     },
+     "calc": "405500 - 363300 = 42200"
+    },
+    {
+     "say": "And one orbit around Earth takes only 27 days. Every month, the Moon dives in and drifts out.",
+     "show": {
+      "type": "kinetic",
+      "text": "ONE ORBIT = 27 DAYS",
+      "accent": [
+       "27"
+      ]
+     }
+    },
+    {
+     "say": "Now, can you guess what happens when the closest point lands on the night of a full Moon?",
+     "show": {
+      "type": "image",
+      "query": "supermoon"
+     }
+    },
+    {
+     "say": "That is a supermoon. It is not an official astronomical term, but it is usually a full Moon within at least 90 percent of perigee.",
+     "show": {
+      "type": "kinetic",
+      "text": "WITHIN 90% OF PERIGEE",
+      "accent": [
+       "90%"
+      ]
+     }
+    },
+    {
+     "say": "So why don't you get a supermoon every month? Because through most of the year, perigee and the full Moon do not overlap.",
+     "show": {
+      "type": "footage",
+      "query": "Moon orbit animation"
+     }
+    },
+    {
+     "say": "The exact distances change from orbit to orbit, because the pull of the Sun and Earth makes the Moon's path wobble.",
+     "show": {
+      "type": "footage",
+      "query": "Sun and Earth from space"
+     }
+    },
+    {
+     "say": "So some supermoons come closer than others. Yet even the closest one still sits hundreds of thousands of kilometers away.",
+     "show": {
+      "type": "image",
+      "query": "Moon surface"
+     }
+    },
+    {
+     "say": "So in every orbit the Moon moves in toward us and back out again, and from the ground it is hard to tell.",
+     "show": {
+      "type": "footage",
+      "query": "Moon phases time lapse"
+     }
+    }
+   ]
+  },
+  {
+   "title": "How much bigger",
+   "sources": [
+    "S2",
+    "S5",
+    "S1",
+    "S3"
+   ],
+   "beats": [
+    {
+     "say": "So far: an egg-shaped orbit, a swing of about 42,200 kilometers, and a supermoon when the full Moon lands near the close end.",
+     "show": {
+      "type": "bars",
+      "title": "EARTH–MOON DISTANCE (KM)",
+      "items": [
+       {
+        "label": "Perigee",
+        "value": 363300,
+        "display": "363,300"
+       },
+       {
+        "label": "Apogee",
+        "value": 405500,
+        "display": "405,500"
+       }
+      ]
+     },
+     "recap": true
+    },
+    {
+     "say": "Supermoons only happen three to four times a year, and they always come in a row.",
+     "show": {
+      "type": "image",
+      "query": "full Moon over city"
+     }
+    },
+    {
+     "say": "And this December, a supermoon closes out the year.",
+     "show": {
+      "type": "kinetic",
+      "text": "3–4 SUPERMOONS A YEAR",
+      "accent": [
+       "3–4"
+      ]
+     }
+    },
+    {
+     "say": "Here is the honest comparison. The 14 percent is measured against the faintest Moon of the year, the one farthest from Earth.",
+     "show": {
+      "type": "compare",
+      "title": "APPARENT SIZE",
+      "items": [
+       {
+        "label": "Faintest Moon",
+        "value": 100,
+        "suffix": "%"
+       },
+       {
+        "label": "Supermoon",
+        "value": 114,
+        "suffix": "%"
+       }
+      ]
+     },
+     "calc": "100 + 14 = 114"
+    },
+    {
+     "say": "Against an ordinary full Moon, the gap is much smaller. That is why NASA calls it subtle.",
+     "show": {
+      "type": "image",
+      "query": "full Moon"
+     }
+    },
+    {
+     "say": "Even 14 percent doesn't make a big difference in detectable size. Your eye has nothing next to the Moon to measure it against.",
+     "show": {
+      "type": "footage",
+      "query": "Moon rising over horizon"
+     }
+    },
+    {
+     "say": "Brightness is different. A full supermoon is a bit brighter than other moons throughout the year, and a bright night is easy to feel.",
+     "show": {
+      "type": "image",
+      "query": "moonlit landscape"
+     }
+    },
+    {
+     "say": "Full Moons have other nicknames too. A Blue Moon has nothing to do with color: it is a second full Moon in one month.",
+     "show": {
+      "type": "kinetic",
+      "text": "BLUE MOON ≠ BLUE",
+      "accent": [
+       "≠"
+      ]
+     }
+    },
+    {
+     "say": "2026 already had one at the end of May, which gives the year a total of 13 full Moons.",
+     "show": {
+      "type": "counter",
+      "value": 13,
+      "suffix": "",
+      "label": "FULL MOONS IN 2026",
+      "sub": "thanks to May's Blue Moon"
+     }
+    },
+    {
+     "say": "So what would you trust more: your eyes, or a ruler? Here's a question for the comments.",
+     "show": {
+      "type": "kinetic",
+      "text": "EYES OR RULER?",
+      "accent": [
+       "EYES"
+      ]
+     },
+     "ask": "Have you ever noticed a supermoon was bigger?"
+    },
+    {
+     "say": "Space Place gives the extremes: 225,309 miles at the closest, and 251,903 miles at the farthest.",
+     "show": {
+      "type": "bars",
+      "title": "EXTREME DISTANCES (MILES)",
+      "items": [
+       {
+        "label": "Closest",
+        "value": 225309,
+        "display": "225,309"
+       },
+       {
+        "label": "Farthest",
+        "value": 251903,
+        "display": "251,903"
+       }
+      ]
+     }
+    },
+    {
+     "say": "In Earths, that is between 28 and 29 Earths at the closest, and almost 32 at the farthest.",
+     "show": {
+      "type": "compare",
+      "title": "EARTHS IN A ROW",
+      "items": [
+       {
+        "label": "Closest",
+        "value": 28.5,
+        "suffix": " Earths",
+        "display": "28–29"
+       },
+       {
+        "label": "Farthest",
+        "value": 32,
+        "suffix": " Earths"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "A pea and a nickel",
+   "sources": [
+    "S4",
+    "S5",
+    "S6"
+   ],
+   "beats": [
+    {
+     "say": "But how big is the Moon itself? NASA has a comparison you can build at home.",
+     "show": {
+      "type": "image",
+      "query": "Earth and Moon size comparison"
+     }
+    },
+    {
+     "say": "Put a single green pea next to a U.S. nickel. That is the Moon next to Earth.",
+     "show": {
+      "type": "kinetic",
+      "text": "PEA vs NICKEL",
+      "accent": [
+       "PEA"
+      ]
+     }
+    },
+    {
+     "say": "The Moon's radius is about 1,740 kilometers, so it is less than a third of the width of Earth.",
+     "show": {
+      "type": "counter",
+      "value": 1740,
+      "suffix": " km",
+      "label": "MOON'S RADIUS",
+      "sub": "less than ⅓ of Earth's width"
+     }
+    },
+    {
+     "say": "Double the radius and the Moon is about 3,480 kilometers across, from edge to edge.",
+     "show": {
+      "type": "counter",
+      "value": 3480,
+      "suffix": " km",
+      "label": "MOON'S DIAMETER",
+      "sub": "2 × 1,740"
+     },
+     "calc": "1740 * 2 = 3480"
+    },
+    {
+     "say": "How did something that big end up next to us? The Moon likely formed after a Mars-sized body collided with Earth several billion years ago.",
+     "show": {
+      "type": "image",
+      "query": "Moon formation impact"
+     }
+    },
+    {
+     "say": "The debris came together, and the young Moon was molten. Within about 100 million years, most of that magma ocean had crystallized.",
+     "show": {
+      "type": "counter",
+      "value": 100,
+      "suffix": " million years",
+      "label": "TO COOL THE MAGMA OCEAN",
+      "sub": "most of it"
+     }
+    },
+    {
+     "say": "On average it sits 384,400 kilometers away. That is 30 Earth-sized planets lined up in the gap.",
+     "show": {
+      "type": "scale",
+      "title": "EARTH TO MOON",
+      "items": [
+       {
+        "label": "Average distance",
+        "value": 384400,
+        "display": "384,400 km"
+       },
+       {
+        "label": "Earths in the gap",
+        "value": 30,
+        "display": "30"
+       }
+      ]
+     }
+    },
+    {
+     "say": "Try this at home. If Earth were a basketball, the Moon would be a tennis ball.",
+     "show": {
+      "type": "image",
+      "query": "basketball and tennis ball"
+     }
+    },
+    {
+     "say": "Where would you put the tennis ball? Most people hold it a step away. The real answer is 23 feet 9 inches.",
+     "show": {
+      "type": "counter",
+      "value": 23,
+      "suffix": "  feet 9 inches",
+      "label": "BASKETBALL TO TENNIS BALL",
+      "sub": "NASA Space Place"
+     }
+    },
+    {
+     "say": "Picture yourself walking that far across a room with a tennis ball in your hand. That empty space is what the Moon crosses.",
+     "show": {
+      "type": "footage",
+      "query": "Moon in space"
+     }
+    },
+    {
+     "say": "If you want help turning numbers like these into real nights outside, our beginner's guide LOOK UP shows you what to find and when. Link in the description.",
+     "show": {
+      "type": "kinetic",
+      "text": "LOOK UP",
+      "accent": [
+       "LOOK",
+       "UP"
+      ]
+     },
+     "spot": true
+    },
+    {
+     "say": "Now, back to that gap of 30 Earths, because the Moon reaches across it every day, and it moves the oceans.",
+     "show": {
+      "type": "image",
+      "query": "ocean waves"
+     }
+    }
+   ]
+  },
+  {
+   "title": "The tides",
+   "sources": [
+    "S6",
+    "S2"
+   ],
+   "beats": [
+    {
+     "say": "Look at the tide rolling in on a beach. You're seeing the main fingerprint of the Moon on Earth.",
+     "show": {
+      "type": "footage",
+      "query": "ocean tide beach"
+     }
+    },
+    {
+     "say": "The Moon's gravity tugs on the whole planet, and the oceans bulge out on the side facing the Moon and on the far side too.",
+     "show": {
+      "type": "image",
+      "query": "Earth oceans from space"
+     }
+    },
+    {
+     "say": "As Earth spins through those two bulges, most shorelines get two high tides a day.",
+     "show": {
+      "type": "kinetic",
+      "text": "2 HIGH TIDES A DAY",
+      "accent": [
+       "2"
+      ]
+     }
+    },
+    {
+     "say": "One high tide to the next takes a little over 12 hours, plus about 50 minutes, because the Moon keeps moving along its orbit.",
+     "show": {
+      "type": "counter",
+      "value": 50,
+      "suffix": " min",
+      "label": "EXTRA, EVERY DAY",
+      "sub": "the Moon keeps moving"
+     }
+    },
+    {
+     "say": "What about the Sun? It has about 27 million times the mass of the Moon.",
+     "show": {
+      "type": "compare",
+      "title": "MASS",
+      "items": [
+       {
+        "label": "Moon",
+        "value": 1,
+        "suffix": "×"
+       },
+       {
+        "label": "Sun",
+        "value": 27,
+        "suffix": " million ×"
+       }
+      ]
+     }
+    },
+    {
+     "say": "Yet it is about 390 times farther away, so it has a little less than half of the Moon's tide-raising force.",
+     "show": {
+      "type": "counter",
+      "value": 390,
+      "suffix": "×",
+      "label": "THE SUN IS FARTHER",
+      "sub": "than the Moon"
+     }
+    },
+    {
+     "say": "Twice a month, at full and new Moon, the Sun, Moon and Earth line up and make spring tides. Every full Moon does it.",
+     "show": {
+      "type": "image",
+      "query": "high tide coast"
+     }
+    },
+    {
+     "say": "About a week later, the Sun and Moon sit at right angles, partly cancel each other out, and give the milder neap tides.",
+     "show": {
+      "type": "kinetic",
+      "text": "SPRING vs NEAP",
+      "accent": [
+       "NEAP"
+      ]
+     }
+    },
+    {
+     "say": "But a supermoon adds one thing: because the Moon is in its closest approach to Earth, it can cause higher tides than usual.",
+     "show": {
+      "type": "kinetic",
+      "text": "HIGHER TIDES THAN USUAL",
+      "accent": [
+       "HIGHER"
+      ]
+     }
+    },
+    {
+     "say": "It works the other way too. Earth has 80 times the Moon's mass, and it squeezes the Moon.",
+     "show": {
+      "type": "counter",
+      "value": 80,
+      "suffix": "×",
+      "label": "EARTH'S MASS",
+      "sub": "compared with the Moon"
+     }
+    },
+    {
+     "say": "The Moon's surface rises and falls by about 10 to 15 centimeters, enough for lasers to measure. So what exactly are you looking at up there?",
+     "show": {
+      "type": "footage",
+      "query": "laser ranging Moon"
+     }
+    }
+   ]
+  },
+  {
+   "title": "What you are looking at",
+   "sources": [
+    "S4"
+   ],
+   "beats": [
+    {
+     "say": "So far: a pea next to a nickel, 30 Earths of empty space, tides from a pull 390 times closer than the Sun's.",
+     "show": {
+      "type": "kinetic",
+      "text": "PEA · 30 EARTHS · TIDES",
+      "accent": [
+       "30"
+      ]
+     },
+     "recap": true
+    },
+    {
+     "say": "The face you will see is always the same one. The Moon spins once for every orbit, so one side always faces us.",
+     "show": {
+      "type": "image",
+      "query": "Moon near side"
+     }
+    },
+    {
+     "say": "Humans didn't see the far side until a Soviet spacecraft flew past in 1959.",
+     "show": {
+      "type": "image",
+      "query": "Moon far side"
+     }
+    },
+    {
+     "say": "Its name is older than that discovery. Nobody knew other moons existed until Galileo found four orbiting Jupiter in 1610, so ours stayed simply the Moon.",
+     "show": {
+      "type": "kinetic",
+      "text": "1610 · GALILEO · 4 MOONS",
+      "accent": [
+       "1610"
+      ]
+     }
+    },
+    {
+     "say": "And no, the far side is not dark. It gets just as much sunlight as the near side, only at different times.",
+     "show": {
+      "type": "kinetic",
+      "text": "FAR SIDE ≠ DARK SIDE",
+      "accent": [
+       "≠"
+      ]
+     }
+    },
+    {
+     "say": "The dark patches are maria, Latin for seas. They are impact basins filled with lava between 4.2 and 1.2 billion years ago.",
+     "show": {
+      "type": "bars",
+      "title": "MARIA LAVA AGES (BILLION YEARS)",
+      "items": [
+       {
+        "label": "Oldest",
+        "value": 4.2,
+        "display": "4.2"
+       },
+       {
+        "label": "Youngest",
+        "value": 1.2,
+        "display": "1.2"
+       }
+      ]
+     }
+    },
+    {
+     "say": "One famous crater, Tycho, is more than 85 kilometers wide, a scar left by one of those impacts.",
+     "show": {
+      "type": "counter",
+      "value": 85,
+      "suffix": " km",
+      "label": "TYCHO CRATER",
+      "sub": "more than"
+     }
+    },
+    {
+     "say": "And it keeps getting visitors. More than 105 robotic spacecraft have been launched to explore it.",
+     "show": {
+      "type": "counter",
+      "value": 105,
+      "suffix": "+",
+      "label": "ROBOTIC SPACECRAFT",
+      "sub": "sent to explore the Moon"
+     }
+    },
+    {
+     "say": "And it is the only celestial body beyond Earth, so far, visited by human beings. Who do you think walks there next?",
+     "show": {
+      "type": "kinetic",
+      "text": "THE ONLY WORLD HUMANS VISITED",
+      "accent": [
+       "HUMANS"
+      ]
+     }
+    },
+    {
+     "say": "Apollo astronauts brought back a total of 382 kilograms of lunar rocks and soil, and scientists are still studying them.",
+     "show": {
+      "type": "image",
+      "query": "Apollo Moon rocks"
+     }
+    },
+    {
+     "say": "And the Moon is slowly leaving us, about an inch farther away each year. Would you have guessed it was moving away?",
+     "show": {
+      "type": "footage",
+      "query": "Earth rising over Moon"
+     }
+    },
+    {
+     "say": "If numbers like these make your day, follow the channel. There is a new one every day.",
+     "show": {
+      "type": "kinetic",
+      "text": "A NEW NUMBER EVERY DAY",
+      "accent": [
+       "DAY"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "Your supermoon night",
+   "sources": [
+    "S1",
+    "S3",
+    "S7",
+    "S2"
+   ],
+   "beats": [
+    {
+     "say": "So far: a spinning-locked face, seas of old lava, more than 105 robotic visitors, and a Moon slowly drifting away.",
+     "show": {
+      "type": "image",
+      "query": "full Moon close up"
+     },
+     "recap": true
+    },
+    {
+     "say": "Now your plan. The Moon reaches full phase on December 23rd, and the Moon will appear full for a couple of days.",
+     "show": {
+      "type": "kinetic",
+      "text": "DEC 23 → CHRISTMAS EVE",
+      "accent": [
+       "23"
+      ]
+     }
+    },
+    {
+     "say": "A full Moon rises around sunset and sets around sunrise. So you don't have to stay up late: look east as the Sun goes down.",
+     "show": {
+      "type": "footage",
+      "query": "moonrise"
+     }
+    },
+    {
+     "say": "Moonlight is not the Moon's own light. It is sunlight reflected off that gray, dusty surface.",
+     "show": {
+      "type": "image",
+      "query": "Moon and Sun"
+     }
+    },
+    {
+     "say": "Want to judge the size yourself? Catch it low near the horizon, next to trees or rooftops, then again high in the sky.",
+     "show": {
+      "type": "footage",
+      "query": "Moon over trees"
+     }
+    },
+    {
+     "say": "Take a phone photo at the same zoom both times and compare. Do you see a difference, or does the Moon fool you?",
+     "show": {
+      "type": "image",
+      "query": "photographing the Moon"
+     }
+    },
+    {
+     "say": "And if the Moon looks huge, enjoy it. A full supermoon is a bit brighter than other moons throughout the year.",
+     "show": {
+      "type": "footage",
+      "query": "full Moon clouds"
+     }
+    },
+    {
+     "say": "Kids will like NASA's own joke: with this much light, Santa will have no trouble delivering all his toys.",
+     "show": {
+      "type": "kinetic",
+      "text": "LIGHT FOR SANTA",
+      "accent": [
+       "SANTA"
+      ]
+     }
+    },
+    {
+     "say": "Your last question for the comments: where will you watch the Christmas Eve supermoon from?",
+     "show": {
+      "type": "kinetic",
+      "text": "> your turn",
+      "accent": [
+       "turn"
+      ]
+     },
+     "ask": "Where will you watch the Christmas Eve supermoon?"
+    },
+    {
+     "say": "For the 2027 sky, month by month, our guide LOOK UP is in the description, and it makes a nice gift for a curious mind.",
+     "show": {
+      "type": "image",
+      "query": "stargazing family night"
+     }
+    },
+    {
+     "say": "Step outside on the 23rd or Christmas Eve, look east at sunset, and see if you can notice the difference.",
+     "show": {
+      "type": "footage",
+      "query": "full Moon night sky"
+     }
+    }
+   ]
+  }
+ ]
+}

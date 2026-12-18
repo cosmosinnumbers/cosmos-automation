@@ -1,0 +1,667 @@
+1
+00:00:00,400 --> 00:00:03,790
+¿De verdad la Luna de Nochebuena se verá más grande, o es un truco de los
+
+2
+00:00:03,790 --> 00:00:04,267
+titulares?
+
+3
+00:00:04,547 --> 00:00:10,179
+La NASA la llama una Superluna especial de Nochebuena, el evento del cielo que cierra
+
+4
+00:00:10,179 --> 00:00:10,540
+2026.
+
+5
+00:00:10,820 --> 00:00:14,978
+Imagina la escena: aire frío, árboles desnudos y una Luna llena que ilumina
+
+6
+00:00:14,978 --> 00:00:15,511
+todo el paisaje.
+
+7
+00:00:15,791 --> 00:00:17,951
+¿Alguna vez has caminado afuera solo a la luz de la Luna?
+
+8
+00:00:18,231 --> 00:00:22,595
+La Luna llega a fase llena el 23 de diciembre, la noche antes de Nochebuena,
+
+9
+00:00:22,595 --> 00:00:25,429
+y una Luna llena se ve llena durante un par de días.
+
+10
+00:00:25,709 --> 00:00:30,088
+En su punto más cercano, una Luna llena puede parecer hasta un 14 por ciento más grande que la Luna más
+
+11
+00:00:30,088 --> 00:00:31,019
+tenue del año.
+
+12
+00:00:31,299 --> 00:00:32,807
+Y hasta un 30 por ciento más brillante.
+
+13
+00:00:33,087 --> 00:00:35,134
+Son números de la NASA, no de un tabloide.
+
+14
+00:00:35,414 --> 00:00:38,007
+Pero las mismas páginas de la NASA dicen que la diferencia es sutil.
+
+15
+00:00:38,287 --> 00:00:39,155
+Entonces, ¿en qué quedamos?
+
+16
+00:00:39,435 --> 00:00:42,223
+Antes de decírtelo, adivina: ¿notarías un 14 por ciento?
+
+17
+00:00:42,503 --> 00:00:44,132
+Escribe sí o no en los comentarios.
+
+18
+00:00:44,412 --> 00:00:48,458
+Al final sabrás por qué la Luna se acerca, cuánto más grande se ve de verdad
+
+19
+00:00:48,458 --> 00:00:50,534
+y exactamente cuándo salir a mirarla.
+
+20
+00:00:51,384 --> 00:00:52,741
+Empecemos por lo raro.
+
+21
+00:00:53,021 --> 00:00:55,748
+La Luna no gira a nuestro alrededor en un círculo perfecto.
+
+22
+00:00:56,028 --> 00:01:00,310
+Su camino es una elipse, así que a veces la Luna está un poco más cerca de la Tierra, y
+
+23
+00:01:00,310 --> 00:01:02,067
+a veces un poco más lejos.
+
+24
+00:01:02,347 --> 00:01:04,434
+El punto más cercano tiene nombre: perigeo.
+
+25
+00:01:04,714 --> 00:01:09,563
+La NASA lo sitúa a unos 363.300 kilómetros de la Tierra.
+
+26
+00:01:09,843 --> 00:01:15,035
+El punto más lejano es el apogeo, a unos 405.500 kilómetros.
+
+27
+00:01:15,315 --> 00:01:20,520
+Resta uno del otro: el punto más cercano y el más lejano difieren en unos
+
+28
+00:01:20,520 --> 00:01:21,753
+42.200 kilómetros.
+
+29
+00:01:22,033 --> 00:01:25,051
+Y una órbita alrededor de la Tierra dura solo 27 días.
+
+30
+00:01:25,331 --> 00:01:27,585
+Cada mes, la Luna se acerca y se aleja.
+
+31
+00:01:27,865 --> 00:01:31,634
+Ahora, ¿adivinas qué pasa cuando el punto más cercano coincide con la noche de una
+
+32
+00:01:31,634 --> 00:01:32,117
+Luna llena?
+
+33
+00:01:32,397 --> 00:01:33,416
+Eso es una superluna.
+
+34
+00:01:33,696 --> 00:01:38,335
+No es un término astronómico oficial, pero suele ser una Luna llena dentro de al
+
+35
+00:01:38,335 --> 00:01:39,959
+menos el 90 por ciento del perigeo.
+
+36
+00:01:40,239 --> 00:01:42,303
+Entonces, ¿por qué no hay una superluna cada mes?
+
+37
+00:01:42,583 --> 00:01:46,239
+Porque durante la mayor parte del año, el perigeo y la Luna llena no coinciden.
+
+38
+00:01:46,519 --> 00:01:50,818
+Las distancias exactas cambian de una órbita a otra, porque la atracción del Sol y
+
+39
+00:01:50,818 --> 00:01:52,723
+de la Tierra hace que la trayectoria de la Luna oscile.
+
+40
+00:01:53,003 --> 00:01:54,990
+Así que algunas superlunas se acercan más que otras.
+
+41
+00:01:55,270 --> 00:01:59,492
+Aun así, incluso la más cercana sigue a cientos de miles de kilómetros.
+
+42
+00:01:59,772 --> 00:02:04,009
+En cada órbita la Luna se acerca y vuelve a alejarse, y desde el
+
+43
+00:02:04,009 --> 00:02:05,421
+suelo es difícil notarlo.
+
+44
+00:02:06,271 --> 00:02:11,778
+Hasta ahora: una órbita ovalada, una diferencia de unos 42.200 kilómetros y una superluna
+
+45
+00:02:11,778 --> 00:02:14,807
+cuando la Luna llena cae cerca del extremo cercano.
+
+46
+00:02:15,087 --> 00:02:19,156
+Las superlunas solo ocurren de tres a cuatro veces al año, y siempre llegan
+
+47
+00:02:19,156 --> 00:02:19,370
+seguidas.
+
+48
+00:02:19,650 --> 00:02:22,202
+Y este diciembre, una superluna cierra el año.
+
+49
+00:02:22,482 --> 00:02:23,989
+Esta es la comparación honesta.
+
+50
+00:02:24,269 --> 00:02:28,185
+El 14 por ciento se mide frente a la Luna más tenue del año, la más
+
+51
+00:02:28,185 --> 00:02:29,258
+lejana de la Tierra.
+
+52
+00:02:29,538 --> 00:02:32,420
+Frente a una Luna llena normal, la diferencia es mucho menor.
+
+53
+00:02:32,700 --> 00:02:34,359
+Por eso la NASA la llama sutil.
+
+54
+00:02:34,639 --> 00:02:38,466
+Incluso un 14 por ciento no cambia mucho el tamaño que podemos percibir.
+
+55
+00:02:38,746 --> 00:02:41,640
+Tu ojo no tiene nada junto a la Luna con qué compararla.
+
+56
+00:02:41,920 --> 00:02:43,109
+El brillo es otra cosa.
+
+57
+00:02:43,389 --> 00:02:47,193
+Una superluna llena es algo más brillante que las otras lunas del año, y
+
+58
+00:02:47,193 --> 00:02:48,607
+una noche luminosa se nota.
+
+59
+00:02:48,887 --> 00:02:50,611
+Las Lunas llenas también tienen otros apodos.
+
+60
+00:02:50,891 --> 00:02:55,023
+Una Luna azul no tiene nada que ver con el color: es la segunda Luna llena en un mes.
+
+61
+00:02:55,303 --> 00:03:01,007
+2026 ya tuvo una a finales de mayo, lo que da al año un total de 13 Lunas
+
+62
+00:03:01,007 --> 00:03:01,440
+llenas.
+
+63
+00:03:01,720 --> 00:03:04,345
+Entonces, ¿en qué confiarías más: en tus ojos o en una regla?
+
+64
+00:03:04,625 --> 00:03:06,139
+Aquí va una pregunta para los comentarios.
+
+65
+00:03:06,419 --> 00:03:15,111
+Space Place da los extremos: 225.309 millas en el punto más cercano y 251.903 millas
+
+66
+00:03:15,111 --> 00:03:16,871
+en el más lejano.
+
+67
+00:03:17,151 --> 00:03:22,467
+En Tierras, son entre 28 y 29 Tierras en el más cercano y casi 32 en el
+
+68
+00:03:22,467 --> 00:03:23,065
+más lejano.
+
+69
+00:03:23,915 --> 00:03:25,417
+Pero, ¿qué tamaño tiene la Luna?
+
+70
+00:03:25,697 --> 00:03:28,127
+La NASA propone una comparación que puedes hacer en casa.
+
+71
+00:03:28,407 --> 00:03:30,919
+Pon un guisante verde junto a una moneda de cinco centavos de EE. UU.
+
+72
+00:03:31,199 --> 00:03:32,620
+Así es la Luna junto a la Tierra.
+
+73
+00:03:32,900 --> 00:03:38,185
+El radio de la Luna es de unos 1.740 kilómetros, menos de un tercio del
+
+74
+00:03:38,185 --> 00:03:39,201
+ancho de la Tierra.
+
+75
+00:03:39,481 --> 00:03:45,125
+Si duplicas el radio, la Luna mide unos 3.480 kilómetros de un borde al
+
+76
+00:03:45,125 --> 00:03:45,491
+otro.
+
+77
+00:03:45,771 --> 00:03:47,874
+¿Cómo acabó algo tan grande junto a nosotros?
+
+78
+00:03:48,154 --> 00:03:52,701
+La Luna probablemente se formó después de que un cuerpo del tamaño de Marte chocara con la Tierra hace varios
+
+79
+00:03:52,701 --> 00:03:53,807
+miles de millones de años.
+
+80
+00:03:54,087 --> 00:03:56,725
+Los restos se unieron y la Luna joven estaba fundida.
+
+81
+00:03:57,005 --> 00:04:01,457
+En unos 100 millones de años, la mayor parte de ese océano de magma se había cristalizado.
+
+82
+00:04:01,737 --> 00:04:06,026
+De media está a 384.400 kilómetros.
+
+83
+00:04:06,306 --> 00:04:09,072
+Caben 30 planetas del tamaño de la Tierra en fila en ese hueco.
+
+84
+00:04:09,352 --> 00:04:10,259
+Prueba esto en casa.
+
+85
+00:04:10,539 --> 00:04:13,428
+Si la Tierra fuera un balón de baloncesto, la Luna sería una pelota de tenis.
+
+86
+00:04:13,708 --> 00:04:15,095
+¿Dónde pondrías la pelota de tenis?
+
+87
+00:04:15,375 --> 00:04:17,003
+Casi todos la colocan a un paso.
+
+88
+00:04:17,283 --> 00:04:19,880
+La respuesta real es 23 pies y 9 pulgadas, unos 7 metros.
+
+89
+00:04:20,160 --> 00:04:24,326
+Imagínate cruzando una habitación con una pelota de tenis en la mano.
+
+90
+00:04:24,606 --> 00:04:26,843
+Ese espacio vacío es lo que cruza la Luna.
+
+91
+00:04:27,123 --> 00:04:30,738
+Si quieres ayuda para convertir estos números en noches reales al aire libre, nuestra
+
+92
+00:04:30,738 --> 00:04:33,561
+guía para principiantes LOOK UP te muestra qué buscar y cuándo.
+
+93
+00:04:33,841 --> 00:04:35,036
+Enlace en la descripción.
+
+94
+00:04:35,316 --> 00:04:39,582
+Volvamos a ese hueco de 30 Tierras, porque la Luna lo atraviesa cada
+
+95
+00:04:39,582 --> 00:04:41,210
+día y mueve los océanos.
+
+96
+00:04:42,060 --> 00:04:43,885
+Mira la marea subir en una playa.
+
+97
+00:04:44,165 --> 00:04:46,457
+Estás viendo la huella principal de la Luna en la Tierra.
+
+98
+00:04:46,737 --> 00:04:51,041
+La gravedad de la Luna tira de todo el planeta, y los océanos se abultan en el
+
+99
+00:04:51,041 --> 00:04:53,590
+lado que mira a la Luna y también en el lado opuesto.
+
+100
+00:04:53,870 --> 00:04:58,058
+Al girar la Tierra a través de esas dos protuberancias, la mayoría de las costas tienen dos mareas altas al
+
+101
+00:04:58,058 --> 00:04:58,276
+día.
+
+102
+00:04:58,556 --> 00:05:02,962
+De una marea alta a la siguiente pasan algo más de 12 horas, más unos 50 minutos,
+
+103
+00:05:02,962 --> 00:05:05,561
+porque la Luna sigue avanzando en su órbita.
+
+104
+00:05:05,841 --> 00:05:06,689
+¿Y el Sol?
+
+105
+00:05:06,969 --> 00:05:09,824
+Tiene unas 27 millones de veces la masa de la Luna.
+
+106
+00:05:10,104 --> 00:05:14,932
+Pero está unas 390 veces más lejos, así que tiene algo menos de la mitad de la
+
+107
+00:05:14,932 --> 00:05:16,501
+fuerza de marea de la Luna.
+
+108
+00:05:16,781 --> 00:05:20,874
+Dos veces al mes, con Luna llena y Luna nueva, el Sol, la Luna y la Tierra se alinean y producen
+
+109
+00:05:20,874 --> 00:05:21,565
+mareas vivas.
+
+110
+00:05:21,845 --> 00:05:23,049
+Toda Luna llena lo hace.
+
+111
+00:05:23,329 --> 00:05:27,342
+Una semana después, el Sol y la Luna forman un ángulo recto, se contrarrestan en parte
+
+112
+00:05:27,342 --> 00:05:29,560
+y dan las mareas muertas, más suaves.
+
+113
+00:05:29,840 --> 00:05:34,211
+Pero una superluna añade algo: como la Luna está en su máximo acercamiento a la
+
+114
+00:05:34,211 --> 00:05:36,676
+Tierra, puede causar mareas más altas de lo normal.
+
+115
+00:05:36,956 --> 00:05:38,219
+También funciona al revés.
+
+116
+00:05:38,499 --> 00:05:41,745
+La Tierra tiene 80 veces la masa de la Luna, y la deforma.
+
+117
+00:05:42,025 --> 00:05:46,618
+La superficie de la Luna sube y baja unos 10 a 15 centímetros, lo bastante para que
+
+118
+00:05:46,618 --> 00:05:47,706
+los láseres lo midan.
+
+119
+00:05:47,986 --> 00:05:49,920
+Entonces, ¿qué estás mirando exactamente allá arriba?
+
+120
+00:05:50,770 --> 00:05:56,103
+Hasta ahora: un guisante junto a una moneda, 30 Tierras de espacio vacío, mareas de una atracción 390
+
+121
+00:05:56,103 --> 00:05:57,993
+veces más cercana que la del Sol.
+
+122
+00:05:58,273 --> 00:06:00,552
+La cara que verás es siempre la misma.
+
+123
+00:06:00,832 --> 00:06:04,675
+La Luna gira una vez por cada órbita, así que siempre nos muestra el mismo lado.
+
+124
+00:06:04,955 --> 00:06:10,514
+Los humanos no vieron la cara oculta hasta que una nave soviética pasó cerca en 1959.
+
+125
+00:06:10,794 --> 00:06:12,816
+Su nombre es más antiguo que ese descubrimiento.
+
+126
+00:06:13,096 --> 00:06:18,500
+Nadie sabía que existían otras lunas hasta que Galileo encontró cuatro alrededor de Júpiter en
+
+127
+00:06:18,500 --> 00:06:21,131
+1610, así que la nuestra se quedó simplemente como la Luna.
+
+128
+00:06:21,411 --> 00:06:23,348
+Y no, la cara oculta no está a oscuras.
+
+129
+00:06:23,628 --> 00:06:27,534
+Recibe tanta luz solar como la cara visible, solo que en otros momentos.
+
+130
+00:06:27,814 --> 00:06:30,340
+Las manchas oscuras son los mares, maria en latín.
+
+131
+00:06:30,620 --> 00:06:35,806
+Son cuencas de impacto llenas de lava hace entre 4.200 y 1.200 millones de años.
+
+132
+00:06:36,086 --> 00:06:41,548
+Un cráter famoso, Tycho, mide más de 85 kilómetros de ancho, una cicatriz de uno de
+
+133
+00:06:41,548 --> 00:06:42,504
+esos impactos.
+
+134
+00:06:42,784 --> 00:06:44,105
+Y sigue recibiendo visitas.
+
+135
+00:06:44,385 --> 00:06:48,520
+Se han lanzado más de 105 naves robóticas para explorarla.
+
+136
+00:06:48,800 --> 00:06:53,961
+Y es el único cuerpo celeste fuera de la Tierra, por ahora, visitado por seres humanos.
+
+137
+00:06:54,241 --> 00:06:55,714
+¿Quién crees que caminará allí después?
+
+138
+00:06:55,994 --> 00:07:01,028
+Los astronautas del Apolo trajeron en total 382 kilos de rocas y suelo lunar,
+
+139
+00:07:01,028 --> 00:07:03,482
+y los científicos todavía los estudian.
+
+140
+00:07:03,762 --> 00:07:07,357
+Y la Luna se está alejando poco a poco, unos 2,5 centímetros más cada año.
+
+141
+00:07:07,637 --> 00:07:09,388
+¿Habrías adivinado que se aleja?
+
+142
+00:07:09,668 --> 00:07:12,331
+Si números como estos te alegran el día, sigue el canal.
+
+143
+00:07:12,611 --> 00:07:13,948
+Hay uno nuevo cada día.
+
+144
+00:07:14,798 --> 00:07:19,662
+Hasta ahora: una cara siempre igual, mares de lava antigua, más de 105 visitantes
+
+145
+00:07:19,662 --> 00:07:22,539
+robóticos y una Luna que se aleja despacio.
+
+146
+00:07:22,819 --> 00:07:23,616
+Ahora, tu plan.
+
+147
+00:07:23,896 --> 00:07:28,171
+La Luna llega a fase llena el 23 de diciembre, y se verá llena durante
+
+148
+00:07:28,171 --> 00:07:29,091
+un par de días.
+
+149
+00:07:29,371 --> 00:07:32,757
+Una Luna llena sale hacia el atardecer y se pone hacia el amanecer.
+
+150
+00:07:33,037 --> 00:07:36,483
+Así que no hace falta trasnochar: mira al este cuando se ponga el Sol.
+
+151
+00:07:36,763 --> 00:07:38,583
+La luz de la Luna no es luz propia.
+
+152
+00:07:38,863 --> 00:07:41,678
+Es luz del Sol reflejada en esa superficie gris y polvorienta.
+
+153
+00:07:41,958 --> 00:07:43,522
+¿Quieres juzgar el tamaño tú mismo?
+
+154
+00:07:43,802 --> 00:07:48,312
+Búscala baja, cerca del horizonte, junto a árboles o tejados, y luego otra vez alta en el
+
+155
+00:07:48,312 --> 00:07:48,538
+cielo.
+
+156
+00:07:48,818 --> 00:07:52,031
+Haz una foto con el móvil con el mismo zoom las dos veces y compara.
+
+157
+00:07:52,311 --> 00:07:54,558
+¿Ves alguna diferencia, o la Luna te engaña?
+
+158
+00:07:54,838 --> 00:07:56,704
+Y si la Luna se ve enorme, disfrútala.
+
+159
+00:07:56,984 --> 00:08:00,309
+Una superluna llena es algo más brillante que las otras lunas del año.
+
+160
+00:08:00,589 --> 00:08:05,113
+A los niños les gustará la broma de la propia NASA: con tanta luz, Papá Noel no tendrá problemas para
+
+161
+00:08:05,113 --> 00:08:06,470
+repartir todos sus juguetes.
+
+162
+00:08:06,750 --> 00:08:10,418
+Tu última pregunta para los comentarios: ¿desde dónde verás la Superluna de
+
+163
+00:08:10,418 --> 00:08:11,151
+Nochebuena?
+
+164
+00:08:11,431 --> 00:08:16,683
+Para el cielo de 2027, mes a mes, nuestra guía LOOK UP está en la descripción, y
+
+165
+00:08:16,683 --> 00:08:19,377
+es un buen regalo para una mente curiosa.
+
+166
+00:08:19,657 --> 00:08:24,098
+Sal el 23 o en Nochebuena, mira al este al atardecer y comprueba si
+
+167
+00:08:24,098 --> 00:08:25,578
+notas la diferencia.

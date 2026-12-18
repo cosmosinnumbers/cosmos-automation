@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "use_p": 0.7,
  "verdict": "pochi dati",
  "n_with": 3,
@@ -7,11 +7,11 @@
  "styles": {
   "realistic": {
    "n": 1,
-   "mean": 0.88
+   "mean": 0.887
   },
   "toon": {
    "n": 1,
-   "mean": 0.927
+   "mean": 0.933
   },
   "neon": {
    "n": 1,
@@ -21,11 +21,11 @@
  "clips": {
   "galaxy-any-realistic-dutch_push-p-767": {
    "n": 1,
-   "mean": 0.64
+   "mean": 0.66
   },
   "planet-jupiter-toon-whip_settle-p-124": {
    "n": 1,
-   "mean": 0.78
+   "mean": 0.8
   },
   "planet-jupiter-neon-crane-p-446": {
    "n": 1,

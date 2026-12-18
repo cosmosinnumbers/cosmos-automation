@@ -1815,5 +1815,15 @@
   ],
   "quiz": "Number of Moons-1",
   "answer": "Venus, 0 known moons (NASA Planetary Fact Sheet)"
+ },
+ {
+  "ref": "th-a1218-escapade-gold-earth-flyby",
+  "at": "2026-12-18 21:00",
+  "tag": "Mars",
+  "text": "A Spacecraft Flew 38,500 Miles Past Earth at 6.3 Miles per Second (NASA data)\n\nA fridge-sized spacecraft just flew 38,500 miles past Earth. Its extreme speed helped it escape toward Mars. NASA's twin probes Blue and Gold fired their thrusters. That rocket burn boosted their velocity by 6.3 miles per second. Earth's gravity then acted like a giant slingshot.\n\nSource: NASA.\nNarration: synthetic voice; script AI-assisted, checked by a human. Full videos on YouTube: @CosmosinNumbers",
+  "replies": [
+   "Source: A Gold View of the Blue Planet: https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/"
+  ],
+  "short": "a1218-escapade-gold-earth-flyby"
  }
 ]

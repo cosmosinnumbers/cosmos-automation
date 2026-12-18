@@ -165,3 +165,4 @@
 {"stage": "build", "p": "threads", "ref": "th-news-1218-nasa-leaders-gene", "ok": true, "score": 73, "errors": []}
 {"stage": "build", "p": "threads", "ref": "th-news-1218-astronomers-discover-most", "ok": true, "score": 66, "errors": []}
 {"stage": "build", "p": "threads", "ref": "th-quiz-1218-number-moons-min", "ok": true, "score": 80, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-a1218-escapade-gold-earth-flyby", "ok": true, "score": 83, "errors": []}

@@ -27,6 +27,7 @@ import tempfile
 import time
 from pathlib import Path
 
+import numpy as np
 import requests
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -91,36 +92,104 @@ def has_text(g) -> bool:
     return False
 
 
-def detail(path: Path) -> float:
-    """Contrast + brightness of a frame: flat grey or near-black frames score low. Not the subject, never the
-    cover (02/12/2026): our navy motion-graphics cards (charts, phone, typewriter) and frames with big text on
-    them (Impact Frame numbers, kinetic lines), which made covers with two titles."""
-    from PIL import Image, ImageStat
+def has_lines(g) -> bool:
+    """Straight edges across the frame: the white borders of a collage of photos, the axes of a chart, the frame of
+    a card. Photos of space have none (18/12/2026, owner, Shorts tab screenshot: covers with a grid of screenshots,
+    a chart, a collage of three photos)."""
+    import numpy as np
+    h, w = g.shape
+    gi = g.astype(np.int16)
+    dy = np.abs(np.diff(gi, axis=0)) > 45          # horizontal edges
+    dx = np.abs(np.diff(gi, axis=1)) > 45          # vertical edges
+    my, mx = int(h * 0.04), int(w * 0.04)
+    rows = dy[my:h - my - 1, mx:w - mx].mean(1)
+    cols = dx[my:h - my, mx:w - mx - 1].mean(0)
+    return bool(rows.max(initial=0) > 0.55 or cols.max(initial=0) > 0.55)
+
+
+def detail(path: Path, boxed_crop: bool = False) -> float:
+    """How good a frame is as a cover: one sharp, colourful subject. Never the cover (-1): our navy
+    motion-graphics cards (charts, phone, typewriter), frames with big text on them (Impact Frame numbers,
+    kinetic lines: covers with two titles, 02/12/2026), collages, charts and panels (straight lines, 18/12/2026),
+    flat grey or near-black frames."""
+    from PIL import Image, ImageFilter, ImageStat
     import numpy as np
     im = Image.open(path).convert("RGB").resize((270, 480))
     a = np.asarray(im).astype(np.int16)
-    if (np.abs(a - np.array(BRAND["space"], np.int16)).sum(-1) < 40).mean() > 0.3:
+    if not boxed_crop and (np.abs(a - np.array(BRAND["space"], np.int16)).sum(-1) < 40).mean() > 0.3:
+        return -1.0
+    if boxed_crop and navy(a).mean() > 0.3:        # a chart or a card inside the box
         return -1.0
     g = np.asarray(im.convert("L"))
     if has_text(g[:310]):   # above the burnt-in captions (y < ~1240 of 1920)
         return -1.0
+    if has_lines(g[:330]):
+        return -1.0
+    if (g > 165).mean() > 0.3:                    # a paper card ("WHAT GOES FIRST?"), a white slide
+        return -1.0
     st = ImageStat.Stat(im.convert("L"))
-    return st.stddev[0] + 0.25 * st.mean[0]
+    if st.mean[0] < 18 or st.stddev[0] < 14:
+        return -1.0
+    r, gg, b = a[..., 0], a[..., 1], a[..., 2]
+    rg, yb = r - gg, (r + gg) / 2 - b
+    colour = float(np.hypot(rg.std(), yb.std()) + 0.3 * np.hypot(rg.mean(), yb.mean()))   # Hasler-Suesstrunk
+    edges = np.asarray(im.convert("L").filter(ImageFilter.FIND_EDGES)).astype(np.float32)
+    centre = edges[100:330, 45:225].mean()        # the subject sits in the middle of our Shorts
+    return st.stddev[0] + 0.25 * st.mean[0] + 0.6 * colour + 0.8 * centre
 
 
-def best_frame(mp4: str, tmp: Path, n: int = 10) -> tuple[Path | None, float]:
-    """A clean, detailed frame of the first part of the clip, after the opening headline: our Shorts and clips
-    show the subject first (02/12/2026: frames at 60% of the Pleiades clip were Jupiter and a rocket, off topic),
-    so earlier frames count more."""
+def best_frame(mp4: str, tmp: Path, n: int = 16) -> tuple[Path | None, float]:
+    """The best clean frame of the clip, after the opening headline: earlier frames count a little more (the
+    subject comes first; 02/12/2026: frames at 60% of the Pleiades clip were Jupiter and a rocket, off topic).
+    None if every frame is a card, a chart or text: the cover is then type on the brand navy."""
     d = duration(mp4) or 10.0
-    best, best_t, score = None, d * 0.2, -1.0
-    a, b = max(2.6, d * 0.06), max(3.0, d * 0.35)
+    a, b = max(2.6, d * 0.06), max(3.0, d * 0.6)
+    best, best_t, score = None, min(a, d * 0.5), -1.0     # no good frame: an offset after the opening
     for i in range(n):
         t = a + (b - a) * i / max(n - 1, 1)
         f = frame(mp4, t, tmp / f"f{i}.png")
-        if f and (s := detail(f)) > 0 and (s := s * (1 - 0.5 * i / max(n - 1, 1))) > score:
+        if not f:
+            continue
+        if (s := detail(f)) > 0 and (s := s * (1 - 0.35 * i / max(n - 1, 1))) > score:
             best, best_t, score = f, t, s
+    if best is None:      # older "box" clips: a 16:9 picture on a navy page. Its centre, enlarged, is the cover
+        for i in range(n):
+            f = tmp / f"f{i}.png"
+            if f.exists() and (c := boxed(f)) and (sc := detail(c, True)) > score:
+                best, best_t, score = c, a + (b - a) * i / max(n - 1, 1), sc
     return best, best_t
+
+
+def navy(a) -> "np.ndarray":
+    """Pixels of the brand's navy pages and cards: dark and clearly blue (a black sky in a photo is neutral)."""
+    a = a.astype(np.int16) if hasattr(a, "astype") else a
+    return (a[..., 2] - a[..., 0] > 12) & (a.mean(-1) < 90)
+
+
+def boxed(path: Path) -> Path | None:
+    """The picture inside a 16:9 box on the navy page of the older clips, cropped to its central 9:16 and
+    enlarged, or None. The box: the longest run of rows that are not navy, about 9/16 of the width high."""
+    from PIL import Image
+    im = Image.open(path).convert("RGB")
+    a = np.asarray(im).astype(np.int16)
+    pic = navy(a)[:, int(W * 0.1):int(W * 0.9)].mean(1) < 0.25
+    best, run, start = (0, 0), 0, 0
+    for y in range(int(H * 0.1), int(H * 0.8)):
+        if pic[y]:
+            start = y if not run else start
+            run += 1
+            if run > best[1] - best[0]:
+                best = (start, y)
+        else:
+            run = 0
+    top, bot = best
+    if not 0.8 * W * 9 / 16 < bot - top < 1.2 * W * 9 / 16:
+        return None
+    top, bot = top + 6, bot - 6
+    w = int((bot - top) * 9 / 16)
+    out = path.with_name(path.stem + "-box.png")
+    im.crop(((W - w) // 2, top, (W + w) // 2, bot)).resize((W, H), Image.LANCZOS).save(out)
+    return out
 
 
 def best_offset(mp4: str) -> int:
@@ -173,49 +242,94 @@ def key_number(title: str) -> str | None:
     return n if re.search(r"\d", n) and len(n) <= 18 else None
 
 
+def trim(title: str) -> str:
+    """The title without the channel's boilerplate: "Rewind:", "(NASA data)", hashtags."""
+    t = re.sub(r"\((?:NASA|ESA|ESO)[^)]*\)|^\s*(?:Rewind|Update|New|Breaking)\s*:\s*", "", clean_title(title), flags=re.I)
+    return re.sub(r"\s+", " ", t).strip(" -:")
+
+
+def hook(title: str) -> tuple[str, str, str]:
+    """The cover text, split around the key number: (before, number, after), upper case. A thumbnail reads in half
+    a second, so the channel's boilerplate goes: "Rewind:", "(NASA data)", hashtags. No number: ("", "", title)."""
+    t = trim(title)
+    k = key_number(t)
+    if k and (i := t.find(k)) >= 0:
+        return t[:i].strip(" ,:-").upper(), k.upper(), t[i + len(k):].strip(" ,:-?").upper()
+    return "", "", t.upper()
+
+
+def keyword(title: str) -> str:
+    """The word of a hook without a number that goes amber: a name (capitalised, not the first word: GEMINIDS,
+    SUN, VOYAGER), else the longest word."""
+    _, _, t = hook(title)
+    orig = trim(title).split()
+    words = [w.strip(",.:;?!") for w in t.split()]
+    names = [w.strip(",.:;?!").upper() for w in orig[1:] if w[:1].isupper() and len(w.strip(",.:;?!")) > 2]
+    names = [w for w in names if w in words]
+    return names[0] if names else max(words, key=len, default="")
+
+
+def shadow_text(im, xy, text, f, fill, blur=14, alpha=200):
+    """Text with a soft dark glow behind it (readable on any photo, cleaner than a black outline)."""
+    from PIL import Image, ImageDraw, ImageFilter
+    lay = Image.new("L", im.size, 0)
+    ImageDraw.Draw(lay).text(xy, text, font=f, fill=alpha, anchor="lt", stroke_width=4)
+    im.paste((0, 0, 0), (0, 0), lay.filter(ImageFilter.GaussianBlur(blur)))
+    ImageDraw.Draw(im).text(xy, text, font=f, fill=fill, anchor="lt")
+
+
 def build(mp4: str, title: str, out: str | Path) -> Path:
-    """Clean full-screen cover (owner 21/11/2026, Shorts tab screenshot: "I like more clean thumbnails like the
-    purple one, full screen"): the most detailed frame of the clip, sharp, on the whole 9:16; only the title, in
-    amber, low in the 3:4 grid crop over a soft dark gradient. The lower part of the frame (where the burned-in
-    captions are) is blurred under the title, so the cover never shows half a caption. No brand line, no big
-    number block, no stars: before 21/11 the frame was blurred and darkened behind a text card."""
+    """Cover of a Short / Reel (owner 21/11/2026: clean, full screen; 18/12/2026: the YouTube Shorts tab showed
+    frames picked by YouTube, half captions, collages, charts: "troppo brutte").
+    The best photo-like frame of the clip on the whole 9:16 (no cards, charts, collages, text), the burned-in
+    captions blurred away, a soft navy fade at the bottom and one short hook: the key number huge in amber with
+    the words around it in white (Space Grotesk Bold, as the YouTube thumbnails), all inside y 1000-1640, which
+    is in the 3:4 Instagram grid crop (240-1680) and above the view count of the YouTube Shorts tab."""
     from PIL import Image, ImageDraw, ImageFilter
     import numpy as np
-    title = clean_title(title)
     out = Path(out)
     with tempfile.TemporaryDirectory() as d:
         bg_path, _ = best_frame(mp4, Path(d))
         im = Image.open(bg_path).convert("RGB").resize((W, H)) if bg_path else Image.new("RGB", (W, H), BRAND["space"])
-    # bottom: blurred (captions become a smudge) and darkened towards the brand navy, fading in from y 1000
     y = np.arange(H, dtype=np.float32)[:, None]
-    blur_a = (np.clip((y - 1000) / 220, 0, 1) * 255 + np.zeros((1, W), np.float32)).astype(np.uint8)
-    im = Image.composite(im.filter(ImageFilter.GaussianBlur(28)), im, Image.fromarray(blur_a, "L"))
-    shade_a = ((np.clip((y - 900) / 700, 0, 1) ** 1.2 * 205 + np.clip(1 - y / 260, 0, 1) ** 2 * 80)
-               + np.zeros((1, W), np.float32)).astype(np.uint8)
-    im = Image.composite(Image.new("RGB", (W, H), BRAND["space"]), im, Image.fromarray(shade_a, "L"))
+    row = np.zeros((1, W), np.float32)
+    # captions (y ~1150-1500 in our Shorts) become a smudge under the hook; the top keeps the photo sharp
+    blur_a = (np.clip((y - 980) / 200, 0, 1) * 255 + row).astype(np.uint8)
+    im = Image.composite(im.filter(ImageFilter.GaussianBlur(30)), im, Image.fromarray(blur_a, "L"))
+    shade_a = (np.clip((y - 820) / 760, 0, 1) ** 1.1 * 215 + np.clip(1 - y / 220, 0, 1) ** 2 * 70 + row)
+    im = Image.composite(Image.new("RGB", (W, H), BRAND["space"]), im, Image.fromarray(shade_a.astype(np.uint8), "L"))
     dr = ImageDraw.Draw(im)
-    margin = 80
-    tf, tl = fit(dr, title.upper(), "SpaceGrotesk-Bold.ttf", 104, W - 2 * margin, 4)
-    lh = int(tf.size * 1.1)
-    y0 = min(SAFE_BOTTOM + 60 - lh * len(tl), 1660 - lh * len(tl))   # inside the 3:4 crop (y 240-1680)
-    # same type system as the YouTube thumbnails (02/12/2026, owner: covers "uguali, in armonia" on every
-    # channel): the key number in amber, the other words white, Space Grotesk Bold, upper case
-    key = (key_number(title) or "").upper().split()
-    allw = title.upper().split()
-    at = next((k for k in range(len(allw)) if [w.strip(",.:;") for w in allw[k:k + len(key)]] ==
-               [w.strip(",.:;") for w in key] or (key and allw[k].startswith(key[0]) and len(key) == 1)), None)
-    hot = set(range(at, at + len(key))) if at is not None and key else set()
-    wi = 0
-    for i, line in enumerate(tl):
-        yy = y0 + i * lh
-        words = line.split()
-        space = dr.textlength(" ", font=tf)
-        x = (W - dr.textlength(line, font=tf)) / 2
-        for w in words:
-            col = BRAND["amber"] if (wi in hot or (not hot and i == 0)) else BRAND["star"]
-            wi += 1
-            dr.text((x, yy), w, font=tf, fill=col, anchor="lt", stroke_width=6, stroke_fill=(0, 0, 0))
-            x += dr.textlength(w, font=tf) + space
+    m = 84
+    before, num, after = hook(title)
+    blocks = []      # (text lines, font, colour, gap after)
+    if num:
+        if before:
+            f, ls = fit(dr, before, "SpaceGrotesk-Bold.ttf", 70, W - 2 * m, 2, floor=50)
+            blocks.append((ls, f, BRAND["star"], 18))
+        f, ls = fit(dr, num, "SpaceGrotesk-Bold.ttf", 300, W - 2 * m, 2 if " " in num else 1, floor=110)
+        blocks.append((ls, f, BRAND["amber"], 14))
+        if after:
+            f, ls = fit(dr, after, "SpaceGrotesk-Bold.ttf", 84, W - 2 * m, 2, floor=56)
+            blocks.append((ls, f, BRAND["star"], 0))
+    else:
+        f, ls = fit(dr, after, "SpaceGrotesk-Bold.ttf", 128, W - 2 * m, 4, floor=70)
+        blocks.append((ls, f, None, 0))      # None: white, the key word in amber
+    hot = keyword(title)
+    lh = lambda f: int(f.size * 1.04)
+    total = sum(lh(f) * len(ls) + gap for ls, f, _, gap in blocks)
+    yy = max(1000, 1640 - total)
+    for ls, f, col, gap in blocks:
+        for line in ls:
+            x = (W - dr.textlength(line, font=f)) / 2
+            top = f.getbbox(line, anchor="lt")[1]
+            if col:
+                shadow_text(im, (x, yy - top), line, f, col)
+            else:
+                for w in line.split():
+                    shadow_text(im, (x, yy - top), w, f, BRAND["amber"] if w.strip(",.:;?!") == hot else BRAND["star"])
+                    x += dr.textlength(w + " ", font=f)
+            yy += lh(f)
+        yy += gap
     out.parent.mkdir(parents=True, exist_ok=True)
     im.save(out, "JPEG", quality=90, optimize=True)
     return out

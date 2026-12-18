@@ -1,0 +1,62 @@
+# Our own cover as YouTube thumbnail on the Shorts already published (owner 18/12/2026: "troppo brutte", the
+# frames YouTube picked showed half captions, collages and charts). New Shorts get it in youtube-upload.yml.
+# Manual only. Log: logs/youtube-thumbs-log.jsonl (a Short is never done twice unless force).
+name: short-thumbs
+
+on:
+  workflow_dispatch:
+    inputs:
+      last:
+        description: "How many of the latest Shorts"
+        type: string
+        default: "20"
+      tag:
+        description: "Only this release (empty = the latest N)"
+        type: string
+        default: ""
+      force:
+        description: "Set again even if already done"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: youtube-upload
+  cancel-in-progress: false
+
+jobs:
+  thumbs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      TZ: Europe/Rome
+      PYTHONIOENCODING: utf-8
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+        with: {ref: "${{ github.ref }}"}
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -q -r requirements.txt google-api-python-client google-auth
+      - name: Set the covers
+        env:
+          YOUTUBE_TOKEN_JSON: ${{ secrets.YOUTUBE_TOKEN_JSON }}
+          IN_LAST: ${{ inputs.last }}
+          IN_TAG: ${{ inputs.tag }}
+          IN_FORCE: ${{ inputs.force }}
+        run: |
+          args=(--last "${IN_LAST:-20}")
+          [ -n "$IN_TAG" ] && args+=(--tag "$IN_TAG")
+          [ "$IN_FORCE" = "true" ] && args+=(--force)
+          python tools/yt_short_thumb.py "${args[@]}"
+      - name: Save the log
+        if: always()
+        run: |
+          git config user.name "cosmos-automation[bot]"; git config user.email "cosmos-automation@users.noreply.github.com"
+          git add logs; git diff --cached --quiet && exit 0
+          git commit -q -m "log: youtube thumbs"
+          bash tools/git_sync.sh

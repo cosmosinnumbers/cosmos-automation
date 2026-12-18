@@ -1789,5 +1789,41 @@
    "Full video: The Sun Will Swell 200 Times Wider: How It All Ends: https://youtu.be/u7PXkWj6q9c"
   ],
   "short": "c1217-ess-clip-a"
+ },
+ {
+  "ref": "th-news-1218-apod-candidate-grb-lens",
+  "at": "2026-12-18 12:00",
+  "tag": "NASA",
+  "text": "Is this one gamma-ray burst or two?\n\nOn November 15, 2025, satellites in Earth orbit including NASA's Fermi detected a gamma-ray burst (GRB) – which is not unusual because thousands of GRBs have been detected.\n\nSource: NASA Astronomy Picture of the Day, \"Candidate GRB Lens Pair\" (18 Dec 2026).\nhttps://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
+  "replies": [
+   "The next month, on December 14, satellites including NASA's Fermi and Swift missions detected four GRBs – again not unusual. What is quite unusual is that two of these GRBs came from nearly the same location on the sky and had nearly the same pattern of brightness fluctuations.\n\nImage: NASA, Fermi Mission, Swift Mission; h/t: D. Palmer."
+  ],
+  "news_title": "APOD: 2026 December 18 – Candidate GRB Lens Pair"
+ },
+ {
+  "ref": "th-quiz-1218-number-moons-min",
+  "at": "2026-12-18 17:55",
+  "tag": "Science",
+  "poll": [
+   "Mars",
+   "Venus",
+   "Saturn"
+  ],
+  "text": "Yesterday's answer: Mercury, 167 °C on average (NASA Planetary Fact Sheet).\n\nToday's quiz 🌙 Which of these planets has the fewest known moons?\n\nAnswer tomorrow.",
+  "replies": [
+   "Data: NASA Planetary Fact Sheet, https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+  ],
+  "quiz": "Number of Moons-1",
+  "answer": "Venus, 0 known moons (NASA Planetary Fact Sheet)"
+ },
+ {
+  "ref": "th-a1218-escapade-gold-earth-flyby",
+  "at": "2026-12-18 21:00",
+  "tag": "Mars",
+  "text": "A Spacecraft Flew 38,500 Miles Past Earth at 6.3 Miles per Second (NASA data)\n\nA fridge-sized spacecraft just flew 38,500 miles past Earth. Its extreme speed helped it escape toward Mars. NASA's twin probes Blue and Gold fired their thrusters. That rocket burn boosted their velocity by 6.3 miles per second. Earth's gravity then acted like a giant slingshot.\n\nSource: NASA.\nNarration: synthetic voice; script AI-assisted, checked by a human. Full videos on YouTube: @CosmosinNumbers",
+  "replies": [
+   "Source: A Gold View of the Blue Planet: https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/"
+  ],
+  "short": "a1218-escapade-gold-earth-flyby"
  }
 ]

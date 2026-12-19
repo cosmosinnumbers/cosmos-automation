@@ -3472,7 +3472,52 @@
    "rendered": "2026-12-18",
    "s": 566.0,
    "track": true
+  },
+  {
+   "key": "planet-moon-realistic-dolly_in-l-447",
+   "scene": "planet",
+   "body": "moon",
+   "bodies": [],
+   "style": "realistic",
+   "camera": "dolly_in",
+   "orient": "l",
+   "frames": 150,
+   "seed": 447,
+   "asset": "planet-moon-realistic-dolly_in-l-447.mp4",
+   "rendered": "2026-12-19",
+   "s": 1342.2,
+   "track": true
+  },
+  {
+   "key": "planet-sun-toon-dolly_in-p-207",
+   "scene": "planet",
+   "body": "sun",
+   "bodies": [],
+   "style": "toon",
+   "camera": "dolly_in",
+   "orient": "p",
+   "frames": 120,
+   "seed": 207,
+   "asset": "planet-sun-toon-dolly_in-p-207.mp4",
+   "rendered": "2026-12-19",
+   "s": 1010.4,
+   "track": true
+  },
+  {
+   "key": "planet-sun-toon-crane-l-618",
+   "scene": "planet",
+   "body": "sun",
+   "bodies": [],
+   "style": "toon",
+   "camera": "crane",
+   "orient": "l",
+   "frames": 150,
+   "seed": 618,
+   "asset": "planet-sun-toon-crane-l-618.mp4",
+   "rendered": "2026-12-19",
+   "s": 1227.2,
+   "track": true
   }
  ],
- "updated": "2026-12-18"
+ "updated": "2026-12-19"
 }

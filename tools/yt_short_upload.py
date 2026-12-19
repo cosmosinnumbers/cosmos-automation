@@ -132,6 +132,10 @@ def main():
         files = yt_captions.tracks(Path(d), ref)
         if files:
             yt_captions.upload_set(yt, vid, files, langs=yt_captions.SHORT_NOW, ref=ref)
+        # our own cover as thumbnail (owner 18/12/2026: the frames YouTube picks showed half captions, collages,
+        # charts). Set after processing; a failure only leaves YouTube's frame
+        import yt_short_thumb
+        yt_short_thumb.set_cover(yt, vid, mp4, title, ref)
 
 
 if __name__ == "__main__":

@@ -168,3 +168,4 @@
 {"stage": "build", "p": "threads", "ref": "th-a1218-escapade-gold-earth-flyby", "ok": true, "score": 83, "errors": []}
 {"stage": "build", "p": "threads", "ref": "th-quiz-1219-orbital-period-min", "ok": true, "score": 79, "errors": []}
 {"stage": "build", "p": "threads", "ref": "th-a1219-solargraph-354-days", "ok": true, "score": 80, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-news-1219-astronomers-discover-most", "ok": true, "score": 66, "errors": []}

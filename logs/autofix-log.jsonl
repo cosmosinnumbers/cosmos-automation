@@ -23,3 +23,4 @@
 {"wf": "youtube-upload", "run": "50128305418", "at": 1797533525, "kind": "code", "by": "gemini:gemini-3.6-flash", "day": "2026-12-17", "result": "pr-open", "pr": "https://github.com/cosmosinnumbers/cosmos-automation/compare/main...autofix/youtube-upload-50128305418"}
 {"wf": "youtube-upload", "run": "50359704945", "at": 1797619024, "kind": "external", "by": "gemini:gemini-3.8-flash", "day": "2026-12-18", "result": "no-fix"}
 {"wf": "longform-auto", "run": "50495987517", "at": 1797691059, "kind": "transient", "by": "gemini:gemini-3.7-flash", "day": "2026-12-19", "result": "no-fix"}
+{"wf": "youtube-upload", "run": "50543434581", "at": 1797717531, "kind": "code", "by": "gemini:gemini-3.8-flash", "day": "2026-12-19", "result": "pr-open", "pr": "https://github.com/cosmosinnumbers/cosmos-automation/compare/main...autofix/youtube-upload-50543434581"}

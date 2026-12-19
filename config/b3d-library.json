@@ -3517,6 +3517,51 @@
    "rendered": "2026-12-19",
    "s": 1227.2,
    "track": true
+  },
+  {
+   "key": "planet-venus-toon-dolly_in-p-925",
+   "scene": "planet",
+   "body": "venus",
+   "bodies": [],
+   "style": "toon",
+   "camera": "dolly_in",
+   "orient": "p",
+   "frames": 120,
+   "seed": 925,
+   "asset": "planet-venus-toon-dolly_in-p-925.mp4",
+   "rendered": "2026-12-19",
+   "s": 1071.5,
+   "track": true
+  },
+  {
+   "key": "planet-venus-realistic-orbit-l-740",
+   "scene": "planet",
+   "body": "venus",
+   "bodies": [],
+   "style": "realistic",
+   "camera": "orbit",
+   "orient": "l",
+   "frames": 150,
+   "seed": 740,
+   "asset": "planet-venus-realistic-orbit-l-740.mp4",
+   "rendered": "2026-12-19",
+   "s": 1276.0,
+   "track": true
+  },
+  {
+   "key": "planet-neptune-toon-dolly_in-p-86",
+   "scene": "planet",
+   "body": "neptune",
+   "bodies": [],
+   "style": "toon",
+   "camera": "dolly_in",
+   "orient": "p",
+   "frames": 120,
+   "seed": 86,
+   "asset": "planet-neptune-toon-dolly_in-p-86.mp4",
+   "rendered": "2026-12-19",
+   "s": 1080.4,
+   "track": true
   }
  ],
  "updated": "2026-12-19"

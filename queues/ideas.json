@@ -383,5 +383,25 @@
   "jev": null,
   "picked_by": "regole",
   "hint": "Our video 'Pleiades light is 445 years old' did 2.884x our median and is a very visual subject. Make a VARIANT of it, not a copy: same subject, new way to show it. Tell it as a journey or timelapse: the trip, the motion or the change over time, with a running counter. NEW measured numbers from primary sources, never the same sentences or the same headline."
+ },
+ {
+  "id": "XcDJr8YX_gI-1",
+  "from": "Here is the twist",
+  "from_id": "XcDJr8YX_gI",
+  "format": "news_angle",
+  "priority": 2,
+  "created": "2026-12-19",
+  "score_from": 2.03,
+  "hint": "Our Short 'Here is the twist' did 2.03x our median. Make the next step of the same story or a neighbouring object (a sequel: 'Part 2'). Same format and pace, NEW measured numbers from primary sources, never the same facts."
+ },
+ {
+  "id": "XcDJr8YX_gI-2",
+  "from": "Here is the twist",
+  "from_id": "XcDJr8YX_gI",
+  "format": "news_angle",
+  "priority": 1,
+  "created": "2026-12-19",
+  "score_from": 2.03,
+  "hint": "Our Short 'Here is the twist' did 2.03x our median. Make the same format and angle on a different object. Same format and pace, NEW measured numbers from primary sources, never the same facts."
  }
 ]

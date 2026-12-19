@@ -1,0 +1,9 @@
+# written by tools/auto_clips.py: ranked by motion graphics + cross-channel learning (config/cross-weights.json)
+- {id: 261217-clip-a, start: 0.4, end: 44.1, headline: "Is the Moon really 14 percent bigger?"}  # score 1.92
+- {id: 261217-clip-b, start: 62.3, end: 106.2, headline: "What a supermoon actually is"}  # score 1.777
+- {id: 261217-clip-c, start: 126.3, end: 168.6, headline: "Why you cannot spot the 14 percent"}  # score 1.95
+- {id: 261217-clip-d, start: 234.1, end: 273.6, headline: "How far away the Moon really is"}  # score 1.841
+- {id: 261217-clip-e, start: 282.1, end: 321.6, headline: "How the Moon creates ocean tides"}  # score 1.81
+- {id: 261217-clip-f, start: 350.8, end: 395.8, headline: "The far side of the Moon is not dark"}  # score 1.798
+- {id: 261217-clip-g, start: 408.8, end: 433.9, headline: "The Moon is slowly moving away"}  # score 1.867
+- {id: 261217-clip-h, start: 449.4, end: 491.2, headline: "Why the low Moon looks so huge"}  # score 1.594

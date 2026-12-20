@@ -1,36 +1,36 @@
 {
- "updated": "2026-12-19",
- "items": 61,
- "posts": 163,
+ "updated": "2026-12-20",
+ "items": 62,
+ "posts": 165,
  "channels": {
   "youtube:short": {
-   "posts": 56,
-   "median_views": 129.0
+   "posts": 55,
+   "median_views": 130
   },
   "youtube:long": {
    "posts": 4,
    "median_views": 17.5
   },
   "instagram:reel": {
-   "posts": 29,
-   "median_views": 120
+   "posts": 30,
+   "median_views": 119.5
   },
   "facebook:reel": {
-   "posts": 41,
-   "median_views": 0
+   "posts": 42,
+   "median_views": 0.0
   },
   "threads:video": {
-   "posts": 33,
-   "median_views": 10
+   "posts": 34,
+   "median_views": 10.0
   }
  },
  "top": [
   {
    "title": "Curiosity Explores Mars for 5,091 Days",
-   "score": 3.542,
+   "score": 3.557,
    "views": 863,
    "channels": {
-    "youtube": 3.54
+    "youtube": 3.56
    },
    "themes": [
     "Record e missioni",
@@ -78,10 +78,10 @@
   },
   {
    "title": "Apollo 17 Returned 110 Kilograms of Moon Rocks",
-   "score": 2.791,
+   "score": 2.8,
    "views": 985,
    "channels": {
-    "youtube": 3.49,
+    "youtube": 3.5,
     "threads": 1.4
    },
    "themes": [
@@ -95,7 +95,7 @@
   },
   {
    "title": "Two Supermassive Black Holes Orbit 570 Light-Years Apart Full video on YouTub",
-   "score": 2.437,
+   "score": 2.443,
    "views": 239,
    "channels": {
     "instagram": 2.44
@@ -113,7 +113,7 @@
   },
   {
    "title": "How a 12,800-Pound Spacecraft Flew 550 Miles Over Mars",
-   "score": 2.407,
+   "score": 2.405,
    "views": 74,
    "channels": {
     "youtube": 3.26,
@@ -133,21 +133,15 @@
  ],
  "bottom": [
   {
-   "title": "A Spacecraft Flew 38,500 Miles Past Earth at 6.3 Miles per Second A fridge-si",
-   "score": 0.4,
-   "views": 4,
+   "title": "A Metal Can Tracked 354 Days of the Sun One metal can tracked 354 days of sun",
+   "score": 0.1,
+   "views": 1,
    "channels": {
-    "threads": 0.4
+    "threads": 0.1
    },
-   "themes": [
-    "Record e missioni",
-    "Estremi (temperatura, velocità)"
-   ],
-   "themes_en": [
-    "records and missions",
-    "extremes (temperature, speed)"
-   ],
-   "published": "2026-12-18",
+   "themes": [],
+   "themes_en": [],
+   "published": "2026-12-19",
    "hour": null
   },
   {
@@ -170,7 +164,7 @@
   },
   {
    "title": "This Space Image Holds More Than 10 Billion Pixels (ESA data)",
-   "score": 0.457,
+   "score": 0.458,
    "views": 25,
    "channels": {
     "threads": 0.8,
@@ -201,169 +195,169 @@
  "features": {
   "theme": {
    "light_distance": {
-    "mean": 1.538,
+    "mean": 1.521,
     "n": 8,
-    "lift": 0.192
+    "lift": 0.189
    },
    "scale_size": {
-    "mean": 1.326,
+    "mean": 1.331,
     "n": 5,
-    "lift": -0.001
+    "lift": 0.013
    },
    "records_missions": {
-    "mean": 1.303,
+    "mean": 1.322,
     "n": 17,
-    "lift": -0.027
+    "lift": 0.006
    },
    "planets": {
-    "mean": 1.279,
+    "mean": 1.28,
     "n": 26,
-    "lift": -0.063
+    "lift": -0.047
    },
    "deep_sky": {
-    "mean": 1.27,
+    "mean": 1.275,
     "n": 9,
-    "lift": -0.052
+    "lift": -0.037
    },
    "news": {
-    "mean": 1.201,
+    "mean": 1.202,
     "n": 3,
-    "lift": -0.103
+    "lift": -0.093
    },
    "explainer": {
-    "mean": 1.048,
+    "mean": 1.052,
     "n": 6,
-    "lift": -0.234
+    "lift": -0.222
    },
    "extremes": {
-    "mean": 0.8,
+    "mean": 0.867,
     "n": 1,
-    "lift": -0.409
+    "lift": -0.352
    },
    "telescopes": {
-    "mean": 0.786,
+    "mean": 0.788,
     "n": 4,
-    "lift": -0.432
+    "lift": -0.424
    }
   },
   "format": {
    "survive_x": {
-    "mean": 1.64,
+    "mean": 1.643,
     "n": 3,
-    "lift": 0.26
+    "lift": 0.275
    },
    "scale_zoom": {
-    "mean": 1.344,
+    "mean": 1.351,
     "n": 9,
-    "lift": 0.015
+    "lift": 0.032
    },
    "audience_question": {
-    "mean": 1.286,
+    "mean": 1.29,
     "n": 6,
-    "lift": -0.036
+    "lift": -0.023
    },
    "sky_tonight": {
-    "mean": 1.05,
+    "mean": 1.052,
     "n": 4,
-    "lift": -0.226
-   },
-   "mission_glitch": {
-    "mean": 0.957,
-    "n": 3,
-    "lift": -0.296
+    "lift": -0.217
    },
    "news_angle": {
-    "mean": 0.904,
+    "mean": 0.908,
     "n": 4,
-    "lift": -0.34
+    "lift": -0.331
    },
    "myth_number": {
     "mean": 0.88,
     "n": 1,
-    "lift": -0.348
+    "lift": -0.341
+   },
+   "mission_glitch": {
+    "mean": 0.832,
+    "n": 4,
+    "lift": -0.39
    }
   },
   "hook": {
    "extreme_number": {
-    "mean": 1.389,
+    "mean": 1.394,
     "n": 38,
-    "lift": 0.129
+    "lift": 0.165
    },
    "comparison": {
-    "mean": 1.19,
+    "mean": 1.194,
     "n": 3,
-    "lift": -0.112
+    "lift": -0.099
    },
    "you": {
-    "mean": 1.074,
+    "mean": 1.079,
     "n": 2,
-    "lift": -0.201
+    "lift": -0.189
    },
    "question": {
-    "mean": 1.046,
+    "mean": 1.05,
     "n": 8,
-    "lift": -0.242
+    "lift": -0.229
    },
    "paradox": {
-    "mean": 0.889,
-    "n": 2,
-    "lift": -0.345
+    "mean": 0.75,
+    "n": 3,
+    "lift": -0.45
    }
   },
   "hour": {
    "20": {
-    "mean": 1.463,
+    "mean": 1.453,
     "n": 13,
-    "lift": 0.137
+    "lift": 0.139
    },
    "16": {
-    "mean": 1.415,
+    "mean": 1.416,
     "n": 4,
-    "lift": 0.073
+    "lift": 0.084
    },
    "21": {
-    "mean": 1.261,
+    "mean": 1.269,
     "n": 24,
-    "lift": -0.082
+    "lift": -0.057
    },
    "15": {
-    "mean": 1.242,
+    "mean": 1.249,
     "n": 16,
-    "lift": -0.088
+    "lift": -0.068
    },
    "22": {
-    "mean": 1.137,
+    "mean": 1.141,
     "n": 2,
-    "lift": -0.151
+    "lift": -0.14
    }
   },
   "short_headline": {
    "yes": {
     "mean": 1.371,
     "n": 34,
-    "lift": 0.076
+    "lift": 0.098
    },
    "no": {
-    "mean": 1.275,
-    "n": 27,
-    "lift": -0.07
+    "mean": 1.249,
+    "n": 28,
+    "lift": -0.089
    }
   }
  },
  "rules": [
   {
-   "dim": "theme",
-   "value": "telescopes",
-   "label": "Telescopi",
-   "lift": -0.432,
-   "n": 4,
+   "dim": "hook",
+   "value": "paradox",
+   "label": "Paradosso",
+   "lift": -0.45,
+   "n": 3,
    "do": false
   },
   {
-   "dim": "format",
-   "value": "news_angle",
-   "label": "Notizia con un numero forte",
-   "lift": -0.34,
+   "dim": "theme",
+   "value": "telescopes",
+   "label": "Telescopi",
+   "lift": -0.424,
    "n": 4,
    "do": false
   },
@@ -371,15 +365,23 @@
    "dim": "format",
    "value": "mission_glitch",
    "label": "Missione + intoppo concreto",
-   "lift": -0.296,
-   "n": 3,
+   "lift": -0.39,
+   "n": 4,
+   "do": false
+  },
+  {
+   "dim": "format",
+   "value": "news_angle",
+   "label": "Notizia con un numero forte",
+   "lift": -0.331,
+   "n": 4,
    "do": false
   },
   {
    "dim": "format",
    "value": "survive_x",
    "label": "Cosa ti succederebbe su X",
-   "lift": 0.26,
+   "lift": 0.275,
    "n": 3,
    "do": true
   },
@@ -387,7 +389,7 @@
    "dim": "hook",
    "value": "question",
    "label": "Domanda",
-   "lift": -0.242,
+   "lift": -0.229,
    "n": 8,
    "do": false
   },
@@ -395,7 +397,7 @@
    "dim": "theme",
    "value": "explainer",
    "label": "Spiegone di un concetto",
-   "lift": -0.234,
+   "lift": -0.222,
    "n": 6,
    "do": false
   },
@@ -403,7 +405,7 @@
    "dim": "format",
    "value": "sky_tonight",
    "label": "Cielo stasera",
-   "lift": -0.226,
+   "lift": -0.217,
    "n": 4,
    "do": false
   }
@@ -432,13 +434,13 @@
  ],
  "next_long": {
   "from": "From 20 to 120 meteors per hour",
-  "score": 1.81,
+  "score": 1.811,
   "channels": {
    "youtube": 3.4,
    "threads": 0.3,
-   "instagram": 0.97
+   "instagram": 0.98
   },
   "themes": [],
-  "hint": "Our clip 'From 20 to 120 meteors per hour' was a hit (1.81x our median across channels: youtube 3.4x, threads 0.3x, instagram 0.97x). Make the next long video in the same vein (same angle): a question with a surprising, measurable answer, explained step by step with animated numbers, built so every chapter works as a 30-50 s clip on its own. New topic and NEW measured numbers, never the same facts."
+  "hint": "Our clip 'From 20 to 120 meteors per hour' was a hit (1.811x our median across channels: youtube 3.4x, threads 0.3x, instagram 0.98x). Make the next long video in the same vein (same angle): a question with a surprising, measurable answer, explained step by step with animated numbers, built so every chapter works as a 30-50 s clip on its own. New topic and NEW measured numbers, never the same facts."
  }
 }

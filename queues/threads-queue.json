@@ -1861,5 +1861,31 @@
    "Source: APOD: 2026 December 19 – Pinhole Panorama Solargraph: https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/"
   ],
   "short": "a1219-solargraph-354-days"
+ },
+ {
+  "ref": "th-quiz-1220-escape-velocity-min",
+  "at": "2026-12-20 16:00",
+  "tag": "Science",
+  "poll": [
+   "Neptune",
+   "Jupiter",
+   "Saturn"
+  ],
+  "text": "Yesterday's answer: Saturn, 10,747 days per orbit (NASA Planetary Fact Sheet).\n\nToday's quiz 🚀 Which of these planets has the lowest escape velocity?\n\nAnswer tomorrow.",
+  "replies": [
+   "Data: NASA Planetary Fact Sheet, https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+  ],
+  "quiz": "Escape Velocity-1",
+  "answer": "Neptune, 23.5 km/s to escape (NASA Planetary Fact Sheet)"
+ },
+ {
+  "ref": "th-a1220-ancient-iron-poor-star",
+  "at": "2026-12-20 21:00",
+  "tag": "Sun",
+  "text": "This Star Holds 1 Millionth of the Sun's Iron (ESO data)\n\nDESI 1917 has one-millionth of the Sun's iron. And the reason for its chemistry is stranger than the number. Astronomers found star DESI 1917 using the Very Large Telescope. This ancient star is more than 13 billion years old. The universe itself is about 13.8 billion years old.\n\nSource: ESO.\nNarration: synthetic voice; script AI-assisted, checked by a human. Full videos on YouTube: @CosmosinNumbers",
+  "replies": [
+   "Source: Ancient star with unique chemistry gives clues about first stars in the Universe: https://www.eso.org/public/news/eso2616/"
+  ],
+  "short": "a1220-ancient-iron-poor-star"
  }
 ]

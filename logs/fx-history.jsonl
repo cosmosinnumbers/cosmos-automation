@@ -35,3 +35,4 @@
 {"at": 1797613314, "id": "b1218-orbital-megastructure-mars-vehicle", "kind": "short", "effects": ["vertigo", "katanatype", "phonescreens", "typewriter", "dither", "glitch", "whip", "zoomthrough"]}
 {"at": 1797658734, "id": "a1219-solargraph-354-days", "kind": "short", "effects": ["lightsweep", "b3d_planet", "papercut", "phonescreens", "typewriter", "dither", "glitch", "whip", "zoomthrough", "b3d:neon", "cam:crane", "clip:planet-sun-neon-crane-p-255"]}
 {"at": 1797745274, "id": "a1220-ancient-iron-poor-star", "kind": "short", "effects": ["charts", "katanatype", "framebreak", "phonescreens", "typewriter", "glitch", "zoomthrough"]}
+{"at": 1797784081, "id": "b1220-thirteen-billion-year-star", "kind": "short", "effects": ["vertigo", "papercut", "framebreak", "phonescreens", "typewriter", "glitch", "whip", "zoomthrough"]}

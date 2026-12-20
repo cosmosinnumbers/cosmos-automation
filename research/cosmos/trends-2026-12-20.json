@@ -1,0 +1,682 @@
+{
+ "videos": [
+  {
+   "id": "psp4qPWzeGo",
+   "title": "Russia vs Pluto Size, Then the Moon and Mars 🎨",
+   "channel": "Oddly Bouncy",
+   "published": "2026-12-14",
+   "seconds": 26,
+   "views": 9714133,
+   "views_per_day": 1619022,
+   "engagement": 0.0067,
+   "acceleration": -0.13,
+   "format": "scale_zoom",
+   "hook": "comparison",
+   "theme": "moon",
+   "emoji": true
+  },
+  {
+   "id": "9nO69XrA5Hk",
+   "title": "The Moon Will Break 3 Records This Christmas Eve! 🌕🎄",
+   "channel": "Beyond Omniverse",
+   "published": "2026-12-16",
+   "seconds": 78,
+   "views": 2246197,
+   "views_per_day": 748732,
+   "engagement": 0.0004,
+   "acceleration": -0.195,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "moon",
+   "emoji": true
+  },
+  {
+   "id": "DZTgLBZ9Zuc",
+   "title": "NAZA | Watch the official documentary",
+   "channel": "The Guardian",
+   "published": "2026-12-07",
+   "seconds": 4674,
+   "views": 8355763,
+   "views_per_day": 696313,
+   "engagement": 0.0262,
+   "acceleration": -0.065,
+   "format": "other",
+   "hook": "other",
+   "theme": "other",
+   "emoji": false
+  },
+  {
+   "id": "vmTz_krLv5A",
+   "title": "NASA's Voyager Broke Out Of Our Solar System's Shield. This Is What It Found",
+   "channel": "SciCo",
+   "published": "2026-12-10",
+   "seconds": 1583,
+   "views": 5881215,
+   "views_per_day": 653468,
+   "engagement": 0.007,
+   "acceleration": -0.102,
+   "format": "mission_glitch",
+   "hook": "other",
+   "theme": "solar_system",
+   "emoji": false
+  },
+  {
+   "id": "U2uDCY7dgcQ",
+   "title": "Jaw-Dropping First Images From NASA's Roman Space Telescope",
+   "channel": "The Secrets of the Universe",
+   "published": "2026-12-16",
+   "seconds": 1932,
+   "views": 1525411,
+   "views_per_day": 508470,
+   "engagement": 0.0112,
+   "acceleration": -0.213,
+   "format": "news_angle",
+   "hook": "other",
+   "theme": "telescope",
+   "emoji": false
+  },
+  {
+   "id": "5lo9wmP47V8",
+   "title": "Is this the world's toughest animal? 🐻 #waterbear #superpower #shorts",
+   "channel": "Nitesh Upadhyay",
+   "published": "2026-12-14",
+   "seconds": 60,
+   "views": 2234238,
+   "views_per_day": 446847,
+   "engagement": 0.0311,
+   "acceleration": -0.025,
+   "format": "other",
+   "hook": "question",
+   "theme": "other",
+   "emoji": true
+  },
+  {
+   "id": "ZbKEjZcP5E4",
+   "title": "Columbia's Crew Filmed Their Last Minutes. What Did the Tape Show?",
+   "channel": "Rocketyard",
+   "published": "2026-12-13",
+   "seconds": 692,
+   "views": 2375852,
+   "views_per_day": 395975,
+   "engagement": 0.004,
+   "acceleration": -0.151,
+   "format": "quiz_guess",
+   "hook": "question",
+   "theme": "other",
+   "emoji": false
+  },
+  {
+   "id": "V3R849IIoC0",
+   "title": "Meteor Shower India: Everyone Says 13 December, But the Peak Is 14",
+   "channel": "Ritu Reveals",
+   "published": "2026-12-12",
+   "seconds": 71,
+   "views": 2331654,
+   "views_per_day": 333093,
+   "engagement": 0.0003,
+   "acceleration": -0.142,
+   "format": "sky_tonight",
+   "hook": "paradox",
+   "theme": "small_bodies",
+   "emoji": false
+  },
+  {
+   "id": "nVRrtW7EsqY",
+   "title": "NASA Again Did the IMPOSSIBLE! 1 Light Day in Space By Humans! Astronauts HAPPY! #shorts",
+   "channel": "FactTechz",
+   "published": "2026-11-22",
+   "seconds": 52,
+   "views": 8698106,
+   "views_per_day": 310646,
+   "engagement": 0.0311,
+   "acceleration": -0.034,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "light_speed",
+   "emoji": false
+  },
+  {
+   "id": "694KdxR_D2M",
+   "title": "NASA Needs 500,000 4K TVs For 1 Image! NASA's Roman Telescope Image #shorts",
+   "channel": "FactTechz",
+   "published": "2026-12-13",
+   "seconds": 53,
+   "views": 1983675,
+   "views_per_day": 283382,
+   "engagement": 0.0333,
+   "acceleration": -0.13,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "telescope",
+   "emoji": false
+  },
+  {
+   "id": "AlPhYyHYzX8",
+   "title": "Which Bite Breaks the Webb Telescope Mirror? Even the Megalodon Fails 🔭",
+   "channel": "Extinct Odds",
+   "published": "2026-12-13",
+   "seconds": 25,
+   "views": 1642433,
+   "views_per_day": 273738,
+   "engagement": 0.0027,
+   "acceleration": 0.013,
+   "format": "other",
+   "hook": "question",
+   "theme": "telescope",
+   "emoji": true
+  },
+  {
+   "id": "T8MTsjRQjnQ",
+   "title": "The Dinosaur-Killing Asteroid Looks Tiny Here 💀 | Size Comparison",
+   "channel": "The Hidden Comet",
+   "published": "2026-12-10",
+   "seconds": 20,
+   "views": 2370431,
+   "views_per_day": 237043,
+   "engagement": 0.0,
+   "acceleration": 0.041,
+   "format": "scale_zoom",
+   "hook": "comparison",
+   "theme": "small_bodies",
+   "emoji": true
+  },
+  {
+   "id": "OnOQDyq0Ok4",
+   "title": "JH: NASA divulga primeiras imagens do supertelescópio Nancy Grace Roman; veja registros do espaço",
+   "channel": "g1",
+   "published": "2026-12-08",
+   "seconds": 222,
+   "views": 2427793,
+   "views_per_day": 220708,
+   "engagement": 0.0063,
+   "acceleration": -0.078,
+   "format": "other",
+   "hook": "other",
+   "theme": "telescope",
+   "emoji": false
+  },
+  {
+   "id": "kLsDD3MvOWY",
+   "title": "How fast does Jupiter spin? 🪐 #space #facts #astronomy",
+   "channel": "voidverse",
+   "published": "2026-12-05",
+   "seconds": 12,
+   "views": 2935555,
+   "views_per_day": 195703,
+   "engagement": 0.0002,
+   "acceleration": -0.065,
+   "format": "audience_question",
+   "hook": "question",
+   "theme": "jupiter",
+   "emoji": true
+  },
+  {
+   "id": "mfA_MOM94RU",
+   "title": "NASA Accidentally Built the Perfect Space Telescope",
+   "channel": "Hank Green",
+   "published": "2026-12-09",
+   "seconds": 2228,
+   "views": 1728497,
+   "views_per_day": 172849,
+   "engagement": 0.0141,
+   "acceleration": -0.09,
+   "format": "other",
+   "hook": "other",
+   "theme": "telescope",
+   "emoji": false
+  },
+  {
+   "id": "JfaZPzYHD7c",
+   "title": "Astronomical events in December 2026😲 #shorts #astronomicalevents #space #helpyn",
+   "channel": "Helpyn Facts'",
+   "published": "2026-11-30",
+   "seconds": 60,
+   "views": 2905929,
+   "views_per_day": 145296,
+   "engagement": 0.0001,
+   "acceleration": null,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "other",
+   "emoji": true
+  },
+  {
+   "id": "hadbTV6p5ik",
+   "title": "NASA Reveals First Images from The Nancy Grace Roman Space Telescope",
+   "channel": "The Space Race",
+   "published": "2026-12-08",
+   "seconds": 613,
+   "views": 1550038,
+   "views_per_day": 140912,
+   "engagement": 0.0078,
+   "acceleration": -0.082,
+   "format": "news_angle",
+   "hook": "other",
+   "theme": "telescope",
+   "emoji": false
+  },
+  {
+   "id": "SKQ93KhDoR8",
+   "title": "2026 Christmas Eve Supermoon: The Midnight Viewing Trap Explained",
+   "channel": "Cosmic Cartography",
+   "published": "2026-12-06",
+   "seconds": 138,
+   "views": 1757631,
+   "views_per_day": 135202,
+   "engagement": 0.0605,
+   "acceleration": -0.025,
+   "format": "sky_tonight",
+   "hook": "extreme_number",
+   "theme": "other",
+   "emoji": false
+  },
+  {
+   "id": "-NjQvGglc24",
+   "title": "Solar System's Biggest Lie!💀☝",
+   "channel": "Astrryy",
+   "published": "2026-12-12",
+   "seconds": 33,
+   "views": 900024,
+   "views_per_day": 128574,
+   "engagement": 0.0019,
+   "acceleration": -0.142,
+   "format": "scale_zoom",
+   "hook": "paradox",
+   "theme": "solar_system",
+   "emoji": true
+  },
+  {
+   "id": "qNZ0eAEoZLE",
+   "title": "When Monster Stars Swallow Our Entire Solar System 💥 #space #universe #solarballs.",
+   "channel": "THSC Prime",
+   "published": "2026-12-08",
+   "seconds": 105,
+   "views": 1364633,
+   "views_per_day": 113719,
+   "engagement": 0.0179,
+   "acceleration": -0.07,
+   "format": "other",
+   "hook": "other",
+   "theme": "galaxy",
+   "emoji": true
+  },
+  {
+   "id": "hwUJfRaEl88",
+   "title": "Geminid Meteor Shower 2026: When to Watch in India, and 2 Mistakes to Avoid",
+   "channel": "Bulb to Big Bang",
+   "published": "2026-12-11",
+   "seconds": 180,
+   "views": 1018115,
+   "views_per_day": 113123,
+   "engagement": 0.0292,
+   "acceleration": -0.11,
+   "format": "mission_glitch",
+   "hook": "extreme_number",
+   "theme": "small_bodies",
+   "emoji": false
+  },
+  {
+   "id": "vlTyXSrnneA",
+   "title": "How Earth Survives Deadly Solar Storms! ☀️🌌 #spacefacts #sun #earth #sciencefacts",
+   "channel": "Wonderwx",
+   "published": "2026-12-07",
+   "seconds": 16,
+   "views": 1463261,
+   "views_per_day": 112558,
+   "engagement": 0.0043,
+   "acceleration": -0.075,
+   "format": "mission_glitch",
+   "hook": "question",
+   "theme": "sun",
+   "emoji": true
+  },
+  {
+   "id": "QbQRLBK2YOk",
+   "title": "What If We Launched All Earth's Trash Into Space? 🚀🌍😳 #shorts #facts",
+   "channel": "The Lake facto",
+   "published": "2026-11-28",
+   "seconds": 39,
+   "views": 2422723,
+   "views_per_day": 110123,
+   "engagement": 0.0,
+   "acceleration": -0.041,
+   "format": "other",
+   "hook": "question",
+   "theme": "earth",
+   "emoji": true
+  },
+  {
+   "id": "rkwTnQvIz9Y",
+   "title": "The 2011 Jupiter Incident Is Fake. What Really Hit Jupiter Isn't #shorts #jupiterincident",
+   "channel": "Outer Meridian",
+   "published": "2026-12-02",
+   "seconds": 68,
+   "views": 1845900,
+   "views_per_day": 108582,
+   "engagement": 0.0086,
+   "acceleration": null,
+   "format": "myth_number",
+   "hook": "extreme_number",
+   "theme": "jupiter",
+   "emoji": false
+  },
+  {
+   "id": "YXbvCatmvIE",
+   "title": "6 Rare Space Events in December 2026! 😱🌌 #shorts #space #astronomy #voicekabi #december #fyp #viral",
+   "channel": "VOICEKABI",
+   "published": "2026-11-30",
+   "seconds": 37,
+   "views": 1799138,
+   "views_per_day": 94691,
+   "engagement": 0.0283,
+   "acceleration": null,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "other",
+   "emoji": true
+  }
+ ],
+ "formats": {
+  "scale_zoom": {
+   "score": 6.29,
+   "videos": 3,
+   "accelerating": false,
+   "engagement": 0.0029,
+   "ours_7d": 2,
+   "examples": [
+    "Russia vs Pluto Size, Then the Moon and Mars 🎨",
+    "The Dinosaur-Killing Asteroid Looks Tiny Here 💀 | Size Comparison"
+   ]
+  },
+  "other": {
+   "score": 5.62,
+   "videos": 12,
+   "accelerating": false,
+   "engagement": 0.016,
+   "ours_7d": 4,
+   "examples": [
+    "The Moon Will Break 3 Records This Christmas Eve! 🌕🎄",
+    "NAZA | Watch the official documentary"
+   ]
+  },
+  "mission_glitch": {
+   "score": 3.98,
+   "videos": 3,
+   "accelerating": false,
+   "engagement": 0.0135,
+   "ours_7d": 1,
+   "examples": [
+    "NASA's Voyager Broke Out Of Our Solar System's Shield. This Is What It Found",
+    "Geminid Meteor Shower 2026: When to Watch in India, and 2 Mistakes to Avoid"
+   ]
+  },
+  "news_angle": {
+   "score": 2.94,
+   "videos": 2,
+   "accelerating": false,
+   "engagement": 0.0095,
+   "ours_7d": 1,
+   "examples": [
+    "Jaw-Dropping First Images From NASA's Roman Space Telescope",
+    "NASA Reveals First Images from The Nancy Grace Roman Space Telescope"
+   ]
+  },
+  "sky_tonight": {
+   "score": 2.12,
+   "videos": 2,
+   "accelerating": false,
+   "engagement": 0.0304,
+   "ours_7d": 1,
+   "examples": [
+    "Meteor Shower India: Everyone Says 13 December, But the Peak Is 14",
+    "2026 Christmas Eve Supermoon: The Midnight Viewing Trap Explained"
+   ]
+  },
+  "quiz_guess": {
+   "score": 1.79,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.004,
+   "ours_7d": 0,
+   "examples": [
+    "Columbia's Crew Filmed Their Last Minutes. What Did the Tape Show?"
+   ]
+  },
+  "audience_question": {
+   "score": 0.89,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0002,
+   "ours_7d": 0,
+   "examples": [
+    "How fast does Jupiter spin? 🪐 #space #facts #astronomy"
+   ]
+  },
+  "myth_number": {
+   "score": 0.49,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0086,
+   "ours_7d": 1,
+   "examples": [
+    "The 2011 Jupiter Incident Is Fake. What Really Hit Jupiter Isn't #shorts #jupiterincident"
+   ]
+  }
+ },
+ "hooks": {
+  "other": {
+   "score": 11.36,
+   "videos": 7,
+   "accelerating": false,
+   "engagement": 0.0129,
+   "ours_7d": null,
+   "examples": [
+    "NAZA | Watch the official documentary",
+    "NASA's Voyager Broke Out Of Our Solar System's Shield. This Is What It Found"
+   ]
+  },
+  "extreme_number": {
+   "score": 8.79,
+   "videos": 8,
+   "accelerating": false,
+   "engagement": 0.0239,
+   "ours_7d": null,
+   "examples": [
+    "The Moon Will Break 3 Records This Christmas Eve! 🌕🎄",
+    "NASA Again Did the IMPOSSIBLE! 1 Light Day in Space By Humans! Astronauts HAPPY! #shorts"
+   ]
+  },
+  "comparison": {
+   "score": 8.41,
+   "videos": 2,
+   "accelerating": false,
+   "engagement": 0.0034,
+   "ours_7d": null,
+   "examples": [
+    "Russia vs Pluto Size, Then the Moon and Mars 🎨",
+    "The Dinosaur-Killing Asteroid Looks Tiny Here 💀 | Size Comparison"
+   ]
+  },
+  "question": {
+   "score": 6.95,
+   "videos": 6,
+   "accelerating": false,
+   "engagement": 0.007,
+   "ours_7d": null,
+   "examples": [
+    "Is this the world's toughest animal? 🐻 #waterbear #superpower #shorts",
+    "Columbia's Crew Filmed Their Last Minutes. What Did the Tape Show?"
+   ]
+  },
+  "paradox": {
+   "score": 2.09,
+   "videos": 2,
+   "accelerating": false,
+   "engagement": 0.0011,
+   "ours_7d": null,
+   "examples": [
+    "Meteor Shower India: Everyone Says 13 December, But the Peak Is 14",
+    "Solar System's Biggest Lie!💀☝"
+   ]
+  }
+ },
+ "themes": {
+  "moon": {
+   "score": 10.73,
+   "videos": 2,
+   "accelerating": false,
+   "engagement": 0.0036,
+   "ours_7d": null,
+   "examples": [
+    "Russia vs Pluto Size, Then the Moon and Mars 🎨",
+    "The Moon Will Break 3 Records This Christmas Eve! 🌕🎄"
+   ]
+  },
+  "other": {
+   "score": 8.67,
+   "videos": 6,
+   "accelerating": false,
+   "engagement": 0.025,
+   "ours_7d": null,
+   "examples": [
+    "NAZA | Watch the official documentary",
+    "Is this the world's toughest animal? 🐻 #waterbear #superpower #shorts"
+   ]
+  },
+  "telescope": {
+   "score": 7.25,
+   "videos": 6,
+   "accelerating": false,
+   "engagement": 0.0126,
+   "ours_7d": null,
+   "examples": [
+    "Jaw-Dropping First Images From NASA's Roman Space Telescope",
+    "NASA Needs 500,000 4K TVs For 1 Image! NASA's Roman Telescope Image #shorts"
+   ]
+  },
+  "solar_system": {
+   "score": 3.54,
+   "videos": 2,
+   "accelerating": false,
+   "engagement": 0.0044,
+   "ours_7d": null,
+   "examples": [
+    "NASA's Voyager Broke Out Of Our Solar System's Shield. This Is What It Found",
+    "Solar System's Biggest Lie!💀☝"
+   ]
+  },
+  "small_bodies": {
+   "score": 3.1,
+   "videos": 3,
+   "accelerating": false,
+   "engagement": 0.0098,
+   "ours_7d": null,
+   "examples": [
+    "Meteor Shower India: Everyone Says 13 December, But the Peak Is 14",
+    "The Dinosaur-Killing Asteroid Looks Tiny Here 💀 | Size Comparison"
+   ]
+  },
+  "light_speed": {
+   "score": 1.41,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0311,
+   "ours_7d": null,
+   "examples": [
+    "NASA Again Did the IMPOSSIBLE! 1 Light Day in Space By Humans! Astronauts HAPPY! #shorts"
+   ]
+  },
+  "jupiter": {
+   "score": 1.38,
+   "videos": 2,
+   "accelerating": false,
+   "engagement": 0.0044,
+   "ours_7d": null,
+   "examples": [
+    "How fast does Jupiter spin? 🪐 #space #facts #astronomy",
+    "The 2011 Jupiter Incident Is Fake. What Really Hit Jupiter Isn't #shorts #jupiterincident"
+   ]
+  },
+  "galaxy": {
+   "score": 0.52,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0179,
+   "ours_7d": null,
+   "examples": [
+    "When Monster Stars Swallow Our Entire Solar System 💥 #space #universe #solarballs."
+   ]
+  },
+  "sun": {
+   "score": 0.51,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0043,
+   "ours_7d": null,
+   "examples": [
+    "How Earth Survives Deadly Solar Storms! ☀️🌌 #spacefacts #sun #earth #sciencefacts"
+   ]
+  },
+  "earth": {
+   "score": 0.5,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0,
+   "ours_7d": null,
+   "examples": [
+    "What If We Launched All Earth's Trash Into Space? 🚀🌍😳 #shorts #facts"
+   ]
+  }
+ },
+ "short_share": 0.72,
+ "audience_questions": [
+  "Why are you using the Mercator projection?",
+  "Is that a plan for a future territory division or sth?",
+  "What covers the earth?",
+  "No continents can cover other planets except pluto. Here's why, if the earth is smaller than outer planets how can the land of earth cover them up?",
+  "Both the Americas rn: wtf?",
+  "Am I the only one that observed the northern hemisphere showing Australia upside down?",
+  "OMG SO A FULL MOON ON MY BIRTHDAY??",
+  "When can we see a blue moon?",
+  "What is that noise in the background?",
+  "Hmm, just a coincidence it being on Christmas Eve?"
+ ],
+ "instagram_median_likes": {
+  "IMAGE": 21222,
+  "CAROUSEL_ALBUM": 13867
+ },
+ "median_views_per_day": 220708,
+ "niche": "cosmos",
+ "date": "2026-12-20",
+ "source": "2026-W51.json",
+ "sky": [
+  {
+   "date": "2026-12-21",
+   "name": "December solstice",
+   "hint": "the December solstice of 21 December 2026: why it happens and what changes in the sky",
+   "computed": true,
+   "in_days": 1
+  },
+  {
+   "date": "2026-12-22",
+   "name": "Ursids peak",
+   "hint": "the Ursids meteor shower peak around 22 December 2026, debris of Comet Tuttle: when and where to look and how many to expect",
+   "computed": true,
+   "in_days": 2
+  },
+  {
+   "date": "2026-12-24",
+   "name": "Full Moon (supermoon)",
+   "hint": "the full Moon of 24 December 2026, a supermoon: how much closer and bigger it really is",
+   "computed": true,
+   "in_days": 4
+  },
+  {
+   "date": "2026-12-27",
+   "name": "Moon near Jupiter",
+   "hint": "the Moon passing close to Jupiter around 27 December 2026: how to use the Moon to find the planet with your own eyes, and Jupiter's real numbers",
+   "computed": true,
+   "in_days": 7
+  }
+ ]
+}

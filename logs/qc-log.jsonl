@@ -174,3 +174,8 @@
 {"stage": "build", "p": "threads", "ref": "th-quiz-1221-density-min", "ok": true, "score": 78, "errors": []}
 {"stage": "build", "p": "threads", "ref": "th-a1221-ngc-1365-galaxy", "ok": true, "score": 82, "errors": []}
 {"stage": "build", "p": "threads", "ref": "th-news-1221-nasa-hubble-data", "ok": true, "score": 57, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-news-1222-nasa-learned-how", "ok": true, "score": 65, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-news-1222-spacex-super-heavy", "ok": true, "score": 76, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-news-1222-nasa-looks-ahead", "ok": true, "score": 58, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-quiz-1222-mass-max", "ok": true, "score": 78, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-c1222-261217-clip-f", "ok": true, "score": 73, "errors": []}

@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-20",
- "items": 62,
- "posts": 165,
+ "updated": "2026-12-21",
+ "items": 64,
+ "posts": 166,
  "channels": {
   "youtube:short": {
    "posts": 55,
-   "median_views": 130
+   "median_views": 133
   },
   "youtube:long": {
-   "posts": 4,
-   "median_views": 17.5
+   "posts": 5,
+   "median_views": 13
   },
   "instagram:reel": {
    "posts": 30,
-   "median_views": 119.5
+   "median_views": 118.0
   },
   "facebook:reel": {
    "posts": 42,
@@ -26,8 +26,26 @@
  },
  "top": [
   {
+   "title": "Is the Moon really 14 percent bigger?",
+   "score": 5.188,
+   "views": 696,
+   "channels": {
+    "youtube": 5.19
+   },
+   "themes": [
+    "Scala e dimensioni",
+    "Pianeti e lune"
+   ],
+   "themes_en": [
+    "scale and size comparisons",
+    "planets and moons"
+   ],
+   "published": "2026-12-20",
+   "hour": 16
+  },
+  {
    "title": "Curiosity Explores Mars for 5,091 Days",
-   "score": 3.557,
+   "score": 3.559,
    "views": 863,
    "channels": {
     "youtube": 3.56
@@ -44,27 +62,11 @@
    "hour": 15
   },
   {
-   "title": "Pleiades light is 445 years old",
-   "score": 2.987,
-   "views": 607,
-   "channels": {
-    "youtube": 2.99
-   },
-   "themes": [
-    "Luce, distanze e anni luce"
-   ],
-   "themes_en": [
-    "light, distances and light-years"
-   ],
-   "published": "2026-12-02",
-   "hour": 21
-  },
-  {
    "title": "The Sun will swell 200 times wider",
-   "score": 2.927,
+   "score": 3.182,
    "views": 253,
    "channels": {
-    "youtube": 1.39,
+    "youtube": 1.77,
     "threads": 6.0
    },
    "themes": [
@@ -77,8 +79,24 @@
    "hour": 16
   },
   {
+   "title": "Pleiades light is 445 years old",
+   "score": 2.936,
+   "views": 607,
+   "channels": {
+    "youtube": 2.94
+   },
+   "themes": [
+    "Luce, distanze e anni luce"
+   ],
+   "themes_en": [
+    "light, distances and light-years"
+   ],
+   "published": "2026-12-02",
+   "hour": 21
+  },
+  {
    "title": "Apollo 17 Returned 110 Kilograms of Moon Rocks",
-   "score": 2.8,
+   "score": 2.801,
    "views": 985,
    "channels": {
     "youtube": 3.5,
@@ -95,10 +113,10 @@
   },
   {
    "title": "Two Supermassive Black Holes Orbit 570 Light-Years Apart Full video on YouTub",
-   "score": 2.443,
+   "score": 2.476,
    "views": 239,
    "channels": {
-    "instagram": 2.44
+    "instagram": 2.48
    },
    "themes": [
     "Luce, distanze e anni luce",
@@ -110,28 +128,25 @@
    ],
    "published": "2026-12-12",
    "hour": 20
-  },
-  {
-   "title": "How a 12,800-Pound Spacecraft Flew 550 Miles Over Mars",
-   "score": 2.405,
-   "views": 74,
-   "channels": {
-    "youtube": 3.26,
-    "threads": 0.7
-   },
-   "themes": [
-    "Record e missioni",
-    "Pianeti e lune"
-   ],
-   "themes_en": [
-    "records and missions",
-    "planets and moons"
-   ],
-   "published": "2026-11-30",
-   "hour": 21
   }
  ],
  "bottom": [
+  {
+   "title": "This Star Holds 1 Millionth of the Sun's Iron (ESO data) DESI 1917 has one-millionth of t",
+   "score": 0.1,
+   "views": 1,
+   "channels": {
+    "threads": 0.1
+   },
+   "themes": [
+    "Galassie, nebulose, stelle"
+   ],
+   "themes_en": [
+    "galaxies, nebulae, stars"
+   ],
+   "published": "2026-12-20",
+   "hour": null
+  },
   {
    "title": "A Metal Can Tracked 354 Days of the Sun One metal can tracked 354 days of sun",
    "score": 0.1,
@@ -146,10 +161,10 @@
   },
   {
    "title": "A Rover Captures 88 Images of Ancient Mars",
-   "score": 0.44,
+   "score": 0.445,
    "views": 16,
    "channels": {
-    "instagram": 0.44
+    "instagram": 0.45
    },
    "themes": [
     "Record e missioni",
@@ -164,7 +179,7 @@
   },
   {
    "title": "This Space Image Holds More Than 10 Billion Pixels (ESA data)",
-   "score": 0.458,
+   "score": 0.463,
    "views": 25,
    "channels": {
     "threads": 0.8,
@@ -174,190 +189,190 @@
    "themes_en": [],
    "published": "2026-12-15",
    "hour": 21
-  },
-  {
-   "title": "5 Things You Can See Tonight Without a Telescope",
-   "score": 0.527,
-   "views": 8,
-   "channels": {
-    "youtube": 0.53
-   },
-   "themes": [
-    "Telescopi"
-   ],
-   "themes_en": [
-    "telescopes"
-   ],
-   "published": "2026-11-22",
-   "hour": 16
   }
  ],
  "features": {
   "theme": {
-   "light_distance": {
-    "mean": 1.521,
-    "n": 8,
-    "lift": 0.189
-   },
    "scale_size": {
-    "mean": 1.331,
-    "n": 5,
-    "lift": 0.013
+    "mean": 1.844,
+    "n": 6,
+    "lift": 0.428
    },
-   "records_missions": {
-    "mean": 1.322,
-    "n": 17,
-    "lift": 0.006
+   "light_distance": {
+    "mean": 1.472,
+    "n": 7,
+    "lift": 0.099
    },
    "planets": {
-    "mean": 1.28,
-    "n": 26,
-    "lift": -0.047
+    "mean": 1.407,
+    "n": 27,
+    "lift": 0.066
    },
-   "deep_sky": {
-    "mean": 1.275,
-    "n": 9,
-    "lift": -0.037
+   "records_missions": {
+    "mean": 1.336,
+    "n": 17,
+    "lift": -0.021
    },
    "news": {
-    "mean": 1.202,
+    "mean": 1.197,
     "n": 3,
-    "lift": -0.093
+    "lift": -0.126
+   },
+   "deep_sky": {
+    "mean": 1.182,
+    "n": 10,
+    "lift": -0.153
    },
    "explainer": {
-    "mean": 1.052,
+    "mean": 1.086,
     "n": 6,
-    "lift": -0.222
+    "lift": -0.221
    },
    "extremes": {
-    "mean": 0.867,
+    "mean": 0.879,
     "n": 1,
-    "lift": -0.352
+    "lift": -0.363
    },
    "telescopes": {
-    "mean": 0.788,
+    "mean": 0.813,
     "n": 4,
-    "lift": -0.424
+    "lift": -0.423
    }
   },
   "format": {
-   "survive_x": {
-    "mean": 1.643,
-    "n": 3,
-    "lift": 0.275
-   },
    "scale_zoom": {
-    "mean": 1.351,
+    "mean": 1.687,
     "n": 9,
-    "lift": 0.032
+    "lift": 0.305
+   },
+   "survive_x": {
+    "mean": 1.64,
+    "n": 3,
+    "lift": 0.229
    },
    "audience_question": {
-    "mean": 1.29,
-    "n": 6,
-    "lift": -0.023
+    "mean": 1.303,
+    "n": 7,
+    "lift": -0.046
    },
    "sky_tonight": {
-    "mean": 1.052,
+    "mean": 1.082,
     "n": 4,
-    "lift": -0.217
+    "lift": -0.218
    },
    "news_angle": {
-    "mean": 0.908,
+    "mean": 0.968,
     "n": 4,
-    "lift": -0.331
+    "lift": -0.306
    },
    "myth_number": {
-    "mean": 0.88,
+    "mean": 0.882,
     "n": 1,
-    "lift": -0.341
+    "lift": -0.361
    },
    "mission_glitch": {
-    "mean": 0.832,
+    "mean": 0.834,
     "n": 4,
-    "lift": -0.39
+    "lift": -0.407
    }
   },
   "hook": {
    "extreme_number": {
-    "mean": 1.394,
-    "n": 38,
-    "lift": 0.165
+    "mean": 1.459,
+    "n": 40,
+    "lift": 0.223
    },
    "comparison": {
     "mean": 1.194,
     "n": 3,
-    "lift": -0.099
+    "lift": -0.129
    },
    "you": {
-    "mean": 1.079,
+    "mean": 1.082,
     "n": 2,
-    "lift": -0.189
+    "lift": -0.213
    },
    "question": {
-    "mean": 1.05,
+    "mean": 1.043,
     "n": 8,
-    "lift": -0.229
+    "lift": -0.261
    },
    "paradox": {
-    "mean": 0.75,
+    "mean": 0.752,
     "n": 3,
-    "lift": -0.45
+    "lift": -0.465
    }
   },
   "hour": {
-   "20": {
-    "mean": 1.453,
-    "n": 13,
-    "lift": 0.139
-   },
    "16": {
-    "mean": 1.416,
-    "n": 4,
-    "lift": 0.084
+    "mean": 2.072,
+    "n": 5,
+    "lift": 0.625
    },
-   "21": {
-    "mean": 1.269,
-    "n": 24,
-    "lift": -0.057
+   "20": {
+    "mean": 1.47,
+    "n": 12,
+    "lift": 0.107
    },
    "15": {
-    "mean": 1.249,
+    "mean": 1.241,
     "n": 16,
-    "lift": -0.068
+    "lift": -0.113
+   },
+   "21": {
+    "mean": 1.225,
+    "n": 26,
+    "lift": -0.155
    },
    "22": {
-    "mean": 1.141,
+    "mean": 1.139,
     "n": 2,
-    "lift": -0.14
+    "lift": -0.169
    }
   },
   "short_headline": {
    "yes": {
-    "mean": 1.371,
-    "n": 34,
-    "lift": 0.098
+    "mean": 1.478,
+    "n": 35,
+    "lift": 0.219
    },
    "no": {
-    "mean": 1.249,
-    "n": 28,
-    "lift": -0.089
+    "mean": 1.213,
+    "n": 29,
+    "lift": -0.179
    }
   }
  },
  "rules": [
   {
+   "dim": "hour",
+   "value": "16",
+   "label": "ore 16",
+   "lift": 0.625,
+   "n": 5,
+   "do": true
+  },
+  {
    "dim": "hook",
    "value": "paradox",
    "label": "Paradosso",
-   "lift": -0.45,
+   "lift": -0.465,
    "n": 3,
    "do": false
   },
   {
    "dim": "theme",
+   "value": "scale_size",
+   "label": "Scala e dimensioni",
+   "lift": 0.428,
+   "n": 6,
+   "do": true
+  },
+  {
+   "dim": "theme",
    "value": "telescopes",
    "label": "Telescopi",
-   "lift": -0.424,
+   "lift": -0.423,
    "n": 4,
    "do": false
   },
@@ -365,7 +380,7 @@
    "dim": "format",
    "value": "mission_glitch",
    "label": "Missione + intoppo concreto",
-   "lift": -0.39,
+   "lift": -0.407,
    "n": 4,
    "do": false
   },
@@ -373,74 +388,99 @@
    "dim": "format",
    "value": "news_angle",
    "label": "Notizia con un numero forte",
-   "lift": -0.331,
+   "lift": -0.306,
    "n": 4,
    "do": false
   },
   {
    "dim": "format",
-   "value": "survive_x",
-   "label": "Cosa ti succederebbe su X",
-   "lift": 0.275,
-   "n": 3,
+   "value": "scale_zoom",
+   "label": "Confronto di scala",
+   "lift": 0.305,
+   "n": 9,
    "do": true
   },
   {
    "dim": "hook",
    "value": "question",
    "label": "Domanda",
-   "lift": -0.229,
+   "lift": -0.261,
    "n": 8,
    "do": false
+  },
+  {
+   "dim": "format",
+   "value": "survive_x",
+   "label": "Cosa ti succederebbe su X",
+   "lift": 0.229,
+   "n": 3,
+   "do": true
+  },
+  {
+   "dim": "hook",
+   "value": "extreme_number",
+   "label": "Numero estremo",
+   "lift": 0.223,
+   "n": 40,
+   "do": true
   },
   {
    "dim": "theme",
    "value": "explainer",
    "label": "Spiegone di un concetto",
-   "lift": -0.222,
+   "lift": -0.221,
    "n": 6,
    "do": false
+  },
+  {
+   "dim": "short_headline",
+   "value": "yes",
+   "label": "headline di 40 caratteri o meno",
+   "lift": 0.219,
+   "n": 35,
+   "do": true
   },
   {
    "dim": "format",
    "value": "sky_tonight",
    "label": "Cielo stasera",
-   "lift": -0.217,
+   "lift": -0.218,
    "n": 4,
    "do": false
   }
  ],
  "prefer": [
-  "Luce, distanze e anni luce",
   "Scala e dimensioni",
-  "Record e missioni",
+  "Luce, distanze e anni luce",
   "Pianeti e lune",
-  "Galassie, nebulose, stelle",
-  "Notizia del giorno"
+  "Record e missioni",
+  "Notizia del giorno",
+  "Galassie, nebulose, stelle"
  ],
  "avoid": [
   "Telescopi"
  ],
  "prefer_en": [
-  "light, distances and light-years",
   "scale and size comparisons",
-  "records and missions",
+  "light, distances and light-years",
   "planets and moons",
-  "galaxies, nebulae, stars",
-  "news of the day"
+  "records and missions",
+  "news of the day",
+  "galaxies, nebulae, stars"
  ],
  "avoid_en": [
   "telescopes"
  ],
  "next_long": {
-  "from": "From 20 to 120 meteors per hour",
-  "score": 1.811,
+  "from": "Is the Moon really 14 percent bigger?",
+  "score": 5.188,
   "channels": {
-   "youtube": 3.4,
-   "threads": 0.3,
-   "instagram": 0.98
+   "youtube": 5.19
   },
-  "themes": [],
-  "hint": "Our clip 'From 20 to 120 meteors per hour' was a hit (1.811x our median across channels: youtube 3.4x, threads 0.3x, instagram 0.98x). Make the next long video in the same vein (same angle): a question with a surprising, measurable answer, explained step by step with animated numbers, built so every chapter works as a 30-50 s clip on its own. New topic and NEW measured numbers, never the same facts."
+  "themes": [
+   "scale_size",
+   "planets"
+  ],
+  "hint": "Our clip 'Is the Moon really 14 percent bigger?' was a hit (5.188x our median across channels: youtube 5.19x). Make the next long video in the same vein (scale and size comparisons, planets and moons): a question with a surprising, measurable answer, explained step by step with animated numbers, built so every chapter works as a 30-50 s clip on its own. New topic and NEW measured numbers, never the same facts."
  }
 }

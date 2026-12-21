@@ -1,0 +1,803 @@
+{
+ "date": "2026-12-21",
+ "made_at": "2026-12-21T14:41+00:00",
+ "hours": 48,
+ "sources": {
+  "news": 359,
+  "hn": 0,
+  "wiki": 21,
+  "trends": 18,
+  "agency": 20
+ },
+ "skipped": {
+  "reddit": "RuntimeError: no subreddit readable"
+ },
+ "stories": [
+  {
+   "title": "Don't miss the Ursid meteor shower peak overnight on Dec. 21-22! Here's what to expect",
+   "heat": 28.6,
+   "sky": true,
+   "primary": null,
+   "outlets": 22,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "21",
+    "22",
+    "capture",
+    "expect",
+    "iphone",
+    "light",
+    "meteor",
+    "miss",
+    "overnight",
+    "peak",
+    "shower",
+    "skie",
+    "tonight",
+    "ursid"
+   ],
+   "newest": "2026-12-21T14:30+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaG1ic01HZE9rc3pjQ3p1WnZTTVV3eGk0UmpHUGNkV3RmNk5BbVFFNllmdjdjaUVYS2F5QUtvOHQ0QkhLajZ4WURobG5VUVgtY1YxcnBET21Oa0Qwd1ZaUXozSXk2TkozdFlmLTBpNWx4WkZ0M3FyVUIwN0pHVFF3aWdobzVLN3FyeDhRMmpMS0NBYm15OVJKVFIwa1MzOHBabGRfcHJMT1Q0SkR5a3lzNmpKNXJQTzAzYXZPNHJJMVFFRkZHdDZZckN3?oc=5",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRnZYeUFoSHpzSkNuYkpfLWt0TVJ3THJFcjdpdncwZ1RCVlVLeTAxVG53eFpLdFdhY2REdEJtOWZZVHo4VGotbldDMk81alRTUXJGYm1uU0hTLTBlbXgwNjg2OVpEYVhlUE5yQmt6U3dhRTdqeGdjMkRpbHByTUdKQlMydWdHV2Z2NHR4bmg0dlZMLUQ4VXNzQ2liLUMwZTh0?oc=5",
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZF9JMkJHaExJQWh4Qm50bGVKd0hJbVBlQ2N5TndWNllrdzBLU3NXem84b3NDRjh4RDNvX0poVUdlSkF3ZGp3UFhUOHRGbnNqM081MHlqOUk1YXdxMl9zdHA1YXVTaE04NVNpcS1rTVQzeUpJdDEzdnNRNVJYNXg4bzFub3hvMUpxQXc5M1c2UUtfdWZ6MDdiUjk1cUlFT3hIMUMwSmhyN0hWc1hCMWFBSVNaTV9CMUE3MUs2RkV5dHo2aHVmWldyUTZIbTdXM0N3Ync?oc=5",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNFgwX2gxQjU5ZDVIYmVwOG9wLU1yQmNjUGd0UTVRX2tTWkRtUTIzM3B3MFg0a21iLTE2WEN0RFBKRjEwV1JTLUxQQ1FVQ0JYYTRGb1NpRVNBVlhaSkU1ejRqb2ZjdFdXQ3k5bnpCUmxUMWdmX29BazJ2Vzl6XzVadl9rdmRBUGtZVkVoUlJacXphVW1DTVFOQ19UNVlGdzhmY2QwMmRWS3c2QQ?oc=5"
+   ]
+  },
+  {
+   "title": "Ursids 2026: How to see Christmas 'shooting stars' on the longest night of the year",
+   "heat": 22.1,
+   "sky": true,
+   "primary": null,
+   "outlets": 17,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "2026",
+    "best",
+    "catch",
+    "christma",
+    "last",
+    "location",
+    "longest",
+    "meteor",
+    "night",
+    "shooting",
+    "show",
+    "shower",
+    "star",
+    "state"
+   ],
+   "newest": "2026-12-21T14:32+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNejNjZ3MwUzRyc1lsbGdGcXhVbnBXNkpmNWY2c29Ub3YtSzlRZnJCYlp5TkoyWUVkN2g2RmxDQ3cxM2RiOGdRdzFXQjZpcTJneElyaUNkY3pyaHdwWEZOaEt6UDBITEF4NDJkcHdNLVMwdUdxbzkxaWJYZzlLWU5wUGYwMVBJUDllOVlWUVlMM0RncGJadndCX0IyZ3hzb2RST25IdFlzVGhmd2JITGZtaW1ubmhYUTVGSHd5eC1iU1NfRTUwdk4xMmROWXRWd1lfSW1qRzY2VHAxZw?oc=5",
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03MkpRQ1lRc0MtTGVmMTVrQ3pXMlczemhIQVcxbGxyaEUzaUEtMVdicEhVWm44S0xFaEhEWVZ5aVpURlEzR1NBaW5lX09SMEF2YnRwNkRyRHctcVhDMXBF?oc=5",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWjhxUHF1b1VDbnI3ZTlPdWVwRjNLWU5zZHVtQ29JX3VMamZYV0hISGdvYWJNYkZVQVdmOGdXV21KYUl4b3RITVZTRHBpZ3BQbVdWUVpaYjlPb19hZVVoaE5NWjlaVHpIbFQ3d3kweVNHekRxOW9pejd5a3R4ZkVteVY0QlYzR3FWUWFkb2l6T05ucUwtR3BfaHdn?oc=5",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObEdkejlCc2JNNnliR2JQd2hxMW53b2xfNGRaNzU5SDNoY3FfSmQzbG83Mi1EbV9oNi1EXzh1NUNFSzhJeUxON1ZzLXFwOGlPRjgySk1sN2dhUnQ2ajVWRjVNUFRhM2xNdi11aVk4Z2NoamFIWGp1VlJwelo3M251YVB4Q0tCdmdPa1k2dlBGY2k0cWRpOFo5UmhXTE9EY0M5QWZ1S2F2QVRVN1BqNTA2QUlFSVVIS1FiZTFydkpXRDcyU0U?oc=5"
+   ]
+  },
+  {
+   "title": "Evidence stacks up: Webb details some of first stars to form",
+   "heat": 13.0,
+   "sky": false,
+   "primary": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+   "outlets": 12,
+   "signals": [
+    "agency",
+    "news"
+   ],
+   "keywords": [
+    "10",
+    "200,000",
+    "300",
+    "away",
+    "blue",
+    "brightly",
+    "capture",
+    "captured",
+    "cavity",
+    "cluster",
+    "courtesy",
+    "dark",
+    "description",
+    "dust"
+   ],
+   "newest": "2026-12-21T12:00+00:00",
+   "links": [
+    "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYUU0c1UtaHNhNDMtbTIyV3NaOTR1ZnRRNHRQNjM4b0M1UWNGUFJ5M1haV0ZkSjdwNDNkUjdWVERjLXVyNkVzdUo2eHNfT0dFdzNmd05mZkRTOE5Pb1ZHTi1XSTZzbXpYNjY1Z3RCa0w1SDQyOTRBQVQ4bkFUbFhtd3dmNjZXZ0xXckpUd0VQS0JGdXJsek40N09odmQ?oc=5",
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTUhJcld0WWwwVk5CSVo0VEI5MmJFcEt5cm95WHdNbWpRY3g5bTI4Ym1qUk8wUXV2VFdmY1Q4blVtbnFXbVdIbFhWWVZ3ekJwc0xKM3RPR2RMdWxTQUswaGltMDR2S3RURFBFX1dqOE42NENIQWoxeUFUQkw2d3ZOcGdadjVEc0poOG9rMmRLOFFtY1lyU09vQ0FSaW5rREJYdk0yY2p4ZElPSUJJMFdsSQ?oc=5",
+    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMDY1STRMVkZ1dXlNeDktTi1XbTE2aXdIZ19UTkVzMnBOX2tfaHBzY1pTOFJRYlBLZ0VLVkF5Q3R6cENiMnFRUzEtLTBEQ2IwUUxjdkRldFZvM0xTQnVLdEJkXzNfb0pycTNENEVnNDNvdWthSXpuTEdob2lIWXZqb2FBcXM3NVVUQmRyTl83WUJrc0JzZ2FFMk5ncGRnZzI4aUZwZ0loMjllc1dYelllc2RFSy1rZXBubm5iUjczMmxEVEQ4VVhLRWJja0VFWFRmZzJhbA?oc=5"
+   ]
+  },
+  {
+   "title": "Quadrantids Deliver a Six-Hour Meteor Peak in January 2027",
+   "heat": 6.5,
+   "sky": true,
+   "primary": null,
+   "outlets": 5,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "2027",
+    "3",
+    "4",
+    "6",
+    "brief",
+    "bring",
+    "days",
+    "deliver",
+    "hour",
+    "january",
+    "last",
+    "meteor",
+    "most",
+    "night"
+   ],
+   "newest": "2026-12-21T08:20+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBsOVRXMy1hRWdaT3RERUQzMkk5NVZyZWVab0R1SnljcFJnVWVBSlRFN1R3cWtVbEdnQ29ncTJVcThnVGVmN1hNVHJydjV0dGVNbzJVVDhMVGtZSjl1QjdGdENxbzhBUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WdURTaXhHYks2b3pPcDJZSGh2M2tHbENQTG1uU3drOWNiVXNKUVlBSGJnZ3Bkam1ia3VLOFJIWXFtRnhBMEtGWjloZk1nckc4aDJOT1c0OWdBZVpXYm9LMVk5Qnk0RFJ2bXFFOFFR?oc=5",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOMGFJT19JYV9GUFd2YTZhcnZGV21laVFPRi1ubTJySmF5QWE4aUhBRDBaRE5Hczd2RnUxbEJVYmoxc2VvMElTZlN6cWF3RlloX1pObHVFNlhsSGZQeEJfNjN1UVJCcEI2aV9IMFRMSndGamM?oc=5",
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbHJGM0p3bTdoM2dRTEplQzFLOU9URUE2ZGdIeGdTYTFfaV9xdVNsZmUzV251ckZPY2R5NVhNLU9zWnRjWWpzUTh3eVpZdVcwSDY4NDBhRll2Nm5UMlJHZlFDU0VNQnFIQ3RVS2ZWWVhDSEtiLWN0M0RyM0xpaUNGeTliTDlKd1hwcGUzczFNUUw?oc=5"
+   ]
+  },
+  {
+   "title": "Starship Flight 16: Dec. 21 at Earliest, NASA Link Unproven",
+   "heat": 6.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 6,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "16",
+    "21",
+    "again",
+    "aims",
+    "catch",
+    "double",
+    "dual",
+    "earliest",
+    "flight",
+    "historic",
+    "launch",
+    "link",
+    "rocket",
+    "spacex"
+   ],
+   "newest": "2026-12-21T07:15+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxONlhiWm40c1hoQzdhMy1XQkxsYUZzQ1dRUXdDQWdBMkJwZmVQSmxTV0J6bXF2djg1eFFmQnVLaTV6RjR6Z0EzMDdMdXh4NjI0U1VkekNkdUNxTm9tYmx2VG5OYkhjNGdVLTFGZzN1T2JXWHhlUnNyb0NKc2ZMb1ZScVl6RXNDWTR3bXpWNHZnVkxVdFRxOUNXYldVdVFpTzA?oc=5",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdDRmT3p2ZmVwemhhMi03NV9YVEFzdUp6QWEtd3JhU21ub3Jyb2ZGLXhQbS1CLVZnZVRiaF9TVmNXaWdnQlVTUXlxLTY2M2NNcDlMZzZiU3BCa1dNR2tPdF9OLUxoUm12WUxzelQyZTZFal9wNlBWWnBfT0UyNnRsVlhteVJxRHdZQm1SSlprR2lmWUxQOVE3TXBRUUpsMVpFVWE2TlVtMNIBowFBVV95cUxOSkpYOGpISDJYX1YyOXFsd0Y4M1hRUU15ZW00dllpeEdMUmtkNWJuRUh6T3BEVVFTWE0ya0kxU3c2dzc4c0NRX2Fkd1ZqZVUxaXdBck5aZFRBTTNDQWJGOGZHMzVjdkQzNWE0WGJMZXNvSHdoNEwwNmVMbUNVV3hPM1M0eVFtU3RJSlJVdk9WT1c4QklIY3ktYUR3b29ac1V3d1Bn?oc=5",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWTJEYmJIUVppREQzSEl6YV80NENiU1A0YkNITzQxdkpJN1phM1loN3hIRVhJckJaY2dHTnVaSF9yT3AyQWxTMExkODZpNzlfRlRnSzYxNVlNVzROOW9tcVlINUU1QWRFdVpUS3J4MXB6bmRVQ3VyM0RiMnBpM0drVklKSm5tZERCblhxVjg1S3YtVmk3REFfTzI1UmxpSjZBbWZxNTFR?oc=5",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQT19pbExIWmw0YUJHQUplZ2V5VDNRajJpQmFuSm95ZjlBQTROeTNDcW9LX1NZcjVHXzg1b05QUmltYkotNHgwRzRLSDNXU00yVU84LXZMOG80SVZrLTZNSmhuWnlJczh2T3Q5NXYyS0N5SXJybWxIbW1nVUNSTEtjUFhybjJjS0IzWXNDcDVubWp1MGVjVU9ObmFEbHhXTGtnQ2hHZnBZV3ZJQ3fSAbABQVVfeXFMTS1DbjNBazFrTmIxU1lrVEcyUFFIN2l5YjFpOHlQMmhOU2dRbWY3RENBMmdicGViekRTZHpERjNRejRQR3h2MDN3emlRck9mZllnT1F6WE4zeDQ0SXR2UURTcndQUl9qOTFYWEdOZ2YxaFdGWk9mTHR0WTU5ZkhGMlFHVk0xT2Q3RnRTODN0M1hxR2VNM1VRd0IwQVF4bGozS2lsb1hNZWc3RjZNcjNpSTA?oc=5"
+   ]
+  },
+  {
+   "title": "Nasa astronaut captures Bangladesh's rivers shimmering like silver from space",
+   "heat": 5.2,
+   "sky": true,
+   "primary": null,
+   "outlets": 4,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "astronaut",
+    "bangladesh",
+    "bengal",
+    "captivate",
+    "capture",
+    "full",
+    "glowing",
+    "like",
+    "media",
+    "moon",
+    "moonlit",
+    "photograph",
+    "ribbon",
+    "river"
+   ],
+   "newest": "2026-12-21T12:44+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSko1Z25MVjA0NGpEMnBKYjMzb1NDbFFoRXBpRzJkTGZVcEFzNTY1VnFjdWhpdUdVczBqbzlDWDFlSEhSdkExREpCX2lxMy1hZkd3Q0VIX3lxeTRleW9SbVU2bXV4SVBLbGhSNDQxalRiNlNiZnZYRU4zSVdTbVNMYzZPTUxjVEZYQlc2bUlWeDdyUnNha21CcXhGVkZjNER4enRHLUFEYU5sOEtKb0E?oc=5",
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSUlWQ2xpenlBTkdrZ1dHZEFmME1IYjJkLXZtNk9ibWFYWmxZMk1JcEliUldKYXhyZ0tRaUlJYVVnLUl4bFRhVlJXUnRYNnU4RE13aFhmVl90a2F4WWVvSmRXeThWUm8wbWlBdFZ4a24zRk1LN3lyTmZHUWpHQzhkVW13aHFEUS1JS0NqMFlyaVBqZ2xKbjMxclV0T0tBT2VsQkp5NnA1Ymc1anNoTHJvUFBmWHdKSW9wakE?oc=5",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeWxwbmRSTl9mZ3lxakRhOGNTSHF6M1hGRjNkN0huNVhQaXNBeGRpc3prU1pjTTlnaTZHSTctcWd6azRGMmdTSklTaFZGTXVVcDFFSDd0WWpfOUFLZlNKVjVyV1dVQmlKdjRoa085Wm12SVp2S3pKUnNMSElyRWhPSW5ydzZKOTNoTHNhLVloNlZ6U0NNbHpHN1Voc0Q0MkgxYzI4UE9PbkRCUdIBugFBVV95cUxPRmhWR2JzREhxcmtxMlNoVE13Mk5SNFdTblI0UTRKMEQyRVdrVW1wNUxoYWN6VTNiMnNqRktpYkVBbzVyYXVKSm5SWTI3ajlJY3JoVldla0dDRWh5Vk13eWc5cG1QZDVVZFpPYUM3bUFKUWFRTkxTV3hPRTA1RER4c1RMWGozSzQ2Mms3VWUtY21ocmtremo5bWM1MmdZaUVpYlQwRXBPdVd2SXV5SlVIYXo3Vi1JSDVXbVE?oc=5",
+    "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOUS1hN3JCX2pWOVhaUDlSbm9qUUl1aS1MaDBUaDI2dVhPSzVueW52Vy1kdjNta3BnZFgyQTM5SnJFTG4yREc1dUxwNjVvSW52c3FwWXJCVVJuNlg0OVhuRUVpX3czYTY2aGdrN05fcUlSVjNqdnZHZU51Z0dYVk9ZLTNfMWxBRmxuTmRVbm11WUJXUFRaemFRazFyOGtKVnJWSFhEMG5xYWtORXZNMTdBbWlZSFRmRFdJVDFKUlo2T0F2MUNEbzFOUFFCVXlLWlFMMEVZOTV0Qlh1aS14YW5ocjNSMEJiWDc4anZtMk1B0gHzAUFVX3lxTE1wRUJYckhDYlRkd2ViNkU0Tmlic3g2MXNNcm9HcDRYaXVMYUFpdVJyZDBRU1k4c0dpQVRxTVpKMTRVVjRBWnFwOE0tcDlwMnFwVm41MXQzSGY0UV9URTRnZkRpNkY3R3JNVTJBcFoxVDNodDNYZ3BuZHN6cE53OWt3MU5wcjB5bmJYV2dfVjl2dmNLOGhFZ09lbEpaUVN6SVJteUlkLWU3Qzg4bFlEV0tYVWtKTW9PYmlkREoyS1hjLUc1bVRlNnpPVy1JWWJTaFVNMEhSODcwMEU4Z1loaTFia0h3eXBDQzQxOXNqUUJCbFVLSQ?oc=5"
+   ]
+  },
+  {
+   "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
+   "heat": 5.2,
+   "sky": true,
+   "primary": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
+   "outlets": 3,
+   "signals": [
+    "agency",
+    "news"
+   ],
+   "keywords": [
+    "2026",
+    "21",
+    "australia",
+    "confirmed",
+    "december",
+    "india",
+    "lunar",
+    "maia",
+    "matche",
+    "occultation",
+    "preview",
+    "start",
+    "time",
+    "tonight"
+   ],
+   "newest": "2026-12-21T12:49+00:00",
+   "links": [
+    "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rSmptVGx5VTk0VjFxam1RdlhGTWloVzlKZkZ2SHZkOW8wZk9zcFo1aFNsM0pvcEFINzB1a2NqajZwZVJTY0tqQklqNWR4Q2NQVkVZcjZaOXNoRjZKekFzMmkySkJwR09W?oc=5",
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTFBMSlU1VUNzSV94QWJ4dWQtbHlrYVhodENYdjVYalVzalBpT3ptUTFRRUJpS2pmajdrTWNHaHdtTFpBYkphYVRSTDNSMFFqSlR5VHRUQl83SzlmaUlrTkoyYTZRcDM4NURBY2t6S0NB?oc=5",
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUzZQenBpRmp5VUhUUTdZMVNtNG1sS1M3YmJFS3lHdFFHckc4eUNXZ2U1Zk5hMDlyOVlQbVFOYnI1Z2h4MTM2UDNoVWJrYnVweGRCRTlibTVPWjI4d29HUXp2M0tLX1JjeEtoZVRSS1YteFRteTNHZGZDU3pOUklDT2dfbjVhQk1xOVNKelFyeTVIV3hVR1QyY3Z4SzU3RjNsZERr?oc=5"
+   ]
+  },
+  {
+   "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
+   "heat": 5.2,
+   "sky": true,
+   "primary": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
+   "outlets": 3,
+   "signals": [
+    "agency",
+    "news"
+   ],
+   "keywords": [
+    "20",
+    "2026",
+    "82",
+    "almost",
+    "christma",
+    "december",
+    "full",
+    "gibbou",
+    "illuminated",
+    "look",
+    "moon",
+    "phase",
+    "tonight",
+    "waxing"
+   ],
+   "newest": "2026-12-20T19:28+00:00",
+   "links": [
+    "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
+    "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBYNXc0RkRnaTI1TU9KTHVSYzVjRjdheVVyQWNwRV9LVHZEeGdxNXhJN0dPNERfSGJfU0MySEs1Qm1sZk5HMHQ0OE1jc1h5VFE?oc=5",
+    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRzBiS3d6Rk9Ja2Z1SzlSaTJHeEYydGYyTTNwN0FwWEk0SWI4VW1GNHhkR3RwTmRYa0prcmFVY2lFY1RQeEw4UGlJZElyX0ZBOEdLVUpJN2NVSzdEb1F2UWpiam9oUFBBYmI2V1dFVWF5d1E1dUVDN0NlZzdGaHlSOUd6bUZRcko2ek9NVHRyQkViWjJTckdsbUIyZDhRS0FaTFV5bXlDUlU1bEVZWTBZYU15UTg1VHNZejRHUlNnTjZseDU5eVBnOVJXWXlBaEZYbnUyOEk3TGwxNnh5VlF1dUVB?oc=5",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxObG9qcnF5dDhHazd2MDZJWFhKQnBmclBKRVJxNWNmQWNKZE53NlhuWlIxUUJ5WEkweGtTSE11T0ZOWmt4OENXVjA3SFpEMy16VDF3dHIzV212U1RjUVpiNTJjMC1tVjJ6c1VJWkdSTlItTTZrY0FnWHp6ZTZnVk9ISXloOEhfWUV4eDlYMEdxZ3lfMWRPa1pCRkRfYktTNjNaNWc?oc=5"
+   ]
+  },
+  {
+   "title": "NASA's OSIRIS-APEX aids scientists in search for habitable worlds",
+   "heat": 5.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 5,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "aids",
+    "alien",
+    "apex",
+    "clue",
+    "discover",
+    "distant",
+    "earth",
+    "habitable",
+    "hunt",
+    "ocean",
+    "osiri",
+    "search",
+    "shining",
+    "view"
+   ],
+   "newest": "2026-12-21T02:15+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMDA1dFk2bmZsZkFLakk4ME9wU3dWVFNJYUhHWFdsTldnNVVPNXFJbUFLczd5ZnM3c0dIRU45eklLOS1yMTBmNXBxM01BOGhJVzVsd1RiRlZIMG5kRHpLS2JFcUR6NmwwNFJaWEE4X2NNeDNiNjB6WktyMTNiVnpGV0hxMU5fVHNCbTJucW9TdzI?oc=5",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxORFdDd3VING5YWG1OY09oaTBhVXBsdnFEZTJnVGdTRVlOeTBBeGhWOXZwVHktS3lsczhiaEFHdUxNSl9NT3psblRlVzdBdEJ2SHVpZHhmc2ZlRjY4U0t4ZWhoY3k4MzN1MElFeHBvS2hEbk8wbG9GTDdlMWpsNjZEWGpYcG5rYVJseENCTzBpNkV4REhZa0txeDVn?oc=5",
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRUFDUV9MSENDNmY3TVBIeDh5TmdsSS1tWTg5ZHFFVjlIR2p6aEtDak1VWkZwcXZ2cFIxc1RBd2dRbXNUYXlJZ1RWRFhjR3ExM1E1NHJSOUliWFd4SlpJa2R1UEhHODVWb3FvVWhIZzVnR3o2Zi1wVW1Mcm5jWnBVSEpzUmdSODd0Vnk1clZQOXNWU0hIUnRqY0NoUXNWbVI2N3NzVEhFNFppZEpkOVJYbWhrRUNXdw?oc=5",
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxQb0hJb21NT2l5MHdGOHpiNzYteWQwUk9YazRoM2dCNDRlcWVBWjBaYUlSeVJEbjVjbUxXaG1wT29QSHp2U0Y2SF9OUE44cmN3TTFRZ2VQQWl5U2tmNWlycHFSVHRyY2d4bkk1emRmNm55TWlBQ2FJSk9xX3BQb3FzZWZKSHJlRDg3LXBlc1pEZlVPRVpNZ2xPcE9Gc2tiYWNjU3VBTUJhX3Z1bXFJRG1sYUprQVMxaS1VZS1uRdIBuAFBVV95cUxQX3YtQ2hDY29qWFpoTTJuY2tuN09NcHhmQjAwSlNtQmJsNGtfUHdWeF8xcTNWQktKRzFRRDc1OXJqSEZ6RmR5N2FwU3pldGFhRWNVdEVLN0UwME9UWDFwaU83MjgzZElTWEZxOUwzbi11LTZsVHo4cWJ1MF9pdmU4M3pNRkZCNS1aMmd6X2pOUE5zU2UycW4zZ1NhN0xBejdLUG1hNHJrVzNsYWNpU0JDLXZreDBuOEY1?oc=5"
+   ]
+  },
+  {
+   "title": "Why the Earliest Sunset Comes Before the Winter Solstice",
+   "heat": 4.23,
+   "sky": false,
+   "primary": null,
+   "outlets": 1,
+   "signals": [
+    "news",
+    "wiki"
+   ],
+   "keywords": [
+    "before",
+    "come",
+    "earliest",
+    "solstice",
+    "sunset",
+    "winter"
+   ],
+   "newest": "2026-12-20T23:00+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTE9iMFZzOWJzbnZFZngxUHRDcVpKT0dtaWJkMkJxdGtfaEtiWWE4T05TNUpNR2E1YTdRM0dQWmZ4TXZLZmtybjFTblRCSGVtNW1nVWpXS1BJdFdWT3BOYnBoZXNMYWt3ZlNQd0NTeDJB?oc=5",
+    "https://en.wikipedia.org/wiki/Selling_Sunset"
+   ]
+  },
+  {
+   "title": "2026 was a landmark year for NASA’s return to the Moon – 5 essential reads on why",
+   "heat": 4.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 4,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "1",
+    "2",
+    "2026",
+    "50",
+    "52",
+    "again",
+    "artemi",
+    "begin",
+    "grand",
+    "human",
+    "landmark",
+    "long",
+    "mission",
+    "moon"
+   ],
+   "newest": "2026-12-21T14:18+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOX2RLcUJGei12OXRrSlNTYld5djJKUlVSR1BQUUlMMkZ4M0FVUER5ZDA2aXh5TVN2TDVFbjNUX09fWi1lZDFjNmFkSXp6SEIyZEJQaUN1d1NSMGFGcFZ2Sk0zcTQ2R0hENlMwRkRrSy1zYlRSU2tHb0ZtYzNVemZaeFZGTUxoanV5NnF6X0lldEd6Yk15QmdTc2U3VDJHZ0dsQjNXUXZMVXhsMU5sRDJucU55WHhSOE15?oc=5",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxNN20ybDNmeUlTRG1FZ3hNaGVQdzNjeFFKcU1OcTdtWDdhWVhIWklFemZDTGNRVFVmOEk3Qk5aTmZ5a2JESVdFRG1lUHJHb1lTU1dFOWhNYlB4ZjJKcU1FamNwV3RHV1R6SnJKRVdjUV9DMHA3Zkt4UUZEYnRuaXFpRGtKTU9SdWJZbGNzQlFySnJIREtZ0gGaAUFVX3lxTE9IcXhYcDNiSmVWeXpnVzVOWFJGXy1vbDh5WG5iT0lWc0JFNUNJdGdpMDBVQnU1Qjl0YkR0UThiMDNWZ042RVpROU8xRmJGQjAyaEQzNURGbzVjUUxrS1JOQTZxcWdkNWxXdWNzVUJsQzBJSWdUSjh0enRMaGpUNml0ZlgzNkdKazNmZVVWc1VERE5ONXE1ZFI3Nnc?oc=5",
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxNa0U2SEhmSDlNNmtCQWlxb3NRTUhFb0RjcUlOcV94NkJKRnZDTmZDVVlvV29PalBVeEpmWVJIRDRKVGJyRXRNVFZkOUJTbHQxRmJ1MHlMTU40N2RqSWx6dDdOdXJ6WjktNTBKZ0N5WEhETFN0X25hWjFubzhtTzJWalpWeHUya0ROM3dkRi1TN1pBZVVSZmwwN01ITEhRR3YtQVA1VFFfQ0stclhZRUowRjNhTEREWER2bkkyaHRpSQ?oc=5",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQWFKeDE5YzEyTDIwZ0VpNWc4NGhwT0xGMC1Sd19uR09hSjhpSHBCZzZMRFpmV2RRX3V3ald4S1NHQVBQVEUyYnZpbS1QdHNDd0dCdEhIYkdUM3pFeElOdm9BSXhxYmhMSThoT0VBanV2Q0I3VXBQcHVBNGNnZkM5VzBEbnQxeVhiMFJEZQ?oc=5"
+   ]
+  },
+  {
+   "title": "James Webb Telescope New Discovery: Orion Flares, Moons",
+   "heat": 4.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 4,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "brought",
+    "closer",
+    "discovery",
+    "flare",
+    "greatest",
+    "historic",
+    "jame",
+    "launched",
+    "moon",
+    "mysterie",
+    "orion",
+    "solving",
+    "telescope",
+    "universe"
+   ],
+   "newest": "2026-12-21T12:00+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbjc5c0Z5U3h0eUNHVnljRUtYc2l0bXJoRUxUdkROV1RXRHYxOUNmXzFWOG1WcG5yYTVZVkZRWjVGc0RxMXVWTE04T1FtSDlwMlZzRWhCZi1KSGd2S09KdnZYRWlHR3FCbVBaVzN0ajRsU0ZUY0czRk5KXzdkOXlrYXZn?oc=5",
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUlhIanFuXy1jRVhTV3hDdTE4VWg0S29YcWl6SHFtRlI2b01pTGFUeGY2WGhCdHJqakNrSkdiWjlNaHIzOTZZNmQ5UF9uUVlSWFFrbjlzMHptc2dHYlJ0QkthOU1DV1RKVUstb2pyUHQ4cFYySXR4TTB2SVdVMW55b2tSUjdxMG0ydkgzOVdxMWE1X0xrSi15MmMzQXE3cDFSWXZBRzdmeGtnZWctdHhfUEJSZnBOSjNOWHJPRjNuMHBUaWU0TnI40gHGAUFVX3lxTFBRZlpteGJCQ2FoTkUzay1FYnoyYldCYjFPd2xhMG96NHh4WDV3WjR0d0tWRmFmNUl6LVVodVdmYXlYTzBkYTFnbVJobEl4azZ0Zk1TOGRyb0JuTjh0VExBaEkxTzFUaUFaVGY1TUhHWEFzQTNXazNlVHRMVEhGajJzcU1kOUFTZ21Kb0FwUmRlWHV2NXgzYkMyd1FPRHI1Rnk1akF5V2ZvTWtSejh0ampkTTIxb2xWTWY4V05USHM4ajR2MExYQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTjZSNzhMdnA5VmlXc2psQUl5ZTFmVTRRSlR1dUdJSklDdktHajZkWUt1OE1Td2cwNVU2dXdJWDBTT0dtdU5Rb1hFSFpDQ3ZTSUVFOG5DdWVuUWlNQUkyX1V6Y1Q1Uzc0VEt3eXpBV3YyYnlhNUloMzd3V21VTjdoaGwtWkdqM2lqaDBrbTlYOFdhTjNXd0lGaTRxdE5hbFIycXU3cWd5WHFmU2ZNbU9EQnE2Z3FfVXBfNm1xV015NzAzeGNTRkZMcWc3R0lnSlBxMmY2QUxwYUJraGVK?oc=5",
+    "https://news.google.com/rss/articles/CBMisgJBVV95cUxOVjdPcTZmWGZSU3hZZzhMcjhvczdrNUlUeDhNNVJ1b3U4UzUwcGU2aE9ZbFI1bldjV043V1YyNVpRcmtoYjNkQ2dnRGMxbWlKaGdoZHFFVkFzY285RndSNG4tT1Zkc2p3ZU1Jc0Y3M1NmSElwZlhSb2dUMTlvdXNKMUwtc01QSkVCS2dhVE1KNnR4Q29icWdNQ0ROZmsxSTdaLWMxNUJONHRsNnhjM05qV2hYOTdjNFg5elMxVjVxR2NSelBtN0cyYlM5UmhidDBhSEVkeHZLQ3d2MkF0dGJGMFNzbG5SWDE0cHFlLWpKaW52TTYtYkVQaVprck1YeWhCT0h5bHozRG41cDRiOFhkQ0ktcTdaRm5kZURxdUJrdW5GNEp0VjJTaHNkeVIzNk03bHc?oc=5"
+   ]
+  },
+  {
+   "title": "Webb May Have Spotted the Universe’s First Stars in a Tiny Early Galaxy",
+   "heat": 4.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 4,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "brilliant",
+    "early",
+    "faint",
+    "find",
+    "galaxy",
+    "generation",
+    "glow",
+    "jame",
+    "look",
+    "orange",
+    "past",
+    "sign",
+    "spotted",
+    "star"
+   ],
+   "newest": "2026-12-20T16:00+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxOdjNqdFVSc2g2RzZWcVVCeDN3ZUwyaHpsVzN6NkxBRE94dnUtY1hMSDYtSnFWUHJMZnpsSlNYdGNDSG94YkZ0alF2c1lvbkNlWUJ4dTRTWFkyZnRpVHpBLWlTV1U3THRvdG83NERDUXU1TDJlOGhHTFlZeFp0X3gzOG16Uml2aWRZeEdPLVJOcHlkbXhqbVJ5TXh6QUFNQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVEpYd3pXTkh1blJEcWgtd21zRENjdmtTZGVCOGxaeVNEMzZyWUxPQ0RrN0xHaThNbm1WakNyOEZaWEwwcUlwWW5EUjFjdVh0X1ZGU2RjZFl0bU5McDJ4OUlHRkl3RkNobDJiOHZMN1AxbW1LUzBUTE50Z2JlWllUZkFNTmpSSWNJ?oc=5",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZkhrb0F5MEJNaXNMQlIzNXhuMjJ4QzZjYl9QXzlBaDBhRmxDNVBoanZfUTJwNWM4NXFMN0xzbDJrSFRYTTN4THdGZmstWkhwcHI2V2t2WFpUcDI5cnQxNzBxb2NaYXZiTWJLa1F5NnM4XzE2MVFMNTg0WnBxN2VOMmhvb1hoNG1qX042QTE1R1hkOTNUeWc?oc=5",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTFBfSTVMWHhxVTZqUko0UTFXZ1pmeUJpSGU5VkIxS1o3T0ZlLU9VYU40Qjh0bEY5aE96ZzVKZWhSQkV6aWlxY3lhSmZVa0dmUmV0U2N0OFRuUHFCTG5BUGdfc0czdDZZMnA4Uk84blc1QmJvZw?oc=5"
+   ]
+  },
+  {
+   "title": "Colorado trace fossils show how life rebuilt after dinosaur asteroid",
+   "heat": 4.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 4,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "asteroid",
+    "bluff",
+    "colorado",
+    "corral",
+    "dinosaur",
+    "fossil",
+    "impact",
+    "life",
+    "rebuilt",
+    "recovery",
+    "reveal",
+    "sciencealert",
+    "show",
+    "trace"
+   ],
+   "newest": "2026-12-21T11:30+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUktKUktsczV6elowNGsyOFRxbS1HRUE5dDJKNlpnLUVHM0w2MktUNDlORUIxTnJtcWtwaENmaTByVzRJai1ySTFJcDZxUHdSdk5VWVprdk41X29uZnV2S0dsZVNVdS1qN2pXelZFaEtTelczdzZ2Q2pxN2xtS19LbDVqc043UHoySF9Pb0FjREttREk?oc=5",
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTjFJSnhHTG03N3k2eXdHYUpOVEwxeFRXTTdzck5pNHc1VkcxSkJ0YnBUelZDbVFTUVozTk02TWJYOU9SSXoyWmFkNUt4QnZ2SlVPVVhrak5tcFUzSnp5M2ZMMHlwQVdrU2VlaVN6d3pVN1o0WXhJS19RR2tqZTFqQVZzTjMtd0hTSmx1aDB1Qm8ycGJIV2FGakJ3a1NLMDhiT0Jqdi02OXdOMnplSDJ6cHR1ZHZDOFU?oc=5",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSTFXZmgzLXlzMkZpak1wOTBjYmptUVNUWGxqRDhwaUVBc1h4Zm5TQS02LUFWSlpQekpTUUt3bF85NS1XbW9pQlYyTGk4LW0wbVotZ0RoQ2xBUDduTnF4TUR4VFh1b05fRWJaYTRHenRzZWpDYXlva1A4bVdrdWcxay00UzluZ2xEZHFmZmU1eWtYd2N3V3c?oc=5",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOUFoS3R6MHVZbi1JRXVJV1hBODZ2akdobTBBRDdkUjVhWU1xdXJoUlBjQW5LZjVmelAxQ28wNTVYaXI3SjJJQUJZRzhWM1VobjYyX3lWMUVmdm83MXFuRFRXWFZfVWduWGtvWVo3VVFGRGtpS3BEaVhkMGlCVHM3VG5fX25TYzY1aXgyeG40U0k2eUlSSEt6cGE5Y01WU2tjNURTXzZJUkpiNUthLVE?oc=5"
+   ]
+  },
+  {
+   "title": "The Bell & Ross BR-03 Astro Moon Puts a 3D Moon on the Crystal, With Mars and Earth as Hands",
+   "heat": 4.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 4,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "03",
+    "2026",
+    "3",
+    "april",
+    "astro",
+    "astronomer",
+    "august",
+    "bell",
+    "circling",
+    "crystal",
+    "earth",
+    "feet",
+    "hand",
+    "leave"
+   ],
+   "newest": "2026-12-20T22:10+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4cGZLVTR0SkQ5RnZ4YUZ1NjhFVmJvM2ZqUzczR2xibDRRejBaT3hBazRXNzNITV9MOVpRTGNFTFdwbTAwaDBSMTNxRndudTRFQWJlMkxKSU90WnVDQlBRcUpKQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiogJBVV95cUxPYjMwOTB5S0w1c3NiaGRoT2tIYzFHYUxidHQwaUloT1hOZDZ0SVl6Y3Budkc0YlpxTjBKak1Kd3A3c2h4eDFvYTFoRFBJSlp3M01Pa0VSdXNTLUNRMHJXRjQ0ck1TTTV5NDFfeXhfR1lOekZIRmxhMHAtU0pDQkxmVzRpOUVZWnloUS10WG8yclNzcmt5MUJtTTcwQ0tGNzJTX1dOb1NjOGMydGdJQmt5SzVXWnZGMVNQWlBDemJHMnJDSC11aWF2MUdZVUVxcUx4bzhtWFo3dVNQX3BIRkNYTFRiYlNicEhPU216UTFrLWdlQjFxTDFBN2J2SEdzUmZxT2RDS0VQQ0l2M1U0MlVCYmV3RVhyNEZyYkc0a0p0eHlhZw?oc=5",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWEV5V3V1aHNpdHRlRG1hOHhLczAtaWRtMHFfeWpRdmtSTXMxNDhSUXBLMWRDU0x4bEtNT2g1Sjl2LVdEWGptMDViTWRxMUxVdUNvY0FIOGhuSE5zQ2djUFFiaUdjNy1FWjY4ZWZkWUp5VUF0emtyNUN3YVpfV3lpYXdzb25NUFJLaXpYN0pJTnYxMkhfN1BkY193RS0tSkFYd3BzeHVoX3dkdmNQ?oc=5",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE5uVmpacGxzQnlxVGRTc0VKRzl4UFN6eGY1dWJuTHhpcC11a2dqbTdEc3VaQU1sU3oyU1JUWlpheENDdHJYZURFX2JLQ0JmZU9faTFzWnk2alJ5RGlhMUJTUE14aE96WVp3VkdDVWU5VQ?oc=5"
+   ]
+  },
+  {
+   "title": "Nasaan si Fyang? Nasa Haunted Carnival! 🎡🎠🎟️\n\nFyang Smith attends the red carpet premiere of Regal Entertainment’s “Haunted Carnival” in Quezon City.\n\nThe cast includes John Arcilla, Maricel Soriano, James Reid, Julia Barretto, RK Bagatsing, and more. | via Anna Cerezo, ABS-CBN News",
+   "heat": 3.15,
+   "sky": false,
+   "primary": null,
+   "outlets": 1,
+   "signals": [
+    "news",
+    "wiki"
+   ],
+   "keywords": [
+    "anna",
+    "arcilla",
+    "attend",
+    "bagatsing",
+    "barretto",
+    "carnival",
+    "carpet",
+    "cast",
+    "cerezo",
+    "city",
+    "entertainment",
+    "fyang",
+    "haunted",
+    "include"
+   ],
+   "newest": "2026-12-21T11:53+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaGRTRjhBZVl6NzBHVnNlUUM5MDBWM2ZacXVhbjd5ZDFmcUZDQXhjN2cxTFZXSGxtMVZ3SURHaWxxOUhkNzM1TGpwVGtmZENjQS1TT1FlNFlCWS1tM18wbW42dmRVVDV6RF84RUVRTFlxYko0MmNqNGdyYTRVVXB0UmhYTWI3bGE2WExiYVV3S19ud3JZblpuZTZuWEFJRUcySmUwVjRSTjI5YU9DMzhveTJPMl9rMG8wM3F1RkJhVVRvWU45blM0VXVfT0JyYXJLYTBQZTZXYm0?oc=5",
+    "https://en.wikipedia.org/wiki/James_Marsden"
+   ]
+  },
+  {
+   "title": "Crew Redocks Dragon Spacecraft to Different Station Port",
+   "heat": 3.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 3,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "13",
+    "crew",
+    "different",
+    "dragon",
+    "facing",
+    "fantastic",
+    "port",
+    "redock",
+    "relocate",
+    "spacecraft",
+    "spacex",
+    "span",
+    "station",
+    "successfully"
+   ],
+   "newest": "2026-12-21T13:01+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYy1ZSXF5OHNTMWZUQ3h1YlJoaGVMUDVJWUxHZTBBWFctVjlVVWJvRWJkSU1xZHI3OXdMWUlkZ0JDR0hpNHVHci1BUGY4cThzX194S0lrXzBkcFo5c21YbFQ3UGdFWFlsaDc3TWhGUW5yNDNqZ3c0SmcxU3kxcmN6ZzV0TG03ZW5QbS00c29zS3FacWtfX3oyc0Q0amREN09EUnJIbWZkX1lNcF9Z?oc=5",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcmpacm9CX2RuV2IzUzBYbC1LU3dqVmg3M0dMVGtIWWNiZXNpM1g3Q1N3dE1sT0RRcThWZ3loRGpCQkFhLUtHZzNWRHRzZERaVzdnWGhvYzZnVllMQmxCVlJNQm5WNDZzeTlKQ29Va0d1UXlsamc3MnY0dkNzRTBhRk9QQndQUENvRTExZGxycXBONUFoU2psdmxkWXRfcWhRMU96S0hnelY2dw?oc=5",
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZDN6R3YzNkN1OEFwTnpYb3hfdGtRZ1JHMzgtT09LS2ZsSUlKZkh3bkpRaDZBNE0zX011RDB3U2lBaV9SMUYyTTZNSUhSamJmZ1RmbU1UVjR1d01Sd1VoWXptNTlxaGxBVTMxR2I1SU8tdHQ5X0RONW0yN1NLVWJ3WGZCQl9PTzFnY0RWaGFkZ05wSnRCZy10b1F3c21fZXVDbEdHYXhVUDJER05XUVFOTEZSWmdYcE81MW1jUWVYZnRkc09UWEE?oc=5",
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1IQndLSnp3dy1wUnVnUGUwMXVFNnFrQUgyZGdqZDVvVmI4NEh5U2ItNkgwVGE5U1FLanRhWElhbVFMOV9xS0w3TEtYd2wtWWRiNmdlQkpTUWg?oc=5"
+   ]
+  },
+  {
+   "title": "NASA's Dragonfly Rotorcraft Gets a Neutron Gun So It Can Shoot at Saturn's Moon Titan",
+   "heat": 3.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 3,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "dragonfly",
+    "gets",
+    "head",
+    "ingredient",
+    "instrument",
+    "life",
+    "moon",
+    "name",
+    "neutron",
+    "powerful",
+    "rotorcraft",
+    "saturn",
+    "search",
+    "shoot"
+   ],
+   "newest": "2026-12-21T10:56+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVG9MbGFqUEVYT1YydGtCSmZMaXU0Nlc3Sk10dWFWczVqakJtOU1aWjNNVkVac1lQRmk5OTJwa0w5ZE5HTmg2MHlZUnJnRmNWSHlqTFQ5aTdzRVpHMUpOWDRIcW1BeXBtVWdLeGVYZWMta3hFSXducGg3dmJFc2tfUkhYTzE4Rk41R0IzelV0SlpTZGsxR0trVUs2N3FkNWVqcmFRa2oxelUweVhPMXR3R29CY2dKMzFYVFg0N1pYWkp1anF1OThfOWdIQmk?oc=5",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdHgwS2I0T1A2azR5Qy1fR0RlcXREdnRTRWRCaTRkdjhMRU5jZ2Y5RUJSTXdoUUdLWTRabmpxSjZsZFIydlpLLVhnTDE3a1ZSMFlvZXV1aHFCTkZGRXczM3E2cmpQb3JYWXhreEp0b0JPMlJMYXF4NTIzLWVKTFB0QW01b0FGdzVkcTNSbWpncm81SC03Zy1EbTRmMjBDTnhUcEEtT0VFczhMSWVzelpZ?oc=5",
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOGNaeFp6eE9qOGNXWFFiTEVHRHgzcWR1WGZlOFFUaTRna2J1SkV4NmNQX0p4Mk9KYzh4ZkFlNEtlVmR6dDR5aUUxX2tFSXVkMks5VTRPU0x3S3JlLV9zLW9namNmWjhkcko5VkxfZ2k3Q3J2RS04b1J1dHNhVWpyYmlDd0JXdV9NVnfSAYoBQVVfeXFMTzhjWnhaenhPajhjV1hRYkxFR0R4M3FkdVhmZThRVGk0Z2tidUpFeDZjUF9KeDJPSmM4eGZBZTRLZVZkenQ0eWlFMV9rRUl1ZDJLOVU0T1NMd0tyZS1fcy1vZ2pjZlo4ZHJKOVZMX2dpN0NydkUtOG9SdXRzYVVqcmJpQ3dCV3VfTVZ3?oc=5"
+   ]
+  },
+  {
+   "title": "Seasons Greetings, Earthlings! NASA Unveils Reindeer, Angel, and Christmas Tree Made of Stars",
+   "heat": 3.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 1,
+   "signals": [
+    "news",
+    "wiki"
+   ],
+   "keywords": [
+    "angel",
+    "christma",
+    "earthling",
+    "greeting",
+    "made",
+    "reindeer",
+    "season",
+    "star",
+    "tree",
+    "unveil"
+   ],
+   "newest": "2026-12-20T19:26+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYm9nTGY5LWFfUlctMmhCNDA2Tzl4MmQwSnZrb0NOd19iamlaTHNoSEpJUjJnSHRmLUQ4ajREN0dLSWZjTldIVGppekNudkNVb2VxSlZpRnNObjU0RkFNT2F2ZFM1ZnVfQnFaczhlZWFMS3ZMazRBbjByNnREZk1qSGQ4SnFtNjBnTGpaRmdaZndJZk1SWTJwWQ?oc=5",
+    "https://en.wikipedia.org/wiki/Guarding_Stars"
+   ]
+  },
+  {
+   "title": "NASA Displays First Images From Nancy Grace Roman Space Telescope",
+   "heat": 3.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 3,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "captured",
+    "destination",
+    "display",
+    "grace",
+    "nancy",
+    "reache",
+    "roman",
+    "story",
+    "telescope"
+   ],
+   "newest": "2026-12-21T03:58+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA0WkNjaDd4cGJKdlBiSF9nYms1WFplQl9JSE9CV3VMNTE4Ti1sYjJfNzdxdFdMUEo4eG9vT1I5TG5MY2VVSDk4dDd3dkt2OVltV2NQZC1kOWZHOVFTanJjblBR?oc=5",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOUM0OGFqdHByVnRxdzBfcm5meFhpNEtRWmlUajRFQlF1WXhzTEF3UGs0blIwQ1ctWHgzWjhQMzdtS0hTTTZsSm5mOTVWeUhkalVBX2tuTnB4TWV3eExPbGJjZmllWl90RVBsZE4wazk1el9iVWlpdWdyR2ZzWjJyUmNDZVRWTTNsdGpsTlBoenNFb0tJak1QOFVOS29GaFdI?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jRVB3cVRULVRMQmJDOFdaX0dzRVpfOG94eEVvSlFiUHZzcTlEWFpCRUdTTXNMNXY1SVR1RENBNDVjdkkteFVLQjhBNnhnNVNmRnNXbm9SZ2pqZEVBSnNaUThnLXB3d9IBa0FVX3lxTE5HVC1YSnY5QWc3anZWVUVYOFE2ZGlsbmtmYk52bmNQQW5HUWpiNk03cVdsVUhMeFlsZDNseTd5cHFOazF5d1VxUjlqSzRqQlVlZ0w2dWhZUUVTR3liNl9jWU11RS10eWJuS1NJ?oc=5"
+   ]
+  },
+  {
+   "title": "Venus has a new quasi-moon, and it’s a big one",
+   "heat": 3.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 3,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "300,000",
+    "600",
+    "656",
+    "asteroid",
+    "meter",
+    "million",
+    "moon",
+    "quasi",
+    "shadowed",
+    "stay",
+    "venu",
+    "yard",
+    "year"
+   ],
+   "newest": "2026-12-21T01:48+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE5udWhuTUE4c04wV3NWbkYtcVV3aThnTGhoNHFUWU85cXV4UjRKUkVuMmVvNFZYYXJhNFh1MzBHT0Q5UThhVk5vTmJkcEg1VGp0emdvMUV5MmlOS3J6S1pQMnBseVhfdVZfUnl0bXNKS1o?oc=5",
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYXJHRDZoT29iZmpnWHlvWHVpdXlzMVlIcDVBUjJZY2EtVWhfU29YSEVxb28ya1BxV0t1RXZNbjI3UWpGa2M2ZXVFSV95bVZGaWFlVWRjLXFQZXlRNVVCTHhxZmR0d1lGN0dZNjMzV2wzUGNpRkZoN1lLdHZRVXFRMzhvT0FBVkNBQ3pyanRYU0NLMUdEQ0lCSDcxQi1sU2JTempsRHprN204NWxHRG5YSQ?oc=5",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUkxnemdkdjdxWWxRS1pCOWM4V1k0UGRnZ0VYQnFUVl9UdXVESUxaalNWbVZ5Tk8xRW53M1B1U1g2eWNDZ29PYlIyeFlkS1VOUHduOTY3Q1gwQzBwdFRheTVraWZtVU12cXhBX1JxWmxrUF9xRnFfYUFCY0dWRG81cEMyQ1dfQ2FZbnZmdDdZTGFIa1JlUHc?oc=5"
+   ]
+  },
+  {
+   "title": "Science Release: Astronomers Discover Most Chemically Pristine Galaxy Ever Observed",
+   "heat": 3.0,
+   "sky": false,
+   "primary": "http://noirlab.edu/public/news/noirlab2632/",
+   "outlets": 2,
+   "signals": [
+    "agency",
+    "news"
+   ],
+   "keywords": [
+    "chemically",
+    "discover",
+    "ever",
+    "find",
+    "galaxy",
+    "harbor",
+    "jwst",
+    "most",
+    "observed",
+    "pristine",
+    "release",
+    "science",
+    "star",
+    "stumble"
+   ],
+   "newest": "2026-12-20T05:32+00:00",
+   "links": [
+    "http://noirlab.edu/public/news/noirlab2632/",
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wTTJGQmVQUW1XTXQ0bnVtUjZLSmdzRm1SbmxJcnhNY1hnc0FWY3lNNExzMURtSWE1NGtrbGtLY3hzWV90SERvc2kxSG1nYXVXT29JblJuTHNDT2Y1NEx4QmlZTGMzcmtTTndJckdTQlJfMlNt?oc=5",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxNS25tczU1TWp4bWVoRU5BUmNMNTV0RGtTWFVEWkhJMFpDZDJoZ1h1NGFBaU5zcUEtdTItZzI2ZFA2eWRzMlAxaDRYRk5MOS1EeEg5bjV2dHpWa2ZCV0RpOHdKOGxfM0ZLU3lEckROQ0RjcnBpODFVX3A3VzlTaWxYX1NYZllYYXNnRGw1VU5NUUY3WkozeVZJM0MxWQ?oc=5"
+   ]
+  },
+  {
+   "title": "Thousands of new potential planets outside the solar system announced with one huge data drop from the Gaia telescope",
+   "heat": 3.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 3,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "2",
+    "announced",
+    "data",
+    "drop",
+    "edge",
+    "gaia",
+    "huge",
+    "outside",
+    "planet",
+    "potential",
+    "solar",
+    "spotted",
+    "system",
+    "telescope"
+   ],
+   "newest": "2026-12-21T01:00+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE5hdXJYcGk2cHdpb2puZzFhQURDemhITDUwa1R0bFR1M3g2S2hZT0xZbGZKM2xqb3NLMXVlUnJ4V0lMQUloaC01NGRXM0I4Q3hjLUt3S3QxUlNvamVzQ0s0anhsUnZTcENnQjJXbDBrcGtZNS1DNVU2NUtYTk40UQ?oc=5",
+    "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPZl9uNEp2d0ZnandWUm1zLU1LNk5qWVY4elFfbm1ueVpTY0p6d3lPU1Y3VHFOMkplaTVPLTFoS2k5OXR4ZVlIaENneGlLa3JCZVVpZ3NZN3RRZnktUkEtWS1HZjBYMzdFbkNnRUFDZlFBMWFsbWlfTm13dXRSWE1DOXZCRmc0NE9CSm9EdEtGUERBZF9NeVJlemsyY0Y0amROSmtHeTdpNnZ4OUQwUFpGWUZ3a1RjNFNnczRaNFBCU3NXVlVIbWhrMUJuM1ROMnJldm9IRXVhSHN4SmNXSWlOc2gwRmR2ZTJXSlYxYzV6TTNkdw?oc=5",
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTkVJcGFhTmpfY0Y4UW9DT3B4eHZwRElQRk42WjVnVWJWeGR6WW5mNDFKb05vTV9CcjI4OUstWkNEckZ6ZTlxUzJxbzg0VW1tcUxnZUdyaWVTWHhKeVVpWkJ1UWlROGxGbHZYYkdhcGNrTWh3M2xheWVsdS1RMTlKa05Kb2dKTlJOYlVPeEx1aDgwMXdIZ0laWDlLU19CeHpod3Z6Um92OVViUzc1Q2FhRllfZlRSdw?oc=5"
+   ]
+  },
+  {
+   "title": "Christmas Eve supermoon will light up Connecticut skies, NASA says",
+   "heat": 2.6,
+   "sky": true,
+   "primary": null,
+   "outlets": 2,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "christma",
+    "connecticut",
+    "fireball",
+    "light",
+    "skie",
+    "supermoon"
+   ],
+   "newest": "2026-12-20T08:30+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQ3hmRnN4Yk9DdW13Wld0U3dscmtCN0hrNDE0RDdHRTJhLWdDSTNkM0NXaWUtVDRha0RpRnZaVlZpT3gwbjdjbFY5MElzRWZmZFhrc2hsRXdsbWhpQ1BtdXFZQS1mT2xUU1dWaGp4bFo5YnJaSlRGVXQ3QmNsb1IwNEpNZ1U?oc=5",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxORnpiZ0JKaUFZODc0N29BTVVuNDg3TmpPVUs0dGVGcXdhU240YmwxMnNNd0xiZmYwZE9EYlBZZUQ0aHpYU2lvZmdJSXFqU1pjbTFtVlJYZ0xDOWRfakhPend5WUhHWlM2TEFjWVRab2U2QW9mQ2pJem1ZV1UzdFdyTkxNYjdGemZfS0NPamdfZHZKS0VQYmRUX3MteGxWWmY1bGp0TWxMbHhEWHYxM3dJ?oc=5"
+   ]
+  },
+  {
+   "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
+   "heat": 2.6,
+   "sky": true,
+   "primary": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+   "outlets": 1,
+   "signals": [
+    "agency",
+    "news"
+   ],
+   "keywords": [
+    "19",
+    "2026",
+    "25",
+    "activity",
+    "apod",
+    "december",
+    "meteor",
+    "outlook"
+   ],
+   "newest": "2026-12-21T11:13+00:00",
+   "links": [
+    "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSVBZdW9Gd0VNTkxHOWVXWFZQNzZCbHV0cVZlUVBtX0lzSTRaVTBoYXdLekI1TE5jaUdVOGdGdXlfVU9xMnItVnYySWUzQWp5UDkwdUh1WVowMXdPVjBROTdBOFZNZEM3QnUtQi10UjBhdi1RLXdXNDJ2T2RkbHlraGVZLTIzRndrMVpF?oc=5"
+   ]
+  }
+ ]
+}

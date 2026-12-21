@@ -1,147 +1,168 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-21",
  "winners": [
   {
    "title": "How a 12,800-Pound Spacecraft Flew 550 Miles Over Mars (NASA data)",
    "kind": "short",
-   "score": 5.35,
+   "score": 5.37,
    "views": 67,
    "view_pct": 593.6
   },
   {
    "title": "11 Earths Fit Across Jupiter (NASA data)",
    "kind": "short",
-   "score": 3.54,
+   "score": 3.81,
    "views": 960,
    "view_pct": 59.1
   },
   {
    "title": "Apollo 17 Returned 110 Kilograms of Moon Rocks (NASA data)",
    "kind": "short",
-   "score": 3.52,
-   "views": 970,
+   "score": 3.8,
+   "views": 971,
    "view_pct": 53.2
   },
   {
    "title": "Geminids 2026: Up to 120 Meteors an Hour From an Asteroid",
    "kind": "long",
-   "score": 2.25,
+   "score": 2.66,
    "views": 122,
    "view_pct": 21.6
   },
   {
    "title": "Every Type of Planet We've Actually Found Beyond Our Solar System",
    "kind": "long",
-   "score": 1.67,
+   "score": 1.99,
    "views": 95,
    "view_pct": 13.2
   },
   {
    "title": "The Sun Will Swell 200 Times Wider: How It All Ends",
    "kind": "long",
-   "score": 1.48,
+   "score": 1.56,
    "views": 13,
    "view_pct": 55.0
   }
  ],
  "losers": [
   {
-   "title": "Voyager 1 Is About to Be One Light-Day Away. And That's Nothing",
-   "kind": "short",
-   "score": 0.43,
-   "views": 16,
-   "view_pct": 44.0
-  },
-  {
    "title": "Has anyone actually seen Europa's ocean?",
    "kind": "short",
-   "score": 0.2,
+   "score": 0.21,
    "views": 32,
    "view_pct": 11.4
   },
   {
-   "title": "How Far Is a Light-Year? From the Moon to the Edge of the Universe, in Real Numbers",
-   "kind": "long",
-   "score": 0.74,
-   "views": 21,
-   "view_pct": 18.8
+   "title": "Rewind: How long does our Sun have left?",
+   "kind": "short",
+   "score": 0.21,
+   "views": 2,
+   "view_pct": 24.0
   },
   {
    "title": "5 Things You Can See Tonight Without a Telescope",
    "kind": "long",
-   "score": 0.49,
+   "score": 0.53,
    "views": 8,
    "view_pct": 16.1
+  },
+  {
+   "title": "Christmas Eve Supermoon 2026: Is It Really 14% Bigger?",
+   "kind": "long",
+   "score": 0.13,
+   "views": 6,
+   "view_pct": 1.2
   }
  ],
  "rules": [
+  "put a concrete number in the title",
   "longer titles did better: allow up to 70 characters",
   "avoid question titles",
-  "longer titles did better: allow up to 70 characters"
+  "do not lean on comparison words",
+  "longer titles did better: allow up to 70 characters",
+  "avoid question titles"
  ],
  "features": {
   "short:number_in_title": {
    "kind": "short",
-   "with": 1.36,
+   "with": 1.41,
    "without": 1.14,
-   "n_with": 45,
-   "n_without": 27,
-   "lift": 0.19,
-   "rule": null
+   "n_with": 47,
+   "n_without": 31,
+   "lift": 0.23,
+   "rule": "put a concrete number in the title"
   },
   "short:scale_comparison": {
    "kind": "short",
-   "with": 1.14,
-   "without": 1.29,
-   "n_with": 8,
-   "n_without": 64,
-   "lift": -0.12,
+   "with": 1.16,
+   "without": 1.32,
+   "n_with": 9,
+   "n_without": 69,
+   "lift": -0.13,
    "rule": null
   },
   "short:short_title": {
    "kind": "short",
-   "with": 1.18,
-   "without": 1.49,
-   "n_with": 50,
+   "with": 1.2,
+   "without": 1.56,
+   "n_with": 56,
    "n_without": 22,
-   "lift": -0.21,
+   "lift": -0.23,
    "rule": "longer titles did better: allow up to 70 characters"
   },
   "short:question_title": {
    "kind": "short",
-   "with": 0.83,
-   "without": 1.31,
-   "n_with": 5,
-   "n_without": 67,
-   "lift": -0.36,
+   "with": 0.76,
+   "without": 1.35,
+   "n_with": 6,
+   "n_without": 72,
+   "lift": -0.44,
    "rule": "avoid question titles"
   },
   "short:under_35s": {
    "kind": "short",
-   "with": 1.48,
-   "without": 1.19,
-   "n_with": 21,
-   "n_without": 51,
-   "lift": 0.24,
+   "with": 1.52,
+   "without": 1.21,
+   "n_with": 24,
+   "n_without": 54,
+   "lift": 0.26,
    "rule": "keep the Short at 35 seconds or fewer"
   },
   "long:number_in_title": {
    "kind": "long",
-   "with": 1.33,
-   "without": 1.13,
-   "n_with": 6,
+   "with": 1.3,
+   "without": 1.3,
+   "n_with": 7,
    "n_without": 3,
-   "lift": 0.17,
+   "lift": -0.01,
    "rule": null
+  },
+  "long:scale_comparison": {
+   "kind": "long",
+   "with": 0.95,
+   "without": 1.45,
+   "n_with": 3,
+   "n_without": 7,
+   "lift": -0.34,
+   "rule": "do not lean on comparison words"
   },
   "long:short_title": {
    "kind": "long",
-   "with": 1.08,
-   "without": 1.4,
-   "n_with": 4,
+   "with": 0.97,
+   "without": 1.62,
+   "n_with": 5,
    "n_without": 5,
-   "lift": -0.23,
+   "lift": -0.4,
    "rule": "longer titles did better: allow up to 70 characters"
+  },
+  "long:question_title": {
+   "kind": "long",
+   "with": 0.83,
+   "without": 1.5,
+   "n_with": 3,
+   "n_without": 7,
+   "lift": -0.45,
+   "rule": "avoid question titles"
   }
  }
 }

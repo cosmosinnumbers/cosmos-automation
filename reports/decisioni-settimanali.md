@@ -1,5 +1,22 @@
 # Decisioni settimanali (GitHub Actions)
 
+## 21/12/2026: scorecard `reports/scorecard-2026-12-21.md`
+### Interpretazione
+- YouTube Shorts è il formato con la crescita maggiore di visualizzazioni nella settimana dal 2026-12-13 al 2026-12-21 (+1.179 su 4 nuovi video, mediana 138), seguito da Instagram Reels (+640 su 6 nuovi video, mediana 125).
+- I campioni di YouTube long (3 post totali, 6 visualizzazioni nella settimana) e Facebook carousel (1 post totale, 1 visualizzazione nella settimana) sono troppo piccoli per fare valutazioni affidabili.
+- Threads genera commenti (68 sui post di testo e 30 sui video nella settimana), ma i clic registrati sui link nell'ultima settimana sono 0 (erano 1 il 2026-12-13 su un link diverso da LOOK UP).
+- L'impatto sul business non è valutabile perché al 2026-12-21 le visite e le vendite su Gumroad non sono misurate, e i clic verso il sito su Instagram sono 0.
+
+### Decisioni (ipotesi da testare)
+- Nessuna decisione: Le prove non bastano: al 2026-12-21 le vendite e le visite su Gumroad non sono misurate dall'API, mentre su Instagram e Threads i clic verso i link sono stati 0, impedendo qualsiasi confronto sull'efficacia commerciale.
+
+### Prossimo test utile
+- Pubblicare 4 YouTube Shorts nei prossimi 7 giorni inserendo un link tracciato a LOOK UP come unica variabile nel primo commento fissato, per verificare se il canale con più visualizzazioni (+1.179 nella settimana) genera visite misurabili.
+
+### Idee dai competitor
+- Short animato basato su confronti dimensionali numerici a schermo con barre di avanzamento percentuali, ispirato al formato di Oddly Bouncy del 2026-12-14.
+- Short con progressione di valori numerici estremi (scala di impatto o distanze) senza voce narrante e con testo sincronizzato a effetti sonori, ispirato al video di Extinct Odds del 2026-12-13.
+
 ## 15/12/2026: scorecard `reports/scorecard-2026-12-15.md`
 ### Interpretazione
 - I dati mostrano un campione molto ridotto: solo 2 video long pubblicati su YouTube e 0 clic sul sito registrati da Instagram tra il 2026-12-08 e il 2026-12-15.

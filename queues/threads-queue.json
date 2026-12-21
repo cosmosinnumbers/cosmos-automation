@@ -1923,5 +1923,41 @@
    "Source: APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy: https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/"
   ],
   "short": "a1221-ngc-1365-galaxy"
+ },
+ {
+  "ref": "th-news-1222-spacex-super-heavy",
+  "at": "2026-12-22 12:00",
+  "tag": "NASA",
+  "text": "SpaceX Super Heavy Booster Heads to Launch Pad\n\nSpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida.\n\nSource: NASA (21 Dec 2026).",
+  "replies": [
+   "Read more: https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/"
+  ],
+  "news_title": "SpaceX Super Heavy Booster Heads to Launch Pad"
+ },
+ {
+  "ref": "th-quiz-1222-mass-max",
+  "at": "2026-12-22 16:00",
+  "tag": "Science",
+  "poll": [
+   "Mars",
+   "Saturn",
+   "Jupiter"
+  ],
+  "text": "Yesterday's answer: Jupiter, 1326 kg per cubic meter (NASA Planetary Fact Sheet).\n\nToday's quiz ⚖️ Which of these planets is the most massive?\n\nAnswer tomorrow.",
+  "replies": [
+   "Data: NASA Planetary Fact Sheet, https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+  ],
+  "quiz": "Mass-0",
+  "answer": "Jupiter, 1898 × 10^24 kg (NASA Planetary Fact Sheet)"
+ },
+ {
+  "ref": "th-c1222-261217-clip-f",
+  "at": "2026-12-22 21:00",
+  "tag": "Moon",
+  "text": "The far side of the Moon is not dark\n\nSo far: a pea next to a nickel, 30 Earths of empty space, tides from a pull 390 times closer than the Sun's. The face you will see is always the same one. The Moon spins once for every orbit, so one side always faces us. Humans didn't see the far side until a Soviet spacecraft flew past in 1959.\n\nSources: in the full video's description on YouTube.\nNarration: synthetic voice; script AI-assisted, checked by a human. Full videos on YouTube: @CosmosinNumbers",
+  "replies": [
+   "Full video: Christmas Eve Supermoon 2026: Is It Really 14% Bigger?: https://youtu.be/U008WIajiYo"
+  ],
+  "short": "c1222-261217-clip-f"
  }
 ]

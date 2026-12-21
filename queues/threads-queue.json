@@ -1887,5 +1887,31 @@
    "Source: Ancient star with unique chemistry gives clues about first stars in the Universe: https://www.eso.org/public/news/eso2616/"
   ],
   "short": "a1220-ancient-iron-poor-star"
+ },
+ {
+  "ref": "th-quiz-1221-density-min",
+  "at": "2026-12-21 16:00",
+  "tag": "Science",
+  "poll": [
+   "Venus",
+   "Jupiter",
+   "Mercury"
+  ],
+  "text": "Yesterday's answer: Neptune, 23.5 km/s to escape (NASA Planetary Fact Sheet).\n\nToday's quiz 🪨 Which of these planets is the least dense?\n\nAnswer tomorrow.",
+  "replies": [
+   "Data: NASA Planetary Fact Sheet, https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+  ],
+  "quiz": "Density-1",
+  "answer": "Jupiter, 1326 kg per cubic meter (NASA Planetary Fact Sheet)"
+ },
+ {
+  "ref": "th-a1221-ngc-1365-galaxy",
+  "at": "2026-12-21 21:00",
+  "tag": "Astronomy",
+  "text": "This Barred Galaxy Sits 60 Million Light-Years Away (NASA data)\n\n60 million light-years away sits a galactic island. Its core hides an engine far stranger than ours. This cosmic giant is known as galaxy NGC 1365. Astronomers call it the Great Barred Spiral Galaxy. A massive bar of stars stretches across its center. This rotating bar drives gas into a feeding disk.\n\nSource: NASA.\nNarration: synthetic voice; script AI-assisted, checked by a human. Full videos on YouTube: @CosmosinNumbers",
+  "replies": [
+   "Source: APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy: https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/"
+  ],
+  "short": "a1221-ngc-1365-galaxy"
  }
 ]

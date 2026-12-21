@@ -1,6 +1,6 @@
 {
- "start": "2026-12-14",
- "end": "2027-01-12",
+ "start": "2026-12-21",
+ "end": "2027-01-19",
  "days": 30,
  "latitude": "40° N",
  "method": "Computed with PyEphem for 40° N. Meteor shower peaks and rates: IMO Meteor Shower Calendar. Dates are UTC and can shift by one day where you live.",
@@ -8,15 +8,15 @@
   {
    "name": "Mercury",
    "text": "hidden in the Sun's glare",
-   "mag": -0.6,
-   "constellation": "Ophiuchus",
+   "mag": -0.7,
+   "constellation": "Sagittarius",
    "when": "hidden in the Sun's glare",
    "visible": false
   },
   {
    "name": "Venus",
    "text": "before dawn, midway up in the south-east before sunrise",
-   "mag": -4.4,
+   "mag": -4.3,
    "constellation": "Libra",
    "when": "before dawn",
    "visible": true
@@ -24,14 +24,14 @@
   {
    "name": "Mars",
    "text": "before dawn, high in the south-west before sunrise; by the end of the period: before dawn, midway up in the west before sunrise",
-   "mag": 0.2,
+   "mag": 0.1,
    "constellation": "Leo",
    "when": "before dawn",
    "visible": true
   },
   {
    "name": "Jupiter",
-   "text": "before dawn, high in the south-west before sunrise; by the end of the period: before dawn, midway up in the west before sunrise",
+   "text": "before dawn, midway up in the west before sunrise; by the end of the period: all night, low in the north-east after sunset",
    "mag": -2.2,
    "constellation": "Leo",
    "when": "before dawn",
@@ -47,24 +47,6 @@
   }
  ],
  "events": [
-  {
-   "at": "2026-12-14T13:41+00:00",
-   "date": "2026-12-14",
-   "kind": "meteors",
-   "name": "Geminids meteor shower peak",
-   "shower": "Geminids",
-   "zhr": 150,
-   "parent": "asteroid 3200 Phaethon",
-   "moon_lit_pct": 25,
-   "text": "Geminids peak: up to 150 meteors an hour under a perfect dark sky, debris of asteroid 3200 Phaethon. Moon 25% lit: a dark sky, the Moon is out of the way. Best after midnight."
-  },
-  {
-   "at": "2026-12-17T05:42+00:00",
-   "date": "2026-12-17",
-   "kind": "moon",
-   "name": "First quarter",
-   "text": "First quarter Moon: half lit in the evening, the best phase to see craters with binoculars."
-  },
   {
    "at": "2026-12-21T20:49+00:00",
    "date": "2026-12-21",
@@ -135,44 +117,16 @@
    "kind": "moon",
    "name": "New Moon",
    "text": "New Moon: the darkest nights of the month, best for faint stars and the Milky Way."
+  },
+  {
+   "at": "2027-01-15T20:34+00:00",
+   "date": "2027-01-15",
+   "kind": "moon",
+   "name": "First quarter",
+   "text": "First quarter Moon: half lit in the evening, the best phase to see craters with binoculars."
   }
  ],
  "moon": [
-  {
-   "date": "2026-12-14",
-   "lit": 27,
-   "waxing": true
-  },
-  {
-   "date": "2026-12-15",
-   "lit": 36,
-   "waxing": true
-  },
-  {
-   "date": "2026-12-16",
-   "lit": 46,
-   "waxing": true
-  },
-  {
-   "date": "2026-12-17",
-   "lit": 56,
-   "waxing": true
-  },
-  {
-   "date": "2026-12-18",
-   "lit": 66,
-   "waxing": true
-  },
-  {
-   "date": "2026-12-19",
-   "lit": 76,
-   "waxing": true
-  },
-  {
-   "date": "2026-12-20",
-   "lit": 85,
-   "waxing": true
-  },
   {
    "date": "2026-12-21",
    "lit": 93,
@@ -287,35 +241,70 @@
    "date": "2027-01-12",
    "lit": 21,
    "waxing": true
+  },
+  {
+   "date": "2027-01-13",
+   "lit": 30,
+   "waxing": true
+  },
+  {
+   "date": "2027-01-14",
+   "lit": 39,
+   "waxing": true
+  },
+  {
+   "date": "2027-01-15",
+   "lit": 50,
+   "waxing": true
+  },
+  {
+   "date": "2027-01-16",
+   "lit": 61,
+   "waxing": true
+  },
+  {
+   "date": "2027-01-17",
+   "lit": 71,
+   "waxing": true
+  },
+  {
+   "date": "2027-01-18",
+   "lit": 81,
+   "waxing": true
+  },
+  {
+   "date": "2027-01-19",
+   "lit": 89,
+   "waxing": true
   }
  ],
  "charts": {
-  "date": "2026-12-21",
+  "date": "2026-12-28",
   "evening": [
    {
     "name": "Saturn",
-    "az": 152,
-    "alt": 48,
+    "az": 164,
+    "alt": 50,
     "mag": 0.8
    }
   ],
   "morning": [
    {
     "name": "Venus",
-    "az": 143,
-    "alt": 29,
-    "mag": -4.4
+    "az": 145,
+    "alt": 28,
+    "mag": -4.3
    },
    {
     "name": "Mars",
-    "az": 230,
-    "alt": 51,
-    "mag": 0.1
+    "az": 237,
+    "alt": 47,
+    "mag": -0.0
    },
    {
     "name": "Jupiter",
-    "az": 245,
-    "alt": 46,
+    "az": 252,
+    "alt": 40,
     "mag": -2.2
    }
   ]

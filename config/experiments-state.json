@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "n_shorts": 78,
  "formats": {
   "audience_question": {
    "n": 7,
-   "wins": 1.17,
-   "losses": 1.25,
+   "wins": 1.1,
+   "losses": 1.13,
    "mean": 1.58,
    "decision": "vince"
   },
@@ -18,8 +18,8 @@
   },
   "other": {
    "n": 38,
-   "wins": 8.96,
-   "losses": 9.47,
+   "wins": 8.75,
+   "losses": 9.23,
    "mean": 1.37,
    "decision": "vince"
   },
@@ -33,7 +33,7 @@
   "mission_glitch": {
    "n": 4,
    "wins": 0.17,
-   "losses": 1.34,
+   "losses": 1.3,
    "mean": 1.01,
    "decision": "esplora"
   },
@@ -56,14 +56,14 @@
   "other": {
    "n": 13,
    "wins": 3.25,
-   "losses": 1.87,
+   "losses": 1.83,
    "mean": 1.47,
    "decision": "vince"
   },
   "extreme_number": {
    "n": 33,
-   "wins": 9.2,
-   "losses": 5.68,
+   "wins": 8.99,
+   "losses": 5.64,
    "mean": 1.43,
    "decision": "vince"
   },
@@ -84,14 +84,14 @@
   "comparison": {
    "n": 6,
    "wins": 0.3,
-   "losses": 2.3,
+   "losses": 2.06,
    "mean": 1.03,
    "decision": "esplora"
   },
   "question": {
    "n": 12,
-   "wins": 1.56,
-   "losses": 4.03,
+   "wins": 1.49,
+   "losses": 3.95,
    "mean": 0.81,
    "decision": "esplora"
   }
@@ -120,7 +120,7 @@
   },
   "earth": {
    "n": 1,
-   "wins": 0.26,
+   "wins": 0.21,
    "losses": 0.0,
    "mean": 1.73,
    "decision": "esplora"
@@ -149,21 +149,21 @@
   "jupiter": {
    "n": 13,
    "wins": 1.91,
-   "losses": 4.21,
+   "losses": 4.12,
    "mean": 1.21,
    "decision": "esplora"
   },
   "other": {
    "n": 16,
-   "wins": 4.91,
-   "losses": 4.06,
+   "wins": 4.75,
+   "losses": 4.02,
    "mean": 1.19,
    "decision": "esplora"
   },
   "small_bodies": {
    "n": 3,
    "wins": 1.6,
-   "losses": 1.0,
+   "losses": 0.8,
    "mean": 1.17,
    "decision": "esplora"
   },
@@ -177,7 +177,7 @@
   "solar_system": {
    "n": 4,
    "wins": 0.3,
-   "losses": 1.01,
+   "losses": 0.97,
    "mean": 1.12,
    "decision": "esplora"
   },
@@ -191,13 +191,13 @@
   "venus": {
    "n": 1,
    "wins": 0.0,
-   "losses": 0.17,
+   "losses": 0.13,
    "mean": 0.9,
    "decision": "esplora"
   },
   "sun": {
    "n": 9,
-   "wins": 1.25,
+   "wins": 1.18,
    "losses": 2.19,
    "mean": 0.89,
    "decision": "esplora"

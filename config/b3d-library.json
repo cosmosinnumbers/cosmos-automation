@@ -2,126 +2,6 @@
  "release": "b3d-library",
  "clips": [
   {
-   "key": "planet-mercury-toon-whip_settle-p-521",
-   "scene": "planet",
-   "body": "mercury",
-   "bodies": [],
-   "style": "toon",
-   "camera": "whip_settle",
-   "orient": "p",
-   "frames": 120,
-   "seed": 521,
-   "asset": "planet-mercury-toon-whip_settle-p-521.mp4",
-   "rendered": "2026-12-09",
-   "s": 558.6,
-   "track": true
-  },
-  {
-   "key": "planet-pluto-clay-dutch_push-p-98",
-   "scene": "planet",
-   "body": "pluto",
-   "bodies": [],
-   "style": "clay",
-   "camera": "dutch_push",
-   "orient": "p",
-   "frames": 120,
-   "seed": 98,
-   "asset": "planet-pluto-clay-dutch_push-p-98.mp4",
-   "rendered": "2026-12-09",
-   "s": 567.9,
-   "track": true
-  },
-  {
-   "key": "scale-earth+moon-neon-pullback-p-78",
-   "scene": "scale",
-   "body": "",
-   "bodies": [
-    "earth",
-    "moon"
-   ],
-   "style": "neon",
-   "camera": "pullback",
-   "orient": "p",
-   "frames": 120,
-   "seed": 78,
-   "asset": "scale-earth+moon-neon-pullback-p-78.mp4",
-   "rendered": "2026-12-09",
-   "s": 518.9,
-   "track": true
-  },
-  {
-   "key": "scale-earth+jupiter-realistic-pullback-p-674",
-   "scene": "scale",
-   "body": "",
-   "bodies": [
-    "earth",
-    "jupiter"
-   ],
-   "style": "realistic",
-   "camera": "pullback",
-   "orient": "p",
-   "frames": 120,
-   "seed": 674,
-   "asset": "scale-earth+jupiter-realistic-pullback-p-674.mp4",
-   "rendered": "2026-12-09",
-   "s": 667.6,
-   "track": true
-  },
-  {
-   "key": "scale-earth+sun-toon-pullback-p-636",
-   "scene": "scale",
-   "body": "",
-   "bodies": [
-    "earth",
-    "sun"
-   ],
-   "style": "toon",
-   "camera": "pullback",
-   "orient": "p",
-   "frames": 120,
-   "seed": 636,
-   "asset": "scale-earth+sun-toon-pullback-p-636.mp4",
-   "rendered": "2026-12-09",
-   "s": 523.2,
-   "track": true
-  },
-  {
-   "key": "scale-earth+mars-clay-pullback-p-710",
-   "scene": "scale",
-   "body": "",
-   "bodies": [
-    "earth",
-    "mars"
-   ],
-   "style": "clay",
-   "camera": "pullback",
-   "orient": "p",
-   "frames": 120,
-   "seed": 710,
-   "asset": "scale-earth+mars-clay-pullback-p-710.mp4",
-   "rendered": "2026-12-09",
-   "s": 1154.6,
-   "track": true
-  },
-  {
-   "key": "scale-jupiter+sun-neon-pullback-p-164",
-   "scene": "scale",
-   "body": "",
-   "bodies": [
-    "jupiter",
-    "sun"
-   ],
-   "style": "neon",
-   "camera": "pullback",
-   "orient": "p",
-   "frames": 120,
-   "seed": 164,
-   "asset": "scale-jupiter+sun-neon-pullback-p-164.mp4",
-   "rendered": "2026-12-10",
-   "s": 1185.9,
-   "track": true
-  },
-  {
    "key": "scale-earth+neptune-realistic-pullback-p-869",
    "scene": "scale",
    "body": "",
@@ -4199,6 +4079,126 @@
    "asset": "planet-uranus-clay-dutch_push-p-962.mp4",
    "rendered": "2026-12-22",
    "s": 531.2,
+   "track": true
+  },
+  {
+   "key": "planet-mercury-toon-whip_settle-p-804",
+   "scene": "planet",
+   "body": "mercury",
+   "bodies": [],
+   "style": "toon",
+   "camera": "whip_settle",
+   "orient": "p",
+   "frames": 120,
+   "seed": 804,
+   "asset": "planet-mercury-toon-whip_settle-p-804.mp4",
+   "rendered": "2026-12-22",
+   "s": 580.4,
+   "track": true
+  },
+  {
+   "key": "planet-pluto-clay-dutch_push-p-900",
+   "scene": "planet",
+   "body": "pluto",
+   "bodies": [],
+   "style": "clay",
+   "camera": "dutch_push",
+   "orient": "p",
+   "frames": 120,
+   "seed": 900,
+   "asset": "planet-pluto-clay-dutch_push-p-900.mp4",
+   "rendered": "2026-12-22",
+   "s": 570.7,
+   "track": true
+  },
+  {
+   "key": "scale-earth+moon-neon-pullback-p-896",
+   "scene": "scale",
+   "body": "",
+   "bodies": [
+    "earth",
+    "moon"
+   ],
+   "style": "neon",
+   "camera": "pullback",
+   "orient": "p",
+   "frames": 120,
+   "seed": 896,
+   "asset": "scale-earth+moon-neon-pullback-p-896.mp4",
+   "rendered": "2026-12-22",
+   "s": 524.7,
+   "track": true
+  },
+  {
+   "key": "scale-earth+jupiter-clay-pullback-p-854",
+   "scene": "scale",
+   "body": "",
+   "bodies": [
+    "earth",
+    "jupiter"
+   ],
+   "style": "clay",
+   "camera": "pullback",
+   "orient": "p",
+   "frames": 120,
+   "seed": 854,
+   "asset": "scale-earth+jupiter-clay-pullback-p-854.mp4",
+   "rendered": "2026-12-22",
+   "s": 476.9,
+   "track": true
+  },
+  {
+   "key": "scale-earth+sun-toon-pullback-p-860",
+   "scene": "scale",
+   "body": "",
+   "bodies": [
+    "earth",
+    "sun"
+   ],
+   "style": "toon",
+   "camera": "pullback",
+   "orient": "p",
+   "frames": 120,
+   "seed": 860,
+   "asset": "scale-earth+sun-toon-pullback-p-860.mp4",
+   "rendered": "2026-12-22",
+   "s": 525.0,
+   "track": true
+  },
+  {
+   "key": "scale-earth+mars-clay-pullback-p-811",
+   "scene": "scale",
+   "body": "",
+   "bodies": [
+    "earth",
+    "mars"
+   ],
+   "style": "clay",
+   "camera": "pullback",
+   "orient": "p",
+   "frames": 120,
+   "seed": 811,
+   "asset": "scale-earth+mars-clay-pullback-p-811.mp4",
+   "rendered": "2026-12-22",
+   "s": 504.1,
+   "track": true
+  },
+  {
+   "key": "scale-jupiter+sun-neon-pullback-p-881",
+   "scene": "scale",
+   "body": "",
+   "bodies": [
+    "jupiter",
+    "sun"
+   ],
+   "style": "neon",
+   "camera": "pullback",
+   "orient": "p",
+   "frames": 120,
+   "seed": 881,
+   "asset": "scale-jupiter+sun-neon-pullback-p-881.mp4",
+   "rendered": "2026-12-22",
+   "s": 513.3,
    "track": true
   }
  ],

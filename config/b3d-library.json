@@ -2,75 +2,6 @@
  "release": "b3d-library",
  "clips": [
   {
-   "key": "scale-earth+neptune-realistic-pullback-p-869",
-   "scene": "scale",
-   "body": "",
-   "bodies": [
-    "earth",
-    "neptune"
-   ],
-   "style": "realistic",
-   "camera": "pullback",
-   "orient": "p",
-   "frames": 120,
-   "seed": 869,
-   "asset": "scale-earth+neptune-realistic-pullback-p-869.mp4",
-   "rendered": "2026-12-10",
-   "s": 1476.5,
-   "track": true
-  },
-  {
-   "key": "scale-earth+venus-toon-pullback-p-970",
-   "scene": "scale",
-   "body": "",
-   "bodies": [
-    "earth",
-    "venus"
-   ],
-   "style": "toon",
-   "camera": "pullback",
-   "orient": "p",
-   "frames": 120,
-   "seed": 970,
-   "asset": "scale-earth+venus-toon-pullback-p-970.mp4",
-   "rendered": "2026-12-10",
-   "s": 1328.8,
-   "track": true
-  },
-  {
-   "key": "scale-earth+saturn-clay-pullback-p-984",
-   "scene": "scale",
-   "body": "",
-   "bodies": [
-    "earth",
-    "saturn"
-   ],
-   "style": "clay",
-   "camera": "pullback",
-   "orient": "p",
-   "frames": 120,
-   "seed": 984,
-   "asset": "scale-earth+saturn-clay-pullback-p-984.mp4",
-   "rendered": "2026-12-10",
-   "s": 1269.1,
-   "track": true
-  },
-  {
-   "key": "orbits-any-neon-orbit-p-81",
-   "scene": "orbits",
-   "body": "",
-   "bodies": [],
-   "style": "neon",
-   "camera": "orbit",
-   "orient": "p",
-   "frames": 120,
-   "seed": 81,
-   "asset": "orbits-any-neon-orbit-p-81.mp4",
-   "rendered": "2026-12-10",
-   "s": 1140.3,
-   "track": true
-  },
-  {
    "key": "orbits-earth-realistic-crane-p-647",
    "scene": "orbits",
    "body": "earth",
@@ -4199,6 +4130,75 @@
    "asset": "scale-jupiter+sun-neon-pullback-p-881.mp4",
    "rendered": "2026-12-22",
    "s": 513.3,
+   "track": true
+  },
+  {
+   "key": "scale-earth+neptune-clay-pullback-p-831",
+   "scene": "scale",
+   "body": "",
+   "bodies": [
+    "earth",
+    "neptune"
+   ],
+   "style": "clay",
+   "camera": "pullback",
+   "orient": "p",
+   "frames": 120,
+   "seed": 831,
+   "asset": "scale-earth+neptune-clay-pullback-p-831.mp4",
+   "rendered": "2026-12-22",
+   "s": 943.6,
+   "track": true
+  },
+  {
+   "key": "scale-earth+venus-toon-pullback-p-990",
+   "scene": "scale",
+   "body": "",
+   "bodies": [
+    "earth",
+    "venus"
+   ],
+   "style": "toon",
+   "camera": "pullback",
+   "orient": "p",
+   "frames": 120,
+   "seed": 990,
+   "asset": "scale-earth+venus-toon-pullback-p-990.mp4",
+   "rendered": "2026-12-22",
+   "s": 1092.8,
+   "track": true
+  },
+  {
+   "key": "scale-earth+saturn-clay-pullback-p-42",
+   "scene": "scale",
+   "body": "",
+   "bodies": [
+    "earth",
+    "saturn"
+   ],
+   "style": "clay",
+   "camera": "pullback",
+   "orient": "p",
+   "frames": 120,
+   "seed": 42,
+   "asset": "scale-earth+saturn-clay-pullback-p-42.mp4",
+   "rendered": "2026-12-22",
+   "s": 1039.2,
+   "track": true
+  },
+  {
+   "key": "orbits-any-clay-orbit-p-118",
+   "scene": "orbits",
+   "body": "",
+   "bodies": [],
+   "style": "clay",
+   "camera": "orbit",
+   "orient": "p",
+   "frames": 120,
+   "seed": 118,
+   "asset": "orbits-any-clay-orbit-p-118.mp4",
+   "rendered": "2026-12-22",
+   "s": 881.5,
    "track": true
   }
  ],

@@ -78,7 +78,7 @@ def main():
         mp4 = next(p for p in Path(d).glob("*.mp4") if not p.name.endswith("_social.mp4"))  # YouTube: never the social variant
         title = section(md, "Title").splitlines()[0].strip()
         desc = section(md, "Description")
-        if not title or "LOOK UP" not in desc:
+        if not title or not desc or (not ref.startswith("b") and "LOOK UP" not in desc):
             sys.exit(f"{ref}: upload.md without title or LOOK UP line: not uploaded.")
         from google.oauth2.credentials import Credentials
         from googleapiclient.discovery import build

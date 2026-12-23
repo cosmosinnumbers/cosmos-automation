@@ -1,0 +1,818 @@
+{
+ "date": "2026-12-23",
+ "made_at": "2026-12-23T13:28+00:00",
+ "hours": 48,
+ "sources": {
+  "news": 409,
+  "hn": 2,
+  "wiki": 16,
+  "trends": 19,
+  "agency": 18
+ },
+ "skipped": {
+  "reddit": "RuntimeError: no subreddit readable"
+ },
+ "stories": [
+  {
+   "title": "Ursid meteor shower peaks overnight, bringing a celestial holiday treat just days before Christmas",
+   "heat": 54.6,
+   "sky": true,
+   "primary": null,
+   "outlets": 42,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "2026",
+    "before",
+    "bringing",
+    "celestial",
+    "christma",
+    "days",
+    "holiday",
+    "last",
+    "meteor",
+    "overnight",
+    "peak",
+    "shooting",
+    "shower",
+    "star"
+   ],
+   "newest": "2026-12-23T08:07+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ29uYzZGRzNDZlBNNGd6YlpzVDhOWGUtd0tXbDhZeTZVV3F3dVdTY1h6ZGpzQzlXWWFYLUN6TWRPelY4ZFdCcEJ6UFVHSXpNTjJ5ODJKMG1zNms2VnpnNlU1cG5Sc0pIZmdDNm1xdTdiS19ITk90U0VHRVlXQ3Z2VTQ2dzhXYUxESHplWUZ2LWZtQmNQQjh5c0xGTThmZ9IBowFBVV95cUxQSHZJaUtWcHpzX2NvRmU5QlF5QmFsQzVHMTVYVWgySGNVMGNGNVZsc1AtaWpab2doMEJGaUFVTDFLc2ZibU83UV9icm5PU0lycTBKVFprOGphY3U0N0JvZkN3M0dCNmhveUZabzNSdDJvaUdSelNULU5QM3BocFdqSXFRRFdLdXBwYjNWa1dpekR5TG5Gbk10WEJ6NXQtdFNid3Jv?oc=5",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZ240NW9JTjgzU1NNNjhkWncycnFYc1RuSXA2THFjVFBiU2pHcVBSMy1hWkNRR0N3c2FPV01KeURKZXJoMUJuOUMwV3hMSEJsQ2Nzam9VZlVFbFllT3dxRHJmY2t3WmdzZlc3SlA3aklXX1JwNWhQbU04Ym9QY2lUM3BIVmRpWmNYUVk5Yy14bHlZYTh0a2hsOHhybjlXM0ZE?oc=5",
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTFBfUVdTaEUzbFFVUXZrcGRGdGNzVHVjbVFnMWI4NVN0cEVqQkZRXzZhdm9RblRnWkRHb0JDdnluLXJVR0dpUlUwaXBSYWhCYlJwMEdsODBjOGM0V1B0OHdXOGM2VUg3TlJiODlMd3k3U3RjanA2aF83SGxlNA?oc=5",
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaWNuMmg1TV9Nbl9kdC1iWll5MzVYMnIwd3B6Y1N1aHctcmxyeWFrMmNKanNUQUNqc0Y3MFhXOGtHWkxJMnVVbHRUWW54ZHk5cFcyc1BkaGliS1lFOVJmbWpEbkFtY3g5QzM2M3NwVXdJdGc2SjdnN0M3SDdaRElhMGdSNA?oc=5"
+   ]
+  },
+  {
+   "title": "James Webb spots a tiny red dot that could solve a giant black hole mystery",
+   "heat": 23.86,
+   "sky": false,
+   "primary": null,
+   "outlets": 16,
+   "signals": [
+    "news",
+    "trends",
+    "wiki"
+   ],
+   "keywords": [
+    "best",
+    "black",
+    "cosmic",
+    "eyes",
+    "giant",
+    "glow",
+    "hole",
+    "jame",
+    "month",
+    "mystery",
+    "photo",
+    "solve",
+    "spot",
+    "telescope"
+   ],
+   "newest": "2026-12-23T05:10-08:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ramthX25qUzdfUldFM2ZiQTVTc1BZa1BBUVFpM3p0a3NTSnVHY1o5SXE2UGFnM19TSzI5SzlLOTdUZzlIbVg1ekZ5UEU1TWJqUkhOM2Z6WU5nSGxOMmtPSVBCalRBbWVLN3R5WnFWMA?oc=5",
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNGJRbFVhQUVJQ2NRa2EwNWxQSWFTTTJGNkFXSGFBclJnWnpkSnlEYm5mTWU1WTJNNmdqU2RIQkRYUF9NUE5Fb2ZXOXRldWFhU284eW5rZG80VXM5V2JaM3VyTGxNZU5RTVd4NHpEdFlHNWJIUFNKYmdkZzU1OFkxenJEVQ?oc=5",
+    "https://news.google.com/rss/articles/CBMi5wJBVV95cUxPRV8xVXlUYzlyZnh1WDlJeU1MY3lscmdRYkJEbzlyblo3OHBaanQ4Z2xNMzdiTmpjak1nV09UanNxamxrMXVLV2d2aUt2bk5ld2FnLTEyVy1XWUkwcUFveFlGeWVuZmpweXhGY0VHVnhHT2pzOHF1RHNMd3BSY1lYYkg5UmF4aDdiY2ppOEJMUVlMU3RiaGdaaDlWMWREb0VMc0xNZExBMUNsd3J1bkZMdW1QaWo0V25iaVE1YTZ2YXdtODlDcE1IZEUybHpHb0UwRUJJN0U3WnkyY0xheEtmMzY5MmVRQVFEeU5YUHNXWW13OTQ4b0RqTW56VDl5b3ZTUWpZVlVXdTRKelRWQ204dThQVG5pV0dDLUwzRzlic2RLbEIxLTFVUUdMTTdBOFRXNlNLRUljOVRocnBwNmdqMll2Vm1pUUJRSEVGcmZjdl9MeGRST2liVU1jM1pQN25uZVdYNno1OA?oc=5",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YeGNxeFlYeTd4NGNZckM2b1huY1V5c21VVTIxZGtEYjhGYmlzbFZiTVM5SUUwWHB0NEZkQ1RlODVzUC1Ick9GazVycFRSYk93SmVZT0Mwb1I2YURBa3A5YlZvdHF5cUJBTUQ2bTUxS01EblREYkJla0dVM1hHd2c?oc=5"
+   ]
+  },
+  {
+   "title": "NASA Looks Ahead to Moon Base Mission Control",
+   "heat": 21.0,
+   "sky": false,
+   "primary": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
+   "outlets": 20,
+   "signals": [
+    "agency",
+    "news"
+   ],
+   "keywords": [
+    "advice",
+    "ahead",
+    "apollo",
+    "base",
+    "command",
+    "control",
+    "director",
+    "gene",
+    "greater",
+    "kranz",
+    "legendary",
+    "look",
+    "mission",
+    "moon"
+   ],
+   "newest": "2026-12-23T01:40+00:00",
+   "links": [
+    "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
+    "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbldmZmtBSXl4eXlQeVBvTzVGRkVWQkR0VDNMZ28zZ285Q0ZQanhrSjF5ZnhyU2ltdTRhUTBpc1o5NHJlY1BqN3Z0VnQ2LVd5bmstSENna3JqVDV6ZnVHODUzVWVsdXdEbEhPRWYxdU9nLUpVNXBnaEdVTEZ3YzI0TmhJY0RCVFRiRVV0aC1xT3VUV3Yya0tkUWxBSXNVWU5IZjI4N1BncEJWaF9yRHU0eEx5VVNScVAwTTZZQWg1bjJoUFg1RU5uMnVKMmFxb0ZvQ25sdlNjR3didw?oc=5",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPT3AyZFhPTk5OSmVaLWM0NVhRMG5fMWFSQmIyQ0I0VnlTbjVibkdMUGt1cFBuekhKY1hRRmV1MGtzZ1BxeWQ5V1pRcnZuSmdScnRpOE5YQVhuX1lSRHRNbVJpLTVBbmZfbDd5a2t6aENmV3ZvUHdUYUI2MWtER0czbmJLWVAwYXJ0?oc=5",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOXFrSzdFeDljcUZpbFFWal80YkNGRUdpWE90bFk5SnFSdVVtSzFKVi16dlhSbm9iY3dFSjJBX0Zvd283RzJqUWE4bUV5MUNscUVBaXlJZ2Y4R2VMVHZnVlZ1RGFOYXFVcHRidUN6R3B3bm1aWWE4ZmdRQ2gyMmcwU1Q4clYzVFkwOURtQ19DYkN5XzVsbjVvVg?oc=5"
+   ]
+  },
+  {
+   "title": "Biggest and brightest 'cold' supermoon of 2026 will light up the sky tonight ahead of Christmas",
+   "heat": 18.2,
+   "sky": true,
+   "primary": null,
+   "outlets": 14,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "2026",
+    "ahead",
+    "bangladesh",
+    "biggest",
+    "brightest",
+    "christma",
+    "cold",
+    "light",
+    "moon",
+    "nearly",
+    "nine",
+    "supermoon",
+    "tonight",
+    "year"
+   ],
+   "newest": "2026-12-23T12:56+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRFRXejZKR3NGUzZqNlFsUy1BbkZjZ25weG1OSjVLNUhaYk4tOGxJSlExa1JNVkVYZFdGaUZibVFBWV9yelVGQjk1SXdWV2lyUEl3cEFlYTNvNzRrQnVUUk5jUk5sRkMyczJIOUVFNlc3QjdxNERxRmJEZkZpbFcwV01rMTh2UkRiRzJ4Zk9VT2FsQjVpa2V0ZDFpWFRaQWNSVktlMGFaT2RySVJybm9tdlZwVWpZeVpsNllFTWZIRy14el8yMEFoM253?oc=5",
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DVllhZFdlTFBULVFKeFo5UWJRMmVseFBwVlJhcUtlVnBxejZ1UGV5TDlBLUhweUdDUmgtVWh1N244cXQ5VzJIMmhKMHVzdnl6XzZUdGRkdEZWdXp2YUY4?oc=5",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVmtOMjhnTUlPRGw5cVdGSlc4clNBaVl0dHVPZlB5NU9GejF2MWFzWnZiQk5lQUloX1ozOTBmSkZaU24tTTB4TWxsb1BtWE1mVUxDWVhpZ2k3SnZfN1lTWDAySXdEN3ZXNDZEZVQ2bll5UEhLaG5qSTM4OGJBWkxFNjNLU012MUo3RGt0QmdtQUg2SHg1MTY0?oc=5",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTFAwM1hIMFJNbXJEUWlmV2o2a1prTVlCM09YLVZPZGxsRTNVRmxQM2tIQzZPUy0yN1NmZ0ZZLTFOWFZZZW0takhQNlg3Q3Y5dHJqdWg1dzVTNk9DLW12eWZ1MzJkOUxNMk9YdVVua1hNQ2JoVnM?oc=5"
+   ]
+  },
+  {
+   "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+   "heat": 13.52,
+   "sky": false,
+   "primary": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+   "outlets": 12,
+   "signals": [
+    "agency",
+    "hn",
+    "news"
+   ],
+   "keywords": [
+    "christma",
+    "cooling",
+    "cover",
+    "critical",
+    "emergency",
+    "issue",
+    "module",
+    "plan",
+    "pump",
+    "repair",
+    "replace",
+    "schedule",
+    "spacewalk",
+    "station"
+   ],
+   "newest": "2026-12-23T12:04+00:00",
+   "links": [
+    "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVTJJYkNQX050QTloQy13UFU1d3RVX0lkR2tSb21OOUVwMmVycTR4NTdTNEg0a0dWS0ZLY2l5V0hNRFFBVHNSZnIzWVlsWEhoS010ZXV6aHdPQ3dXTkxKekpVSFB1dklDQlljay1BN0puc1VlNGZaOVJLY3FnQ3FZYm8zbzkyb3p3VllPaE52R2x0OGNwb0xaeDVNVXRGTUZoRV94d213?oc=5",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaXBwMUx0d2F3MjJCaWRGRHpwYUJjNl9lR1VOVmsyb0ducFFObThuckNmSHpnNEpTWEFMSHJPb08yS2cyWVl2WVYzUUxQaTlrbXpSQ0ZWNkp3OTdIRTQ4aDJzOFdrN0swWnJJZnN5bGozaXZEeE4zZUdWMjNWSFNHbXE5b3JyME1qcUhjRjBBQ3IyZ2p0VGtPOF9QR2YtVVh5REpLdWNVQzVObjQySEduWXRSUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUW9jUk9lR3pvZzNZUExyZGQxYU5TM2tGaTF6SURQMHNvSlVMMGN5c202c2NzLVdpSk01MlVPQ2VCZUY4SVdIenE0YTcxaG54YzhBa3N3MnBibndhbWlGc1VvV1VtVGVDSG5PMm9RcEliR3BIWUh0Uk1xb0pLWmg0cmxielJvTjM1R2dRSm9Hb0JCNmdFdkFVd3hvREZ5SVRpN1lDbjBsb09ycm8?oc=5"
+   ]
+  },
+  {
+   "title": "NASA Awards Contracts to Expand Moon Base Development",
+   "heat": 13.0,
+   "sky": false,
+   "primary": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+   "outlets": 12,
+   "signals": [
+    "agency",
+    "news"
+   ],
+   "keywords": [
+    "160",
+    "award",
+    "base",
+    "build",
+    "contract",
+    "deliver",
+    "development",
+    "expand",
+    "help",
+    "million",
+    "mission",
+    "moon",
+    "under",
+    "voyager"
+   ],
+   "newest": "2026-12-23T08:22+00:00",
+   "links": [
+    "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRndVeGt3VVFBRWMtbC1XUU5sNWpQTWxvX3JzVGY3RlR2ZTRsendBTWdxZEEwRmJBRG1LRUdWZW50ZXhyS0Q4YzE0Q3IxVzBhcWZSd1pabV81X0RYMjJfQlhaeHc2WkxHZ2hQQVktdmh0NUdIbzk1czA2Z3gxYUJSek9LYnBmLVl1MVl5VmFQN1BWdw?oc=5",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMGFSQ3NQZmdUN1ZqYU9GRDlzNjQyQUlFRU5sZDNDY3RuLV85Y3c2SlVpZHgtekRXa1o5NWVkalhqYjE3NHp3bkR3NE9wWUpLMXhUbmdUcE90REVOYmJ6LUxUT1RxNWdIVGRyUHpSVW0yTWJuV0FhU0hyNk1FQ2cyM0JoNXdLWFFXaVZjcXFPRVFmV0phaVNqaNIBrAFBVV95cUxNcnJlQVhDVXMzMXp1MHEzcENhUTlYLUtBZTdGeHExa0x5Z0RQa2hoZDZGTVpVSmpjdC1wLVl0NlhIVVVBX0NpTmp1NElUajM4eEJvX3JVU3gyWVdQeXBzX3M2MGYwQk41ek1RMXFIakR2ZW9KZ2FiZ3hZalFnVU02NzV3OTFCRHY2bkZUWVpHT01teEM5Sld6ajRzX2QwaTh6SlFVcGJRZ3FGOExI?oc=5",
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcGpnaGFYREN4TnRrMVFub2J0YnBrdnVFXzRCY09ZVnJDQV9aZlhiY0I0ZjlNcXp2dzMwVUlHSEpJLU5PbGhEM2p4U0hPRmhydXZRWHFqakh5Smttc0h5Z2Jnd2lJb2hEZHZzR2FUWDQ4TWI4Tjh2bVREVU5FSzdIeUcybk5TRDIwZWllZTZnQ3lyNFlDZzdfTDdfNVVjTmNYSGRTc21RSjRYamduX2lHTFFLMnF3Qko2WnBZVXNWQktXZw?oc=5"
+   ]
+  },
+  {
+   "title": "NASA's new space telescope captures 300 million stars in stunning debut",
+   "heat": 12.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 12,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "300",
+    "across",
+    "birth",
+    "capture",
+    "cosmo",
+    "death",
+    "debut",
+    "exploding",
+    "gorgeou",
+    "hubble",
+    "life",
+    "million",
+    "reveal",
+    "roman"
+   ],
+   "newest": "2026-12-23T06:53+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdURja2l0ZzdQUjRjYWl1Y2xnaHdaaTdwcGUyTkczQ1R6RVQ2dE1zdC0zTk5jTkg0dFFMWjI3YWRDOC1DTktpZE14b1A3Vjd5Q05SeUxiWUE0TDVGOXlvdlV5VXZUQjdEZV9WcG1WcVEwUDZxcDFMOEFldExRUmR4dUtkaS1Sclp2SWhIaURYaHkySzRyN19hbHhnc29vbkR2OW9pa0NZU3k4LXY1WUw3UW1B?oc=5",
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWGg1Sm91M2w3R0RPOEtrcGhQYVZLNk13T1FkdGJETGpqS2FlR1RPMTZ5ZW1wSVFQOXRmLTRTOHFKTWdmb0tzTURvX19nVXYzRHF2TGxjYU9obzNKczI1eWhiN0ctSzRVcGZQMTFLX3pEV3M2dm1IUWZWNU5ZRGpyNTkyUmE5MExYWUdnSVpGVGZtdXFKNVlOMFR6aTBHYkI0czQ3RUNWQ2dvaEhGWjJsRw?oc=5",
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE5OeVctQ0dPVVdmdlNXeUJUUzgtWHlvSGJuZjZHM1pkbWZYSmdXcnVsT2hqdWlpaGFJM0l5N1JVeGpNX0dqRkgyYldpcjZoRHc0TGZpSW03bUdfME5jeVp6TlpCOGMxa0dYbkhOWXdZVU5keGdVLUNLUXlGUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT2VyQzVVak1lbjlMRWlLNnh4YmU2MzlQZklLUndDb05FT3V5MW90MDNVYnhKd1F6bURsdmp5TGFWak1ISVdKNXdEU3J5b3ItSlpmQ3dKZmY3VWJfSVJIQ3ZkSGdtR1JQQ29kbUx5WE14VlJ1cE1pQnNHb1pBSElYaExBa3BNSEota0cwdzYzWmFoZ0U5TGdITllONGprTVd5bnNZ?oc=5"
+   ]
+  },
+  {
+   "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
+   "heat": 11.47,
+   "sky": false,
+   "primary": null,
+   "outlets": 7,
+   "signals": [
+    "news",
+    "wiki"
+   ],
+   "keywords": [
+    "16",
+    "booster",
+    "catch",
+    "catche",
+    "flight",
+    "head",
+    "heavy",
+    "launch",
+    "marksmajor",
+    "milestone",
+    "rocket",
+    "spacex",
+    "starship",
+    "successfully"
+   ],
+   "newest": "2026-12-22T13:28+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxPX0doLTA3TktMRGl2WUVTSkJPdDBsQU5GS3hiamcwMnVfWjNySE9rWGd4bS1rN0UyMkY1VFBFYjBjUjFSd0dlUl85VW11UDNZX3llQXlPSXZNcVVtVk1NclVDV09aRmpsejZhNEFGLXdKOUhDQkJub3FZSVZJdTVUbjNTd2Q2cFVQTGc?oc=5",
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBLeGE4SmF4TFpzNzZ0T1NJQmNkQlBkUHhVdDVmOVpUeGRoMnRNWXhORHdwYmNyM0QtZmY2d0lzRUdBeHBydVU5a2hpLTF6cmZrb0VwQ3hzR2E?oc=5",
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTWhSQ3AyMVJfa2dWNEhKR1lSZGR4NUVUbGdtRFlvQWJFY0pybWQ3dU92T3RRaUlnU0dHQ1ZiMWpXVGtVX0JhOU51cmlnQkp6T21CTW5oZnlCcVRaUkNLWG9pTVAyaGpjbGlHZUpmeC0xMHd0dzBCcU8yZk01TWdkd1Z2aw?oc=5",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUWZBNVNnQl9EWldCTjFBVGFhX1RUOWNKM0MwbFFxYldUOTlxQ2lnQTdzak9ScDg4WEJnWWx5bHhDNl8wT1BWOTI1dEp4OGM1cnBxSE9ndWlFWnpiVjhhS0pSRGlKMUdkYTYyNVIwY2E4M1J1M09qVnI2RkVSaXhxdDFLTm9Na0lsTFQ0?oc=5"
+   ]
+  },
+  {
+   "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+   "heat": 10.4,
+   "sky": true,
+   "primary": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+   "outlets": 7,
+   "signals": [
+    "agency",
+    "news"
+   ],
+   "keywords": [
+    "28",
+    "ahead",
+    "artemi",
+    "center",
+    "coverage",
+    "critical",
+    "fueling",
+    "kennedy",
+    "prepare",
+    "rocket",
+    "rollout",
+    "sets",
+    "short",
+    "soon"
+   ],
+   "newest": "2026-12-23T12:03+00:00",
+   "links": [
+    "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaWpVSGFYYjdTWnVxMXlNelVCX1o2dlFXSldZRHRKMm51M0JqVG5nWlFnbVVZY25Tc1JfU3oycXpHbWNGLUx1ZTU0VVNxcTV6dHJ0OGNGYUR5STRoTnpxa3FETnpPUlB4Z1FvTnFuMnZRWTdTTjk4dnRUNjc2ZElrd2s5SzItSmluS29GUHlQX1FqTVRtVmtualY2ck9naHM?oc=5",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSXM3d2FKN3BCRWR4R0ZzUTNoZVJNd2pKZlA1UEdKLVJfU2RjTWpPakdUVU5LZW9lVHpTNlpSbkxHYnlfMVpwYzVxWFdkU05RWjZWeVVYcV9ZQXdTSFpnM2NyemRDbjB0bW1OSHhZNGF0clZhX0xpbEt3dWttXzNPd3E3RlVmSGM2NjlXMzNGcHF3R1B3T0Y2c3FwYmhndG1Fb1JqVnV6Vnk?oc=5",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeWxMOVFxc1o5UHg0a0NHdlphbVV0cnhISWowTGpzcXEwMkIwQ3FLRS1uX0lGZVgybXZxNVItWHhtZ2JfdWJsMXl0REpZelVnRmdGQm5GN0RGOFBGTFU5VjBvQ1RjQ29nY2VRd1BEa1V3MHlIcUJzdWxzb1h4YTA5SFF2am91ejQtRjdfTWFMQ0NMaVNkcWZmdklFcTRPWFdYZ19nbUJHMTR0LUlPY3RDRFhqMA?oc=5"
+   ]
+  },
+  {
+   "title": "NASA chief wants Space Force to protect US moon base",
+   "heat": 10.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 10,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "away",
+    "base",
+    "chief",
+    "control",
+    "force",
+    "future",
+    "mission",
+    "moon",
+    "need",
+    "protect",
+    "protection",
+    "seek",
+    "want",
+    "week"
+   ],
+   "newest": "2026-12-23T11:42+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZFU1NXVRVkEzNDFhZ3pKSXRwTmpBWUQxM283SXhqTmlvZjBhZU1vQmdDZEdCcEtUNlJMMnp1c3I0MTI4YXZlMURjS2I1ZXZocW5udjQyWGlpNW5jMDZBUmF6ek40azNURzYzNkpsRnVvU1NtLVZzelE0bXdId1ZZRGgzM0nSAYoBQVVfeXFMUHItUnRQMnJFLVRCLUFBM3g3dUoxTlBqRFBYaFY2UmpDeXVld3dyY0RLb2tKVUdaMUxIUnlkSURFd3R3cVhYLThHMlRMOWZ2STRTUm5NOWpsSDJDZEJBSjNiTldZNnZYUUtET1lqVEJjRHF0WjVUMGkyY0RXRWJNNjZIZmhYMndoaFRn?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9WVm1tdkR2NVp5bXV1TDYzRXlRMzFITS13MEtFbFhxXzJRSEgxb2ptaW52SU9KSnFjLThGZTNSUE56R1p2RHNZaHpOc1RMTUltZlR1N2FWaUNvRDVqejAyXzFNclpvUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNWZvQmd2ejNGZm1DZGU0Qzk0UVVvM3F3UTNfdnlHUjFTRldVRGN6QkRTSGFGWjlZUE15d0hnVS1JLVdXNVd5VkIwT3U5eWtQOVd3emYzOWRQX1lXQU9TMVRFY2kzSjAwdlNaMGpuZTZ2OHI2YTI2azNua2tVM0pDTHhuTVVqWEd4Vm94MXhhOU05TzhIbm8yU2hUWEtScXREUTNJ?oc=5",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVXl3bFBxbGIxR0NEVUFkVHhVTUJieGZveUZwd0tURlhsRG1lX0t2U1N6bXdHa2pnVW1pQ0wwMXNpNmxlN2tDSGZPeW8yMXhRN2dsLTJIQ2gxZDJRMmJjTGVsemozSm1OcFE1QTlHa3pSbHozMkNubUdURUR1UUoyUEZfYTNMNVdaZUhPTVMyd1ZFYUxV?oc=5"
+   ]
+  },
+  {
+   "title": "NASA's Hubble telescope catches exploding star hiding beneath a galaxy",
+   "heat": 10.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 10,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "beneath",
+    "catche",
+    "exploding",
+    "galaxy",
+    "hiding",
+    "hubble",
+    "measure",
+    "photo",
+    "star",
+    "supernova",
+    "telescope",
+    "type",
+    "universe",
+    "used"
+   ],
+   "newest": "2026-12-22T23:57+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ3dTT3lQdGlycFBSVEl4Vl9ub1JIQndVM00wVXd5THljaHYtRnhUdkNRbE5icG1kOUt5MFo2d2NEWWZzWVJsRlhPX2w1RER2aE02aUZPSF9pc2trUklld0pVVnc5Q0RLa0VfSGMtbzVyZHViaUUtTmk0QVllYU5HMWFBcTh6VXBNZC11eG1kZDlMZWhuUlQxbzBydUMtYWY3SjF3WklxTjVoYVE?oc=5",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxQa0NKYkFrSi1JYkRXOHVJWko2YkQxZnhsc3JRSWdTZWtkd3pvYmhWWk9CandfVUFrTVp1R3hGVnQtNElDSTZtSV9ZRXAzUkdJSDlkMTRpV0IwRF9ROGhyLVcyWHFJYzFrT0pmcUpKMXZicVJXU082NVV6bzhCMW54U29qa3dxNUlJRUtGWHJwWEtHTm9LNTVPLWtn?oc=5",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU3EwMkljTVZYSHZUekJlQWhDSjV4TDhvMTJWUTQtX2syQTBYVVhvQnFwRTlvelBIVzNOVUdnenZSMG1Ta3M3MDgtaFQwNC1PSzVYY25qY2dCbS1ybnY5dENOS2M0djd4b0xrdHJhbWhLeUE2cHF0X3ZrTWJ2Vl9ScXliRThNNEtqendkY1dsYUVvX2xfb0hWZlhGamc3RlR4cFlYZDU3SHkyNVk?oc=5",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUThKbkJuUndqOWdOS1diQlpCV2lEOHU1QkFqbExVNGxsV3BmSXg3ZE1sQzhDbDVVNzBHSUpMOVQzdEZ5aEZuVkU0UFlMbDM3elZyYmd0QnVlaTJReHpRaC1yMDRsRFM2LThQNVhQR0xIWEpKeFUwX1hCZ0cwdExKcWpEdjE5YW5HdmNkeEdUYTR0YXJIWjZvR1ItbVMzMzNXT0J2UmNhQmFJUQ?oc=5"
+   ]
+  },
+  {
+   "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
+   "heat": 9.1,
+   "sky": true,
+   "primary": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
+   "outlets": 6,
+   "signals": [
+    "agency",
+    "news"
+   ],
+   "keywords": [
+    "2026",
+    "22",
+    "apod",
+    "before",
+    "december",
+    "earth",
+    "final",
+    "forever",
+    "goodbye",
+    "look",
+    "photo",
+    "powering",
+    "satellite",
+    "take"
+   ],
+   "newest": "2026-12-23T05:05+00:00",
+   "links": [
+    "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNak0zQWdud3Y0Rm9Bd2RHRFNwdGNSNURIN3VVMmhYTTlIblgxVDhVWUlGWWVLRUtQZWFOdjBxeG0xUnNwV1dqUExxN2NuQTRWVlhhelN2N3cwcEU2Z0ZwU0VVRHUzU05sTzIyVWVDOFNTcExES1d0Q1F0WXdBRUN2dlNnQVZQUmhIdG5oWV85TEtNTkxXd3Nv?oc=5",
+    "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQQnhXWW9jMFI5S1YtT0tDbkQ4ZGJiaTdzMmxqTjY2Y3o3ODBpMU83YUszSGN5UXQ2RUlGZnZfVGt4MU15cXljaFRmdnMwY3ktVnV3Y1RVc21xMTNCbmJ5d3N0Tl91Tk1maFQ2U0JkV20xWGRfMWFpSDI5VFBWRDVka194MDZfMHE0bklkOHgxazJXd2hoaUdJWUVPVGRrcFlEMzZ0U3RNQUFlbWo5cnhfQkdFNWhfUVFPQV9EVTJsV0M1N2ZIUTBJWTNHSWRnM1psRG1ENUFxRHk5YzA3ZERSMUNmVHQ4RTlWWTZIRkhnczc?oc=5",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBRZ0dlX0FXeGkyWmdXXzJ6Rzg3blBEYVNtUW85Ym1Ya0pNQjNqeWRoTENZWVZkbGtXZU9hOGVRUGs1d2FBSVFVb1l3VTBBdXloSy1GbTdvbFZ2c2dsR1BmX3lpT1lpeVFG?oc=5"
+   ]
+  },
+  {
+   "title": "UW Planetarium to Host Program on Nancy Grace Roman Space Telescope During the New Year",
+   "heat": 9.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 6,
+   "signals": [
+    "news",
+    "trends"
+   ],
+   "keywords": [
+    "arts",
+    "celebrate",
+    "college",
+    "cosmologist",
+    "duke",
+    "during",
+    "grace",
+    "host",
+    "nancy",
+    "planetarium",
+    "program",
+    "roman",
+    "science",
+    "telescope"
+   ],
+   "newest": "2026-12-23T04:40-08:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeXJfcm5oZjNLOU11RTZtUXA0SjgyZmlLZ055MHB4dHUyeGF5VHYyaUFESHpTQ1hvLUl0ZUNSVlFsMWYyeFdLcE1EX3dEX3hUNmlaZkdrRmtaVUxkaWJ5aUJUUWFFZUV0andfUm5VUHl2VzBORndZT0VJZ3Z0aVdUNWJlWlB6T1V3OEFZSWl5WExLNFptbmEtMy1yQzNXX0Q3ME1lNHhZUlFmS3d5c052Um51d1dSV0hNMkhXLVpzT3VUZ1pn?oc=5",
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE0xbW1EVWhSV3J0VUM4UmM1NVhDMnhJNFVETmc3b2ZPLVpsSE1tWGJvWjVyczRBRkhuajRJazl0UnJnTmpsM1VRX1ZHeWdvX2ZrcjJFb29UQnJvYTJYd0dPVGFhVWVDNXRTeU9YejUtSHRRbGRiOUx6QkZYdVQwZw?oc=5",
+    "https://news.google.com/rss/articles/CBMi5wFBVV95cUxONG42Z3V4cDdCajljdVYtR1Ria3ktQm1VdVYtdTJSUmloSTRmTWJPM002SmJQT1huYkRkVk5KSWRoRURrLXMwVEk0MENaVFpsZ1g2ODFZdkk1UXRqZ2hRZ3VRX2tpUTROOGJKVFE1SFZ4VXMtcm9EMXkwT2tnLWk2aWx1bm5iNkQ5ZnlFczJ3dnNoN2JnNTVjcWhCSkRScFJuZzUxLVFDMWFuV0czUG9QeFlOSnM5bmhpY3ZRMDNSOGxmdGZBeFF1MkdOM1ZhQ2xZRHhjbU9sV2k1REdtb2dPeTJhSUFKVlk?oc=5",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOUM0OGFqdHByVnRxdzBfcm5meFhpNEtRWmlUajRFQlF1WXhzTEF3UGs0blIwQ1ctWHgzWjhQMzdtS0hTTTZsSm5mOTVWeUhkalVBX2tuTnB4TWV3eExPbGJjZmllWl90RVBsZE4wazk1el9iVWlpdWdyR2ZzWjJyUmNDZVRWTTNsdGpsTlBoenNFb0tJak1QOFVOS29GaFdI?oc=5"
+   ]
+  },
+  {
+   "title": "NASA works to fix International Space Station cooling system",
+   "heat": 4.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 4,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "astronaut",
+    "broken",
+    "cooling",
+    "down",
+    "faulty",
+    "international",
+    "loop",
+    "prep",
+    "shut",
+    "spacewalk",
+    "station",
+    "system",
+    "troubleshoot",
+    "unit"
+   ],
+   "newest": "2026-12-22T23:46+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX29Pb3RqZkVGX2gzdGJWVkhIWFU4N3pDalFtMXVndnlZcFlSMkx1LURWVE95YS1fOHJCblloZDE0ZU8zaTVoNXp0TF9mRFR5dy1FRTMtNFVjWUtwVU5BdDhsVklOcmgyT2l6M2pTWldDblFQNHhUdWc5TWpaelhoSmhxdDBqc3pOMDlKRkhiX09LRlJXckJvZmY5SWhGbVlOY1RPUkRBT0M?oc=5",
+    "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaFRMdGt1YnhhSzZyaW4wVkxodkNVZ1UwN182bmVMVlNGbmVBdjNIZzBJY2VxQ2JTbjhiX0NxcEM2X1BIWGxva2pCMTY5dVp6LWlleEhodVZZQlFZcWQtVTQwaFhIOE9DckxKNjZiWFE5R1dWWEYxaG0teVZTX2FrYjJIcDNwM0JpMFVialpEQ19obXY0YTFFdk0tdHFfeGk3ZF9wQTd2N191bi1KbWdwVDJVb2Z1SGV3RTZuclNXdnQ0NlhRbW45MVBWWFhyLWs5dEZlYWdQX09mUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQblFxVnBEU2Fzb0p2RkhUdGpudFpZY1lwUWxhOHVzRExXcTNaajNSN0ZKLWV0SW4tYnJJSVA3VEhPaV9QZzdQSXM4bV9sM3NvQ3RRRmw5M0ZaWTcwY2h3S1NCdzdHT0l2X2xPaGJKMHU5b1Uwa1ZQYVNOMUs0b3VjV01nSGpEUkYzNkN2SHdlRXkzSUI1X1JDR1pwaWhzZXlJSUhqSGZzNnZKV3pXckJkdU93YmtvUVgwYUE?oc=5",
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUS0tTTZJWV9SNGFKR1VFSWVuS0h2eXJISUZTanRrY19Pc2FiakdDclRTT09OdmcyNWlIalRmSDJRWlJYX0hmUmNMR0R4UjJTc2VxTzgyOXN1b2ZjTkcxUksxYng4bnB4VmgzbXVyc0RUaVFqVE5udHZBUWVCdV90Y2lVcVFJVzJJa2RyeEp3?oc=5"
+   ]
+  },
+  {
+   "title": "Astronomers Find 2026 LO4, the Largest Known Quasi-Moon of Venus",
+   "heat": 4.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 4,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "2026",
+    "4",
+    "asteroid",
+    "become",
+    "find",
+    "hundred",
+    "known",
+    "largest",
+    "lasting",
+    "moon",
+    "orbit",
+    "quasi",
+    "satellite",
+    "second"
+   ],
+   "newest": "2026-12-22T22:24+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc251b211RUNTRU1WVGJHMmxFLTdrSFFQVFloTXBEX2dnOXdoMGppRFl3WDZoLVp0ZFdxMkJieERORVRPQ01fMTgxYXExTzFscmpFY2Z4Z0R3NGl4WEc3cGRrOFlsZ0YtOGZpRVJYQXpScHNuNnVlc1RTYzJBUTRfSXEwR1pqQzFaSHRaWmVORE9fUnpIQjdjYkxjQUVvaUE?oc=5",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZ2M2ZkVYSWcyQkY4aS1leElWRTc1b1JtZ3pGbWZlZ05IdE9fUXNQZW5IVnRjY0Q5VDJaQTlnV2J0N3hKVmgzQWhIZXVvVFRVazNnczJpRmZEU3k0Nk5vTE1kME1Oc1pFeWUtNTJKMVRjZV9JY2JpMmRNdlMxazNuS1VHSkYyQWpUMkhhemI4TnExeU9zdDhRbFc4QWN4TTBBTUtWd3dWbmxvSVZiSi15SFM4b1gxaVV6LVVwTFRn0gHDAUFVX3lxTE93eWtJNXBYYm5kXzZMWVM3S0JveV81T29OVVRqS21DVGo4bE5BNk5GR1dtT294cktpY0xZWTlhSXFFc01VYW1Jc20wYk5BdENuSzJucmRscFg2blprWEJrRC1sZC1LU01oRzJ0d08xVGdMbmdWemZyZFp1LTVSRG50cGJzQXJpWWJ2M2RrSWw5a3pqaHR5cGw3cDUxeE5NWFJPWDFVdVViQi1YVEVFc0djalBUaDJXLVhXcTY1a2lYRGRJYw?oc=5",
+    "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNTy1LaThzdlZ4TFdOZWNFdnFYZDF1cndjUlBqX2VuWmlrV2NSUmp2cWV5Z3loVzc5TkpFNnBjMUxTakxiQVBiNFBQNHNfS1VBZXpTczJGNFVzbU5ZNmJNYWRfeXZiSlk3MjVVSWFRVWFkTkJpUWM0MGpwbDNEMXVudGJvTTN5TWktdUJjUUc2UmJQR2djaTNsZkRwZ0luU2t6YzBybHRiVFZfcEdiMENoaEp3ZV91aEh6T0MyQ1NZLWdBR3JibUxGd3BaZFdfS01xWXA0dkJaZklJUXhKN0xqSkp0X3VzZFJ1bXY0cmlNWQ?oc=5",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZzJCQkt4Z1hJa2d6cWxLSTNjZjFRbHNfLXNIQk9qMFBPUXBqNWFHYkZYVUpFMVBUX1pFX3cxRlNuSVJHT3ZVQTFzdlY0MldHRVlGWmtTRjFmOUNyWWdmQkZVZFFTU21UUEswMXdyNGd2Sl9BZVRQRnBsY1JYMmQtQ3UtSEtUenQxTTVtb2lVWkpoSVZv?oc=5"
+   ]
+  },
+  {
+   "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+   "heat": 3.0,
+   "sky": false,
+   "primary": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+   "outlets": 2,
+   "signals": [
+    "agency",
+    "news"
+   ],
+   "keywords": [
+    "2026",
+    "golden",
+    "historic",
+    "mars",
+    "moon"
+   ],
+   "newest": "2026-12-22T20:46+00:00",
+   "links": [
+    "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTVNVcWpyeTZzdlFjT1BuQzlIZ1RjSC1HZm1jRFFWcGlXMXdNZE5ZZlIxV3kwUTdqcmpFejZzdW9vRGlBcHcwSHdQSnB0WVFkVHhibC1DdkN1ZXVMMHd4ZGNvalVJdGR5S29LUjhoZk9MRkJwYm96RWpSeDI5ZHgwQWgzWU5mczd6NWw4?oc=5",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZms1YnBqUDhURHRiZm1FWTRrQWsxMXFPT1EtaHp1UHZTYXNKX0VhVS0wVnVpZG9CUGpWU05aMWFEazNRRmdnUjNOQ05UcXVaRTdsSmM3aW1peml5SENKcDFjMDB4YlVWeExVM1UtT01CYjgyNnRBR2djSFFBcVprMi0xSmxtTmp3OVh4VQ?oc=5"
+   ]
+  },
+  {
+   "title": "Space Out in the Large Magellanic Cloud",
+   "heat": 3.0,
+   "sky": false,
+   "primary": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
+   "outlets": 2,
+   "signals": [
+    "agency",
+    "news"
+   ],
+   "keywords": [
+    "cloud",
+    "large",
+    "magellanic"
+   ],
+   "newest": "2026-12-22T16:32+00:00",
+   "links": [
+    "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSnlLUm0zXzlSTi0wcGNPRE93ZF9jb3lWLVNHYUdYNzRjLWFJY20tWUNnd1lSaG9tWUlna0VyYmxtczR6RkJ4a2VRRVBBVVN1bGlleFM3RWlWMnpBMldzS1JxWjYzbXpicW5yYjBFQkRLdEtINWlTQURSNlozblZ5Zw?oc=5",
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE0zZGVqNnlYUnI4SzlrbGFsYXl3Q2Jycmp4LVRsUHN2WWVnREhwX1dEakREN3ZmTEIzMk5MSXU1SmVad2pyVlZqek9Ya0tXSlQtU0hzbzZVTWttS3g0TE1EWFRqWEJBTWdtYm9LRnlCQnhwc3B5SzNNMmdvSQ?oc=5"
+   ]
+  },
+  {
+   "title": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
+   "heat": 3.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 3,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "core",
+    "crack",
+    "data",
+    "dense",
+    "dwarf",
+    "haumea",
+    "help",
+    "hubble",
+    "interior",
+    "observation",
+    "planet",
+    "rocky",
+    "shaped",
+    "show"
+   ],
+   "newest": "2026-12-21T23:01+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUHpRal9FUkZjLVpUQ3B4MGZhRERrRm4tWjdBSHJyLUxVRDJVYUN5cmdOd0ZjZ2tnamtVeFg2dDJtQjN1NGc1Znc5T2FNMDdBaTItWHloWDJDM3Zlb2hNOTZzdVJyMEd1cVhFVm1tbTZZSk5wSjRrdzVwX0NlSlY4cmtiRnlBUkZYblVEYnFZa0J4dDRkR05YMnNzRGhCdUNaODBOM3RQQnE?oc=5",
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeHEyS1V5RXRkN0FPS0FuQWZzMDlJMWZJaTVtaEtoc3l6c19MVEN4bjRlUkNIdXZiVGlWVU94NjEyak5IZHp2NXVkVldZeTluU0xwSkx6djZ6OGNnLVU2NnU4cENhaFgtbU1EOGVTczFNRGxKWWtwNGxyeWFYLVdYTGRXekpYdlFIUE1ta1hR?oc=5",
+    "https://news.google.com/rss/articles/CBMipAJBVV95cUxNTmFIUWdLSmY0SWwzTktMdW1KeXl5RWdIbmc1NDV3YTN4c3owX2pqcXlfcUo2Z3NlVUlPRnA4ZVIyQm9UWEQ3UWpGblpsVkFmOEdHUWE4dGR2RkRMWVRFMnBZbi03Q2ZJV2x6V1VLVHlweGRrNGZJSG5VOGlBZ3lGMTdUSW05LW5hcUZ6Q0gtR1lHeEQ3YzhYQzBxakswc1RIYU03S1ZZMU1TRmw2NkJmN3ZfaXdaMW5FN1BIZGFfcVN0V2I1OEJ5ZzVHNll1X2hOblptRkNzdWVqd3JjRHB0RnE2QnRSVW1xaW1FR1FIRW1ycGljcF9mc2ZYMUtWZGc1ZDFESkVZT05zRURPMUExZndWNUZVcU9yMFRacDJyNVRiNkVF?oc=5"
+   ]
+  },
+  {
+   "title": "How LSU students are helping make NASA’s ‘moon crane’ more efficient for Artemis missions",
+   "heat": 3.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 3,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "artemi",
+    "astronaut",
+    "captivated",
+    "crane",
+    "efficient",
+    "exhibit",
+    "explore",
+    "helping",
+    "make",
+    "mission",
+    "moon",
+    "orlando",
+    "student",
+    "through"
+   ],
+   "newest": "2026-12-23T10:00+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxQS2YxYUM2b1dwQWk5M0h6anREV3dFNFlDQmVCS2hZV0x5WGJMWmRWYTh4LVVoMHFQTDJWS1l1S2Z1aGFIdTViMGtpVnRGX3hNSk1uSlRhdDg0Y3E5STJtcjFlQzQ4VDhWbGV5bEkxV0pJS1FoUmFBYUZKNmhDMl9UX0NhbS1EdDF5a1hjUktRQ0RKWlRLMENVeTZ3Tlp2Zkx0bWdoaWkyNUhtMWJLZDFzanBfQlhObExFVVl2LdIBwgFBVV95cUxQYk83c0twYVp5V3BEUVc1S21pNzR1b2ctZDlUSGZwQU1odWhYTzZEOS1tSDViRlgyT1J1RkxCT3JWTzlydk9JalJ2VkI0RERmNzhFSmxjb1ZCSVdsOEVpUE9Jejd1aUNpNHk4amVNVkExM2kyMDJPQ3FWbjBJRDgyTTlTZ3NZTzVtYzZPd1hQME1sbG9lWGU5aTIxa3htS2toLXQzZWxRd3lKY0lRYjNoLTh0b3JXekFTaDVsbnREb1VJUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWmJraXhyY19oM3FEM1VZSEhfQzQ4cmNseUVGZkM5cm12R1gzWjQtQjdfbzNFMTJzRDdORC1URnlQd2FJUzkyMXV5SzZTaGZGQWpuWThSdVdGcVZfVlF5RU80VEF6cGJpc1J1VE0tcFlJOUJVSXg2MmpydTF0dmN1czlMZDlMdw?oc=5",
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcVc5U0c2WHliaVZUbm5LV1VHaHBmT3ZxTjdOcHQ2dVl1UURUOFlNZ0F6aTRFbWNJMHdxMzJOblpqUkdGTFlxdElqUWdyR1ZQazhZQlJheXM5RkVsQUhmbzktcmRZWFRnQmtoTzcyM2RxLXl3TmVOek5ndk5hOWVaVDktZ0JsS2t5TUgydVIyM0xqR3JJU3NCUGlzc09IMXhUVV9yTmJ3TGg2b3pXUjRPNXVWZUZJOWpJdzBaSUxnX2ZyQQ?oc=5"
+   ]
+  },
+  {
+   "title": "NASA congratulates SpaceX on Starship catch",
+   "heat": 3.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 3,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "catch",
+    "congratulate",
+    "double",
+    "drive",
+    "elon",
+    "full",
+    "historic",
+    "make",
+    "musk",
+    "reusability",
+    "rocket",
+    "score",
+    "spacex",
+    "starship"
+   ],
+   "newest": "2026-12-23T01:14+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxORGpZUm9fZE9KdXozTklWNEh0N1NCYjBIZTd6enU4TnN5Q3R3bWFCSTJEZS04NmdBOG55SFlNbEk4aDNNbjBzZjlqLW1MQkNZalhiSkxrRWNjQmg5ZmsxdVJwanZjSGxRNjRMY1U2SzZqTVZDcHR3dmI2cENqeW9Wd0ZpUzg4OGhxcFg1OFVzQTV1Zw?oc=5",
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0VF9meVphY2lBOEs0UWdjYnE2NU9kUWJwTHlEYVhqSWFyQlB6TlVSaFJKS3cyblp4OHVBUzFacHo4Z0tka0FCTTh3dGtXNkJCZHZFTkJ3TjQ?oc=5",
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSjFfVFg4TFBfaXpuVmF6UldfQUR6ZnRwVktnWWdmc2RjNmVSQXBnS1lWYlZrUXUxd2hkeTNkMEQwS2pHOGhCSFNieXUyOEYzRGJkQmVwX3NabHQ1QmhPSjJtYmY1RWNKcUdpX0ZhU0hNMWtqazJvMGgxQm9oQ0VGMnV2UXU3Z0V0UE9Sd3l1MDhST1BoZDA3S1BPczFiX3VITDBFUXVCM1ZhS3RBWTB1QmU0cnRqUdIBuwFBVV95cUxORUNxTkg1SU10QUlrNlk1am1lMk81cU82WjRmYVhONC1CamdRZE5qMGhNX21tQkZ3Rms3WE95cmtZYUVuWXRoVnZLSmwzeTRSYjJMbWJ4RGhmNXRuWGhROUNSUF9HSDZDVXFKeVRkMms4X2NWY1RpQXA0ZnpEMEUtbUVrOXY3MVBWY191TVM3NUNzYzdpSFNTVlh3OVludzJvNzNOWWpsYUIwbHdQUUlaWHhMV3VpLXlidlVR?oc=5"
+   ]
+  },
+  {
+   "title": "Hundreds of radio-loud supermassive black hole candidates discovered in the early universe",
+   "heat": 3.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 3,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "black",
+    "candidate",
+    "closest",
+    "discover",
+    "discovered",
+    "early",
+    "ever",
+    "hole",
+    "hundred",
+    "loud",
+    "pair",
+    "radio",
+    "seen",
+    "supermassive"
+   ],
+   "newest": "2026-12-22T18:20+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTFBJU3dTeXBmVjBFaE1felNDeElzSWo2LTl2b2x1QVJJWmRXSUNXZlphMFlZQ1BZUlRDR1ZVbUNIeG45bDM2QXFGRkxNS0EwR3V1YW9HdjJYLWpoV3l2dEN3bUdRM3R3b19YWlRsVVl6dThJNXh4X3RDYTNOVXlFUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRjNocThlU2dCRUVQQVVvWEFMVDdYMUVkcWNnOU5sRkNYZFpPUnFTT3NJVnJ3UzNrS0FfR25CQXJZMzg2cjd5aFg4VEhCTnBOSTFFWFQxdGZackRCb0p5a1p3NzZnc0pRQ19GYWlBQTZTOTU5R1NpN2FxYUIwTGl5VEtaWmxaQmVtcWhnSXNyaFAzMWVDcTk0SnFEMlVIT2Y5VENhZnFYODd5Y3BYTnJfX295YURxcTVMRlBF?oc=5",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYUI1WUo3TnNIWFo0LXFuQnRzaDIxVWNlWWZxcnIxS0Z3dmluaWpmODFCaUJTM2VRYnU0YURNeWdmZHBoT213ZHdESnJ6dUUtd2hQdFRrZ2Uwd0xhOFczdmhPckFhcGZqQmF0SERmb2RwODJ3aWxtUVBtYWN2eUV3NWZpN2FGa3EwaFBmcWFUaXdrcjMxUnZ6a2dmZTY3eV9FeEMzam5uc2k?oc=5"
+   ]
+  },
+  {
+   "title": "NASA's Hubble Space Telescope has dropped 28 miles towards Earth since 2022 and faces a 50% chance of fal",
+   "heat": 3.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 3,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "2022",
+    "28",
+    "50",
+    "beyond",
+    "breakthrough",
+    "chance",
+    "dropped",
+    "earth",
+    "face",
+    "finding",
+    "hubble",
+    "life",
+    "major",
+    "mile"
+   ],
+   "newest": "2026-12-23T12:30+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMiigNBVV95cUxQckdYSTY5a3pQZWtUR2dtNzJkYkpTYXJkbVB6bnNPQ1hvc2xOTDdEdGNsZ1hpMllyQWgtdS1XNkxqZldJMC1Pck5XTUU1Z2lCVDlhSmZpb2lnc00xM09aOFJfSGNhVEhxbWtEdWVuYlFwREdaSTNBV1JFc2VMSXFma09fc0R4WXFnb3h0ZkRHWExuODBwdWlXYWcwZEpFR3JBWmhNMVcwYzBnbmZoSkxVM2piYjF2ZGRPTUV3LUZBelgxNU41NHB2NlVkd3hIQUM2eUZrYjZScXJ0QzVXUVpvTVd2QzktNkwya1BPeFhZR0NfbFp0MkJJSEk5MEhINU1BYmtvS094ZjEwZE5xVkQtUmZJa2IyUDlhTHJKTm9OMThNV2V4dmZueWhCVDlva2dJcVQtV2JIMy1iQUNXN0Z5UXY0enFlMFlMOEVpd1RiWHdFZFpmdWtxcExpMy1ONHN5eVluU0prcmo3RVdqNG1ieGtNaHVDUkZheEdxTXRWOFFiSTU0QW5IVXBR0gGPA0FVX3lxTFBQdFNMR3p4djlITGFxc0lJdzBuektBcUU1MW14R25xOFh2YnZOd3NoT0tuejczSUgtUjJuMGtQdVo2cXU2ZkhxU0p4TzJIWVBtVGtkV3FyUmowV0V4V2tSeGdNUkVIc1NpNTdiWkpfQ3hqaVhtSEh0aDBHZlNDU3FNaW5hX1hDQUt3MGFkeVZvMHF1bjhCd0RReWk4dU1ieERtbjJxQWY5ZDFFTDF2aGdoME9pcURKOWstb0NDUHZwWXFmQmFXb1FnelVDSG9YeGUyaVlFZnJHLTBIZVdPMEk5Vzl3Z3cwMXpwRDU5eC1HTXJmSEZqeE5jMWROYTA4R3FVanlKeDhnMDdqNkZQY08ySFg5b2FOcXZ1Zmlyd29TdDhDYzZQdEhoY2swVlBxanRSRUo5YUdoYjE4RnBUNl94X1I1T1R3TXZKVl9IckExczhqQUpoWWc3bnh3MHl1LVJHYUp4M2Vxb1JDVG1uUmVXRkJVdXpyMVUwc3NtVXFKcjBadmRaTktvV3Bib1BMSQ?oc=5",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbHVVc2Rfd2FqenZWbnBFQXluZWt3Vll4cHFPNUlIN3RsRjQxMmZwUjhwX1QxSllmVThQVUQ2UGVnNXprOUQxM2ExM01UY1lxaEV2c21lRWNOSi1Xb0tGclBJVS03V0NHUHpTSW45akRaY1cwTWxqVTF2Q1VKcUFWTQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOHJEdUdJMlNrYVNjN2RVV0pzaFNGcGY0ZUxfQzZOanl1WnJuTy1VLXdscjdjRXJGbU5aZG0wM2lsb1JscjEzNW9acDZDX3dlNS1aT2ZhalZhWjNWZ3JJdGpENThKVGg0Tzh4ZFRYODFnZE5pM01SWXY4Y2plRHlHTUhEZzk0Q0VwdzNQLXFEV09XN2hzOGxldnFRSW5QbGJEamdGRkNfckI?oc=5"
+   ]
+  },
+  {
+   "title": "Hera asteroid mission versus boulders: what next?",
+   "heat": 3.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 3,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "asteroid",
+    "benguella",
+    "boulder",
+    "extend",
+    "extended",
+    "hera",
+    "mission",
+    "next",
+    "target",
+    "unknown",
+    "versu"
+   ],
+   "newest": "2026-12-23T03:45+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYkVrVEg3cjlsaWprR2stSVBNWm5FS3NHZXl3a2phNUNzZFJzeEJBcFFncXNMaUJ2bXpPeUt4RTdwOHFOSkpZVkUwSmtnQnNyekt1SGJLSWxPUVpTX1hzb05kbnZyeGx3YzV4M3N1YmRIWkN5VWlraWVsOVdDbTVsSTU0YmJ0d2ozVlVYZWhaWW8xTDlmbEdOV3h2emZ3SWJ1MjFBZ1hzeHQzX2s3MnU1UThwVm1sZDByYTdWTnRtVjFzR2NkZ0E?oc=5",
+    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOU5PU25zMFBEQ3BjRVVfLUxjQWdWbjUxNFdoeWhUZTNlWGlSZUFObTFYWl93NGVLZ3NyNVIwdF9LdFNXZHFaSzh0NUM2QzBTTW8xMU51Ul9mWnQzSkNnWEhLWGZ5YVlMa1p6WUpiXzFFdTZHcTdJX0xJaGhfR3RQYk1nVTdpclV5YmgxSkFnc05YMmpEN21NWDFROTg1UUQxSU14eUlGUVB4TUQwb0NGMXNNZlphNGg5TDRad3psR0xJNm45YWdGX3NyWHpuY25v?oc=5",
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSGYySTdQMldKc3lyaktyVlg2S21kZHNxejJsVkd5cVFoalVWMjlmX0ozYVgtSkhwU2lUSzZ5UjhRcmE5VUVJeUwtZlZneVpBalZzd1lZM1k0WkQ0YkdXUlFuVTdlR20xZVc3cEZFYjNIQVoxbGJndVpWUExOX3FERGQyUVIzSER3Tkp3NHBLUkJHRzItX2xpcHk5SEFyZzMzZlBxc0dMQlE5WFdvbDJvUld2bkRzY19aWGE2ZA?oc=5",
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE1fSDNuQ3A0X0ZjeGxHRnJXZjZYQmhGOEpyYzJNZTVQZGdwRl9HVUZoNEVFNHduT0hVSG1MZHVYNE84MEdDcGIwbzFYWTVaYklJRmdxaEU5eFQtamI4RE5GQVVYR0ZZVnYwU1JRRFVSdzVsaE5kc2pJVG0zMA?oc=5"
+   ]
+  },
+  {
+   "title": "Firefly Aerospace Integrates Solux Cameras to Capture Unprecedented Views During Mission to the Moon’s Far Side",
+   "heat": 3.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 3,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "4",
+    "adds",
+    "aerospace",
+    "camera",
+    "capture",
+    "during",
+    "firefly",
+    "integrate",
+    "mission",
+    "moon",
+    "side",
+    "solux",
+    "unprecedented",
+    "vehicle"
+   ],
+   "newest": "2026-12-22T13:14+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMimwJBVV95cUxQM1NjOEVVY3Y3S3FiMUppZWxzN1hrUF9KSUZ3dkNDU2RJVDFxNEd4U2otWWpNZ0tnc2dKb2h1UmoxalRLNERaSU1zbFNiWERGZzZ6TVctQlVfU3JHQ3RZUWd4UVA3VWdEck56UkxqdHdPTUhvSXdhaEpyY3BKY2ZtX1htMzBkRHNNZExscDVIQ0FnV2ZHek5PRnZ1ZWhlSVVXTERmWlluRTIySURzSWx5V01FemZzcHY1cUg1WjZxRzE0VnpQb2VVaW01ZEl4T3Rrd2ZZd0RjbENYbzhJZW5ONnp5N3JfM2pJTVQwOHJrTmQ1Y0w3aUo2em5LYjUwdTZ0ZHR2TXhzYkVFbnhnNU9oSERlUW9vZTVFenpr?oc=5",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWWg5MEFrUGlGNGY2TjdiMExjTi1KMHpXQWJsblZ3cXozS1FyZm1ueExkbVQ5Yjk5a2pfYXRJa3F4T0dWQlRNWlNmTTBMTklTQzloQ0l1SGZlRDVwWEItRGljaHU2ZTUwZUtuVHJ0QTVHdl9yZ2syYWp4ZDVVRVVEZVRNQnU1U1p4ejhYODU1cWozelZHQU1WZktIX3VDdm0ybDJ4b0I4cGF3emdMeVE3Y2tKeE9jdGVLV01TOG1fMlV2NG8?oc=5",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdnRUVkkxOHZvSkNOaFRob3BZTzRJZGJVY0JjeGczQ2h1eFk0WnN3ZFRnckpzNHFsaWhib3owZ1lXd3hLc2Q4Y0lSYV83ZExsUUJHYkNUR3N0MWd1Si1Cb1NveVJyZ2hwSXRqaTZ1WExCU1BpcjJmM24wZmduTk9SekZKM0RQVGFtdERUQi0wNmRlR3JhMDhERUVfRjNZTy05dXJ3NUh3YmI5TFlHbzdJQWMtVlZoVHZFa2h5SVhR?oc=5"
+   ]
+  },
+  {
+   "title": "Two massive galaxies had already stopped forming stars less than a billion years after the Big Bang",
+   "heat": 3.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 1,
+   "signals": [
+    "news",
+    "wiki"
+   ],
+   "keywords": [
+    "already",
+    "bang",
+    "billion",
+    "forming",
+    "galaxie",
+    "less",
+    "massive",
+    "star",
+    "stopped",
+    "year"
+   ],
+   "newest": "2026-12-23T13:00+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE1HRWliT1FNTjJGQ3ZpVW5tSEg3UW1WV3ZPQlZ6RGljTmUtdGRLYXhrSV9lNmhuV1NVd254bFQ3STNtTUVZOW5DNi05WU9oWXExZFFGWW9hajk5TVBMaUVhNWl4aXlKZ3RFWjZqejg2WG5WY1ZXSElWVUYxWQ?oc=5",
+    "https://en.wikipedia.org/wiki/Galaxie_Clear"
+   ]
+  }
+ ]
+}

@@ -270,7 +270,9 @@
   "visual": 0.75,
   "jev": 0.555,
   "picked_by": "jev",
-  "hint": "Our video 'Curiosity Explores Mars for 5,091 Days' did 3.03x our median and is a very visual subject. Make a VARIANT of it, not a copy: same subject, new way to show it. Show the subject side by side with something familiar (Earth, a city, a car) at true scale. NEW measured numbers from primary sources, never the same sentences or the same headline."
+  "hint": "Our video 'Curiosity Explores Mars for 5,091 Days' did 3.03x our median and is a very visual subject. Make a VARIANT of it, not a copy: same subject, new way to show it. Show the subject side by side with something familiar (Earth, a city, a car) at true scale. NEW measured numbers from primary sources, never the same sentences or the same headline.",
+  "expired": "2026-12-23",
+  "used": "scaduta"
  },
  {
   "id": "vv-ERJcwuuZ0HQ-1",
@@ -286,7 +288,9 @@
   "visual": 0.858,
   "jev": 0.685,
   "picked_by": "jev",
-  "hint": "Our video 'How a 12,800-Pound Spacecraft Flew 550 Miles Over Mars' did 2.283x our median and is a very visual subject. Make a VARIANT of it, not a copy: same subject, new way to show it. Show a before and after, or then and now, with one measured number for each frame. NEW measured numbers from primary sources, never the same sentences or the same headline."
+  "hint": "Our video 'How a 12,800-Pound Spacecraft Flew 550 Miles Over Mars' did 2.283x our median and is a very visual subject. Make a VARIANT of it, not a copy: same subject, new way to show it. Show a before and after, or then and now, with one measured number for each frame. NEW measured numbers from primary sources, never the same sentences or the same headline.",
+  "expired": "2026-12-23",
+  "used": "scaduta"
  },
  {
   "id": "vv-ERJcwuuZ0HQ-2",
@@ -302,7 +306,9 @@
   "visual": 0.858,
   "jev": 0.615,
   "picked_by": "jev",
-  "hint": "Our video 'How a 12,800-Pound Spacecraft Flew 550 Miles Over Mars' did 2.283x our median and is a very visual subject. Make a VARIANT of it, not a copy: same subject, new way to show it. Put the viewer there in first person: what you would see, feel and measure standing on/next to it. NEW measured numbers from primary sources, never the same sentences or the same headline."
+  "hint": "Our video 'How a 12,800-Pound Spacecraft Flew 550 Miles Over Mars' did 2.283x our median and is a very visual subject. Make a VARIANT of it, not a copy: same subject, new way to show it. Put the viewer there in first person: what you would see, feel and measure standing on/next to it. NEW measured numbers from primary sources, never the same sentences or the same headline.",
+  "expired": "2026-12-23",
+  "used": "scaduta"
  },
  {
   "id": "vv-6CU5mUoRABE-1",
@@ -318,7 +324,9 @@
   "visual": 0.662,
   "jev": 0.715,
   "picked_by": "jev",
-  "hint": "Our video 'Apollo 17 Returned 110 Kilograms of Moon Rocks' did 2.516x our median and is a very visual subject. Make a VARIANT of it, not a copy: same subject, new way to show it. Open on the picture most people have in mind, then reveal the real image and the measured number. NEW measured numbers from primary sources, never the same sentences or the same headline."
+  "hint": "Our video 'Apollo 17 Returned 110 Kilograms of Moon Rocks' did 2.516x our median and is a very visual subject. Make a VARIANT of it, not a copy: same subject, new way to show it. Open on the picture most people have in mind, then reveal the real image and the measured number. NEW measured numbers from primary sources, never the same sentences or the same headline.",
+  "expired": "2026-12-23",
+  "used": "scaduta"
  },
  {
   "id": "vv-6CU5mUoRABE-2",
@@ -334,7 +342,9 @@
   "visual": 0.662,
   "jev": 0.61,
   "picked_by": "jev",
-  "hint": "Our video 'Apollo 17 Returned 110 Kilograms of Moon Rocks' did 2.516x our median and is a very visual subject. Make a VARIANT of it, not a copy: same subject, new way to show it. Show the subject side by side with something familiar (Earth, a city, a car) at true scale. NEW measured numbers from primary sources, never the same sentences or the same headline."
+  "hint": "Our video 'Apollo 17 Returned 110 Kilograms of Moon Rocks' did 2.516x our median and is a very visual subject. Make a VARIANT of it, not a copy: same subject, new way to show it. Show the subject side by side with something familiar (Earth, a city, a car) at true scale. NEW measured numbers from primary sources, never the same sentences or the same headline.",
+  "expired": "2026-12-23",
+  "used": "scaduta"
  },
  {
   "id": "vv-dkWLlWRe3-U-1",
@@ -350,7 +360,9 @@
   "visual": 0.598,
   "jev": 0.715,
   "picked_by": "jev",
-  "hint": "Our video 'The Milky Way Holds 13 Billion Years of Dust' did 1.934x our median and is a very visual subject. Make a VARIANT of it, not a copy: same subject, new way to show it. Show the subject side by side with something familiar (Earth, a city, a car) at true scale. NEW measured numbers from primary sources, never the same sentences or the same headline."
+  "hint": "Our video 'The Milky Way Holds 13 Billion Years of Dust' did 1.934x our median and is a very visual subject. Make a VARIANT of it, not a copy: same subject, new way to show it. Show the subject side by side with something familiar (Earth, a city, a car) at true scale. NEW measured numbers from primary sources, never the same sentences or the same headline.",
+  "expired": "2026-12-23",
+  "used": "scaduta"
  },
  {
   "id": "vv-A5kpC1HqzAI-1",
@@ -403,5 +415,121 @@
   "created": "2026-12-19",
   "score_from": 2.03,
   "hint": "Our Short 'Here is the twist' did 2.03x our median. Make the same format and angle on a different object. Same format and pace, NEW measured numbers from primary sources, never the same facts."
+ },
+ {
+  "id": "Jaitocv07NY-1",
+  "from": "Is the Moon really 14 percent bigger?",
+  "from_id": "Jaitocv07NY",
+  "format": "scale_zoom",
+  "priority": 2,
+  "created": "2026-12-23",
+  "score_from": 2.73,
+  "hint": "Our Short 'Is the Moon really 14 percent bigger?' did 2.73x our median. Make the next step of the same story or a neighbouring object (a sequel: 'Part 2'). Same format and pace, NEW measured numbers from primary sources, never the same facts."
+ },
+ {
+  "id": "Jaitocv07NY-2",
+  "from": "Is the Moon really 14 percent bigger?",
+  "from_id": "Jaitocv07NY",
+  "format": "scale_zoom",
+  "priority": 1,
+  "created": "2026-12-23",
+  "score_from": 2.73,
+  "hint": "Our Short 'Is the Moon really 14 percent bigger?' did 2.73x our median. Make the same format and angle on a different object. Same format and pace, NEW measured numbers from primary sources, never the same facts."
+ },
+ {
+  "id": "vv-U008WIajiYo-1",
+  "from": "Is the Moon really 14 percent bigger?",
+  "from_id": "U008WIajiYo",
+  "variant_of": "U008WIajiYo",
+  "format": "scale_zoom",
+  "hook": "paradox",
+  "angle": "side_by_side",
+  "priority": 3,
+  "created": "2026-12-23",
+  "score_from": 3.14,
+  "visual": 0.69,
+  "jev": null,
+  "picked_by": "regole",
+  "hint": "Our video 'Is the Moon really 14 percent bigger?' did 3.14x our median and is a very visual subject. Make a VARIANT of it, not a copy: same subject, new way to show it. Show the subject side by side with something familiar (Earth, a city, a car) at true scale. NEW measured numbers from primary sources, never the same sentences or the same headline."
+ },
+ {
+  "id": "vv-U008WIajiYo-2",
+  "from": "Is the Moon really 14 percent bigger?",
+  "from_id": "U008WIajiYo",
+  "variant_of": "U008WIajiYo",
+  "format": "survive_x",
+  "hook": "extreme_number",
+  "angle": "zoom_out",
+  "priority": 3,
+  "created": "2026-12-23",
+  "score_from": 3.14,
+  "visual": 0.69,
+  "jev": null,
+  "picked_by": "regole",
+  "hint": "Our video 'Is the Moon really 14 percent bigger?' did 3.14x our median and is a very visual subject. Make a VARIANT of it, not a copy: same subject, new way to show it. Start on something human-sized and zoom out step by step to the subject, each step a bigger scale. NEW measured numbers from primary sources, never the same sentences or the same headline."
+ },
+ {
+  "id": "vv-kqqQxQwmEHk-1",
+  "from": "The Moon is slowly moving away",
+  "from_id": "kqqQxQwmEHk",
+  "variant_of": "kqqQxQwmEHk",
+  "format": "scale_zoom",
+  "hook": "extreme_number",
+  "angle": "before_after",
+  "priority": 3,
+  "created": "2026-12-23",
+  "score_from": 2.886,
+  "visual": 0.57,
+  "jev": null,
+  "picked_by": "regole",
+  "hint": "Our video 'The Moon is slowly moving away' did 2.886x our median and is a very visual subject. Make a VARIANT of it, not a copy: same subject, new way to show it. Show a before and after, or then and now, with one measured number for each frame. NEW measured numbers from primary sources, never the same sentences or the same headline."
+ },
+ {
+  "id": "vv-kqqQxQwmEHk-2",
+  "from": "The Moon is slowly moving away",
+  "from_id": "kqqQxQwmEHk",
+  "variant_of": "kqqQxQwmEHk",
+  "format": "countdown_top",
+  "hook": "paradox",
+  "angle": "zoom_out",
+  "priority": 3,
+  "created": "2026-12-23",
+  "score_from": 2.886,
+  "visual": 0.57,
+  "jev": null,
+  "picked_by": "regole",
+  "hint": "Our video 'The Moon is slowly moving away' did 2.886x our median and is a very visual subject. Make a VARIANT of it, not a copy: same subject, new way to show it. Start on something human-sized and zoom out step by step to the subject, each step a bigger scale. NEW measured numbers from primary sources, never the same sentences or the same headline."
+ },
+ {
+  "id": "vv-08nDJubZl5w-1",
+  "from": "A Spacecraft Completed an 8 Year Journey to Mercury",
+  "from_id": "08nDJubZl5w",
+  "variant_of": "08nDJubZl5w",
+  "format": "scale_zoom",
+  "hook": "extreme_number",
+  "angle": "side_by_side",
+  "priority": 3,
+  "created": "2026-12-23",
+  "score_from": 2.063,
+  "visual": 0.835,
+  "jev": null,
+  "picked_by": "regole",
+  "hint": "Our video 'A Spacecraft Completed an 8 Year Journey to Mercury' did 2.063x our median and is a very visual subject. Make a VARIANT of it, not a copy: same subject, new way to show it. Show the subject side by side with something familiar (Earth, a city, a car) at true scale. NEW measured numbers from primary sources, never the same sentences or the same headline."
+ },
+ {
+  "id": "vv-08nDJubZl5w-2",
+  "from": "A Spacecraft Completed an 8 Year Journey to Mercury",
+  "from_id": "08nDJubZl5w",
+  "variant_of": "08nDJubZl5w",
+  "format": "survive_x",
+  "hook": "paradox",
+  "angle": "myth_vs_image",
+  "priority": 3,
+  "created": "2026-12-23",
+  "score_from": 2.063,
+  "visual": 0.835,
+  "jev": null,
+  "picked_by": "regole",
+  "hint": "Our video 'A Spacecraft Completed an 8 Year Journey to Mercury' did 2.063x our median and is a very visual subject. Make a VARIANT of it, not a copy: same subject, new way to show it. Open on the picture most people have in mind, then reveal the real image and the measured number. NEW measured numbers from primary sources, never the same sentences or the same headline."
  }
 ]

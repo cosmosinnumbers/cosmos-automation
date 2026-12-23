@@ -1959,5 +1959,41 @@
    "Full video: Christmas Eve Supermoon 2026: Is It Really 14% Bigger?: https://youtu.be/U008WIajiYo"
   ],
   "short": "c1222-261217-clip-f"
+ },
+ {
+  "ref": "th-news-1223-apod-missing-corpse-snr",
+  "at": "2026-12-23 12:00",
+  "tag": "Astronomy",
+  "text": "What is at the center of this supernova remnant?\n\nTypically, a nearby supernova remnant (SNR) is discovered with radio. When a star explodes, its expanding shock wave accelerates interstellar electrons to near light-speed!\n\nSource: NASA Astronomy Picture of the Day, \"The Missing Corpse in SNR G156.2+5.7\" (23 Dec 2026).\nhttps://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
+  "replies": [
+   "As these electrons spiral around magnetic fields, they radiate radio waves. Today’s visible-light image of SNR G156.2+5.7 required almost 400 hours of exposure.\n\nImage: Beman Astrophotography."
+  ],
+  "news_title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7"
+ },
+ {
+  "ref": "th-quiz-1223-density-max",
+  "at": "2026-12-23 17:55",
+  "tag": "Science",
+  "poll": [
+   "Mars",
+   "Neptune",
+   "Venus"
+  ],
+  "text": "Yesterday's answer: Jupiter, 1898 × 10^24 kg (NASA Planetary Fact Sheet).\n\nToday's quiz 🪨 Which of these planets is the densest?\n\nAnswer tomorrow.",
+  "replies": [
+   "Data: NASA Planetary Fact Sheet, https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+  ],
+  "quiz": "Density-0",
+  "answer": "Venus, 5243 kg per cubic meter (NASA Planetary Fact Sheet)"
+ },
+ {
+  "ref": "th-a1223-artemis-2-record-distance",
+  "at": "2026-12-23 21:00",
+  "tag": "Moon",
+  "text": "How Four Astronauts Flew 252,756 Miles From Earth (NASA data)\n\nHow did four astronauts travel 252,756 miles from Earth? The answer involves a record loop that went far beyond Apollo 13. In April 2026, NASA launched the historic Artemis II crewed test mission. Four astronauts spent a nearly 10-day mission inside the Orion spacecraft.\n\nSource: NASA.\nNarration: synthetic voice; script AI-assisted, checked by a human. Full videos on YouTube: @CosmosinNumbers",
+  "replies": [
+   "Source: NASA’s Golden Age: Historic 2026, From Moon to Mars: https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/"
+  ],
+  "short": "a1223-artemis-2-record-distance"
  }
 ]

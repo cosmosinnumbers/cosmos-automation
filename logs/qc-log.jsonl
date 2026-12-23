@@ -179,3 +179,9 @@
 {"stage": "build", "p": "threads", "ref": "th-news-1222-nasa-looks-ahead", "ok": true, "score": 58, "errors": []}
 {"stage": "build", "p": "threads", "ref": "th-quiz-1222-mass-max", "ok": true, "score": 78, "errors": []}
 {"stage": "build", "p": "threads", "ref": "th-c1222-261217-clip-f", "ok": true, "score": 73, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-news-1223-apod-missing-corpse-snr", "ok": true, "score": 69, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-news-1223-space-out-large", "ok": true, "score": 63, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-news-1223-apod-stars-dance-sing", "ok": false, "score": 84, "errors": ["unbalanced brackets or quotes ('Two things determine their dance across ')"]}
+{"stage": "build", "p": "threads", "ref": "th-news-1223-nasa-looks-ahead", "ok": true, "score": 60, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-quiz-1223-density-max", "ok": true, "score": 82, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-a1223-artemis-2-record-distance", "ok": true, "score": 92, "errors": []}

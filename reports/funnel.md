@@ -1,15 +1,15 @@
-# Funnel di vendita, ultimi 7 giorni (al 2026-12-23)
+# Funnel di vendita, ultimi 7 giorni (al 2026-12-24)
 
 Scritto ogni mattina da `tools/funnel_report.py` dopo le metriche. Un numero non letto è "non misurato".
 
 | Passo | Numero |
 |---|---|
-| Visualizzazioni YouTube (canale) | 1.132 |
-| di cui video lunghi (gli unici con link cliccabili) | 23 |
-| Copertura Instagram | 546 |
-| Visualizzazioni Threads | 85 |
+| Visualizzazioni YouTube (canale) | 1.162 |
+| di cui video lunghi (gli unici con link cliccabili) | 28 |
+| Copertura Instagram | 470 |
+| Visualizzazioni Threads | 109 |
 | Iscritti YouTube (totale) | 19 |
-| **Clic veri verso Gumroad** | **9** |
+| **Clic veri verso Gumroad** | **8** |
 | Download del gratuito | 0 (totale 0) |
 | **Vendite a pagamento** | **0** (totale 0) |
 
@@ -17,10 +17,10 @@ Scritto ogni mattina da `tools/funnel_report.py` dopo le metriche. Un numero non
 
 - sky-30-nights · youtube description: 4
 - sky-30-nights · github-pages site: 3
-- look-up · youtube description: 2
+- look-up · youtube description: 1
 
 ## Lettura
 
-- **Collo di bottiglia: il clic.** Clic veri: 9 su 1.763 visualizzazioni (0.51%). Sotto i 30 clic veri a settimana (o lo 0,3%) non si può giudicare né prezzo né pagina: servono contenuti da cielo di stasera, video lunghi (link cliccabili), la pagina Amazon e link del canale in ordine.
-- Regola pratica: una vendita ogni 50-100 clic veri di persone interessate al cielo. Questa settimana ne mancano almeno 41 per aspettarsi la prima.
-- 118 clic contati da Gumroad sono robot (anteprime dei link, controlli automatici): esclusi dai conti. Si riconoscono perché li prendono anche i link mai pubblicati.
+- **Collo di bottiglia: il clic.** Clic veri: 8 su 1.741 visualizzazioni (0.46%). Sotto i 30 clic veri a settimana (o lo 0,3%) non si può giudicare né prezzo né pagina: servono contenuti da cielo di stasera, video lunghi (link cliccabili), la pagina Amazon e link del canale in ordine.
+- Regola pratica: una vendita ogni 50-100 clic veri di persone interessate al cielo. Questa settimana ne mancano almeno 42 per aspettarsi la prima.
+- 131 clic contati da Gumroad sono robot (anteprime dei link, controlli automatici): esclusi dai conti. Si riconoscono perché li prendono anche i link mai pubblicati.

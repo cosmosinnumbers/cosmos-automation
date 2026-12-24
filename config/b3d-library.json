@@ -2,51 +2,6 @@
  "release": "b3d-library",
  "clips": [
   {
-   "key": "planet-saturn-realistic-crane-p-103",
-   "scene": "planet",
-   "body": "saturn",
-   "bodies": [],
-   "style": "realistic",
-   "camera": "crane",
-   "orient": "p",
-   "frames": 120,
-   "seed": 103,
-   "asset": "planet-saturn-realistic-crane-p-103.mp4",
-   "rendered": "2026-12-11",
-   "s": 729.2,
-   "track": true
-  },
-  {
-   "key": "planet-saturn-toon-dutch_push-l-799",
-   "scene": "planet",
-   "body": "saturn",
-   "bodies": [],
-   "style": "toon",
-   "camera": "dutch_push",
-   "orient": "l",
-   "frames": 150,
-   "seed": 799,
-   "asset": "planet-saturn-toon-dutch_push-l-799.mp4",
-   "rendered": "2026-12-11",
-   "s": 685.5,
-   "track": true
-  },
-  {
-   "key": "planet-moon-clay-dutch_push-p-906",
-   "scene": "planet",
-   "body": "moon",
-   "bodies": [],
-   "style": "clay",
-   "camera": "dutch_push",
-   "orient": "p",
-   "frames": 120,
-   "seed": 906,
-   "asset": "planet-moon-clay-dutch_push-p-906.mp4",
-   "rendered": "2026-12-11",
-   "s": 573.3,
-   "track": true
-  },
-  {
    "key": "planet-moon-neon-whip_settle-l-869",
    "scene": "planet",
    "body": "moon",
@@ -4200,7 +4155,52 @@
    "rendered": "2026-12-24",
    "s": 1286.9,
    "track": true
+  },
+  {
+   "key": "planet-saturn-toon-crane-p-459",
+   "scene": "planet",
+   "body": "saturn",
+   "bodies": [],
+   "style": "toon",
+   "camera": "crane",
+   "orient": "p",
+   "frames": 120,
+   "seed": 459,
+   "asset": "planet-saturn-toon-crane-p-459.mp4",
+   "rendered": "2026-12-25",
+   "s": 1102.0,
+   "track": true
+  },
+  {
+   "key": "planet-saturn-toon-pullback-l-215",
+   "scene": "planet",
+   "body": "saturn",
+   "bodies": [],
+   "style": "toon",
+   "camera": "pullback",
+   "orient": "l",
+   "frames": 150,
+   "seed": 215,
+   "asset": "planet-saturn-toon-pullback-l-215.mp4",
+   "rendered": "2026-12-25",
+   "s": 1434.7,
+   "track": true
+  },
+  {
+   "key": "planet-moon-clay-dutch_push-p-663",
+   "scene": "planet",
+   "body": "moon",
+   "bodies": [],
+   "style": "clay",
+   "camera": "dutch_push",
+   "orient": "p",
+   "frames": 120,
+   "seed": 663,
+   "asset": "planet-moon-clay-dutch_push-p-663.mp4",
+   "rendered": "2026-12-25",
+   "s": 1057.2,
+   "track": true
   }
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-25"
 }

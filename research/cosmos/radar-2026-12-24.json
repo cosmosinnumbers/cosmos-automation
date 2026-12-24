@@ -1,0 +1,327 @@
+{
+ "date": "2026-12-24",
+ "made_at": "2026-12-24T13:37+00:00",
+ "hours": 48,
+ "sources": {
+  "hn": 3,
+  "wiki": 10,
+  "trends": 17,
+  "agency": 23
+ },
+ "skipped": {
+  "news": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=astronomy+discovery+when%3A2d&hl=en-US",
+  "reddit": "RuntimeError: no subreddit readable"
+ },
+ "stories": [
+  {
+   "title": "Chopstick-RL: open RL environment for Starship booster recovery",
+   "heat": 2.32,
+   "sky": false,
+   "primary": null,
+   "outlets": 0,
+   "signals": [
+    "hn",
+    "wiki"
+   ],
+   "keywords": [
+    "booster",
+    "chopstick",
+    "environment",
+    "open",
+    "recovery",
+    "starship"
+   ],
+   "newest": "2026-12-23T13:37+00:00",
+   "links": [
+    "https://github.com/darshi1337/chopstick-rl",
+    "https://en.wikipedia.org/wiki/SpaceX_Starship"
+   ]
+  },
+  {
+   "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+   "heat": 1.54,
+   "sky": false,
+   "primary": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+   "outlets": 0,
+   "signals": [
+    "agency",
+    "hn"
+   ],
+   "keywords": [
+    "cover",
+    "issue",
+    "module",
+    "pump",
+    "replace",
+    "spacewalk",
+    "thermal"
+   ],
+   "newest": "2026-12-23T01:31+00:00",
+   "links": [
+    "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+    "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/"
+   ]
+  },
+  {
+   "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+   "heat": 1.0,
+   "sky": false,
+   "primary": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+   "outlets": 0,
+   "signals": [
+    "agency"
+   ],
+   "keywords": [
+    "atmosphere",
+    "host",
+    "hubble",
+    "planet",
+    "release",
+    "science",
+    "spot",
+    "star",
+    "stripping",
+    "telescope"
+   ],
+   "newest": "2026-12-24T10:00+00:00",
+   "links": [
+    "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+    "https://esahubble.org/news/heic2615/"
+   ]
+  },
+  {
+   "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
+   "heat": 1.0,
+   "sky": false,
+   "primary": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
+   "outlets": 0,
+   "signals": [
+    "agency"
+   ],
+   "keywords": [
+    "2026",
+    "24",
+    "apod",
+    "christma",
+    "cluster",
+    "december",
+    "rays",
+    "star",
+    "tree"
+   ],
+   "newest": "2026-12-24T05:05+00:00",
+   "links": [
+    "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/"
+   ]
+  },
+  {
+   "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+   "heat": 1.0,
+   "sky": false,
+   "primary": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+   "outlets": 0,
+   "signals": [
+    "agency"
+   ],
+   "keywords": [
+    "5111",
+    "5124",
+    "become",
+    "blog",
+    "curiosity",
+    "holiday",
+    "joyed",
+    "longest",
+    "mars",
+    "mission",
+    "operating",
+    "rover",
+    "season",
+    "sols"
+   ],
+   "newest": "2026-12-23T22:42+00:00",
+   "links": [
+    "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+    "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
+   ]
+  },
+  {
+   "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+   "heat": 1.0,
+   "sky": false,
+   "primary": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+   "outlets": 0,
+   "signals": [
+    "agency"
+   ],
+   "keywords": [
+    "drone",
+    "lunar",
+    "moonfall",
+    "shape",
+    "taking"
+   ],
+   "newest": "2026-12-23T17:00+00:00",
+   "links": [
+    "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/"
+   ]
+  },
+  {
+   "title": "Christmas in Low Earth Orbit",
+   "heat": 1.0,
+   "sky": false,
+   "primary": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
+   "outlets": 0,
+   "signals": [
+    "agency"
+   ],
+   "keywords": [
+    "christma",
+    "earth",
+    "orbit"
+   ],
+   "newest": "2026-12-23T15:53+00:00",
+   "links": [
+    "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/"
+   ]
+  },
+  {
+   "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+   "heat": 1.0,
+   "sky": false,
+   "primary": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+   "outlets": 0,
+   "signals": [
+    "agency"
+   ],
+   "keywords": [
+    "artemi",
+    "coverage",
+    "rollout",
+    "sets",
+    "short",
+    "stack",
+    "tanking",
+    "test"
+   ],
+   "newest": "2026-12-22T22:28+00:00",
+   "links": [
+    "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/"
+   ]
+  },
+  {
+   "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+   "heat": 1.0,
+   "sky": false,
+   "primary": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+   "outlets": 0,
+   "signals": [
+    "agency"
+   ],
+   "keywords": [
+    "2026",
+    "golden",
+    "historic",
+    "mars",
+    "moon"
+   ],
+   "newest": "2026-12-22T20:29+00:00",
+   "links": [
+    "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/"
+   ]
+  },
+  {
+   "title": "Latest updates: BepiColombo's arrival at Mercury",
+   "heat": 1.0,
+   "sky": false,
+   "primary": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
+   "outlets": 0,
+   "signals": [
+    "agency"
+   ],
+   "keywords": [
+    "arrival",
+    "bepicolombo",
+    "latest",
+    "mercury",
+    "update"
+   ],
+   "newest": "2026-12-23T10:00+01:00",
+   "links": [
+    "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury"
+   ]
+  },
+  {
+   "title": "Evidence stacks up: Webb details some of first stars to form",
+   "heat": 1.0,
+   "sky": false,
+   "primary": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+   "outlets": 0,
+   "signals": [
+    "agency"
+   ],
+   "keywords": [
+    "detail",
+    "evidence",
+    "form",
+    "release",
+    "science",
+    "some",
+    "stack",
+    "star",
+    "webb"
+   ],
+   "newest": "2026-12-18T14:00+01:00",
+   "links": [
+    "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+    "https://esawebb.org/news/weic2623/"
+   ]
+  },
+  {
+   "title": "Ancient star with unique chemistry gives clues about first stars in the Universe",
+   "heat": 1.0,
+   "sky": false,
+   "primary": "https://www.eso.org/public/news/eso2616/",
+   "outlets": 0,
+   "signals": [
+    "agency"
+   ],
+   "keywords": [
+    "ancient",
+    "chemistry",
+    "clue",
+    "give",
+    "star",
+    "unique",
+    "universe"
+   ],
+   "newest": "2026-12-18T12:00+01:00",
+   "links": [
+    "https://www.eso.org/public/news/eso2616/"
+   ]
+  },
+  {
+   "title": "NASA's Voyager 1 Returns Science Data to Earth Again",
+   "heat": 0.36,
+   "sky": false,
+   "primary": "https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/",
+   "outlets": 0,
+   "signals": [
+    "hn"
+   ],
+   "keywords": [
+    "1",
+    "again",
+    "data",
+    "earth",
+    "return",
+    "science",
+    "voyager"
+   ],
+   "newest": "2026-12-23T10:55+00:00",
+   "links": [
+    "https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/"
+   ]
+  }
+ ]
+}

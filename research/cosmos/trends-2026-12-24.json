@@ -1,0 +1,666 @@
+{
+ "videos": [
+  {
+   "id": "psp4qPWzeGo",
+   "title": "Russia vs Pluto Size, Then the Moon and Mars 🎨",
+   "channel": "Oddly Bouncy",
+   "published": "2026-12-14",
+   "seconds": 26,
+   "views": 10116573,
+   "views_per_day": 1011657,
+   "engagement": 0.0066,
+   "acceleration": -0.097,
+   "format": "scale_zoom",
+   "hook": "comparison",
+   "theme": "moon",
+   "emoji": true
+  },
+  {
+   "id": "Mx-Z-yyhORk",
+   "title": "SPACEX LAUNCHES STARSHIP FLIGHT 16 - Launch & Booster Catch Attempt 2",
+   "channel": "NASASpaceflight",
+   "published": "2026-12-22",
+   "seconds": 27220,
+   "views": 1574516,
+   "views_per_day": 787258,
+   "engagement": 0.0118,
+   "acceleration": null,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "spaceflight",
+   "emoji": false
+  },
+  {
+   "id": "4QER1mvmixs",
+   "title": "Don't Miss the Last Supermoon of 2026! 🚨❄️ #shorts #space #astronomy #moon #voicekabi #fyp #viral",
+   "channel": "VOICEKABI",
+   "published": "2026-12-22",
+   "seconds": 32,
+   "views": 1279483,
+   "views_per_day": 639741,
+   "engagement": 0.0241,
+   "acceleration": null,
+   "format": "sky_tonight",
+   "hook": "extreme_number",
+   "theme": "moon",
+   "emoji": true
+  },
+  {
+   "id": "DZTgLBZ9Zuc",
+   "title": "NAZA | Watch the official documentary",
+   "channel": "The Guardian",
+   "published": "2026-12-07",
+   "seconds": 4674,
+   "views": 8984990,
+   "views_per_day": 561561,
+   "engagement": 0.0257,
+   "acceleration": -0.049,
+   "format": "other",
+   "hook": "other",
+   "theme": "other",
+   "emoji": false
+  },
+  {
+   "id": "vmTz_krLv5A",
+   "title": "NASA's Voyager Broke Out Of Our Solar System's Shield. This Is What It Found",
+   "channel": "SciCo",
+   "published": "2026-12-10",
+   "seconds": 1583,
+   "views": 6236512,
+   "views_per_day": 479731,
+   "engagement": 0.0071,
+   "acceleration": -0.046,
+   "format": "mission_glitch",
+   "hook": "other",
+   "theme": "solar_system",
+   "emoji": false
+  },
+  {
+   "id": "kPZRyZ35VZA",
+   "title": "Space Secrets You NEVER KNEW!",
+   "channel": "Stay Wild Reacts",
+   "published": "2026-12-18",
+   "seconds": 1081,
+   "views": 2174404,
+   "views_per_day": 434880,
+   "engagement": 0.005,
+   "acceleration": -0.107,
+   "format": "other",
+   "hook": "you",
+   "theme": "other",
+   "emoji": false
+  },
+  {
+   "id": "9nO69XrA5Hk",
+   "title": "The Moon Will Break 3 Records This Christmas Eve! 🌕🎄",
+   "channel": "Beyond Omniverse",
+   "published": "2026-12-16",
+   "seconds": 78,
+   "views": 3429614,
+   "views_per_day": 428701,
+   "engagement": 0.0004,
+   "acceleration": -0.047,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "moon",
+   "emoji": true
+  },
+  {
+   "id": "HP8cnsgYsn8",
+   "title": "[SCRUB] SPACEX LAUNCHES STARSHIP FLIGHT 16 - Launch & Booster Catch Attempt",
+   "channel": "NASASpaceflight",
+   "published": "2026-12-20",
+   "seconds": 17865,
+   "views": 993479,
+   "views_per_day": 331159,
+   "engagement": 0.0099,
+   "acceleration": -0.332,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "spaceflight",
+   "emoji": false
+  },
+  {
+   "id": "T8MTsjRQjnQ",
+   "title": "The Dinosaur-Killing Asteroid Looks Tiny Here 💀 | Size Comparison",
+   "channel": "The Hidden Comet",
+   "published": "2026-12-10",
+   "seconds": 20,
+   "views": 3867930,
+   "views_per_day": 276280,
+   "engagement": 0.0,
+   "acceleration": 0.033,
+   "format": "scale_zoom",
+   "hook": "comparison",
+   "theme": "small_bodies",
+   "emoji": true
+  },
+  {
+   "id": "U2uDCY7dgcQ",
+   "title": "Jaw-Dropping First Images From NASA's Roman Space Telescope",
+   "channel": "The Secrets of the Universe",
+   "published": "2026-12-16",
+   "seconds": 1932,
+   "views": 1924377,
+   "views_per_day": 274911,
+   "engagement": 0.0113,
+   "acceleration": -0.117,
+   "format": "news_angle",
+   "hook": "other",
+   "theme": "telescope",
+   "emoji": false
+  },
+  {
+   "id": "Z_WB6S0KNwk",
+   "title": "ब्रह्मांड आखिर कितना बड़ा है? 😱 धरती से पूरा यूनिवर्स #shorts",
+   "channel": "Curiosity Unlocked",
+   "published": "2026-12-18",
+   "seconds": 126,
+   "views": 1419748,
+   "views_per_day": 236624,
+   "engagement": 0.0319,
+   "acceleration": 0.026,
+   "format": "other",
+   "hook": "question",
+   "theme": "other",
+   "emoji": true
+  },
+  {
+   "id": "V3R849IIoC0",
+   "title": "Meteor Shower India: Everyone Says 13 December, But the Peak Is 14",
+   "channel": "Ritu Reveals",
+   "published": "2026-12-12",
+   "seconds": 71,
+   "views": 2335028,
+   "views_per_day": 194585,
+   "engagement": 0.0003,
+   "acceleration": -0.083,
+   "format": "sky_tonight",
+   "hook": "paradox",
+   "theme": "small_bodies",
+   "emoji": false
+  },
+  {
+   "id": "694KdxR_D2M",
+   "title": "NASA Needs 500,000 4K TVs For 1 Image! NASA's Roman Telescope Image #shorts",
+   "channel": "FactTechz",
+   "published": "2026-12-13",
+   "seconds": 53,
+   "views": 2106105,
+   "views_per_day": 191464,
+   "engagement": 0.0329,
+   "acceleration": -0.079,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "telescope",
+   "emoji": false
+  },
+  {
+   "id": "AlPhYyHYzX8",
+   "title": "Which Bite Breaks the Webb Telescope Mirror? Even the Megalodon Fails 🔭",
+   "channel": "Extinct Odds",
+   "published": "2026-12-13",
+   "seconds": 25,
+   "views": 1847455,
+   "views_per_day": 184745,
+   "engagement": 0.0027,
+   "acceleration": -0.084,
+   "format": "other",
+   "hook": "question",
+   "theme": "telescope",
+   "emoji": true
+  },
+  {
+   "id": "OnOQDyq0Ok4",
+   "title": "JH: NASA divulga primeiras imagens do supertelescópio Nancy Grace Roman; veja registros do espaço",
+   "channel": "g1",
+   "published": "2026-12-08",
+   "seconds": 222,
+   "views": 2535784,
+   "views_per_day": 169052,
+   "engagement": 0.0062,
+   "acceleration": -0.059,
+   "format": "other",
+   "hook": "other",
+   "theme": "telescope",
+   "emoji": false
+  },
+  {
+   "id": "nSBtqDSTuXg",
+   "title": "Starmind by Elon Musk #dharmendrasir #gyrussulcus #elonmusk #starlink #starmind #space #facts",
+   "channel": "Dharmendra Sir Shorts",
+   "published": "2026-12-15",
+   "seconds": 81,
+   "views": 1460105,
+   "views_per_day": 162233,
+   "engagement": 0.027,
+   "acceleration": -0.054,
+   "format": "other",
+   "hook": "other",
+   "theme": "other",
+   "emoji": false
+  },
+  {
+   "id": "nxwbSHNgVSo",
+   "title": "Jupiter outweighs the other seven planets combined.",
+   "channel": "Space Eve",
+   "published": "2026-12-17",
+   "seconds": 24,
+   "views": 942021,
+   "views_per_day": 157003,
+   "engagement": 0.0026,
+   "acceleration": null,
+   "format": "other",
+   "hook": "other",
+   "theme": "jupiter",
+   "emoji": false
+  },
+  {
+   "id": "kLsDD3MvOWY",
+   "title": "How fast does Jupiter spin? 🪐 #space #facts #astronomy",
+   "channel": "voidverse",
+   "published": "2026-12-05",
+   "seconds": 12,
+   "views": 2952945,
+   "views_per_day": 155418,
+   "engagement": 0.0002,
+   "acceleration": -0.051,
+   "format": "audience_question",
+   "hook": "question",
+   "theme": "jupiter",
+   "emoji": true
+  },
+  {
+   "id": "MQsADc1-MxY",
+   "title": "La NASA va a pagar 843 millones para ESTRELLAR la Estación Espacial 🛰️🔥",
+   "channel": "Un Poco De Ingenieria",
+   "published": "2026-12-15",
+   "seconds": 124,
+   "views": 1147086,
+   "views_per_day": 143385,
+   "engagement": 0.0243,
+   "acceleration": -0.113,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "other",
+   "emoji": true
+  },
+  {
+   "id": "mfA_MOM94RU",
+   "title": "NASA Accidentally Built the Perfect Space Telescope",
+   "channel": "Hank Green",
+   "published": "2026-12-09",
+   "seconds": 2228,
+   "views": 1812021,
+   "views_per_day": 129430,
+   "engagement": 0.0139,
+   "acceleration": -0.059,
+   "format": "other",
+   "hook": "other",
+   "theme": "telescope",
+   "emoji": false
+  },
+  {
+   "id": "-_U8teSnllo",
+   "title": "Black hole superkicks explained",
+   "channel": "Dr. Blitz",
+   "published": "2026-12-20",
+   "seconds": 156,
+   "views": 339955,
+   "views_per_day": 113318,
+   "engagement": 0.0473,
+   "acceleration": -0.235,
+   "format": "concept_explainer",
+   "hook": "other",
+   "theme": "black_hole",
+   "emoji": false
+  },
+  {
+   "id": "hadbTV6p5ik",
+   "title": "NASA Reveals First Images from The Nancy Grace Roman Space Telescope",
+   "channel": "The Space Race",
+   "published": "2026-12-08",
+   "seconds": 613,
+   "views": 1606738,
+   "views_per_day": 107115,
+   "engagement": 0.0076,
+   "acceleration": -0.06,
+   "format": "news_angle",
+   "hook": "other",
+   "theme": "telescope",
+   "emoji": false
+  },
+  {
+   "id": "Lbnb_HZP9io",
+   "title": "The Europa Concept (Full Documentary)",
+   "channel": "NASA",
+   "published": "2026-12-03",
+   "seconds": 3767,
+   "views": 1935665,
+   "views_per_day": 96783,
+   "engagement": 0.0132,
+   "acceleration": -0.033,
+   "format": "other",
+   "hook": "other",
+   "theme": "jupiter",
+   "emoji": false
+  },
+  {
+   "id": "pYblzS7stzY",
+   "title": "How Many Countries Fit on Titan? (True Size) #shorts",
+   "channel": "Map Contest",
+   "published": "2026-12-17",
+   "seconds": 16,
+   "views": 576217,
+   "views_per_day": 96036,
+   "engagement": 0.0038,
+   "acceleration": -0.147,
+   "format": "scale_zoom",
+   "hook": "comparison",
+   "theme": "saturn",
+   "emoji": false
+  },
+  {
+   "id": "QbQRLBK2YOk",
+   "title": "What If We Launched All Earth's Trash Into Space? 🚀🌍😳 #shorts #facts",
+   "channel": "The Lake facto",
+   "published": "2026-11-28",
+   "seconds": 39,
+   "views": 2489176,
+   "views_per_day": 95737,
+   "engagement": 0.0,
+   "acceleration": null,
+   "format": "other",
+   "hook": "question",
+   "theme": "earth",
+   "emoji": true
+  }
+ ],
+ "formats": {
+  "other": {
+   "score": 5.15,
+   "videos": 15,
+   "accelerating": false,
+   "engagement": 0.0138,
+   "ours_7d": 5,
+   "examples": [
+    "SPACEX LAUNCHES STARSHIP FLIGHT 16 - Launch & Booster Catch Attempt 2",
+    "NAZA | Watch the official documentary"
+   ]
+  },
+  "scale_zoom": {
+   "score": 5.06,
+   "videos": 3,
+   "accelerating": false,
+   "engagement": 0.0035,
+   "ours_7d": 2,
+   "examples": [
+    "Russia vs Pluto Size, Then the Moon and Mars 🎨",
+    "The Dinosaur-Killing Asteroid Looks Tiny Here 💀 | Size Comparison"
+   ]
+  },
+  "sky_tonight": {
+   "score": 4.36,
+   "videos": 2,
+   "accelerating": false,
+   "engagement": 0.0122,
+   "ours_7d": 0,
+   "examples": [
+    "Don't Miss the Last Supermoon of 2026! 🚨❄️ #shorts #space #astronomy #moon #voicekabi #fyp #viral",
+    "Meteor Shower India: Everyone Says 13 December, But the Peak Is 14"
+   ]
+  },
+  "mission_glitch": {
+   "score": 2.51,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0071,
+   "ours_7d": 1,
+   "examples": [
+    "NASA's Voyager Broke Out Of Our Solar System's Shield. This Is What It Found"
+   ]
+  },
+  "news_angle": {
+   "score": 2.0,
+   "videos": 2,
+   "accelerating": false,
+   "engagement": 0.0095,
+   "ours_7d": 1,
+   "examples": [
+    "Jaw-Dropping First Images From NASA's Roman Space Telescope",
+    "NASA Reveals First Images from The Nancy Grace Roman Space Telescope"
+   ]
+  },
+  "concept_explainer": {
+   "score": 0.59,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0473,
+   "ours_7d": 0,
+   "examples": [
+    "Black hole superkicks explained"
+   ]
+  },
+  "audience_question": {
+   "score": 0.57,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0002,
+   "ours_7d": 2,
+   "examples": [
+    "How fast does Jupiter spin? 🪐 #space #facts #astronomy"
+   ]
+  }
+ },
+ "hooks": {
+  "extreme_number": {
+   "score": 13.17,
+   "videos": 6,
+   "accelerating": false,
+   "engagement": 0.0172,
+   "ours_7d": null,
+   "examples": [
+    "SPACEX LAUNCHES STARSHIP FLIGHT 16 - Launch & Booster Catch Attempt 2",
+    "Don't Miss the Last Supermoon of 2026! 🚨❄️ #shorts #space #astronomy #moon #voicekabi #fyp #viral"
+   ]
+  },
+  "other": {
+   "score": 11.76,
+   "videos": 10,
+   "accelerating": false,
+   "engagement": 0.0162,
+   "ours_7d": null,
+   "examples": [
+    "NAZA | Watch the official documentary",
+    "NASA's Voyager Broke Out Of Our Solar System's Shield. This Is What It Found"
+   ]
+  },
+  "comparison": {
+   "score": 7.23,
+   "videos": 3,
+   "accelerating": false,
+   "engagement": 0.0035,
+   "ours_7d": null,
+   "examples": [
+    "Russia vs Pluto Size, Then the Moon and Mars 🎨",
+    "The Dinosaur-Killing Asteroid Looks Tiny Here 💀 | Size Comparison"
+   ]
+  },
+  "question": {
+   "score": 3.51,
+   "videos": 4,
+   "accelerating": false,
+   "engagement": 0.0087,
+   "ours_7d": null,
+   "examples": [
+    "ब्रह्मांड आखिर कितना बड़ा है? 😱 धरती से पूरा यूनिवर्स #shorts",
+    "Which Bite Breaks the Webb Telescope Mirror? Even the Megalodon Fails 🔭"
+   ]
+  },
+  "you": {
+   "score": 2.27,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.005,
+   "ours_7d": null,
+   "examples": [
+    "Space Secrets You NEVER KNEW!"
+   ]
+  },
+  "paradox": {
+   "score": 1.02,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0003,
+   "ours_7d": null,
+   "examples": [
+    "Meteor Shower India: Everyone Says 13 December, But the Peak Is 14"
+   ]
+  }
+ },
+ "themes": {
+  "moon": {
+   "score": 10.86,
+   "videos": 3,
+   "accelerating": false,
+   "engagement": 0.0104,
+   "ours_7d": null,
+   "examples": [
+    "Russia vs Pluto Size, Then the Moon and Mars 🎨",
+    "Don't Miss the Last Supermoon of 2026! 🚨❄️ #shorts #space #astronomy #moon #voicekabi #fyp #viral"
+   ]
+  },
+  "other": {
+   "score": 8.04,
+   "videos": 5,
+   "accelerating": false,
+   "engagement": 0.0228,
+   "ours_7d": null,
+   "examples": [
+    "NAZA | Watch the official documentary",
+    "Space Secrets You NEVER KNEW!"
+   ]
+  },
+  "spaceflight": {
+   "score": 5.84,
+   "videos": 2,
+   "accelerating": false,
+   "engagement": 0.0109,
+   "ours_7d": null,
+   "examples": [
+    "SPACEX LAUNCHES STARSHIP FLIGHT 16 - Launch & Booster Catch Attempt 2",
+    "[SCRUB] SPACEX LAUNCHES STARSHIP FLIGHT 16 - Launch & Booster Catch Attempt"
+   ]
+  },
+  "telescope": {
+   "score": 5.52,
+   "videos": 6,
+   "accelerating": false,
+   "engagement": 0.0124,
+   "ours_7d": null,
+   "examples": [
+    "Jaw-Dropping First Images From NASA's Roman Space Telescope",
+    "NASA Needs 500,000 4K TVs For 1 Image! NASA's Roman Telescope Image #shorts"
+   ]
+  },
+  "solar_system": {
+   "score": 2.51,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0071,
+   "ours_7d": null,
+   "examples": [
+    "NASA's Voyager Broke Out Of Our Solar System's Shield. This Is What It Found"
+   ]
+  },
+  "small_bodies": {
+   "score": 2.46,
+   "videos": 2,
+   "accelerating": false,
+   "engagement": 0.0001,
+   "ours_7d": null,
+   "examples": [
+    "The Dinosaur-Killing Asteroid Looks Tiny Here 💀 | Size Comparison",
+    "Meteor Shower India: Everyone Says 13 December, But the Peak Is 14"
+   ]
+  },
+  "jupiter": {
+   "score": 2.14,
+   "videos": 3,
+   "accelerating": false,
+   "engagement": 0.0053,
+   "ours_7d": null,
+   "examples": [
+    "Jupiter outweighs the other seven planets combined.",
+    "How fast does Jupiter spin? 🪐 #space #facts #astronomy"
+   ]
+  },
+  "black_hole": {
+   "score": 0.59,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0473,
+   "ours_7d": null,
+   "examples": [
+    "Black hole superkicks explained"
+   ]
+  },
+  "saturn": {
+   "score": 0.5,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0038,
+   "ours_7d": null,
+   "examples": [
+    "How Many Countries Fit on Titan? (True Size) #shorts"
+   ]
+  },
+  "earth": {
+   "score": 0.5,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0,
+   "ours_7d": null,
+   "examples": [
+    "What If We Launched All Earth's Trash Into Space? 🚀🌍😳 #shorts #facts"
+   ]
+  }
+ },
+ "short_share": 0.6,
+ "audience_questions": [
+  "No continents can cover other planets except pluto. Here's why, if the earth is smaller than outer planets how can the land of earth cover them up?",
+  "What covers the earth?",
+  "Is that a plan for a future territory division or sth?",
+  "Why are you using the Mercator projection?",
+  "Both the Americas rn: wtf?",
+  "Wait, so does that mean all Earthlings won't be able to go and live on Mars once it's terraformed?",
+  "And that area even excludes the oceans, doesn't it?",
+  "Wasn't Pluto about the same size as Australia?",
+  "I'm a casual, how are they able to film the booster's descent all throughout?",
+  "If spaces needed to -how long should it take to reuse this booster today?"
+ ],
+ "instagram_median_likes": {
+  "IMAGE": 23363.0,
+  "CAROUSEL_ALBUM": 16682.5
+ },
+ "median_views_per_day": 191464,
+ "niche": "cosmos",
+ "date": "2026-12-24",
+ "source": "2026-W52.json",
+ "sky": [
+  {
+   "date": "2026-12-24",
+   "name": "Full Moon (supermoon)",
+   "hint": "the full Moon of 24 December 2026, a supermoon: how much closer and bigger it really is",
+   "computed": true,
+   "in_days": 0
+  },
+  {
+   "date": "2026-12-27",
+   "name": "Moon near Jupiter",
+   "hint": "the Moon passing close to Jupiter around 27 December 2026: how to use the Moon to find the planet with your own eyes, and Jupiter's real numbers",
+   "computed": true,
+   "in_days": 3
+  }
+ ]
+}

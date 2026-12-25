@@ -43,3 +43,4 @@
 {"at": 1798004390, "id": "a1223-artemis-2-record-distance", "kind": "short", "effects": ["charts", "flashcuts", "b3d_planet", "phonescreens", "typewriter", "dither", "glitch", "whip", "zoomthrough", "b3d:neon", "cam:orbit", "clip:planet-earth-neon-orbit-p-226"]}
 {"at": 1798026252, "id": "b1223-missing-corpse-snr", "kind": "short", "effects": ["vertigo", "papercut", "framebreak", "phonescreens", "typewriter", "dither", "glitch", "whip", "zoomthrough"]}
 {"at": 1798090717, "id": "a1224-curiosity-5112-martian-days", "kind": "short", "effects": ["lightsweep", "katanatype", "phonescreens", "typewriter", "dither", "glitch", "whip", "zoomthrough"]}
+{"at": 1798177175, "id": "a1225-star-strips-exoplanet-atmosphere", "kind": "short", "effects": ["charts", "b3d_orbits", "papercut", "phonescreens", "typewriter", "dither", "glitch", "whip", "zoomthrough", "b3d:realistic", "cam:dolly_in", "clip:orbits-any-realistic-dolly_in-p-600"]}

@@ -2031,5 +2031,38 @@
    "Source: NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission: https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
   ],
   "short": "a1224-curiosity-5112-martian-days"
+ },
+ {
+  "ref": "th-data-1225-mars-gravity",
+  "at": "2026-12-25 12:00",
+  "tag": "Mars",
+  "text": "🏋️ Mars's surface gravity is only 38% of Earth's.\n\nNASA lists 3.7 m/s² for Mars and 9.8 m/s² for Earth. Someone who weighs 70 kg on Earth would feel like 26 kg there.\n\nData: NASA Planetary Fact Sheet.\nhttps://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+  "replies": []
+ },
+ {
+  "ref": "th-quiz-1225-escape-velocity-max",
+  "at": "2026-12-25 17:55",
+  "tag": "Science",
+  "poll": [
+   "Uranus",
+   "Earth",
+   "Jupiter"
+  ],
+  "text": "Yesterday's answer: Neptune, -200 °C on average (NASA Planetary Fact Sheet).\n\nToday's quiz 🚀 Which of these planets has the highest escape velocity?\n\nAnswer tomorrow.",
+  "replies": [
+   "Data: NASA Planetary Fact Sheet, https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+  ],
+  "quiz": "Escape Velocity-0",
+  "answer": "Jupiter, 59.5 km/s to escape (NASA Planetary Fact Sheet)"
+ },
+ {
+  "ref": "th-a1225-star-strips-exoplanet-atmosphere",
+  "at": "2026-12-25 21:00",
+  "tag": "Hubble",
+  "text": "This Planet Orbits 8 Million Miles From Its Star (NASA data)\n\nThis planet orbits just 8 million miles away. Its active host star is stripping its atmosphere away. The Neptune-sized world completes a full orbit every 8 days. It lies about 140 light-years away from Earth. Powerful radiation continuously blasts the hot exoplanet.\n\nSource: NASA.\nNarration: synthetic voice; script AI-assisted, checked by a human. Full videos on YouTube: @CosmosinNumbers",
+  "replies": [
+   "Source: NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere: https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/"
+  ],
+  "short": "a1225-star-strips-exoplanet-atmosphere"
  }
 ]

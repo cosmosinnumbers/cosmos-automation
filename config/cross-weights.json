@@ -1,54 +1,36 @@
 {
- "updated": "2026-12-24",
- "items": 71,
- "posts": 170,
+ "updated": "2026-12-25",
+ "items": 72,
+ "posts": 174,
  "channels": {
   "youtube:short": {
-   "posts": 56,
-   "median_views": 133.0
+   "posts": 57,
+   "median_views": 132
   },
   "youtube:long": {
    "posts": 3,
-   "median_views": 28
+   "median_views": 26
   },
   "instagram:reel": {
-   "posts": 31,
-   "median_views": 116
+   "posts": 32,
+   "median_views": 115.5
   },
   "facebook:reel": {
-   "posts": 44,
-   "median_views": 1.0
+   "posts": 45,
+   "median_views": 1
   },
   "threads:video": {
-   "posts": 36,
-   "median_views": 10.0
+   "posts": 37,
+   "median_views": 10
   }
  },
  "top": [
   {
-   "title": "Curiosity Explores Mars for 5,091 Days",
-   "score": 3.564,
-   "views": 863,
-   "channels": {
-    "youtube": 3.56
-   },
-   "themes": [
-    "Record e missioni",
-    "Pianeti e lune"
-   ],
-   "themes_en": [
-    "records and missions",
-    "planets and moons"
-   ],
-   "published": "2026-12-05",
-   "hour": 15
-  },
-  {
    "title": "Is the Moon really 14 percent bigger?",
-   "score": 3.126,
+   "score": 3.154,
    "views": 737,
    "channels": {
-    "youtube": 3.13
+    "youtube": 3.15
    },
    "themes": [
     "Scala e dimensioni",
@@ -79,7 +61,7 @@
   },
   {
    "title": "Apollo 17 Returned 110 Kilograms of Moon Rocks",
-   "score": 2.804,
+   "score": 2.807,
    "views": 985,
    "channels": {
     "youtube": 3.51,
@@ -95,8 +77,27 @@
    "hour": 21
   },
   {
+   "title": "Curiosity Explores Mars for 5,091 Days",
+   "score": 2.712,
+   "views": 873,
+   "channels": {
+    "youtube": 3.57,
+    "threads": 1.0
+   },
+   "themes": [
+    "Record e missioni",
+    "Pianeti e lune"
+   ],
+   "themes_en": [
+    "records and missions",
+    "planets and moons"
+   ],
+   "published": "2026-12-05",
+   "hour": 15
+  },
+  {
    "title": "How a 12,800-Pound Spacecraft Flew 550 Miles Over Mars",
-   "score": 2.401,
+   "score": 2.403,
    "views": 74,
    "channels": {
     "youtube": 3.25,
@@ -115,10 +116,10 @@
   },
   {
    "title": "The Milky Way Holds 13 Billion Years of Dust",
-   "score": 2.372,
+   "score": 2.389,
    "views": 456,
    "channels": {
-    "youtube": 2.37
+    "youtube": 2.39
    },
    "themes": [],
    "themes_en": [],
@@ -159,11 +160,32 @@
    "hour": null
   },
   {
-   "title": "This Dead Galaxy Holds Gas 40 Times Wider Than Its Stars (ESO data)",
-   "score": 0.415,
-   "views": 51,
+   "title": "The far side of the Moon is not dark",
+   "score": 0.413,
+   "views": 30,
    "channels": {
-    "youtube": 0.55,
+    "youtube": 0.37,
+    "threads": 1.3,
+    "instagram": 0.15,
+    "facebook": 0.0
+   },
+   "themes": [
+    "Scala e dimensioni",
+    "Pianeti e lune"
+   ],
+   "themes_en": [
+    "scale and size comparisons",
+    "planets and moons"
+   ],
+   "published": "2026-12-22",
+   "hour": 20
+  },
+  {
+   "title": "This Dead Galaxy Holds Gas 40 Times Wider Than Its Stars (ESO data)",
+   "score": 0.421,
+   "views": 52,
+   "channels": {
+    "youtube": 0.56,
     "facebook": 0.0
    },
    "themes": [
@@ -176,25 +198,6 @@
    ],
    "published": "2026-12-10",
    "hour": 15
-  },
-  {
-   "title": "The far side of the Moon is not dark",
-   "score": 0.439,
-   "views": 14,
-   "channels": {
-    "youtube": 0.01,
-    "threads": 1.3
-   },
-   "themes": [
-    "Scala e dimensioni",
-    "Pianeti e lune"
-   ],
-   "themes_en": [
-    "scale and size comparisons",
-    "planets and moons"
-   ],
-   "published": "2026-12-22",
-   "hour": 21
   }
  ],
  "features": {
@@ -204,157 +207,165 @@
     "n": 2,
     "lift": 0.188
    },
-   "records_missions": {
-    "mean": 1.308,
-    "n": 16,
-    "lift": 0.058
-   },
    "scale_size": {
-    "mean": 1.3,
+    "mean": 1.313,
     "n": 7,
-    "lift": 0.043
+    "lift": 0.053
+   },
+   "records_missions": {
+    "mean": 1.278,
+    "n": 16,
+    "lift": 0.026
    },
    "planets": {
-    "mean": 1.294,
-    "n": 28,
-    "lift": 0.055
+    "mean": 1.261,
+    "n": 29,
+    "lift": 0.01
    },
    "light_distance": {
-    "mean": 1.183,
+    "mean": 1.214,
     "n": 11,
-    "lift": -0.067
+    "lift": -0.038
    },
    "deep_sky": {
-    "mean": 1.091,
+    "mean": 1.13,
     "n": 11,
-    "lift": -0.153
+    "lift": -0.116
    },
    "news": {
-    "mean": 1.086,
+    "mean": 1.095,
     "n": 3,
-    "lift": -0.142
+    "lift": -0.135
    },
    "explainer": {
-    "mean": 0.973,
+    "mean": 0.995,
     "n": 5,
-    "lift": -0.241
+    "lift": -0.223
    },
    "telescopes": {
-    "mean": 0.816,
+    "mean": 0.82,
     "n": 4,
-    "lift": -0.368
+    "lift": -0.365
    }
   },
   "format": {
    "survive_x": {
-    "mean": 1.577,
-    "n": 3,
-    "lift": 0.282
-   },
-   "audience_question": {
-    "mean": 1.269,
-    "n": 7,
-    "lift": 0.014
+    "mean": 1.768,
+    "n": 4,
+    "lift": 0.461
    },
    "scale_zoom": {
-    "mean": 1.257,
+    "mean": 1.296,
     "n": 10,
-    "lift": 0.003
+    "lift": 0.04
+   },
+   "audience_question": {
+    "mean": 1.212,
+    "n": 8,
+    "lift": -0.039
    },
    "sky_tonight": {
-    "mean": 1.052,
+    "mean": 1.074,
     "n": 4,
-    "lift": -0.173
+    "lift": -0.154
    },
    "mission_glitch": {
-    "mean": 0.94,
+    "mean": 0.967,
     "n": 4,
-    "lift": -0.266
+    "lift": -0.244
    },
    "myth_number": {
-    "mean": 0.898,
+    "mean": 0.913,
     "n": 1,
-    "lift": -0.292
+    "lift": -0.28
    },
    "news_angle": {
-    "mean": 0.854,
+    "mean": 0.856,
     "n": 3,
-    "lift": -0.334
+    "lift": -0.332
    }
   },
   "hook": {
    "extreme_number": {
-    "mean": 1.277,
+    "mean": 1.276,
     "n": 46,
-    "lift": 0.055
+    "lift": 0.048
    },
    "comparison": {
-    "mean": 1.128,
+    "mean": 1.149,
     "n": 3,
-    "lift": -0.106
+    "lift": -0.089
    },
    "you": {
-    "mean": 1.066,
+    "mean": 1.093,
     "n": 2,
-    "lift": -0.157
+    "lift": -0.135
    },
    "question": {
-    "mean": 1.035,
-    "n": 8,
-    "lift": -0.196
+    "mean": 1.018,
+    "n": 9,
+    "lift": -0.213
    },
    "paradox": {
-    "mean": 0.875,
+    "mean": 0.889,
     "n": 3,
-    "lift": -0.317
+    "lift": -0.305
    }
   },
   "hour": {
    "16": {
-    "mean": 1.492,
+    "mean": 1.519,
     "n": 3,
-    "lift": 0.206
+    "lift": 0.229
    },
    "20": {
-    "mean": 1.433,
-    "n": 11,
-    "lift": 0.178
-   },
-   "15": {
-    "mean": 1.183,
-    "n": 16,
-    "lift": -0.073
+    "mean": 1.407,
+    "n": 12,
+    "lift": 0.154
    },
    "21": {
-    "mean": 1.182,
+    "mean": 1.204,
     "n": 32,
-    "lift": -0.099
+    "lift": -0.071
+   },
+   "15": {
+    "mean": 1.144,
+    "n": 16,
+    "lift": -0.111
    },
    "22": {
-    "mean": 1.089,
+    "mean": 1.102,
     "n": 2,
-    "lift": -0.138
+    "lift": -0.127
    }
   },
   "short_headline": {
    "no": {
-    "mean": 1.27,
+    "mean": 1.289,
     "n": 31,
-    "lift": 0.023
+    "lift": 0.05
    },
    "yes": {
-    "mean": 1.241,
-    "n": 40,
-    "lift": -0.023
+    "mean": 1.227,
+    "n": 41,
+    "lift": -0.047
    }
   }
  },
  "rules": [
   {
+   "dim": "format",
+   "value": "survive_x",
+   "label": "Cosa ti succederebbe su X",
+   "lift": 0.461,
+   "n": 4,
+   "do": true
+  },
+  {
    "dim": "theme",
    "value": "telescopes",
    "label": "Telescopi",
-   "lift": -0.368,
+   "lift": -0.365,
    "n": 4,
    "do": false
   },
@@ -362,7 +373,7 @@
    "dim": "format",
    "value": "news_angle",
    "label": "Notizia con un numero forte",
-   "lift": -0.334,
+   "lift": -0.332,
    "n": 3,
    "do": false
   },
@@ -370,74 +381,76 @@
    "dim": "hook",
    "value": "paradox",
    "label": "Paradosso",
-   "lift": -0.317,
+   "lift": -0.305,
    "n": 3,
    "do": false
-  },
-  {
-   "dim": "format",
-   "value": "survive_x",
-   "label": "Cosa ti succederebbe su X",
-   "lift": 0.282,
-   "n": 3,
-   "do": true
   },
   {
    "dim": "format",
    "value": "mission_glitch",
    "label": "Missione + intoppo concreto",
-   "lift": -0.266,
+   "lift": -0.244,
    "n": 4,
-   "do": false
-  },
-  {
-   "dim": "theme",
-   "value": "explainer",
-   "label": "Spiegone di un concetto",
-   "lift": -0.241,
-   "n": 5,
    "do": false
   },
   {
    "dim": "hour",
    "value": "16",
    "label": "ore 16",
-   "lift": 0.206,
+   "lift": 0.229,
    "n": 3,
    "do": true
+  },
+  {
+   "dim": "theme",
+   "value": "explainer",
+   "label": "Spiegone di un concetto",
+   "lift": -0.223,
+   "n": 5,
+   "do": false
+  },
+  {
+   "dim": "hook",
+   "value": "question",
+   "label": "Domanda",
+   "lift": -0.213,
+   "n": 9,
+   "do": false
   }
  ],
  "prefer": [
   "Estremi (temperatura, velocità)",
-  "Record e missioni",
   "Scala e dimensioni",
+  "Record e missioni",
   "Pianeti e lune",
-  "Luce, distanze e anni luce"
+  "Luce, distanze e anni luce",
+  "Galassie, nebulose, stelle"
  ],
  "avoid": [
   "Telescopi"
  ],
  "prefer_en": [
   "extremes (temperature, speed)",
-  "records and missions",
   "scale and size comparisons",
+  "records and missions",
   "planets and moons",
-  "light, distances and light-years"
+  "light, distances and light-years",
+  "galaxies, nebulae, stars"
  ],
  "avoid_en": [
   "telescopes"
  ],
  "next_long": {
   "from": "This Star Holds 1 Millionth of the Sun's Iron (ESO data)",
-  "score": 1.074,
+  "score": 1.098,
   "channels": {
    "threads": 0.3,
    "facebook": 4.0,
-   "instagram": 0.49
+   "instagram": 0.53
   },
   "themes": [
    "deep_sky"
   ],
-  "hint": "Our clip 'This Star Holds 1 Millionth of the Sun's Iron (ESO data)' was a hit (1.074x our median across channels: threads 0.3x, facebook 4.0x, instagram 0.49x). Make the next long video in the same vein (galaxies, nebulae, stars): a question with a surprising, measurable answer, explained step by step with animated numbers, built so every chapter works as a 30-50 s clip on its own. New topic and NEW measured numbers, never the same facts."
+  "hint": "Our clip 'This Star Holds 1 Millionth of the Sun's Iron (ESO data)' was a hit (1.098x our median across channels: threads 0.3x, facebook 4.0x, instagram 0.53x). Make the next long video in the same vein (galaxies, nebulae, stars): a question with a surprising, measurable answer, explained step by step with animated numbers, built so every chapter works as a 30-50 s clip on its own. New topic and NEW measured numbers, never the same facts."
  }
 }

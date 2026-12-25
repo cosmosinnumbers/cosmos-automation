@@ -1236,6 +1236,13 @@
   "video_url": "media/shorts/c1222-261217-clip-f_story.mp4"
  },
  {
+  "ref": "fr-b1225-young-star-s106",
+  "at": "2026-12-25 16:00",
+  "action": "fb-reel",
+  "video_url": "media/shorts/b1225-young-star-s106.mp4",
+  "caption": "This Young Star Holds 20 Times the Sun's Mass (NASA data)\n\nFull video on YouTube: @CosmosinNumbers\n📘 LOOK UP stargazing guide: https://gum.co/u/5lo91i50\n\nSources in the YouTube description. Synthetic voice; script drafted with AI assistance and fact-checked.\n#space #astronomy #science"
+ },
+ {
   "ref": "sr-a1223-artemis-2-record-distance",
   "at": "2026-12-25 20:50",
   "action": "ig-reel",
@@ -1286,5 +1293,31 @@
   "at": "2026-12-26 20:58",
   "action": "fb-story",
   "video_url": "media/shorts/a1224-curiosity-5112-martian-days_story.mp4"
+ },
+ {
+  "ref": "sr-a1225-star-strips-exoplanet-atmosphere",
+  "at": "2026-12-27 20:54",
+  "action": "ig-reel",
+  "video_url": "media/shorts/a1225-star-strips-exoplanet-atmosphere.mp4",
+  "caption": "This Planet Orbits 8 Million Miles From Its Star (NASA data)\n\nFull video on YouTube: @CosmosinNumbers (link in bio)\n📘 LOOK UP stargazing guide: link in bio\n\nSources in the YouTube description. Synthetic voice; script drafted with AI assistance and fact-checked.\n#space #astronomy #science"
+ },
+ {
+  "ref": "fr-a1225-star-strips-exoplanet-atmosphere",
+  "at": "2026-12-27 20:58",
+  "action": "fb-reel",
+  "video_url": "media/shorts/a1225-star-strips-exoplanet-atmosphere.mp4",
+  "caption": "This Planet Orbits 8 Million Miles From Its Star (NASA data)\n\nFull video on YouTube: @CosmosinNumbers\n📘 LOOK UP stargazing guide: https://gum.co/u/5lo91i50\n\nSources in the YouTube description. Synthetic voice; script drafted with AI assistance and fact-checked.\n#space #astronomy #science"
+ },
+ {
+  "ref": "si-a1225-star-strips-exoplanet-atmosphere",
+  "at": "2026-12-27 20:58",
+  "action": "ig-story",
+  "video_url": "media/shorts/a1225-star-strips-exoplanet-atmosphere_story.mp4"
+ },
+ {
+  "ref": "sf-a1225-star-strips-exoplanet-atmosphere",
+  "at": "2026-12-27 21:00",
+  "action": "fb-story",
+  "video_url": "media/shorts/a1225-star-strips-exoplanet-atmosphere_story.mp4"
  }
 ]

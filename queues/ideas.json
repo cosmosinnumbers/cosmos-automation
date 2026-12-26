@@ -378,7 +378,9 @@
   "visual": 0.865,
   "jev": null,
   "picked_by": "regole",
-  "hint": "Our video 'Geminids 2026: Up to 120 Meteors an Hour From an Asteroid' did 3.091x our median and is a very visual subject. Make a VARIANT of it, not a copy: same subject, new way to show it. Start on something human-sized and zoom out step by step to the subject, each step a bigger scale. NEW measured numbers from primary sources, never the same sentences or the same headline."
+  "hint": "Our video 'Geminids 2026: Up to 120 Meteors an Hour From an Asteroid' did 3.091x our median and is a very visual subject. Make a VARIANT of it, not a copy: same subject, new way to show it. Start on something human-sized and zoom out step by step to the subject, each step a bigger scale. NEW measured numbers from primary sources, never the same sentences or the same headline.",
+  "expired": "2026-12-26",
+  "used": "scaduta"
  },
  {
   "id": "vv-nw2u0o3q9z8-1",
@@ -531,5 +533,21 @@
   "jev": null,
   "picked_by": "regole",
   "hint": "Our video 'A Spacecraft Completed an 8 Year Journey to Mercury' did 2.063x our median and is a very visual subject. Make a VARIANT of it, not a copy: same subject, new way to show it. Open on the picture most people have in mind, then reveal the real image and the measured number. NEW measured numbers from primary sources, never the same sentences or the same headline."
+ },
+ {
+  "id": "vv-17912838537418273-1",
+  "from": "Two Supermassive Black Holes Orbit 570 Light-Years Apart Full video on YouTub",
+  "from_id": "17912838537418273",
+  "variant_of": "17912838537418273",
+  "format": "scale_zoom",
+  "hook": "paradox",
+  "angle": "pov",
+  "priority": 3,
+  "created": "2026-12-26",
+  "score_from": 2.628,
+  "visual": 0.57,
+  "jev": null,
+  "picked_by": "regole",
+  "hint": "Our video 'Two Supermassive Black Holes Orbit 570 Light-Years Apart Full video on YouTub' did 2.628x our median and is a very visual subject. Make a VARIANT of it, not a copy: same subject, new way to show it. Put the viewer there in first person: what you would see, feel and measure standing on/next to it. NEW measured numbers from primary sources, never the same sentences or the same headline."
  }
 ]

@@ -28,3 +28,4 @@
 {"wf": "youtube-upload", "run": "50907509126", "at": 1797890683, "kind": "code", "by": "gemini:gemini-3.8-flash", "day": "2026-12-21", "result": "pr-open", "pr": "https://github.com/cosmosinnumbers/cosmos-automation/compare/main...autofix/youtube-upload-50907509126"}
 {"wf": "youtube-upload", "run": "51155964345", "at": 1797970802, "kind": "code", "by": "gemini:gemini-3.5-flash", "day": "2026-12-22", "result": "pr-open", "pr": "https://github.com/cosmosinnumbers/cosmos-automation/compare/main...autofix/youtube-upload-51155964345"}
 {"wf": "youtube-upload", "run": "51421714157", "at": 1798056281, "kind": "code", "by": "gemini:gemini-3.8-flash", "day": "2026-12-23", "result": "pr-open", "pr": "https://github.com/cosmosinnumbers/cosmos-automation/compare/main...autofix/youtube-upload-51421714157"}
+{"wf": "longform-auto", "run": "51963556898", "at": 1798302225, "kind": "code", "by": "groq:openai/gpt-oss-120b", "day": "2026-12-26", "result": "no-fix"}

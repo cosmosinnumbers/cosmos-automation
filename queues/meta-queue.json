@@ -1269,6 +1269,13 @@
   "video_url": "media/shorts/a1223-artemis-2-record-distance_story.mp4"
  },
  {
+  "ref": "fr-b1226-iss-spacewalk-thermal-repairs",
+  "at": "2026-12-26 16:00",
+  "action": "fb-reel",
+  "video_url": "media/shorts/b1226-iss-spacewalk-thermal-repairs.mp4",
+  "caption": "Astronauts Spend 6 Hours Repairing Space Station (NASA data)\n\nFull video on YouTube: @CosmosinNumbers\n📘 LOOK UP stargazing guide: https://gum.co/u/5lo91i50\n\nSources in the YouTube description. Synthetic voice; script drafted with AI assistance and fact-checked.\n#space #astronomy #science"
+ },
+ {
   "ref": "sr-a1224-curiosity-5112-martian-days",
   "at": "2026-12-26 20:52",
   "action": "ig-reel",
@@ -1319,5 +1326,31 @@
   "at": "2026-12-27 21:00",
   "action": "fb-story",
   "video_url": "media/shorts/a1225-star-strips-exoplanet-atmosphere_story.mp4"
+ },
+ {
+  "ref": "sr-a1226-young-stars-ngc-2264",
+  "at": "2026-12-28 20:56",
+  "action": "ig-reel",
+  "video_url": "media/shorts/a1226-young-stars-ngc-2264.mp4",
+  "caption": "These Young Stars Are 1 Million Years Old (NASA data)\n\nFull video on YouTube: @CosmosinNumbers (link in bio)\n📘 LOOK UP stargazing guide: link in bio\n\nSources in the YouTube description. Synthetic voice; script drafted with AI assistance and fact-checked.\n#space #astronomy #science"
+ },
+ {
+  "ref": "fr-a1226-young-stars-ngc-2264",
+  "at": "2026-12-28 21:00",
+  "action": "fb-reel",
+  "video_url": "media/shorts/a1226-young-stars-ngc-2264.mp4",
+  "caption": "These Young Stars Are 1 Million Years Old (NASA data)\n\nFull video on YouTube: @CosmosinNumbers\n📘 LOOK UP stargazing guide: https://gum.co/u/5lo91i50\n\nSources in the YouTube description. Synthetic voice; script drafted with AI assistance and fact-checked.\n#space #astronomy #science"
+ },
+ {
+  "ref": "si-a1226-young-stars-ngc-2264",
+  "at": "2026-12-28 21:00",
+  "action": "ig-story",
+  "video_url": "media/shorts/a1226-young-stars-ngc-2264_story.mp4"
+ },
+ {
+  "ref": "sf-a1226-young-stars-ngc-2264",
+  "at": "2026-12-28 21:02",
+  "action": "fb-story",
+  "video_url": "media/shorts/a1226-young-stars-ngc-2264_story.mp4"
  }
 ]

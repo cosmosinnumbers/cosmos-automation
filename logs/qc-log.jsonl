@@ -192,3 +192,8 @@
 {"stage": "build", "p": "threads", "ref": "th-news-1225-christmas-low-earth", "ok": false, "score": 74, "errors": ["unbalanced brackets or quotes ('17, 2026, with the caption ” It’s beginn')"]}
 {"stage": "build", "p": "threads", "ref": "th-quiz-1225-escape-velocity-max", "ok": true, "score": 79, "errors": []}
 {"stage": "build", "p": "threads", "ref": "th-a1225-star-strips-exoplanet-atmosphere", "ok": true, "score": 81, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-news-1226-apod-starry-night-by", "ok": true, "score": 62, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-news-1226-christmas-low-earth", "ok": false, "score": 75, "errors": ["unbalanced brackets or quotes ('17, 2026, with the caption ” It’s beginn')"]}
+{"stage": "build", "p": "threads", "ref": "th-news-1226-nasa-curiosity-mars", "ok": true, "score": 72, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-quiz-1226-obliquity-min", "ok": true, "score": 79, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-a1226-young-stars-ngc-2264", "ok": true, "score": 84, "errors": []}

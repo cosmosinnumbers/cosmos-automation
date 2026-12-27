@@ -1,0 +1,214 @@
+{
+ "date": "2026-12-27",
+ "made_at": "2026-12-27T12:56+00:00",
+ "hours": 48,
+ "sources": {
+  "hn": 2,
+  "wiki": 8,
+  "trends": 19,
+  "agency": 20
+ },
+ "skipped": {
+  "news": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=NASA+when%3A2d&hl=en-US&gl=US&ceid=U",
+  "reddit": "RuntimeError: no subreddit readable"
+ },
+ "stories": [
+  {
+   "title": "Latest updates: BepiColombo's arrival at Mercury",
+   "heat": 2.88,
+   "sky": false,
+   "primary": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
+   "outlets": 0,
+   "signals": [
+    "agency",
+    "wiki"
+   ],
+   "keywords": [
+    "arrival",
+    "bepicolombo",
+    "latest",
+    "mercury",
+    "update"
+   ],
+   "newest": "2026-12-26T12:56+00:00",
+   "links": [
+    "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
+    "https://en.wikipedia.org/wiki/Freddie_Mercury"
+   ]
+  },
+  {
+   "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+   "heat": 1.3,
+   "sky": true,
+   "primary": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+   "outlets": 0,
+   "signals": [
+    "agency"
+   ],
+   "keywords": [
+    "2026",
+    "26",
+    "27",
+    "apod",
+    "december",
+    "fran",
+    "geminid",
+    "jean",
+    "mangyu",
+    "meteor",
+    "millet",
+    "night",
+    "starry",
+    "waterfall"
+   ],
+   "newest": "2026-12-27T05:05+00:00",
+   "links": [
+    "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+    "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+    "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+    "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/"
+   ]
+  },
+  {
+   "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+   "heat": 1.0,
+   "sky": false,
+   "primary": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+   "outlets": 0,
+   "signals": [
+    "agency"
+   ],
+   "keywords": [
+    "atmosphere",
+    "host",
+    "hubble",
+    "planet",
+    "release",
+    "science",
+    "spot",
+    "star",
+    "stripping",
+    "telescope"
+   ],
+   "newest": "2026-12-24T10:00+00:00",
+   "links": [
+    "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+    "https://esahubble.org/news/heic2615/"
+   ]
+  },
+  {
+   "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+   "heat": 1.0,
+   "sky": false,
+   "primary": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+   "outlets": 0,
+   "signals": [
+    "agency"
+   ],
+   "keywords": [
+    "5111",
+    "5124",
+    "become",
+    "blog",
+    "curiosity",
+    "holiday",
+    "joyed",
+    "longest",
+    "mars",
+    "mission",
+    "operating",
+    "rover",
+    "season",
+    "sols"
+   ],
+   "newest": "2026-12-23T22:42+00:00",
+   "links": [
+    "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+    "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
+   ]
+  },
+  {
+   "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+   "heat": 1.0,
+   "sky": false,
+   "primary": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+   "outlets": 0,
+   "signals": [
+    "agency"
+   ],
+   "keywords": [
+    "drone",
+    "lunar",
+    "moonfall",
+    "shape",
+    "taking"
+   ],
+   "newest": "2026-12-23T17:00+00:00",
+   "links": [
+    "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/"
+   ]
+  },
+  {
+   "title": "Christmas in Low Earth Orbit",
+   "heat": 1.0,
+   "sky": false,
+   "primary": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
+   "outlets": 0,
+   "signals": [
+    "agency"
+   ],
+   "keywords": [
+    "christma",
+    "earth",
+    "orbit"
+   ],
+   "newest": "2026-12-23T15:53+00:00",
+   "links": [
+    "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/"
+   ]
+  },
+  {
+   "title": "The night sky will change dramatically if SpaceX launches 1M AI data centers",
+   "heat": 0.57,
+   "sky": true,
+   "primary": null,
+   "outlets": 0,
+   "signals": [
+    "hn"
+   ],
+   "keywords": [
+    "1",
+    "center",
+    "change",
+    "data",
+    "dramatically",
+    "launche",
+    "night",
+    "spacex"
+   ],
+   "newest": "2026-12-26T04:47+00:00",
+   "links": [
+    "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers"
+   ]
+  },
+  {
+   "title": "Mars Cannot Be Observed",
+   "heat": 0.34,
+   "sky": false,
+   "primary": null,
+   "outlets": 0,
+   "signals": [
+    "hn"
+   ],
+   "keywords": [
+    "cannot",
+    "mars",
+    "observed"
+   ],
+   "newest": "2026-12-26T22:05+00:00",
+   "links": [
+    "https://erwinflaming.ca/mars"
+   ]
+  }
+ ]
+}

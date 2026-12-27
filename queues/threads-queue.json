@@ -2100,5 +2100,41 @@
    "Source: APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays: https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/"
   ],
   "short": "a1226-young-stars-ngc-2264"
+ },
+ {
+  "ref": "th-news-1227-apod-starry-night-by",
+  "at": "2026-12-27 12:00",
+  "tag": "NASA",
+  "text": "Starry Night by Jean-François Millet (NASA Astronomy Picture of the Day)\n\nAn atmospheric nocturnal landscape from around 1850, this oil painting is the work of French artist Jean-François Millet.\n\nSource: NASA APOD (26 Dec 2026).\nhttps://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+  "replies": [
+   "It features a dramatic and astronomical dark night sky with shooting stars, also known as meteors, along with bright star Sirius in the constellation Canis Major on the left. Stars of the belt and sword of Orion shine at the right above a landscape with a path through the faintly lit countryside.\n\nImage: Digital reproduction: Yale University Art Gallery - Text Acknowledgement: Letty Bonnell."
+  ],
+  "news_title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet"
+ },
+ {
+  "ref": "th-quiz-1227-length-day-max",
+  "at": "2026-12-27 16:00",
+  "tag": "Science",
+  "poll": [
+   "Neptune",
+   "Uranus",
+   "Venus"
+  ],
+  "text": "Yesterday's answer: Mercury, 0.034 degrees of tilt (NASA Planetary Fact Sheet).\n\nToday's quiz 🕰️ Which of these planets has the longest day?\n\nAnswer tomorrow.",
+  "replies": [
+   "Data: NASA Planetary Fact Sheet, https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+  ],
+  "quiz": "Length of Day-0",
+  "answer": "Venus, 2802.0 hours from sunrise to sunrise (NASA Planetary Fact Sheet)"
+ },
+ {
+  "ref": "th-a1227-star-mass-distance",
+  "at": "2026-12-27 21:00",
+  "tag": "Sun",
+  "text": "This Star Holds 20 Times the Sun's Mass (NASA data)\n\nThis massive star holds about 20 times the mass of our sun. It lies at a distance of approximately 2000 light-years from Earth. Estimated to be only about 100,000 years old, this hot star illuminates the Celestial Snow Angel. Ultraviolet light from the star ionizes surrounding gas to shape expanding emission wings.\n\nSource: NASA.\nNarration: synthetic voice; script AI-assisted, checked by a human. Full videos on YouTube: @CosmosinNumbers",
+  "replies": [
+   "Source: APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel: https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/"
+  ],
+  "short": "a1227-star-mass-distance"
  }
 ]

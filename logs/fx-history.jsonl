@@ -48,3 +48,4 @@
 {"at": 1798263813, "id": "a1226-young-stars-ngc-2264", "kind": "short", "effects": ["lightsweep", "impactframe", "phonescreens", "typewriter", "dither", "glitch", "whip", "zoomthrough"]}
 {"at": 1798285382, "id": "b1226-iss-spacewalk-thermal-repairs", "kind": "short", "effects": ["charts", "papercut", "phonescreens", "typewriter", "dither", "glitch", "whip", "zoomthrough"]}
 {"at": 1798350051, "id": "a1227-star-mass-distance", "kind": "short", "effects": ["vertigo", "lightsweep", "phonescreens", "typewriter", "dither", "glitch", "whip", "zoomthrough"]}
+{"at": 1798371887, "id": "b1227-star-irs4-snow-angel", "kind": "short", "effects": ["charts", "b3d_planet", "impactframe", "phonescreens", "typewriter", "dither", "glitch", "whip", "zoomthrough", "b3d:clay", "cam:crane", "clip:planet-earth-clay-crane-p-623"]}

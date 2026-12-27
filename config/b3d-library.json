@@ -2,51 +2,6 @@
  "release": "b3d-library",
  "clips": [
   {
-   "key": "planet-mars-toon-whip_settle-l-380",
-   "scene": "planet",
-   "body": "mars",
-   "bodies": [],
-   "style": "toon",
-   "camera": "whip_settle",
-   "orient": "l",
-   "frames": 150,
-   "seed": 380,
-   "asset": "planet-mars-toon-whip_settle-l-380.mp4",
-   "rendered": "2026-12-14",
-   "s": 343.3,
-   "track": true
-  },
-  {
-   "key": "planet-jupiter-realistic-orbit-p-748",
-   "scene": "planet",
-   "body": "jupiter",
-   "bodies": [],
-   "style": "realistic",
-   "camera": "orbit",
-   "orient": "p",
-   "frames": 120,
-   "seed": 748,
-   "asset": "planet-jupiter-realistic-orbit-p-748.mp4",
-   "rendered": "2026-12-14",
-   "s": 511.1,
-   "track": true
-  },
-  {
-   "key": "planet-jupiter-clay-dutch_push-l-779",
-   "scene": "planet",
-   "body": "jupiter",
-   "bodies": [],
-   "style": "clay",
-   "camera": "dutch_push",
-   "orient": "l",
-   "frames": 150,
-   "seed": 779,
-   "asset": "planet-jupiter-clay-dutch_push-l-779.mp4",
-   "rendered": "2026-12-14",
-   "s": 249.8,
-   "track": true
-  },
-  {
    "key": "planet-saturn-toon-dutch_push-p-411",
    "scene": "planet",
    "body": "saturn",
@@ -4200,7 +4155,52 @@
    "rendered": "2026-12-26",
    "s": 1233.8,
    "track": true
+  },
+  {
+   "key": "planet-mars-toon-whip_settle-l-918",
+   "scene": "planet",
+   "body": "mars",
+   "bodies": [],
+   "style": "toon",
+   "camera": "whip_settle",
+   "orient": "l",
+   "frames": 150,
+   "seed": 918,
+   "asset": "planet-mars-toon-whip_settle-l-918.mp4",
+   "rendered": "2026-12-27",
+   "s": 1554.5,
+   "track": true
+  },
+  {
+   "key": "planet-jupiter-clay-orbit-p-244",
+   "scene": "planet",
+   "body": "jupiter",
+   "bodies": [],
+   "style": "clay",
+   "camera": "orbit",
+   "orient": "p",
+   "frames": 120,
+   "seed": 244,
+   "asset": "planet-jupiter-clay-orbit-p-244.mp4",
+   "rendered": "2026-12-27",
+   "s": 1184.0,
+   "track": true
+  },
+  {
+   "key": "planet-jupiter-clay-whip_settle-l-474",
+   "scene": "planet",
+   "body": "jupiter",
+   "bodies": [],
+   "style": "clay",
+   "camera": "whip_settle",
+   "orient": "l",
+   "frames": 150,
+   "seed": 474,
+   "asset": "planet-jupiter-clay-whip_settle-l-474.mp4",
+   "rendered": "2026-12-27",
+   "s": 1412.7,
+   "track": true
   }
  ],
- "updated": "2026-12-26"
+ "updated": "2026-12-27"
 }

@@ -2136,5 +2136,38 @@
    "Source: APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel: https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/"
   ],
   "short": "a1227-star-mass-distance"
+ },
+ {
+  "ref": "th-data-1228-mars-escape-velocity",
+  "at": "2026-12-28 12:00",
+  "tag": "Mars",
+  "text": "🚀 Mars's escape velocity is only 45% of Earth's.\n\nNASA lists 5.0 km/s for Mars and 11.2 km/s for Earth. That is the speed a rocket needs to leave the planet for good.\n\nData: NASA Planetary Fact Sheet.\nhttps://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+  "replies": []
+ },
+ {
+  "ref": "th-quiz-1228-orbital-velocity-min",
+  "at": "2026-12-28 16:00",
+  "tag": "Science",
+  "poll": [
+   "Venus",
+   "Jupiter",
+   "Saturn"
+  ],
+  "text": "Yesterday's answer: Venus, 2802.0 hours from sunrise to sunrise (NASA Planetary Fact Sheet).\n\nToday's quiz 💨 Which of these planets orbits the Sun slowest?\n\nAnswer tomorrow.",
+  "replies": [
+   "Data: NASA Planetary Fact Sheet, https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+  ],
+  "quiz": "Orbital Velocity-1",
+  "answer": "Saturn, 9.7 km/s around the Sun (NASA Planetary Fact Sheet)"
+ },
+ {
+  "ref": "th-a1228-star-siphons-planet-atmosphere",
+  "at": "2026-12-28 21:00",
+  "tag": "Hubble",
+  "text": "A Star 140 Light-Years Away Is Siphoning Its Planet (NASA data)\n\nAbout 140 light-years from Earth, a star is stealing its planet's atmosphere. And the way it pulls the gas is stranger than the distance. Hubble spotted exoplanet DS Tucanae A b orbiting its star every eight days. It circles at a distance of less than 8 million miles.\n\nSource: NASA.\nNarration: synthetic voice; script AI-assisted, checked by a human. Full videos on YouTube: @CosmosinNumbers",
+  "replies": [
+   "Source: NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere: https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/"
+  ],
+  "short": "a1228-star-siphons-planet-atmosphere"
  }
 ]

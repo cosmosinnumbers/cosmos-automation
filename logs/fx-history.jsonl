@@ -51,3 +51,4 @@
 {"at": 1798371887, "id": "b1227-star-irs4-snow-angel", "kind": "short", "effects": ["charts", "b3d_planet", "impactframe", "phonescreens", "typewriter", "dither", "glitch", "whip", "zoomthrough", "b3d:clay", "cam:crane", "clip:planet-earth-clay-crane-p-623"]}
 {"at": 1798436553, "id": "a1228-star-siphons-planet-atmosphere", "kind": "short", "effects": ["vertigo", "pullback", "b3d_planet", "phonescreens", "typewriter", "dither", "glitch", "whip", "zoomthrough", "b3d:toon", "cam:pullback", "clip:planet-neptune-toon-pullback-p-986"]}
 {"at": 1798458543, "id": "b1228-moon-22-degree-halo", "kind": "short", "effects": ["lightsweep", "katanatype", "phonescreens", "typewriter", "dither", "glitch", "whip", "zoomthrough"]}
+{"at": 1798501644, "id": "a1229-ngc-602-star-cluster", "kind": "short", "effects": ["charts", "flashcuts", "impactframe", "phonescreens", "typewriter", "dither", "glitch", "whip", "zoomthrough"]}

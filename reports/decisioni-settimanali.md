@@ -1,5 +1,23 @@
 # Decisioni settimanali (GitHub Actions)
 
+## 28/12/2026: scorecard `reports/scorecard-2026-12-28.md`
+### Interpretazione
+- Su YouTube, i 47 short pubblicati hanno generato 10.294 visualizzazioni cumulate, con un incremento di 1.410 nella settimana dal 2026-12-21 al 2026-12-28, confermandosi come il formato con maggiore trazione rispetto ai 3 video long.
+- Su Instagram, i 44 reel totalizzano 6.265 visualizzazioni cumulate (+357 nella settimana), mentre le visite al profilo e i clic sul sito web rimangono a 0.
+- Su Threads, i 34 post di testo hanno generato 65 commenti, mentre i link cliccati in totale sono 2 nella settimana, evidenziando una forte interazione testuale ma una conversione minima verso le risorse esterne.
+- Le vendite e le visite di LOOK UP su Gumroad non sono misurabili tramite API (valori non esposti), rendendo impossibile collegare direttamente il traffico social alle conversioni commerciali.
+- I dati di reach, visualizzazioni e interazioni su Instagram presentano errori API per 'not enough viewers', indicando che i campioni sono troppo piccoli per alcune metriche avanzate.
+
+### Decisioni (ipotesi da testare)
+- **Se aumentiamo la frequenza di pubblicazione degli YouTube Short a tema Luna, le visualizzazioni settimanali cresceranno** Variabile: Numero di Short pubblicati a tema Luna tra il 2026-12-21 e il 2026-12-28. Risultato atteso: Aumento delle visualizzazioni cumulate degli Short. Metrica: Visualizzazioni cumulate YouTube Short. Durata: 7 giorni. Criterio: Incremento delle visualizzazioni rispetto al periodo precedente.
+
+### Prossimo test utile
+- Testare un post su Threads focalizzato sulle domande frequenti dell'audience (es. orari di osservazione degli eventi celesti) misurando i clic sul link di LOOK UP.
+
+### Idee dai competitor
+- Creare un video short incentrato sui record di distanza della Luna e sui prossimi anni di visibilità simili.
+- Realizzare un formato visivo rapido che confronta le dimensioni degli asteroidi e dei pianeti usando dati NASA.
+
 ## 21/12/2026: scorecard `reports/scorecard-2026-12-21.md`
 ### Interpretazione
 - YouTube Shorts è il formato con la crescita maggiore di visualizzazioni nella settimana dal 2026-12-13 al 2026-12-21 (+1.179 su 4 nuovi video, mediana 138), seguito da Instagram Reels (+640 su 6 nuovi video, mediana 125).

@@ -6,30 +6,6 @@
  ],
  "events": [
   {
-   "date": "2026-12-21",
-   "name": "December solstice",
-   "hint": "the December solstice of 21 December 2026: why it happens and what changes in the sky",
-   "computed": true
-  },
-  {
-   "date": "2026-12-22",
-   "name": "Ursids peak",
-   "hint": "the Ursids meteor shower peak around 22 December 2026, debris of Comet Tuttle: when and where to look and how many to expect",
-   "computed": true
-  },
-  {
-   "date": "2026-12-24",
-   "name": "Full Moon (supermoon)",
-   "hint": "the full Moon of 24 December 2026, a supermoon: how much closer and bigger it really is",
-   "computed": true
-  },
-  {
-   "date": "2026-12-27",
-   "name": "Moon near Jupiter",
-   "hint": "the Moon passing close to Jupiter around 27 December 2026: how to use the Moon to find the planet with your own eyes, and Jupiter's real numbers",
-   "computed": true
-  },
-  {
    "date": "2027-01-04",
    "name": "Quadrantids peak",
    "hint": "the Quadrantids meteor shower peak around 4 January 2027, debris of asteroid 2003 EH1: when and where to look and how many to expect",

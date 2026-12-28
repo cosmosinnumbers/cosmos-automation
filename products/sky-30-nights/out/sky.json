@@ -1,6 +1,6 @@
 {
- "start": "2026-12-21",
- "end": "2027-01-19",
+ "start": "2026-12-28",
+ "end": "2027-01-26",
  "days": 30,
  "latitude": "40° N",
  "method": "Computed with PyEphem for 40° N. Meteor shower peaks and rates: IMO Meteor Shower Calendar. Dates are UTC and can shift by one day where you live.",
@@ -8,7 +8,7 @@
   {
    "name": "Mercury",
    "text": "hidden in the Sun's glare",
-   "mag": -0.7,
+   "mag": -0.8,
    "constellation": "Sagittarius",
    "when": "hidden in the Sun's glare",
    "visible": false
@@ -24,7 +24,7 @@
   {
    "name": "Mars",
    "text": "before dawn, high in the south-west before sunrise; by the end of the period: before dawn, midway up in the west before sunrise",
-   "mag": 0.1,
+   "mag": -0.1,
    "constellation": "Leo",
    "when": "before dawn",
    "visible": true
@@ -39,7 +39,7 @@
   },
   {
    "name": "Saturn",
-   "text": "evening, high in the south-east after sunset; by the end of the period: evening, high in the south after sunset",
+   "text": "evening, high in the south after sunset; by the end of the period: evening, high in the south-west after sunset",
    "mag": 0.8,
    "constellation": "Cetus",
    "when": "evening",
@@ -48,40 +48,14 @@
  ],
  "events": [
   {
-   "at": "2026-12-21T20:49+00:00",
-   "date": "2026-12-21",
-   "kind": "season",
-   "name": "December solstice",
-   "text": "December solstice: the longest night of the year in one hemisphere, the shortest in the other."
-  },
-  {
-   "at": "2026-12-22T22:08+00:00",
-   "date": "2026-12-22",
-   "kind": "meteors",
-   "name": "Ursids meteor shower peak",
-   "shower": "Ursids",
-   "zhr": 10,
-   "parent": "Comet Tuttle",
-   "moon_lit_pct": 98,
-   "text": "Ursids peak: up to 10 meteors an hour under a perfect dark sky, debris of Comet Tuttle. Moon 98% lit: a bright Moon will hide the faint ones. Best after midnight."
-  },
-  {
-   "at": "2026-12-24T01:28+00:00",
-   "date": "2026-12-24",
-   "kind": "moon",
-   "name": "Full Moon (supermoon)",
-   "distance_km": 356700,
-   "text": "Full Moon, 356,700 km away. A supermoon: closer than usual, so slightly bigger and brighter."
-  },
-  {
-   "at": "2026-12-27T16:00+00:00",
-   "date": "2026-12-27",
+   "at": "2026-12-28T00:00+00:00",
+   "date": "2026-12-28",
    "kind": "pairing",
    "name": "Moon near Jupiter",
    "planet": "Jupiter",
-   "separation_deg": 1,
-   "moon_lit_pct": 82,
-   "text": "The Moon (82% lit) passes about 1° from Jupiter: the easiest way to find the planet."
+   "separation_deg": 5,
+   "moon_lit_pct": 79,
+   "text": "The Moon (79% lit) passes about 5° from Jupiter: the easiest way to find the planet."
   },
   {
    "at": "2026-12-28T13:00+00:00",
@@ -124,44 +98,37 @@
    "kind": "moon",
    "name": "First quarter",
    "text": "First quarter Moon: half lit in the evening, the best phase to see craters with binoculars."
+  },
+  {
+   "at": "2027-01-22T12:17+00:00",
+   "date": "2027-01-22",
+   "kind": "moon",
+   "name": "Full Moon (supermoon)",
+   "distance_km": 357600,
+   "text": "Full Moon, 357,600 km away. A supermoon: closer than usual, so slightly bigger and brighter."
+  },
+  {
+   "at": "2027-01-23T23:00+00:00",
+   "date": "2027-01-23",
+   "kind": "pairing",
+   "name": "Moon near Jupiter",
+   "planet": "Jupiter",
+   "separation_deg": 1,
+   "moon_lit_pct": 97,
+   "text": "The Moon (97% lit) passes about 1° from Jupiter: the easiest way to find the planet."
+  },
+  {
+   "at": "2027-01-24T23:00+00:00",
+   "date": "2027-01-24",
+   "kind": "pairing",
+   "name": "Moon near Mars",
+   "planet": "Mars",
+   "separation_deg": 6,
+   "moon_lit_pct": 92,
+   "text": "The Moon (92% lit) passes about 6° from Mars: the easiest way to find the planet."
   }
  ],
  "moon": [
-  {
-   "date": "2026-12-21",
-   "lit": 93,
-   "waxing": true
-  },
-  {
-   "date": "2026-12-22",
-   "lit": 98,
-   "waxing": true
-  },
-  {
-   "date": "2026-12-23",
-   "lit": 100,
-   "waxing": true
-  },
-  {
-   "date": "2026-12-24",
-   "lit": 99,
-   "waxing": false
-  },
-  {
-   "date": "2026-12-25",
-   "lit": 95,
-   "waxing": false
-  },
-  {
-   "date": "2026-12-26",
-   "lit": 89,
-   "waxing": false
-  },
-  {
-   "date": "2026-12-27",
-   "lit": 80,
-   "waxing": false
-  },
   {
    "date": "2026-12-28",
    "lit": 71,
@@ -276,36 +243,71 @@
    "date": "2027-01-19",
    "lit": 89,
    "waxing": true
+  },
+  {
+   "date": "2027-01-20",
+   "lit": 96,
+   "waxing": true
+  },
+  {
+   "date": "2027-01-21",
+   "lit": 99,
+   "waxing": true
+  },
+  {
+   "date": "2027-01-22",
+   "lit": 100,
+   "waxing": false
+  },
+  {
+   "date": "2027-01-23",
+   "lit": 97,
+   "waxing": false
+  },
+  {
+   "date": "2027-01-24",
+   "lit": 92,
+   "waxing": false
+  },
+  {
+   "date": "2027-01-25",
+   "lit": 85,
+   "waxing": false
+  },
+  {
+   "date": "2027-01-26",
+   "lit": 76,
+   "waxing": false
   }
  ],
  "charts": {
-  "date": "2026-12-28",
+  "date": "2027-01-04",
   "evening": [
    {
     "name": "Saturn",
-    "az": 164,
-    "alt": 50,
-    "mag": 0.8
+    "az": 176,
+    "alt": 51,
+    "mag": 0.9
    }
   ],
   "morning": [
    {
     "name": "Venus",
-    "az": 145,
-    "alt": 28,
+    "az": 146,
+    "alt": 26,
     "mag": -4.3
    },
    {
     "name": "Mars",
-    "az": 237,
-    "alt": 47,
-    "mag": -0.0
+    "az": 243,
+    "alt": 43,
+    "mag": -0.2
    },
    {
     "name": "Jupiter",
-    "az": 252,
-    "alt": 40,
-    "mag": -2.2
+    "az": 258,
+    "alt": 35,
+    "mag": -2.3
    }
   ]
  }

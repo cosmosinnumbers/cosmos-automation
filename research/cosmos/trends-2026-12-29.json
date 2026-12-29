@@ -1,0 +1,648 @@
+{
+ "videos": [
+  {
+   "id": "xVSavWmglXI",
+   "title": "3 rare things the Moon does on December 24 #supermoon #fullmoon #astronomy #space #christmaseve",
+   "channel": "Siddharth Choudhary",
+   "published": "2026-12-23",
+   "seconds": 99,
+   "views": 14107555,
+   "views_per_day": 2351259,
+   "engagement": 0.0331,
+   "acceleration": -0.166,
+   "format": "sky_tonight",
+   "hook": "extreme_number",
+   "theme": "moon",
+   "emoji": false
+  },
+  {
+   "id": "j_q_eDxp0cI",
+   "title": "The Astronaut Covered in Frozen Poison #nasa #spacefacts #danger",
+   "channel": "No Plan B",
+   "published": "2026-12-26",
+   "seconds": 68,
+   "views": 2392164,
+   "views_per_day": 1196082,
+   "engagement": 0.024,
+   "acceleration": null,
+   "format": "other",
+   "hook": "other",
+   "theme": "spaceflight",
+   "emoji": false
+  },
+  {
+   "id": "e7tAw03W5jg",
+   "title": "He Jumped from Space 🤯 (True story)",
+   "channel": "Explore Zee",
+   "published": "2026-12-21",
+   "seconds": 123,
+   "views": 6999578,
+   "views_per_day": 874947,
+   "engagement": 0.0094,
+   "acceleration": -0.066,
+   "format": "other",
+   "hook": "other",
+   "theme": "other",
+   "emoji": true
+  },
+  {
+   "id": "psp4qPWzeGo",
+   "title": "Russia vs Pluto Size, Then the Moon and Mars 🎨",
+   "channel": "Oddly Bouncy",
+   "published": "2026-12-14",
+   "seconds": 26,
+   "views": 10344173,
+   "views_per_day": 689611,
+   "engagement": 0.0066,
+   "acceleration": -0.066,
+   "format": "scale_zoom",
+   "hook": "comparison",
+   "theme": "moon",
+   "emoji": true
+  },
+  {
+   "id": "BD1OX3cnqg0",
+   "title": "What Happens If The Space Station Gets A Hole? 🕳️ #shorts",
+   "channel": "GO / NO-GO",
+   "published": "2026-12-23",
+   "seconds": 38,
+   "views": 3146608,
+   "views_per_day": 629321,
+   "engagement": 0.0124,
+   "acceleration": -0.146,
+   "format": "survive_x",
+   "hook": "question",
+   "theme": "iss",
+   "emoji": true
+  },
+  {
+   "id": "I9gLGO3GuhE",
+   "title": "200 साल में पहली बार आसमान में दिखेगा ये नजारा 😱 #facts #universe  #education #information #science",
+   "channel": "Vedant Sir",
+   "published": "2026-12-24",
+   "seconds": 35,
+   "views": 3037738,
+   "views_per_day": 607547,
+   "engagement": 0.0159,
+   "acceleration": -0.198,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "galaxy",
+   "emoji": true
+  },
+  {
+   "id": "zpjJIM3wrg8",
+   "title": "Black Hole Science 🧪 🔥 #animation #science #funny #facts",
+   "channel": "Mr. Smirk 😏 ",
+   "published": "2026-12-22",
+   "seconds": 64,
+   "views": 3045520,
+   "views_per_day": 507586,
+   "engagement": 0.0277,
+   "acceleration": 0.005,
+   "format": "other",
+   "hook": "other",
+   "theme": "black_hole",
+   "emoji": true
+  },
+  {
+   "id": "vmTz_krLv5A",
+   "title": "NASA's Voyager Broke Out Of Our Solar System's Shield. This Is What It Found",
+   "channel": "SciCo",
+   "published": "2026-12-10",
+   "seconds": 1583,
+   "views": 7263404,
+   "views_per_day": 382284,
+   "engagement": 0.0069,
+   "acceleration": -0.037,
+   "format": "mission_glitch",
+   "hook": "other",
+   "theme": "solar_system",
+   "emoji": false
+  },
+  {
+   "id": "9nO69XrA5Hk",
+   "title": "The Moon Will Break 3 Records This Christmas Eve! 🌕🎄",
+   "channel": "Beyond Omniverse",
+   "published": "2026-12-16",
+   "seconds": 78,
+   "views": 3649916,
+   "views_per_day": 280762,
+   "engagement": 0.0004,
+   "acceleration": -0.076,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "moon",
+   "emoji": true
+  },
+  {
+   "id": "T8MTsjRQjnQ",
+   "title": "The Dinosaur-Killing Asteroid Looks Tiny Here 💀 | Size Comparison",
+   "channel": "The Hidden Comet",
+   "published": "2026-12-10",
+   "seconds": 20,
+   "views": 4904152,
+   "views_per_day": 258113,
+   "engagement": 0.0,
+   "acceleration": -0.022,
+   "format": "scale_zoom",
+   "hook": "comparison",
+   "theme": "small_bodies",
+   "emoji": true
+  },
+  {
+   "id": "kPZRyZ35VZA",
+   "title": "Space Secrets You NEVER KNEW!",
+   "channel": "Stay Wild Reacts",
+   "published": "2026-12-18",
+   "seconds": 1043,
+   "views": 2526073,
+   "views_per_day": 252607,
+   "engagement": 0.0048,
+   "acceleration": 0.015,
+   "format": "other",
+   "hook": "you",
+   "theme": "other",
+   "emoji": false
+  },
+  {
+   "id": "Mx-Z-yyhORk",
+   "title": "SPACEX LAUNCHES STARSHIP FLIGHT 16 - Launch & Booster Catch Attempt 2",
+   "channel": "NASASpaceflight",
+   "published": "2026-12-22",
+   "seconds": 27220,
+   "views": 1591150,
+   "views_per_day": 227307,
+   "engagement": 0.0117,
+   "acceleration": -0.142,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "spaceflight",
+   "emoji": false
+  },
+  {
+   "id": "rxC6JHX25Do",
+   "title": "Starship Return and Catch Attempt - SpaceX Starship Flight 16",
+   "channel": "NASASpaceflight",
+   "published": "2026-12-22",
+   "seconds": 18794,
+   "views": 1353539,
+   "views_per_day": 225589,
+   "engagement": 0.0137,
+   "acceleration": -0.166,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "spaceflight",
+   "emoji": false
+  },
+  {
+   "id": "9L9s0LanETE",
+   "title": "A solar storm hits all 8 planets, and each shield reacts differently #space",
+   "channel": "cosmosarcive ",
+   "published": "2026-12-11",
+   "seconds": 21,
+   "views": 3815133,
+   "views_per_day": 224419,
+   "engagement": 0.0094,
+   "acceleration": -0.046,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "sun",
+   "emoji": false
+  },
+  {
+   "id": "U2uDCY7dgcQ",
+   "title": "NASA Releases The First Jaw-Dropping Images From Roman Space Telescope",
+   "channel": "The Secrets of the Universe",
+   "published": "2026-12-16",
+   "seconds": 1932,
+   "views": 2288123,
+   "views_per_day": 190676,
+   "engagement": 0.0112,
+   "acceleration": -0.054,
+   "format": "news_angle",
+   "hook": "other",
+   "theme": "telescope",
+   "emoji": false
+  },
+  {
+   "id": "4QER1mvmixs",
+   "title": "Don't Miss the Last Supermoon of 2026! 🚨❄️ #shorts #space #astronomy #moon #voicekabi #fyp #viral",
+   "channel": "VOICEKABI",
+   "published": "2026-12-22",
+   "seconds": 32,
+   "views": 1332848,
+   "views_per_day": 190406,
+   "engagement": 0.0235,
+   "acceleration": -0.142,
+   "format": "sky_tonight",
+   "hook": "extreme_number",
+   "theme": "moon",
+   "emoji": true
+  },
+  {
+   "id": "kaYqOVonark",
+   "title": "Would All the Planets Fit Inside Jupiter?",
+   "channel": "Explained in Motion",
+   "published": "2026-12-26",
+   "seconds": 43,
+   "views": 541721,
+   "views_per_day": 180573,
+   "engagement": 0.0041,
+   "acceleration": null,
+   "format": "scale_zoom",
+   "hook": "comparison",
+   "theme": "jupiter",
+   "emoji": false
+  },
+  {
+   "id": "Z_WB6S0KNwk",
+   "title": "ब्रह्मांड आखिर कितना बड़ा है? 😱 धरती से पूरा यूनिवर्स #shorts",
+   "channel": "Curiosity Unlocked",
+   "published": "2026-12-18",
+   "seconds": 126,
+   "views": 1960261,
+   "views_per_day": 178205,
+   "engagement": 0.0315,
+   "acceleration": -0.067,
+   "format": "other",
+   "hook": "question",
+   "theme": "other",
+   "emoji": true
+  },
+  {
+   "id": "FoIkpVdNF3Q",
+   "title": "She Went to Space for 8 Days and Came Back After 286",
+   "channel": "DarshitVerse",
+   "published": "2026-12-17",
+   "seconds": 63,
+   "views": 1882576,
+   "views_per_day": 156881,
+   "engagement": 0.0088,
+   "acceleration": 0.01,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "other",
+   "emoji": false
+  },
+  {
+   "id": "CIXpf5hByEk",
+   "title": "JWST Just Revisited the EXTREME Deep Field… What It Found Is Incredible!",
+   "channel": "Cosmic Chronicles",
+   "published": "2026-12-26",
+   "seconds": 670,
+   "views": 299202,
+   "views_per_day": 149601,
+   "engagement": 0.0164,
+   "acceleration": -0.473,
+   "format": "news_angle",
+   "hook": "other",
+   "theme": "telescope",
+   "emoji": false
+  },
+  {
+   "id": "1x03VNFOCIY",
+   "title": "Gravity: From One Star To Two Black Holes 🕳️",
+   "channel": "DeepField",
+   "published": "2026-12-21",
+   "seconds": 77,
+   "views": 1037727,
+   "views_per_day": 148246,
+   "engagement": 0.0237,
+   "acceleration": null,
+   "format": "other",
+   "hook": "other",
+   "theme": "black_hole",
+   "emoji": true
+  },
+  {
+   "id": "OT3cU9tMa4o",
+   "title": "Supermoon 24 December: Why the Moon Is Leaving Us 🌕",
+   "channel": "Ritu Reveals",
+   "published": "2026-12-20",
+   "seconds": 70,
+   "views": 1323690,
+   "views_per_day": 147076,
+   "engagement": 0.0001,
+   "acceleration": -0.111,
+   "format": "sky_tonight",
+   "hook": "extreme_number",
+   "theme": "moon",
+   "emoji": true
+  },
+  {
+   "id": "nSBtqDSTuXg",
+   "title": "Starmind by Elon Musk #dharmendrasir #gyrussulcus #elonmusk #starlink #starmind #space #facts",
+   "channel": "Dharmendra Sir Shorts",
+   "published": "2026-12-15",
+   "seconds": 81,
+   "views": 2011365,
+   "views_per_day": 143668,
+   "engagement": 0.0271,
+   "acceleration": -0.037,
+   "format": "other",
+   "hook": "other",
+   "theme": "other",
+   "emoji": false
+  },
+  {
+   "id": "694KdxR_D2M",
+   "title": "NASA Needs 500,000 4K TVs For 1 Image! NASA's Roman Telescope Image #shorts",
+   "channel": "FactTechz",
+   "published": "2026-12-13",
+   "seconds": 53,
+   "views": 2189217,
+   "views_per_day": 136826,
+   "engagement": 0.0325,
+   "acceleration": -0.058,
+   "format": "other",
+   "hook": "extreme_number",
+   "theme": "telescope",
+   "emoji": false
+  },
+  {
+   "id": "AlPhYyHYzX8",
+   "title": "Which Bite Breaks the Webb Telescope Mirror? Even the Megalodon Fails 🔭",
+   "channel": "Extinct Odds",
+   "published": "2026-12-13",
+   "seconds": 25,
+   "views": 1913361,
+   "views_per_day": 127557,
+   "engagement": 0.0026,
+   "acceleration": null,
+   "format": "other",
+   "hook": "question",
+   "theme": "telescope",
+   "emoji": true
+  }
+ ],
+ "formats": {
+  "sky_tonight": {
+   "score": 11.92,
+   "videos": 3,
+   "accelerating": false,
+   "engagement": 0.0189,
+   "ours_7d": 1,
+   "examples": [
+    "3 rare things the Moon does on December 24 #supermoon #fullmoon #astronomy #space #christmaseve",
+    "Don't Miss the Last Supermoon of 2026! 🚨❄️ #shorts #space #astronomy #moon #voicekabi #fyp #viral"
+   ]
+  },
+  "scale_zoom": {
+   "score": 3.5,
+   "videos": 3,
+   "accelerating": false,
+   "engagement": 0.0036,
+   "ours_7d": 2,
+   "examples": [
+    "Russia vs Pluto Size, Then the Moon and Mars 🎨",
+    "The Dinosaur-Killing Asteroid Looks Tiny Here 💀 | Size Comparison"
+   ]
+  },
+  "survive_x": {
+   "score": 2.79,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0124,
+   "ours_7d": 0,
+   "examples": [
+    "What Happens If The Space Station Gets A Hole? 🕳️ #shorts"
+   ]
+  },
+  "other": {
+   "score": 2.76,
+   "videos": 15,
+   "accelerating": false,
+   "engagement": 0.0162,
+   "ours_7d": 7,
+   "examples": [
+    "The Astronaut Covered in Frozen Poison #nasa #spacefacts #danger",
+    "He Jumped from Space 🤯 (True story)"
+   ]
+  },
+  "mission_glitch": {
+   "score": 1.69,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0069,
+   "ours_7d": 0,
+   "examples": [
+    "NASA's Voyager Broke Out Of Our Solar System's Shield. This Is What It Found"
+   ]
+  },
+  "news_angle": {
+   "score": 1.51,
+   "videos": 2,
+   "accelerating": false,
+   "engagement": 0.0138,
+   "ours_7d": 1,
+   "examples": [
+    "NASA Releases The First Jaw-Dropping Images From Roman Space Telescope",
+    "JWST Just Revisited the EXTREME Deep Field… What It Found Is Incredible!"
+   ]
+  }
+ },
+ "hooks": {
+  "extreme_number": {
+   "score": 20.16,
+   "videos": 10,
+   "accelerating": false,
+   "engagement": 0.0149,
+   "ours_7d": null,
+   "examples": [
+    "3 rare things the Moon does on December 24 #supermoon #fullmoon #astronomy #space #christmaseve",
+    "200 साल में पहली बार आसमान में दिखेगा ये नजारा 😱 #facts #universe  #education #information #science"
+   ]
+  },
+  "other": {
+   "score": 15.93,
+   "videos": 8,
+   "accelerating": false,
+   "engagement": 0.0183,
+   "ours_7d": null,
+   "examples": [
+    "The Astronaut Covered in Frozen Poison #nasa #spacefacts #danger",
+    "He Jumped from Space 🤯 (True story)"
+   ]
+  },
+  "comparison": {
+   "score": 5.0,
+   "videos": 3,
+   "accelerating": false,
+   "engagement": 0.0036,
+   "ours_7d": null,
+   "examples": [
+    "Russia vs Pluto Size, Then the Moon and Mars 🎨",
+    "The Dinosaur-Killing Asteroid Looks Tiny Here 💀 | Size Comparison"
+   ]
+  },
+  "question": {
+   "score": 4.15,
+   "videos": 3,
+   "accelerating": false,
+   "engagement": 0.0155,
+   "ours_7d": null,
+   "examples": [
+    "What Happens If The Space Station Gets A Hole? 🕳️ #shorts",
+    "ब्रह्मांड आखिर कितना बड़ा है? 😱 धरती से पूरा यूनिवर्स #shorts"
+   ]
+  },
+  "you": {
+   "score": 1.4,
+   "videos": 1,
+   "accelerating": true,
+   "engagement": 0.0048,
+   "ours_7d": null,
+   "examples": [
+    "Space Secrets You NEVER KNEW!"
+   ]
+  }
+ },
+ "themes": {
+  "moon": {
+   "score": 16.22,
+   "videos": 5,
+   "accelerating": false,
+   "engagement": 0.0127,
+   "ours_7d": null,
+   "examples": [
+    "3 rare things the Moon does on December 24 #supermoon #fullmoon #astronomy #space #christmaseve",
+    "Russia vs Pluto Size, Then the Moon and Mars 🎨"
+   ]
+  },
+  "spaceflight": {
+   "score": 7.31,
+   "videos": 3,
+   "accelerating": false,
+   "engagement": 0.0165,
+   "ours_7d": null,
+   "examples": [
+    "The Astronaut Covered in Frozen Poison #nasa #spacefacts #danger",
+    "SPACEX LAUNCHES STARSHIP FLIGHT 16 - Launch & Booster Catch Attempt 2"
+   ]
+  },
+  "other": {
+   "score": 7.12,
+   "videos": 5,
+   "accelerating": false,
+   "engagement": 0.0163,
+   "ours_7d": null,
+   "examples": [
+    "He Jumped from Space 🤯 (True story)",
+    "Space Secrets You NEVER KNEW!"
+   ]
+  },
+  "black_hole": {
+   "score": 3.63,
+   "videos": 2,
+   "accelerating": true,
+   "engagement": 0.0257,
+   "ours_7d": null,
+   "examples": [
+    "Black Hole Science 🧪 🔥 #animation #science #funny #facts",
+    "Gravity: From One Star To Two Black Holes 🕳️"
+   ]
+  },
+  "iss": {
+   "score": 2.79,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0124,
+   "ours_7d": null,
+   "examples": [
+    "What Happens If The Space Station Gets A Hole? 🕳️ #shorts"
+   ]
+  },
+  "galaxy": {
+   "score": 2.69,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0159,
+   "ours_7d": null,
+   "examples": [
+    "200 साल में पहली बार आसमान में दिखेगा ये नजारा 😱 #facts #universe  #education #information #science"
+   ]
+  },
+  "telescope": {
+   "score": 2.68,
+   "videos": 4,
+   "accelerating": false,
+   "engagement": 0.0157,
+   "ours_7d": null,
+   "examples": [
+    "NASA Releases The First Jaw-Dropping Images From Roman Space Telescope",
+    "JWST Just Revisited the EXTREME Deep Field… What It Found Is Incredible!"
+   ]
+  },
+  "solar_system": {
+   "score": 1.69,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0069,
+   "ours_7d": null,
+   "examples": [
+    "NASA's Voyager Broke Out Of Our Solar System's Shield. This Is What It Found"
+   ]
+  },
+  "small_bodies": {
+   "score": 1.14,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0,
+   "ours_7d": null,
+   "examples": [
+    "The Dinosaur-Killing Asteroid Looks Tiny Here 💀 | Size Comparison"
+   ]
+  },
+  "sun": {
+   "score": 0.99,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0094,
+   "ours_7d": null,
+   "examples": [
+    "A solar storm hits all 8 planets, and each shield reacts differently #space"
+   ]
+  },
+  "jupiter": {
+   "score": 0.8,
+   "videos": 1,
+   "accelerating": false,
+   "engagement": 0.0041,
+   "ours_7d": null,
+   "examples": [
+    "Would All the Planets Fit Inside Jupiter?"
+   ]
+  }
+ },
+ "short_share": 0.76,
+ "audience_questions": [
+  "Yeh aj rat hoga?",
+  "wait.. bob curbean??",
+  "...bob curbean Obito is that you?",
+  "wait a second... Bob kerman?",
+  "Why is the human head looking kind of familiar to My Favorite rappers that died in 2018?",
+  "Amonia is poison?",
+  "No continents can cover other planets except pluto. Here's why, if the earth is smaller than outer planets how can the land of earth cover them up?",
+  "What covers the earth?",
+  "Both the Americas rn: wtf?",
+  "Wait, so does that mean all Earthlings won't be able to go and live on Mars once it's terraformed?"
+ ],
+ "instagram_median_likes": {
+  "IMAGE": 23672.5,
+  "CAROUSEL_ALBUM": 10484.0
+ },
+ "median_views_per_day": 225589,
+ "niche": "cosmos",
+ "date": "2026-12-29",
+ "source": "2026-W53.json",
+ "sky": [
+  {
+   "date": "2027-01-04",
+   "name": "Quadrantids peak",
+   "hint": "the Quadrantids meteor shower peak around 4 January 2027, debris of asteroid 2003 EH1: when and where to look and how many to expect",
+   "computed": true,
+   "in_days": 6
+  }
+ ]
+}

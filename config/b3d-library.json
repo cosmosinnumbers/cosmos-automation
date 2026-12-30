@@ -2,51 +2,6 @@
  "release": "b3d-library",
  "clips": [
   {
-   "key": "planet-mars-clay-pullback-p-688",
-   "scene": "planet",
-   "body": "mars",
-   "bodies": [],
-   "style": "clay",
-   "camera": "pullback",
-   "orient": "p",
-   "frames": 120,
-   "seed": 688,
-   "asset": "planet-mars-clay-pullback-p-688.mp4",
-   "rendered": "2026-12-16",
-   "s": 392.2,
-   "track": true
-  },
-  {
-   "key": "planet-mars-clay-crane-l-11",
-   "scene": "planet",
-   "body": "mars",
-   "bodies": [],
-   "style": "clay",
-   "camera": "crane",
-   "orient": "l",
-   "frames": 150,
-   "seed": 11,
-   "asset": "planet-mars-clay-crane-l-11.mp4",
-   "rendered": "2026-12-16",
-   "s": 302.1,
-   "track": true
-  },
-  {
-   "key": "planet-jupiter-clay-dolly_in-p-907",
-   "scene": "planet",
-   "body": "jupiter",
-   "bodies": [],
-   "style": "clay",
-   "camera": "dolly_in",
-   "orient": "p",
-   "frames": 120,
-   "seed": 907,
-   "asset": "planet-jupiter-clay-dolly_in-p-907.mp4",
-   "rendered": "2026-12-16",
-   "s": 243.0,
-   "track": true
-  },
-  {
    "key": "planet-jupiter-neon-crane-l-823",
    "scene": "planet",
    "body": "jupiter",
@@ -4200,7 +4155,52 @@
    "rendered": "2026-12-29",
    "s": 1491.9,
    "track": true
+  },
+  {
+   "key": "planet-mars-clay-pullback-p-375",
+   "scene": "planet",
+   "body": "mars",
+   "bodies": [],
+   "style": "clay",
+   "camera": "pullback",
+   "orient": "p",
+   "frames": 120,
+   "seed": 375,
+   "asset": "planet-mars-clay-pullback-p-375.mp4",
+   "rendered": "2026-12-30",
+   "s": 1390.4,
+   "track": true
+  },
+  {
+   "key": "planet-mars-clay-pullback-l-307",
+   "scene": "planet",
+   "body": "mars",
+   "bodies": [],
+   "style": "clay",
+   "camera": "pullback",
+   "orient": "l",
+   "frames": 150,
+   "seed": 307,
+   "asset": "planet-mars-clay-pullback-l-307.mp4",
+   "rendered": "2026-12-30",
+   "s": 1731.2,
+   "track": true
+  },
+  {
+   "key": "planet-jupiter-clay-dolly_in-p-140",
+   "scene": "planet",
+   "body": "jupiter",
+   "bodies": [],
+   "style": "clay",
+   "camera": "dolly_in",
+   "orient": "p",
+   "frames": 120,
+   "seed": 140,
+   "asset": "planet-jupiter-clay-dolly_in-p-140.mp4",
+   "rendered": "2026-12-30",
+   "s": 1163.7,
+   "track": true
   }
  ],
- "updated": "2026-12-29"
+ "updated": "2026-12-30"
 }

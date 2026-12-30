@@ -396,7 +396,9 @@
   "visual": 0.69,
   "jev": null,
   "picked_by": "regole",
-  "hint": "Our video 'Pleiades light is 445 years old' did 2.884x our median and is a very visual subject. Make a VARIANT of it, not a copy: same subject, new way to show it. Tell it as a journey or timelapse: the trip, the motion or the change over time, with a running counter. NEW measured numbers from primary sources, never the same sentences or the same headline."
+  "hint": "Our video 'Pleiades light is 445 years old' did 2.884x our median and is a very visual subject. Make a VARIANT of it, not a copy: same subject, new way to show it. Tell it as a journey or timelapse: the trip, the motion or the change over time, with a running counter. NEW measured numbers from primary sources, never the same sentences or the same headline.",
+  "expired": "2026-12-30",
+  "used": "scaduta"
  },
  {
   "id": "XcDJr8YX_gI-1",
@@ -549,5 +551,21 @@
   "jev": null,
   "picked_by": "regole",
   "hint": "Our video 'Two Supermassive Black Holes Orbit 570 Light-Years Apart Full video on YouTub' did 2.628x our median and is a very visual subject. Make a VARIANT of it, not a copy: same subject, new way to show it. Put the viewer there in first person: what you would see, feel and measure standing on/next to it. NEW measured numbers from primary sources, never the same sentences or the same headline."
+ },
+ {
+  "id": "vv-wEhm8ls_kY0-1",
+  "from": "A Star 140 Light-Years Away Is Siphoning Its Planet",
+  "from_id": "wEhm8ls_kY0",
+  "variant_of": "wEhm8ls_kY0",
+  "format": "scale_zoom",
+  "hook": "paradox",
+  "angle": "before_after",
+  "priority": 3,
+  "created": "2026-12-30",
+  "score_from": 1.989,
+  "visual": 0.69,
+  "jev": null,
+  "picked_by": "regole",
+  "hint": "Our video 'A Star 140 Light-Years Away Is Siphoning Its Planet' did 1.989x our median and is a very visual subject. Make a VARIANT of it, not a copy: same subject, new way to show it. Show a before and after, or then and now, with one measured number for each frame. NEW measured numbers from primary sources, never the same sentences or the same headline."
  }
 ]

@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-29",
- "use_p": 0.7,
- "verdict": "pochi dati",
- "n_with": 3,
+ "updated": "2026-12-30",
+ "use_p": 0.6,
+ "verdict": "3D peggio (0.76 vs 1.28): meno scene 3D",
+ "n_with": 4,
  "n_without": 9,
  "styles": {
   "realistic": {
@@ -11,11 +11,15 @@
   },
   "toon": {
    "n": 1,
-   "mean": 0.96
+   "mean": 0.963
   },
   "neon": {
    "n": 1,
-   "mean": 0.917
+   "mean": 0.92
+  },
+  "clay": {
+   "n": 1,
+   "mean": 0.88
   }
  },
  "clips": {
@@ -25,11 +29,15 @@
   },
   "planet-jupiter-toon-whip_settle-p-124": {
    "n": 1,
-   "mean": 0.88
+   "mean": 0.89
   },
   "planet-jupiter-neon-crane-p-446": {
    "n": 1,
-   "mean": 0.75
+   "mean": 0.76
+  },
+  "planet-earth-clay-crane-p-623": {
+   "n": 1,
+   "mean": 0.64
   }
  }
 }

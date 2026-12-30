@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "items": 77,
  "posts": 179,
  "channels": {
   "youtube:short": {
    "posts": 58,
-   "median_views": 133.0
+   "median_views": 128.0
   },
   "youtube:long": {
    "posts": 3,
@@ -21,16 +21,16 @@
   },
   "threads:video": {
    "posts": 37,
-   "median_views": 9
+   "median_views": 8
   }
  },
  "top": [
   {
    "title": "Is the Moon really 14 percent bigger?",
-   "score": 3.151,
+   "score": 3.259,
    "views": 737,
    "channels": {
-    "youtube": 3.15
+    "youtube": 3.26
    },
    "themes": [
     "Scala e dimensioni",
@@ -61,11 +61,11 @@
   },
   {
    "title": "Apollo 17 Returned 110 Kilograms of Moon Rocks",
-   "score": 2.874,
+   "score": 2.941,
    "views": 986,
    "channels": {
-    "youtube": 3.53,
-    "threads": 1.56
+    "youtube": 3.54,
+    "threads": 1.75
    },
    "themes": [
     "Pianeti e lune"
@@ -78,10 +78,10 @@
   },
   {
    "title": "Two Supermassive Black Holes Orbit 570 Light-Years Apart Full video on YouTub",
-   "score": 2.67,
+   "score": 2.691,
    "views": 240,
    "channels": {
-    "instagram": 3.23,
+    "instagram": 3.25,
     "facebook": 1.0
    },
    "themes": [
@@ -96,12 +96,24 @@
    "hour": 20
   },
   {
+   "title": "The Milky Way Holds 13 Billion Years of Dust",
+   "score": 2.478,
+   "views": 456,
+   "channels": {
+    "youtube": 2.48
+   },
+   "themes": [],
+   "themes_en": [],
+   "published": "2026-11-27",
+   "hour": 15
+  },
+  {
    "title": "How a 12,800-Pound Spacecraft Flew 550 Miles Over Mars",
-   "score": 2.427,
+   "score": 2.466,
    "views": 74,
    "channels": {
-    "youtube": 3.25,
-    "threads": 0.78
+    "youtube": 3.26,
+    "threads": 0.88
    },
    "themes": [
     "Record e missioni",
@@ -113,18 +125,6 @@
    ],
    "published": "2026-11-30",
    "hour": 21
-  },
-  {
-   "title": "The Milky Way Holds 13 Billion Years of Dust",
-   "score": 2.406,
-   "views": 456,
-   "channels": {
-    "youtube": 2.41
-   },
-   "themes": [],
-   "themes_en": [],
-   "published": "2026-11-27",
-   "hour": 15
   }
  ],
  "bottom": [
@@ -141,12 +141,30 @@
    "hour": null
   },
   {
-   "title": "These Young Stars Are 1 Million Years Old",
-   "score": 0.154,
-   "views": 11,
+   "title": "Webb Telescope Captures 9 Moons of Uranus",
+   "score": 0.164,
+   "views": 21,
    "channels": {
-    "threads": 0.33,
-    "instagram": 0.12,
+    "youtube": 0.16
+   },
+   "themes": [
+    "Pianeti e lune",
+    "Telescopi"
+   ],
+   "themes_en": [
+    "planets and moons",
+    "telescopes"
+   ],
+   "published": "2026-12-29",
+   "hour": 21
+  },
+  {
+   "title": "These Young Stars Are 1 Million Years Old",
+   "score": 0.311,
+   "views": 14,
+   "channels": {
+    "threads": 0.38,
+    "instagram": 0.38,
     "facebook": 0.0
    },
    "themes": [
@@ -161,30 +179,11 @@
    "hour": 21
   },
   {
-   "title": "This Star Is Only 100,000 Years Old",
-   "score": 0.248,
-   "views": 44,
-   "channels": {
-    "youtube": 0.33,
-    "facebook": 0.0
-   },
-   "themes": [
-    "Luce, distanze e anni luce",
-    "Galassie, nebulose, stelle"
-   ],
-   "themes_en": [
-    "light, distances and light-years",
-    "galaxies, nebulae, stars"
-   ],
-   "published": "2026-12-27",
-   "hour": 15
-  },
-  {
    "title": "This Barred Galaxy Sits 60 Million Light-Years Away",
-   "score": 0.334,
+   "score": 0.375,
    "views": 5,
    "channels": {
-    "threads": 0.56,
+    "threads": 0.62,
     "facebook": 0.0
    },
    "themes": [
@@ -202,152 +201,152 @@
  "features": {
   "theme": {
    "extremes": {
-    "mean": 1.483,
+    "mean": 1.49,
     "n": 2,
-    "lift": 0.275
+    "lift": 0.278
    },
    "records_missions": {
-    "mean": 1.286,
+    "mean": 1.325,
     "n": 16,
-    "lift": 0.12
+    "lift": 0.161
    },
    "planets": {
-    "mean": 1.263,
-    "n": 33,
-    "lift": 0.132
-   },
-   "scale_size": {
-    "mean": 1.22,
-    "n": 6,
-    "lift": 0.038
+    "mean": 1.255,
+    "n": 34,
+    "lift": 0.118
    },
    "light_distance": {
-    "mean": 1.132,
+    "mean": 1.155,
     "n": 14,
-    "lift": -0.05
+    "lift": -0.028
+   },
+   "scale_size": {
+    "mean": 1.151,
+    "n": 5,
+    "lift": -0.028
    },
    "news": {
-    "mean": 1.04,
+    "mean": 1.074,
     "n": 4,
-    "lift": -0.126
-   },
-   "explainer": {
-    "mean": 1.032,
-    "n": 8,
-    "lift": -0.14
+    "lift": -0.097
    },
    "deep_sky": {
-    "mean": 0.996,
-    "n": 14,
-    "lift": -0.187
+    "mean": 1.028,
+    "n": 15,
+    "lift": -0.159
+   },
+   "explainer": {
+    "mean": 0.989,
+    "n": 8,
+    "lift": -0.182
    },
    "telescopes": {
-    "mean": 0.834,
-    "n": 4,
-    "lift": -0.309
+    "mean": 0.753,
+    "n": 5,
+    "lift": -0.384
    }
   },
   "format": {
    "survive_x": {
-    "mean": 1.662,
+    "mean": 1.725,
     "n": 4,
-    "lift": 0.457
+    "lift": 0.516
    },
    "scale_zoom": {
-    "mean": 1.402,
-    "n": 10,
-    "lift": 0.229
-   },
-   "audience_question": {
-    "mean": 1.112,
-    "n": 9,
-    "lift": -0.066
+    "mean": 1.444,
+    "n": 8,
+    "lift": 0.262
    },
    "sky_tonight": {
-    "mean": 1.099,
+    "mean": 1.112,
     "n": 4,
-    "lift": -0.073
+    "lift": -0.063
+   },
+   "audience_question": {
+    "mean": 1.078,
+    "n": 9,
+    "lift": -0.1
    },
    "mission_glitch": {
-    "mean": 1.027,
+    "mean": 1.049,
     "n": 4,
-    "lift": -0.138
+    "lift": -0.119
    },
    "myth_number": {
-    "mean": 0.934,
+    "mean": 0.945,
     "n": 2,
-    "lift": -0.216
+    "lift": -0.209
    },
    "news_angle": {
-    "mean": 0.874,
+    "mean": 0.894,
     "n": 3,
-    "lift": -0.271
+    "lift": -0.255
    }
   },
   "hook": {
-   "comparison": {
-    "mean": 1.217,
-    "n": 3,
-    "lift": 0.034
-   },
    "extreme_number": {
-    "mean": 1.193,
-    "n": 51,
-    "lift": 0.034
+    "mean": 1.206,
+    "n": 52,
+    "lift": 0.064
    },
    "you": {
-    "mean": 1.149,
+    "mean": 1.173,
     "n": 2,
-    "lift": -0.027
+    "lift": -0.008
+   },
+   "comparison": {
+    "mean": 1.065,
+    "n": 2,
+    "lift": -0.103
    },
    "question": {
-    "mean": 0.965,
+    "mean": 0.937,
     "n": 11,
-    "lift": -0.209
+    "lift": -0.237
    },
    "paradox": {
-    "mean": 0.92,
+    "mean": 0.934,
     "n": 3,
-    "lift": -0.231
+    "lift": -0.22
    }
   },
   "hour": {
    "16": {
-    "mean": 1.533,
+    "mean": 1.558,
     "n": 3,
-    "lift": 0.326
+    "lift": 0.347
    },
    "20": {
-    "mean": 1.18,
+    "mean": 1.217,
     "n": 12,
-    "lift": 0.0
+    "lift": 0.037
    },
    "21": {
-    "mean": 1.179,
-    "n": 37,
-    "lift": -0.0
-   },
-   "22": {
-    "mean": 1.151,
-    "n": 2,
-    "lift": -0.025
+    "mean": 1.163,
+    "n": 39,
+    "lift": -0.031
    },
    "15": {
-    "mean": 1.043,
-    "n": 17,
-    "lift": -0.146
+    "mean": 1.074,
+    "n": 16,
+    "lift": -0.114
+   },
+   "22": {
+    "mean": 0.908,
+    "n": 1,
+    "lift": -0.238
    }
   },
   "short_headline": {
    "no": {
-    "mean": 1.221,
+    "mean": 1.213,
     "n": 35,
-    "lift": 0.067
+    "lift": 0.051
    },
    "yes": {
-    "mean": 1.144,
+    "mean": 1.154,
     "n": 42,
-    "lift": -0.063
+    "lift": -0.049
    }
   }
  },
@@ -356,56 +355,56 @@
    "dim": "format",
    "value": "survive_x",
    "label": "Cosa ti succederebbe su X",
-   "lift": 0.457,
+   "lift": 0.516,
    "n": 4,
-   "do": true
-  },
-  {
-   "dim": "hour",
-   "value": "16",
-   "label": "ore 16",
-   "lift": 0.326,
-   "n": 3,
    "do": true
   },
   {
    "dim": "theme",
    "value": "telescopes",
    "label": "Telescopi",
-   "lift": -0.309,
-   "n": 4,
+   "lift": -0.384,
+   "n": 5,
    "do": false
+  },
+  {
+   "dim": "hour",
+   "value": "16",
+   "label": "ore 16",
+   "lift": 0.347,
+   "n": 3,
+   "do": true
+  },
+  {
+   "dim": "format",
+   "value": "scale_zoom",
+   "label": "Confronto di scala",
+   "lift": 0.262,
+   "n": 8,
+   "do": true
   },
   {
    "dim": "format",
    "value": "news_angle",
    "label": "Notizia con un numero forte",
-   "lift": -0.271,
+   "lift": -0.255,
    "n": 3,
+   "do": false
+  },
+  {
+   "dim": "hook",
+   "value": "question",
+   "label": "Domanda",
+   "lift": -0.237,
+   "n": 11,
    "do": false
   },
   {
    "dim": "hook",
    "value": "paradox",
    "label": "Paradosso",
-   "lift": -0.231,
+   "lift": -0.22,
    "n": 3,
-   "do": false
-  },
-  {
-   "dim": "format",
-   "value": "scale_zoom",
-   "label": "Confronto di scala",
-   "lift": 0.229,
-   "n": 10,
-   "do": true
-  },
-  {
-   "dim": "hook",
-   "value": "question",
-   "label": "Domanda",
-   "lift": -0.209,
-   "n": 11,
    "do": false
   }
  ],
@@ -413,8 +412,8 @@
   "Estremi (temperatura, velocità)",
   "Record e missioni",
   "Pianeti e lune",
-  "Scala e dimensioni",
-  "Luce, distanze e anni luce"
+  "Luce, distanze e anni luce",
+  "Scala e dimensioni"
  ],
  "avoid": [
   "Telescopi"
@@ -423,24 +422,24 @@
   "extremes (temperature, speed)",
   "records and missions",
   "planets and moons",
-  "scale and size comparisons",
-  "light, distances and light-years"
+  "light, distances and light-years",
+  "scale and size comparisons"
  ],
  "avoid_en": [
   "telescopes"
  ],
  "next_long": {
   "from": "A Star 140 Light-Years Away Is Siphoning Its Planet",
-  "score": 1.686,
+  "score": 1.989,
   "channels": {
-   "youtube": 0.47,
-   "threads": 4.11
+   "youtube": 0.48,
+   "threads": 5.0
   },
   "themes": [
    "light_distance",
    "deep_sky",
    "planets"
   ],
-  "hint": "Our clip 'A Star 140 Light-Years Away Is Siphoning Its Planet' was a hit (1.686x our median across channels: youtube 0.47x, threads 4.11x). Make the next long video in the same vein (light, distances and light-years, galaxies, nebulae, stars, planets and moons): a question with a surprising, measurable answer, explained step by step with animated numbers, built so every chapter works as a 30-50 s clip on its own. New topic and NEW measured numbers, never the same facts."
+  "hint": "Our clip 'A Star 140 Light-Years Away Is Siphoning Its Planet' was a hit (1.989x our median across channels: youtube 0.48x, threads 5.0x). Make the next long video in the same vein (light, distances and light-years, galaxies, nebulae, stars, planets and moons): a question with a surprising, measurable answer, explained step by step with animated numbers, built so every chapter works as a 30-50 s clip on its own. New topic and NEW measured numbers, never the same facts."
  }
 }

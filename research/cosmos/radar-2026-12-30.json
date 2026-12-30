@@ -1,0 +1,185 @@
+{
+ "date": "2026-12-30",
+ "made_at": "2026-12-30T14:00+00:00",
+ "hours": 48,
+ "sources": {
+  "hn": 2,
+  "wiki": 7,
+  "trends": 20,
+  "agency": 13
+ },
+ "skipped": {
+  "news": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=space+telescope+when%3A2d&hl=en-US&gl=",
+  "reddit": "RuntimeError: no subreddit readable"
+ },
+ "stories": [
+  {
+   "title": "Webb Telescope Brings Hidden Stars to Light",
+   "heat": 3.0,
+   "sky": false,
+   "primary": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+   "outlets": 0,
+   "signals": [
+    "agency",
+    "wiki"
+   ],
+   "keywords": [
+    "bring",
+    "hidden",
+    "light",
+    "star",
+    "telescope",
+    "webb"
+   ],
+   "newest": "2026-12-29T14:00+00:00",
+   "links": [
+    "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+    "https://en.wikipedia.org/wiki/Mazzy_Star"
+   ]
+  },
+  {
+   "title": "5.4M Solar Panels",
+   "heat": 2.7,
+   "sky": false,
+   "primary": null,
+   "outlets": 0,
+   "signals": [
+    "hn"
+   ],
+   "keywords": [
+    "5.4",
+    "panel",
+    "solar"
+   ],
+   "newest": "2026-12-29T20:13+00:00",
+   "links": [
+    "https://tech.marksblogg.com/american-solar-farms-v3.html"
+   ]
+  },
+  {
+   "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
+   "heat": 1.3,
+   "sky": true,
+   "primary": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
+   "outlets": 0,
+   "signals": [
+    "agency"
+   ],
+   "keywords": [
+    "2026",
+    "28",
+    "29",
+    "30",
+    "apod",
+    "arcs",
+    "corona",
+    "december",
+    "halo",
+    "manitoba",
+    "moon"
+   ],
+   "newest": "2026-12-30T05:05+00:00",
+   "links": [
+    "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
+    "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+    "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/"
+   ]
+  },
+  {
+   "title": "NASA Awards Program Analysis, Support Services Contract",
+   "heat": 1.0,
+   "sky": false,
+   "primary": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
+   "outlets": 0,
+   "signals": [
+    "agency"
+   ],
+   "keywords": [
+    "analysi",
+    "award",
+    "contract",
+    "program",
+    "service",
+    "support"
+   ],
+   "newest": "2026-12-29T21:05+00:00",
+   "links": [
+    "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/"
+   ]
+  },
+  {
+   "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+   "heat": 1.0,
+   "sky": false,
+   "primary": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+   "outlets": 0,
+   "signals": [
+    "agency"
+   ],
+   "keywords": [
+    "accord",
+    "artemi",
+    "build",
+    "exploration",
+    "lunar",
+    "momentum",
+    "partner"
+   ],
+   "newest": "2026-12-28T20:58+00:00",
+   "links": [
+    "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/"
+   ]
+  },
+  {
+   "title": "Science Release: Hubble spots host star stripping planet’s atmosphere",
+   "heat": 1.0,
+   "sky": false,
+   "primary": "https://esahubble.org/news/heic2615/",
+   "outlets": 0,
+   "signals": [
+    "agency"
+   ],
+   "keywords": [
+    "atmosphere",
+    "host",
+    "hubble",
+    "planet",
+    "release",
+    "science",
+    "spot",
+    "star",
+    "stripping"
+   ],
+   "newest": "2026-12-24T11:00+01:00",
+   "links": [
+    "https://esahubble.org/news/heic2615/"
+   ]
+  },
+  {
+   "title": "Elon Musk is 'highly confident' SpaceX will land humans on Mars by 2026 (2020)",
+   "heat": 0.44,
+   "sky": false,
+   "primary": null,
+   "outlets": 0,
+   "signals": [
+    "hn"
+   ],
+   "keywords": [
+    "2020",
+    "2026",
+    "confident",
+    "elon",
+    "highly",
+    "human",
+    "land",
+    "mars",
+    "musk",
+    "spacex"
+   ],
+   "newest": "2026-12-29T23:11+00:00",
+   "links": [
+    "https://www.cnbc.com/2020/12/01/elon-musk-highly-confident-spacex-will-land-humans-on-mars-by-2026.html"
+   ]
+  }
+ ]
+}

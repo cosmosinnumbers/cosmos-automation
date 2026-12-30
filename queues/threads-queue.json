@@ -2202,5 +2202,31 @@
    "Source: Webb Telescope Brings Hidden Stars to Light: https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/"
   ],
   "short": "a1229-ngc-602-star-cluster"
+ },
+ {
+  "ref": "th-news-1230-apod-geminids-above-road",
+  "at": "2026-12-30 12:00",
+  "tag": "Sun",
+  "text": "How does the Earth shower?\n\nToday's composite picture captures the Geminids Meteor Shower streaking across the southern China sky over 40 minutes on December 15th, 2026. As Earth orbits the Sun, it passes through the dust and rock left behind by comets and asteroids.\n\nSource: NASA Astronomy Picture of the Day, \"Geminids Above the Road to a New Year\" (30 Dec 2026).\nhttps://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
+  "replies": [
+   "For the Geminids, the parent body is asteroid 3200 Phaethon. Each grain slams into Earth’s atmosphere at tens of kilometers per second, or tens of thousands of miles per hour, heating the air and glowing briefly.\n\nImage: Likai Lin."
+  ],
+  "news_title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year"
+ },
+ {
+  "ref": "th-quiz-1230-gravity-min",
+  "at": "2026-12-30 17:55",
+  "tag": "Science",
+  "poll": [
+   "Mars",
+   "Saturn",
+   "Uranus"
+  ],
+  "text": "Yesterday's answer: Mercury, 47.4 km/s around the Sun (NASA Planetary Fact Sheet).\n\nToday's quiz 🏋️ Which of these planets has the weakest surface gravity?\n\nAnswer tomorrow.",
+  "replies": [
+   "Data: NASA Planetary Fact Sheet, https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+  ],
+  "quiz": "Gravity-1",
+  "answer": "Mars, 3.7 m/s² at the surface (NASA Planetary Fact Sheet)"
  }
 ]

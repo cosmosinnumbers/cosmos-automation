@@ -209,3 +209,4 @@
 {"stage": "build", "p": "threads", "ref": "th-news-1230-apod-rings-moons-uranus", "ok": true, "score": 65, "errors": []}
 {"stage": "build", "p": "threads", "ref": "th-news-1230-nasa-builds-skyfall", "ok": true, "score": 59, "errors": []}
 {"stage": "build", "p": "threads", "ref": "th-quiz-1230-gravity-min", "ok": true, "score": 73, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-a1230-asteroid-3200-phaethon-meteors", "ok": true, "score": 87, "errors": []}

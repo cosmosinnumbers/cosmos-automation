@@ -2228,5 +2228,15 @@
   ],
   "quiz": "Gravity-1",
   "answer": "Mars, 3.7 m/s² at the surface (NASA Planetary Fact Sheet)"
+ },
+ {
+  "ref": "th-a1230-asteroid-3200-phaethon-meteors",
+  "at": "2026-12-30 21:00",
+  "tag": "Asteroids",
+  "text": "Asteroid 3200 Phaethon Fires Meteors at Earth (NASA data)\n\nIf you stand outside on January 3rd, meteors light up your sky. The Quadrantids peak then, and the reason they glow is astonishing. Earth constantly passes through dust left behind by comets and asteroids. For example, Geminid meteors come from asteroid 3200 Phaethon.\n\nSource: NASA.\nNarration: synthetic voice; script AI-assisted, checked by a human. Full videos on YouTube: @CosmosinNumbers",
+  "replies": [
+   "Source: APOD: 2026 December 30 – Geminids Above the Road to a New Year: https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/"
+  ],
+  "short": "a1230-asteroid-3200-phaethon-meteors"
  }
 ]

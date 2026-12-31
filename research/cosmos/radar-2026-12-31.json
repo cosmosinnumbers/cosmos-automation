@@ -1,0 +1,191 @@
+{
+ "date": "2026-12-31",
+ "made_at": "2026-12-31T14:08+00:00",
+ "hours": 48,
+ "sources": {
+  "hn": 4,
+  "wiki": 8,
+  "trends": 20,
+  "agency": 10
+ },
+ "skipped": {
+  "news": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=NASA+when%3A2d&hl=en-US&gl=US&ceid=U",
+  "reddit": "RuntimeError: no subreddit readable"
+ },
+ "stories": [
+  {
+   "title": "5.4M Solar Panels",
+   "heat": 3.22,
+   "sky": false,
+   "primary": null,
+   "outlets": 0,
+   "signals": [
+    "hn"
+   ],
+   "keywords": [
+    "5.4",
+    "panel",
+    "solar"
+   ],
+   "newest": "2026-12-29T20:13+00:00",
+   "links": [
+    "https://tech.marksblogg.com/american-solar-farms-v3.html"
+   ]
+  },
+  {
+   "title": "The Global Impact of El Niño, as Shown in NASA Imagery",
+   "heat": 1.52,
+   "sky": false,
+   "primary": null,
+   "outlets": 0,
+   "signals": [
+    "hn"
+   ],
+   "keywords": [
+    "global",
+    "imagery",
+    "impact",
+    "shown"
+   ],
+   "newest": "2026-12-31T07:40+00:00",
+   "links": [
+    "https://e360.yale.edu/digest/nasa-satellite-images-2026"
+   ]
+  },
+  {
+   "title": "APOD: 2026 December 31 – A Year of Launches",
+   "heat": 1.3,
+   "sky": true,
+   "primary": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+   "outlets": 0,
+   "signals": [
+    "agency"
+   ],
+   "keywords": [
+    "2026",
+    "30",
+    "31",
+    "apod",
+    "december"
+   ],
+   "newest": "2026-12-31T05:05+00:00",
+   "links": [
+    "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+    "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/"
+   ]
+  },
+  {
+   "title": "2026 NASA Engineering & Safety Center Honor Awards",
+   "heat": 1.0,
+   "sky": false,
+   "primary": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
+   "outlets": 0,
+   "signals": [
+    "agency"
+   ],
+   "keywords": [
+    "2026",
+    "award",
+    "center",
+    "engineering",
+    "honor",
+    "safety"
+   ],
+   "newest": "2026-12-30T20:20+00:00",
+   "links": [
+    "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/"
+   ]
+  },
+  {
+   "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+   "heat": 1.0,
+   "sky": false,
+   "primary": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+   "outlets": 0,
+   "signals": [
+    "agency"
+   ],
+   "keywords": [
+    "artemi",
+    "countdown",
+    "explained",
+    "short",
+    "stack",
+    "tanking",
+    "test"
+   ],
+   "newest": "2026-12-30T19:21+00:00",
+   "links": [
+    "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/"
+   ]
+  },
+  {
+   "title": "NASA Awards Program Analysis, Support Services Contract",
+   "heat": 1.0,
+   "sky": false,
+   "primary": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
+   "outlets": 0,
+   "signals": [
+    "agency"
+   ],
+   "keywords": [
+    "analysi",
+    "award",
+    "contract",
+    "program",
+    "service",
+    "support"
+   ],
+   "newest": "2026-12-29T21:05+00:00",
+   "links": [
+    "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/"
+   ]
+  },
+  {
+   "title": "Lisp S-expressions in The Martian (2015)",
+   "heat": 0.66,
+   "sky": false,
+   "primary": "https://shemesh.larc.nasa.gov/fm/pvs/TheMartian/",
+   "outlets": 0,
+   "signals": [
+    "hn"
+   ],
+   "keywords": [
+    "2015",
+    "expression",
+    "lisp",
+    "martian"
+   ],
+   "newest": "2026-12-31T02:09+00:00",
+   "links": [
+    "https://shemesh.larc.nasa.gov/fm/pvs/TheMartian/"
+   ]
+  },
+  {
+   "title": "Elon Musk is 'highly confident' SpaceX will land humans on Mars by 2026 (2020)",
+   "heat": 0.52,
+   "sky": false,
+   "primary": null,
+   "outlets": 0,
+   "signals": [
+    "hn"
+   ],
+   "keywords": [
+    "2020",
+    "2026",
+    "confident",
+    "elon",
+    "highly",
+    "human",
+    "land",
+    "mars",
+    "musk",
+    "spacex"
+   ],
+   "newest": "2026-12-29T23:11+00:00",
+   "links": [
+    "https://www.cnbc.com/2020/12/01/elon-musk-highly-confident-spacex-will-land-humans-on-mars-by-2026.html"
+   ]
+  }
+ ]
+}

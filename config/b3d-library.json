@@ -2,60 +2,6 @@
  "release": "b3d-library",
  "clips": [
   {
-   "key": "scale-earth+jupiter-toon-pullback-l-643",
-   "scene": "scale",
-   "body": "",
-   "bodies": [
-    "earth",
-    "jupiter"
-   ],
-   "style": "toon",
-   "camera": "pullback",
-   "orient": "l",
-   "frames": 150,
-   "seed": 643,
-   "asset": "scale-earth+jupiter-toon-pullback-l-643.mp4",
-   "rendered": "2026-12-17",
-   "s": 1403.5,
-   "track": true
-  },
-  {
-   "key": "scale-earth+sun-clay-pullback-p-341",
-   "scene": "scale",
-   "body": "",
-   "bodies": [
-    "earth",
-    "sun"
-   ],
-   "style": "clay",
-   "camera": "pullback",
-   "orient": "p",
-   "frames": 120,
-   "seed": 341,
-   "asset": "scale-earth+sun-clay-pullback-p-341.mp4",
-   "rendered": "2026-12-17",
-   "s": 691.0,
-   "track": true
-  },
-  {
-   "key": "scale-earth+sun-toon-pullback-l-715",
-   "scene": "scale",
-   "body": "",
-   "bodies": [
-    "earth",
-    "sun"
-   ],
-   "style": "toon",
-   "camera": "pullback",
-   "orient": "l",
-   "frames": 150,
-   "seed": 715,
-   "asset": "scale-earth+sun-toon-pullback-l-715.mp4",
-   "rendered": "2026-12-17",
-   "s": 1096.9,
-   "track": true
-  },
-  {
    "key": "scale-earth+mars-clay-pullback-p-685",
    "scene": "scale",
    "body": "",
@@ -4200,7 +4146,61 @@
    "rendered": "2026-12-30",
    "s": 202.8,
    "track": true
+  },
+  {
+   "key": "scale-earth+jupiter-toon-pullback-l-293",
+   "scene": "scale",
+   "body": "",
+   "bodies": [
+    "earth",
+    "jupiter"
+   ],
+   "style": "toon",
+   "camera": "pullback",
+   "orient": "l",
+   "frames": 150,
+   "seed": 293,
+   "asset": "scale-earth+jupiter-toon-pullback-l-293.mp4",
+   "rendered": "2026-12-31",
+   "s": 1494.3,
+   "track": true
+  },
+  {
+   "key": "scale-earth+sun-neon-pullback-p-971",
+   "scene": "scale",
+   "body": "",
+   "bodies": [
+    "earth",
+    "sun"
+   ],
+   "style": "neon",
+   "camera": "pullback",
+   "orient": "p",
+   "frames": 120,
+   "seed": 971,
+   "asset": "scale-earth+sun-neon-pullback-p-971.mp4",
+   "rendered": "2026-12-31",
+   "s": 791.1,
+   "track": true
+  },
+  {
+   "key": "scale-earth+sun-toon-pullback-l-339",
+   "scene": "scale",
+   "body": "",
+   "bodies": [
+    "earth",
+    "sun"
+   ],
+   "style": "toon",
+   "camera": "pullback",
+   "orient": "l",
+   "frames": 150,
+   "seed": 339,
+   "asset": "scale-earth+sun-toon-pullback-l-339.mp4",
+   "rendered": "2026-12-31",
+   "s": 1143.2,
+   "track": true
   }
  ],
- "updated": "2026-12-30"
+ "updated": "2026-12-31"
 }

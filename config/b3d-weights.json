@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-30",
- "use_p": 0.6,
- "verdict": "3D peggio (0.76 vs 1.28): meno scene 3D",
- "n_with": 4,
- "n_without": 9,
+ "updated": "2026-12-31",
+ "use_p": 0.7,
+ "verdict": "3D meglio (1.53 vs 1.20): pi\u00f9 scene 3D",
+ "n_with": 5,
+ "n_without": 10,
  "styles": {
   "realistic": {
    "n": 1,
    "mean": 0.91
   },
   "toon": {
-   "n": 1,
-   "mean": 0.963
+   "n": 2,
+   "mean": 1.89
   },
   "neon": {
    "n": 1,
@@ -19,7 +19,7 @@
   },
   "clay": {
    "n": 1,
-   "mean": 0.88
+   "mean": 0.863
   }
  },
  "clips": {
@@ -37,7 +37,11 @@
   },
   "planet-earth-clay-crane-p-623": {
    "n": 1,
-   "mean": 0.64
+   "mean": 0.59
+  },
+  "planet-neptune-toon-pullback-p-986": {
+   "n": 1,
+   "mean": 4.67
   }
  }
 }

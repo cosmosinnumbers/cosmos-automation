@@ -2238,5 +2238,41 @@
    "Source: APOD: 2026 December 30 – Geminids Above the Road to a New Year: https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/"
   ],
   "short": "a1230-asteroid-3200-phaethon-meteors"
+ },
+ {
+  "ref": "th-news-1231-apod-year-launches",
+  "at": "2026-12-31 12:00",
+  "tag": "NASA",
+  "text": "A Year of Launches (NASA Astronomy Picture of the Day)\n\nTonight there will be celebrations and fireworks shows in many parts of the world. A professional display may typically have tens to hundreds of fireworks per minute, or more.\n\nSource: NASA APOD (31 Dec 2026).\nhttps://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+  "replies": [
+   "In contrast, today's featured image presents a much slower display. The fiery tracks in the sky shown here were caused by rocket launches on different days of the year, each one observed for about five minutes from a rooftop in Orlando, Florida, USA."
+  ],
+  "news_title": "APOD: 2026 December 31 – A Year of Launches"
+ },
+ {
+  "ref": "th-quiz-1231-mass-min",
+  "at": "2026-12-31 17:55",
+  "tag": "Science",
+  "poll": [
+   "Mars",
+   "Jupiter",
+   "Mercury"
+  ],
+  "text": "Yesterday's answer: Mars, 3.7 m/s² at the surface (NASA Planetary Fact Sheet).\n\nToday's quiz ⚖️ Which of these planets is the least massive?\n\nAnswer tomorrow.",
+  "replies": [
+   "Data: NASA Planetary Fact Sheet, https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+  ],
+  "quiz": "Mass-1",
+  "answer": "Mercury, 0.330 × 10^24 kg (NASA Planetary Fact Sheet)"
+ },
+ {
+  "ref": "th-a1231-quadrantids-meteor-shower-2027",
+  "at": "2026-12-31 21:00",
+  "tag": "Sun",
+  "text": "Quadrantids Peak Around January 3 (NASA data)\n\nSpace dust hits Earth faster than a racing car. Meteors streaked 40 minutes, and the reason is stranger than the number. As Earth orbits the Sun, it hits comet dust. Asteroid 3200 Phaethon left behind these tiny rocks. Each grain slams into our atmosphere at high speed. The rushing air heats up and glows very bright.\n\nSource: NASA.\nNarration: synthetic voice; script AI-assisted, checked by a human. Full videos on YouTube: @CosmosinNumbers",
+  "replies": [
+   "Source: APOD: 2026 December 30 – Geminids Above the Road to a New Year: https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/"
+  ],
+  "short": "a1231-quadrantids-meteor-shower-2027"
  }
 ]

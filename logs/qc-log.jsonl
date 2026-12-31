@@ -210,3 +210,7 @@
 {"stage": "build", "p": "threads", "ref": "th-news-1230-nasa-builds-skyfall", "ok": true, "score": 59, "errors": []}
 {"stage": "build", "p": "threads", "ref": "th-quiz-1230-gravity-min", "ok": true, "score": 73, "errors": []}
 {"stage": "build", "p": "threads", "ref": "th-a1230-asteroid-3200-phaethon-meteors", "ok": true, "score": 87, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-news-1231-apod-year-launches", "ok": true, "score": 62, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-news-1231-nasa-builds-skyfall", "ok": true, "score": 57, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-quiz-1231-mass-min", "ok": true, "score": 80, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-a1231-quadrantids-meteor-shower-2027", "ok": true, "score": 85, "errors": []}

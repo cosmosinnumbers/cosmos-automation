@@ -1439,6 +1439,13 @@
   "video_url": "media/shorts/a1229-ngc-602-star-cluster_story.mp4"
  },
  {
+  "ref": "fr-b0101-sirius-8-6-light-years",
+  "at": "2027-01-01 16:00",
+  "action": "fb-reel",
+  "video_url": "media/shorts/b0101-sirius-8-6-light-years.mp4",
+  "caption": "This Star Sits 8.6 Light-Years From Earth (NASA data)\n\nFull video on YouTube: @CosmosinNumbers\n📘 LOOK UP stargazing guide: https://gum.co/u/5lo91i50\n\nSources in the YouTube description. Synthetic voice; script drafted with AI assistance and fact-checked.\n#space #astronomy #science"
+ },
+ {
   "ref": "sr-a1230-asteroid-3200-phaethon-meteors",
   "at": "2027-01-01 21:04",
   "action": "ig-reel",
@@ -1483,5 +1490,18 @@
   "at": "2027-01-02 21:10",
   "action": "ig-story",
   "video_url": "media/shorts/a1231-quadrantids-meteor-shower-2027_story.mp4"
+ },
+ {
+  "ref": "sf-a0101-venus-47-degrees-elongation",
+  "at": "2027-01-03 20:48",
+  "action": "fb-story",
+  "video_url": "media/shorts/a0101-venus-47-degrees-elongation_story.mp4"
+ },
+ {
+  "ref": "sr-a0101-venus-47-degrees-elongation",
+  "at": "2027-01-03 21:08",
+  "action": "ig-reel",
+  "video_url": "media/shorts/a0101-venus-47-degrees-elongation.mp4",
+  "caption": "How Venus Reaches 47 Degrees From the Sun on January 3 (NASA data)\n\nFull video on YouTube: @CosmosinNumbers (link in bio)\n📘 LOOK UP stargazing guide: link in bio\n\nSources in the YouTube description. Synthetic voice; script drafted with AI assistance and fact-checked.\n#space #astronomy #science"
  }
 ]

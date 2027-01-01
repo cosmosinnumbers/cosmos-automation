@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31",
- "items": 78,
- "posts": 181,
+ "updated": "2027-01-01",
+ "items": 79,
+ "posts": 182,
  "channels": {
   "youtube:short": {
-   "posts": 58,
-   "median_views": 128.0
+   "posts": 59,
+   "median_views": 128
   },
   "youtube:long": {
    "posts": 3,
@@ -13,7 +13,7 @@
   },
   "instagram:reel": {
    "posts": 34,
-   "median_views": 111.5
+   "median_views": 110.5
   },
   "facebook:reel": {
    "posts": 49,
@@ -27,10 +27,10 @@
  "top": [
   {
    "title": "Is the Moon really 14 percent bigger?",
-   "score": 3.263,
+   "score": 3.278,
    "views": 737,
    "channels": {
-    "youtube": 3.26
+    "youtube": 3.28
    },
    "themes": [
     "Scala e dimensioni",
@@ -42,6 +42,18 @@
    ],
    "published": "2026-12-20",
    "hour": 16
+  },
+  {
+   "title": "A 6-Minute Solar Eclipse Will Not Return for 90 Years",
+   "score": 3.148,
+   "views": 403,
+   "channels": {
+    "youtube": 3.15
+   },
+   "themes": [],
+   "themes_en": [],
+   "published": "2026-12-31",
+   "hour": 21
   },
   {
    "title": "The Sun's Atmosphere Hits 2 Million Degrees",
@@ -61,10 +73,10 @@
   },
   {
    "title": "Apollo 17 Returned 110 Kilograms of Moon Rocks",
-   "score": 2.944,
+   "score": 2.955,
    "views": 986,
    "channels": {
-    "youtube": 3.54,
+    "youtube": 3.56,
     "threads": 1.75
    },
    "themes": [
@@ -78,10 +90,10 @@
   },
   {
    "title": "Two Supermassive Black Holes Orbit 570 Light-Years Apart Full video on YouTub",
-   "score": 2.704,
+   "score": 2.711,
    "views": 240,
    "channels": {
-    "instagram": 3.27,
+    "instagram": 3.28,
     "facebook": 1.0
    },
    "themes": [
@@ -97,34 +109,15 @@
   },
   {
    "title": "The Milky Way Holds 13 Billion Years of Dust",
-   "score": 2.483,
+   "score": 2.506,
    "views": 456,
    "channels": {
-    "youtube": 2.48
+    "youtube": 2.51
    },
    "themes": [],
    "themes_en": [],
    "published": "2026-11-27",
    "hour": 15
-  },
-  {
-   "title": "How a 12,800-Pound Spacecraft Flew 550 Miles Over Mars",
-   "score": 2.466,
-   "views": 74,
-   "channels": {
-    "youtube": 3.26,
-    "threads": 0.88
-   },
-   "themes": [
-    "Record e missioni",
-    "Pianeti e lune"
-   ],
-   "themes_en": [
-    "records and missions",
-    "planets and moons"
-   ],
-   "published": "2026-11-30",
-   "hour": 21
   }
  ],
  "bottom": [
@@ -142,10 +135,10 @@
   },
   {
    "title": "Webb Telescope Captures 9 Moons of Uranus",
-   "score": 0.172,
-   "views": 22,
+   "score": 0.293,
+   "views": 23,
    "channels": {
-    "youtube": 0.17
+    "youtube": 0.29
    },
    "themes": [
     "Pianeti e lune",
@@ -203,150 +196,150 @@
    "extremes": {
     "mean": 1.491,
     "n": 2,
-    "lift": 0.274
+    "lift": 0.246
    },
    "records_missions": {
-    "mean": 1.327,
+    "mean": 1.333,
     "n": 16,
-    "lift": 0.159
+    "lift": 0.133
    },
    "planets": {
-    "mean": 1.259,
+    "mean": 1.271,
     "n": 34,
-    "lift": 0.117
+    "lift": 0.092
    },
    "light_distance": {
-    "mean": 1.159,
+    "mean": 1.166,
     "n": 14,
-    "lift": -0.027
+    "lift": -0.045
    },
    "scale_size": {
-    "mean": 1.144,
-    "n": 5,
-    "lift": -0.038
+    "mean": 1.136,
+    "n": 4,
+    "lift": -0.067
    },
    "news": {
-    "mean": 1.076,
+    "mean": 1.08,
     "n": 4,
-    "lift": -0.099
+    "lift": -0.115
    },
    "deep_sky": {
-    "mean": 1.032,
+    "mean": 1.044,
     "n": 15,
-    "lift": -0.158
+    "lift": -0.167
    },
    "explainer": {
-    "mean": 0.993,
+    "mean": 1.002,
     "n": 8,
-    "lift": -0.181
+    "lift": -0.192
    },
    "telescopes": {
-    "mean": 0.755,
+    "mean": 0.776,
     "n": 5,
-    "lift": -0.384
+    "lift": -0.379
    }
   },
   "format": {
    "survive_x": {
-    "mean": 1.663,
+    "mean": 1.674,
     "n": 5,
-    "lift": 0.458
+    "lift": 0.433
    },
    "scale_zoom": {
-    "mean": 1.445,
-    "n": 8,
-    "lift": 0.257
+    "mean": 1.476,
+    "n": 7,
+    "lift": 0.252
    },
    "sky_tonight": {
-    "mean": 1.113,
-    "n": 4,
-    "lift": -0.065
+    "mean": 1.407,
+    "n": 5,
+    "lift": 0.18
    },
    "audience_question": {
-    "mean": 1.082,
+    "mean": 1.089,
     "n": 9,
-    "lift": -0.1
+    "lift": -0.114
    },
    "mission_glitch": {
-    "mean": 1.053,
+    "mean": 1.075,
     "n": 4,
     "lift": -0.12
    },
    "myth_number": {
-    "mean": 0.946,
+    "mean": 0.949,
     "n": 2,
-    "lift": -0.21
+    "lift": -0.225
    },
    "news_angle": {
-    "mean": 0.896,
+    "mean": 0.902,
     "n": 3,
-    "lift": -0.256
+    "lift": -0.267
    }
   },
   "hook": {
    "extreme_number": {
-    "mean": 1.21,
-    "n": 53,
-    "lift": 0.067
-   },
-   "you": {
-    "mean": 1.175,
-    "n": 2,
-    "lift": -0.009
+    "mean": 1.241,
+    "n": 55,
+    "lift": 0.084
    },
    "comparison": {
-    "mean": 1.052,
-    "n": 2,
-    "lift": -0.118
+    "mean": 0.998,
+    "n": 1,
+    "lift": -0.181
    },
    "question": {
-    "mean": 0.941,
+    "mean": 0.949,
     "n": 11,
-    "lift": -0.236
+    "lift": -0.247
    },
    "paradox": {
-    "mean": 0.937,
+    "mean": 0.939,
     "n": 3,
-    "lift": -0.22
+    "lift": -0.235
+   },
+   "you": {
+    "mean": 0.893,
+    "n": 1,
+    "lift": -0.27
    }
   },
   "hour": {
    "16": {
-    "mean": 1.559,
+    "mean": 1.562,
     "n": 3,
-    "lift": 0.343
+    "lift": 0.315
    },
    "20": {
-    "mean": 1.217,
-    "n": 12,
-    "lift": 0.033
+    "mean": 1.229,
+    "n": 11,
+    "lift": 0.018
    },
    "21": {
-    "mean": 1.171,
-    "n": 40,
-    "lift": -0.025
+    "mean": 1.211,
+    "n": 42,
+    "lift": 0.001
    },
    "15": {
-    "mean": 1.074,
+    "mean": 1.086,
     "n": 16,
-    "lift": -0.117
+    "lift": -0.128
    },
    "22": {
-    "mean": 0.909,
+    "mean": 0.913,
     "n": 1,
-    "lift": -0.24
+    "lift": -0.253
    }
   },
   "short_headline": {
    "no": {
-    "mean": 1.22,
-    "n": 36,
-    "lift": 0.055
+    "mean": 1.279,
+    "n": 37,
+    "lift": 0.112
    },
    "yes": {
-    "mean": 1.156,
+    "mean": 1.151,
     "n": 42,
-    "lift": -0.052
+    "lift": -0.1
    }
   }
  },
@@ -355,7 +348,7 @@
    "dim": "format",
    "value": "survive_x",
    "label": "Cosa ti succederebbe su X",
-   "lift": 0.458,
+   "lift": 0.433,
    "n": 5,
    "do": true
   },
@@ -363,7 +356,7 @@
    "dim": "theme",
    "value": "telescopes",
    "label": "Telescopi",
-   "lift": -0.384,
+   "lift": -0.379,
    "n": 5,
    "do": false
   },
@@ -371,31 +364,31 @@
    "dim": "hour",
    "value": "16",
    "label": "ore 16",
-   "lift": 0.343,
+   "lift": 0.315,
    "n": 3,
-   "do": true
-  },
-  {
-   "dim": "format",
-   "value": "scale_zoom",
-   "label": "Confronto di scala",
-   "lift": 0.257,
-   "n": 8,
    "do": true
   },
   {
    "dim": "format",
    "value": "news_angle",
    "label": "Notizia con un numero forte",
-   "lift": -0.256,
+   "lift": -0.267,
    "n": 3,
    "do": false
+  },
+  {
+   "dim": "format",
+   "value": "scale_zoom",
+   "label": "Confronto di scala",
+   "lift": 0.252,
+   "n": 7,
+   "do": true
   },
   {
    "dim": "hook",
    "value": "question",
    "label": "Domanda",
-   "lift": -0.236,
+   "lift": -0.247,
    "n": 11,
    "do": false
   },
@@ -403,7 +396,7 @@
    "dim": "hook",
    "value": "paradox",
    "label": "Paradosso",
-   "lift": -0.22,
+   "lift": -0.235,
    "n": 3,
    "do": false
   }
@@ -429,13 +422,12 @@
   "telescopes"
  ],
  "next_long": {
-  "from": "Asteroid 3200 Phaethon Fires Meteors at Earth",
-  "score": 1.287,
+  "from": "A 6-Minute Solar Eclipse Will Not Return for 90 Years",
+  "score": 3.148,
   "channels": {
-   "youtube": 0.43,
-   "threads": 3.0
+   "youtube": 3.15
   },
   "themes": [],
-  "hint": "Our clip 'Asteroid 3200 Phaethon Fires Meteors at Earth' was a hit (1.287x our median across channels: youtube 0.43x, threads 3.0x). Make the next long video in the same vein (same angle): a question with a surprising, measurable answer, explained step by step with animated numbers, built so every chapter works as a 30-50 s clip on its own. New topic and NEW measured numbers, never the same facts."
+  "hint": "Our clip 'A 6-Minute Solar Eclipse Will Not Return for 90 Years' was a hit (3.148x our median across channels: youtube 3.15x). Make the next long video in the same vein (same angle): a question with a surprising, measurable answer, explained step by step with animated numbers, built so every chapter works as a 30-50 s clip on its own. New topic and NEW measured numbers, never the same facts."
  }
 }

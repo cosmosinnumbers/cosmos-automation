@@ -57,3 +57,4 @@
 {"at": 1798696023, "id": "a1231-quadrantids-meteor-shower-2027", "kind": "short", "effects": ["charts", "papercut", "phonescreens", "typewriter", "dither", "glitch", "whip", "zoomthrough"]}
 {"at": 1798743673, "id": "b1231-six-minute-solar-eclipse", "kind": "short", "effects": ["vertigo", "b3d_planet", "katanatype", "phonescreens", "typewriter", "dither", "glitch", "whip", "zoomthrough", "b3d:toon", "cam:whip_settle", "clip:planet-moon-toon-whip_settle-p-951"]}
 {"at": 1798782209, "id": "a0101-venus-47-degrees-elongation", "kind": "short", "effects": ["lightsweep", "framebreak", "phonescreens", "typewriter", "glitch", "whip", "zoomthrough"]}
+{"at": 1798803633, "id": "b0101-sirius-8-6-light-years", "kind": "short", "effects": ["charts", "b3d_galaxy", "framebreak", "phonescreens", "typewriter", "dither", "glitch", "whip", "b3d:neon", "cam:orbit", "clip:galaxy-any-neon-orbit-p-224"]}

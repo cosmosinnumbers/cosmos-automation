@@ -2274,5 +2274,41 @@
    "Source: APOD: 2026 December 30 – Geminids Above the Road to a New Year: https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/"
   ],
   "short": "a1231-quadrantids-meteor-shower-2027"
+ },
+ {
+  "ref": "th-news-0101-nasa-builds-skyfall",
+  "at": "2027-01-01 12:00",
+  "tag": "NASA",
+  "text": "NASA Builds SkyFall Mission’s Heat Shield\n\nThe milestone highlights a renewed emphasis on using in-house NASA expertise to tackle ambitious missions faster and more affordably.\n\nSource: NASA/JPL (29 Dec 2026).",
+  "replies": [
+   "When the capsule carrying NASA's SkyFall helicopters reaches Mars in 2030, getting safely to the planet’s surface will depend on a critical system designed, developed, and built in-house.\n\nhttps://www.jpl.nasa.gov/news/nasa-builds-skyfall-missions-heat-shield"
+  ],
+  "news_title": "NASA Builds SkyFall Mission’s Heat Shield"
+ },
+ {
+  "ref": "th-quiz-0101-obliquity-max",
+  "at": "2027-01-01 17:55",
+  "tag": "Science",
+  "poll": [
+   "Mercury",
+   "Earth",
+   "Uranus"
+  ],
+  "text": "Yesterday's answer: Mercury, 0.330 × 10^24 kg (NASA Planetary Fact Sheet).\n\nToday's quiz 🌀 Which of these planets is the most tilted?\n\nAnswer tomorrow.",
+  "replies": [
+   "Data: NASA Planetary Fact Sheet, https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+  ],
+  "quiz": "Obliquity-0",
+  "answer": "Uranus, 97.8 degrees of tilt (NASA Planetary Fact Sheet)"
+ },
+ {
+  "ref": "th-a0101-venus-47-degrees-elongation",
+  "at": "2027-01-01 21:00",
+  "tag": "Moon",
+  "text": "How Venus Reaches 47 Degrees From the Sun on January 3 (NASA data)\n\nWhy is Venus about 47 degrees from the Sun on January 3rd? This maximum separation reveals a secret about how our neighbor planet orbits. Look southeast before sunrise on January 3rd near the crescent Moon. Because Venus orbits closer to the Sun than Earth, it stays nearby.\n\nSource: NASA.\nNarration: synthetic voice; script AI-assisted, checked by a human. Full videos on YouTube: @CosmosinNumbers",
+  "replies": [
+   "Source: What’s Up: January 2027 Skywatching Tips from NASA: https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/"
+  ],
+  "short": "a0101-venus-47-degrees-elongation"
  }
 ]

@@ -214,3 +214,6 @@
 {"stage": "build", "p": "threads", "ref": "th-news-1231-nasa-builds-skyfall", "ok": true, "score": 57, "errors": []}
 {"stage": "build", "p": "threads", "ref": "th-quiz-1231-mass-min", "ok": true, "score": 80, "errors": []}
 {"stage": "build", "p": "threads", "ref": "th-a1231-quadrantids-meteor-shower-2027", "ok": true, "score": 85, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-news-0101-nasa-builds-skyfall", "ok": true, "score": 57, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-quiz-0101-obliquity-max", "ok": true, "score": 82, "errors": []}
+{"stage": "build", "p": "threads", "ref": "th-a0101-venus-47-degrees-elongation", "ok": true, "score": 100, "errors": []}

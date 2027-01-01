@@ -2,51 +2,6 @@
  "release": "b3d-library",
  "clips": [
   {
-   "key": "orbits-any-toon-dolly_in-l-682",
-   "scene": "orbits",
-   "body": "",
-   "bodies": [],
-   "style": "toon",
-   "camera": "dolly_in",
-   "orient": "l",
-   "frames": 150,
-   "seed": 682,
-   "asset": "orbits-any-toon-dolly_in-l-682.mp4",
-   "rendered": "2026-12-18",
-   "s": 952.2,
-   "track": true
-  },
-  {
-   "key": "orbits-earth-clay-crane-p-430",
-   "scene": "orbits",
-   "body": "earth",
-   "bodies": [],
-   "style": "clay",
-   "camera": "crane",
-   "orient": "p",
-   "frames": 120,
-   "seed": 430,
-   "asset": "orbits-earth-clay-crane-p-430.mp4",
-   "rendered": "2026-12-18",
-   "s": 428.6,
-   "track": true
-  },
-  {
-   "key": "orbits-earth-toon-orbit-l-876",
-   "scene": "orbits",
-   "body": "earth",
-   "bodies": [],
-   "style": "toon",
-   "camera": "orbit",
-   "orient": "l",
-   "frames": 150,
-   "seed": 876,
-   "asset": "orbits-earth-toon-orbit-l-876.mp4",
-   "rendered": "2026-12-18",
-   "s": 587.6,
-   "track": true
-  },
-  {
    "key": "orbits-mars-clay-crane-p-642",
    "scene": "orbits",
    "body": "mars",
@@ -4200,7 +4155,52 @@
    "rendered": "2026-12-31",
    "s": 228.3,
    "track": true
+  },
+  {
+   "key": "orbits-any-toon-dolly_in-l-391",
+   "scene": "orbits",
+   "body": "",
+   "bodies": [],
+   "style": "toon",
+   "camera": "dolly_in",
+   "orient": "l",
+   "frames": 150,
+   "seed": 391,
+   "asset": "orbits-any-toon-dolly_in-l-391.mp4",
+   "rendered": "2027-01-01",
+   "s": 1381.0,
+   "track": true
+  },
+  {
+   "key": "orbits-earth-toon-crane-p-398",
+   "scene": "orbits",
+   "body": "earth",
+   "bodies": [],
+   "style": "toon",
+   "camera": "crane",
+   "orient": "p",
+   "frames": 120,
+   "seed": 398,
+   "asset": "orbits-earth-toon-crane-p-398.mp4",
+   "rendered": "2027-01-01",
+   "s": 1098.8,
+   "track": true
+  },
+  {
+   "key": "orbits-earth-toon-dolly_in-l-458",
+   "scene": "orbits",
+   "body": "earth",
+   "bodies": [],
+   "style": "toon",
+   "camera": "dolly_in",
+   "orient": "l",
+   "frames": 150,
+   "seed": 458,
+   "asset": "orbits-earth-toon-dolly_in-l-458.mp4",
+   "rendered": "2027-01-01",
+   "s": 1391.0,
+   "track": true
   }
  ],
- "updated": "2026-12-31"
+ "updated": "2027-01-01"
 }

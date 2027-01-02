@@ -1472,6 +1472,13 @@
   "video_url": "media/shorts/a1230-asteroid-3200-phaethon-meteors_story.mp4"
  },
  {
+  "ref": "fr-b0102-earth-from-400-kilometers",
+  "at": "2027-01-02 16:00",
+  "action": "fb-reel",
+  "video_url": "media/shorts/b0102-earth-from-400-kilometers.mp4",
+  "caption": "An Astronaut Filmed Earth From 400 Kilometers Away (NASA data)\n\nFull video on YouTube: @CosmosinNumbers\n📘 LOOK UP stargazing guide: https://gum.co/u/5lo91i50\n\nSources in the YouTube description. Synthetic voice; script drafted with AI assistance and fact-checked.\n#space #astronomy #science"
+ },
+ {
   "ref": "sr-a1231-quadrantids-meteor-shower-2027",
   "at": "2027-01-02 21:06",
   "action": "ig-reel",
@@ -1503,5 +1510,31 @@
   "action": "ig-reel",
   "video_url": "media/shorts/a0101-venus-47-degrees-elongation.mp4",
   "caption": "How Venus Reaches 47 Degrees From the Sun on January 3 (NASA data)\n\nFull video on YouTube: @CosmosinNumbers (link in bio)\n📘 LOOK UP stargazing guide: link in bio\n\nSources in the YouTube description. Synthetic voice; script drafted with AI assistance and fact-checked.\n#space #astronomy #science"
+ },
+ {
+  "ref": "fr-a0102-venus-western-elongation",
+  "at": "2027-01-04 20:48",
+  "action": "fb-reel",
+  "video_url": "media/shorts/a0102-venus-western-elongation.mp4",
+  "caption": "Venus Reaches a Distance of 47 Degrees on January 3 (NASA data)\n\nFull video on YouTube: @CosmosinNumbers\n📘 LOOK UP stargazing guide: https://gum.co/u/5lo91i50\n\nSources in the YouTube description. Synthetic voice; script drafted with AI assistance and fact-checked.\n#space #astronomy #science"
+ },
+ {
+  "ref": "si-a0102-venus-western-elongation",
+  "at": "2027-01-04 20:48",
+  "action": "ig-story",
+  "video_url": "media/shorts/a0102-venus-western-elongation_story.mp4"
+ },
+ {
+  "ref": "sf-a0102-venus-western-elongation",
+  "at": "2027-01-04 20:50",
+  "action": "fb-story",
+  "video_url": "media/shorts/a0102-venus-western-elongation_story.mp4"
+ },
+ {
+  "ref": "sr-a0102-venus-western-elongation",
+  "at": "2027-01-04 21:10",
+  "action": "ig-reel",
+  "video_url": "media/shorts/a0102-venus-western-elongation.mp4",
+  "caption": "Venus Reaches a Distance of 47 Degrees on January 3 (NASA data)\n\nFull video on YouTube: @CosmosinNumbers (link in bio)\n📘 LOOK UP stargazing guide: link in bio\n\nSources in the YouTube description. Synthetic voice; script drafted with AI assistance and fact-checked.\n#space #astronomy #science"
  }
 ]

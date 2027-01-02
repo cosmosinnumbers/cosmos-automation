@@ -59,3 +59,4 @@
 {"at": 1798782209, "id": "a0101-venus-47-degrees-elongation", "kind": "short", "effects": ["lightsweep", "framebreak", "phonescreens", "typewriter", "glitch", "whip", "zoomthrough"]}
 {"at": 1798803633, "id": "b0101-sirius-8-6-light-years", "kind": "short", "effects": ["charts", "b3d_galaxy", "framebreak", "phonescreens", "typewriter", "dither", "glitch", "whip", "b3d:neon", "cam:orbit", "clip:galaxy-any-neon-orbit-p-224"]}
 {"at": 1798868688, "id": "a0102-venus-western-elongation", "kind": "short", "effects": ["vertigo", "b3d_planet", "phonescreens", "typewriter", "dither", "glitch", "zoomthrough", "b3d:clay", "cam:crane", "clip:planet-venus-clay-crane-p-508"]}
+{"at": 1798889876, "id": "b0102-earth-from-400-kilometers", "kind": "short", "effects": ["lightsweep", "b3d_planet", "papercut", "phonescreens", "typewriter", "dither", "glitch", "whip", "zoomthrough", "b3d:realistic", "cam:dutch_push", "clip:planet-earth-realistic-dutch_push-p-604"]}

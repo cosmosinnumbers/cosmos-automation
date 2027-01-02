@@ -1,0 +1,809 @@
+{
+ "date": "2027-01-02",
+ "made_at": "2027-01-02T13:19+00:00",
+ "hours": 48,
+ "sources": {
+  "news": 431,
+  "hn": 0,
+  "wiki": 7,
+  "trends": 18,
+  "agency": 12
+ },
+ "skipped": {
+  "reddit": "RuntimeError: no subreddit readable"
+ },
+ "stories": [
+  {
+   "title": "How to Watch the ‘Fireball’ Quadrantids Meteor Shower New Year’s Weekend",
+   "heat": 44.2,
+   "sky": true,
+   "primary": null,
+   "outlets": 34,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "4",
+    "best",
+    "fireball",
+    "january",
+    "know",
+    "little",
+    "meteor",
+    "moonlight",
+    "need",
+    "peak",
+    "quadrantid",
+    "show",
+    "shower",
+    "state"
+   ],
+   "newest": "2027-01-02T13:00+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxOU3RSOVJaUktsVkd2YS14UGk1TVRXc3VVR2hldXhSUXN6WFoxdmFnQ2NwTUdzTkxtSjY1d2EweHJMcFZaci12QmhVaDBwV25ObGVROHRZenJNMF82Mm1TaVYtQ2t1SGk2TUlKRFpNS3g3c0RuWU5XeUFQNUNqdDlidWRiMzhTUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdHJHclRsVkNyRFlRaThCTkFBQ3Z5bDA1UkljWWhLSnZJOF9qZFFVZ2UwdVFZdEhiV25NU0pIR3lHWEJzMXJoRHkzT3pOWTNweUoxRERyeVd1WWJudUVYQnhtNUV1XzZKaGhncS02emExUjF6TVlQLVJLRUxGSWczYTZxTVVoZmhTZUVPa3lkRTLSAZYBQVVfeXFMTjhqRjdGd2xpb0llZFlWTkIzQ2dsZ0VaQWplektlRmQ4UVFYM2xKTG9FQXpQUG9MNXVCQndtZFlmS1VPS18xRmxqM2p1YTM3WUU0QWlyNmQ0MTlWTnBGQURzTVFyTkoyUkUwVnVIVTI0c094TGJiY2E5ellUWENBN2RUUTFUb1cySHN3WTdobDczWEE3WUdn?oc=5",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxPendKQVVCWlYxRUF6dndDT3JKOTE1eDdkWnUybXVmOGtVdmFwM2JZaGc2R1ZZVzJxbDM0c2FLNEhjQTRYWEtzTElTZFYtYXV4Q1JJNGZRLWR6bXNNeGpULUE0Z1ZqclVJRVVBREIwYWotMEhSZW9fSVZibkZYYzI5ejZ2SzUtYjRJU2RuWUdxenhPM3NwR2FZ?oc=5",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NbUg1Y29KaHI3VXdUSW9uS2V5SGkzRUlhbk1XX3B4aWpqT0FncmNKLWxBS0FxZGNlQ2JEQVJuRG1NNkFZNGVmMnZvYk1WcnViUUNvQnBqNHdpQzRUNUVZYmVZUGc2Sk9CeDk3bjBENGc?oc=5"
+   ]
+  },
+  {
+   "title": "Tonight in the Sky: When to watch the first meteor shower of 2027 in the Mohawk Valley",
+   "heat": 39.0,
+   "sky": true,
+   "primary": null,
+   "outlets": 30,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "120",
+    "2027",
+    "6",
+    "bright",
+    "bring",
+    "catch",
+    "fireball",
+    "hour",
+    "major",
+    "meteor",
+    "mohawk",
+    "peak",
+    "produce",
+    "shower"
+   ],
+   "newest": "2027-01-02T13:00+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxQM29mR3ZOQzV1MVVxcTM4R19iTC1EMEtEalhfeGVwZ3JWSVhFNGhfckJ5czByb21kOGNkR2tuQUZaLXJQekNfUGhFcGdEa0hoMlF3WkpnRGdzbFd2VjRnRkI0aE5ObllkcGttQWZOZTlDU2dEdVdqWjVjTnRBSjFvSTUwenYzMHhJYmlQSzk5ZW9EbWh3S2dDT25sZHY5X04zdW1LUV9sXzZmMmxiVkc3WkRScXVqZw?oc=5",
+    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZFpzN1hzbmp6MWhxTEJHYlQxZ2ZpTXNLSnloY0lXajE4VHJwb3ROdXZ5S2wtYm5LRm9qS1VWaFNwZFBQbXZBWHRURk1kdVZJeVRFa0JtLVFvODBpa0pWSy03THladDVid25BbHZuTXNNOFR3UXE2YXJWcEVKX1ppdU5XVy0tMnNxX09VdWhMbTlNRVNGRjJMdlJRYjNPaF83QkE2Q0xXUU9CMDhwcVBra3p5X1Z3Skt2Ni1iM1ItQ25SaTBudmZTbjE2UGNmWWMwYWQ1VlVn?oc=5",
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxPT3ZNUHBqRmhEQmxNNUdLUFFSYWg1N0VVS0FwMkthVl9KQVRlcm43NkZZVGpJYkdlWUc2aUhrTU56cFNHTlFMR3kwc1hPQmpBTDRnWml2a2ZHb2pfQ0lQTzhBTkh5OF96QUZjVnEzcnJnTWVsaGkwd0NzWEQ4VlV5ekE5cVNZR2pZeXlfbHVxMzJMa2JidElXTWpkMXRhWWZzb0hmREIxNXU2eWxJcnFEZm5B?oc=5",
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSTVMbkxDdTRlNlhna1pGdTdhd1FxN0Fta3JFUFF6Sm00WEU4VUZxLVhTbk5jQ2JfeVo1UXIzR0ZTT25GNktCR05ndmhaeElpbzVrRlZiSVR5ZExKSU5vMmlaMkI4aVZDRmlQc1lqOElXTkkwdTd6cU53R1pGYTloaGQ0bkdwVUZJdkd2R2pyRDc3d2s?oc=5"
+   ]
+  },
+  {
+   "title": "NASA 2027 missions: Agency prepares satellite launches to study hurricanes, solar storms and Mars",
+   "heat": 16.9,
+   "sky": true,
+   "primary": null,
+   "outlets": 13,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "2027",
+    "agency",
+    "agenda",
+    "ambitiou",
+    "artemi",
+    "base",
+    "hurricane",
+    "launche",
+    "mars",
+    "mission",
+    "moon",
+    "prepare",
+    "satellite",
+    "solar"
+   ],
+   "newest": "2027-01-02T06:00+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbEZyYXJ5X0xFRlFBN2toSnZHVkhUUVFWUVRIZ2cxcG9yOEpxUVhpbGZxajczc1gyYndsdnhkdU9QQjVNUzlONHpodG8tbzhQU2hqbjBOR1JySFh1NnVJaTdHbUJ0WVltdWlQaUZuTFNGWHUxeUtWZ1owcG5zVWJjNGYxTVF0ZUZjY2prenU0Z2VfQkhNQi1FeUJCdmVGR0tKRi1TOGI3OWYyS3JWZ3JjSHV2WkZwbUtPS3FF0gHAAUFVX3lxTFA0b3FrRVJTOV85SUdTSUplOUhqb3FXdGhaWDBrR3YxakxvQVZjb0ZkYjlKeF9qY0o0UWpZa01wV0JZai1XS1pwa1lzTVRGb2ZuMENkTDV4bTV6WnBqSFRnOW5mempVMnNnSVhuNnBIblFoTnVDNEh0LXhKb2VRNS1oNUZxcWJYWl9OSElZbWhzZlI5RWdaNkZOLUNsNEdFTXhLaHJPVnpTRzNwMGNVYUE4NXEydkhfdDhzTGRwTnE4cA?oc=5",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTFAyTGRBeXlyRXRoUUY5aWRIdDFwUXZDYlZRSlJ1WFpwbkpneXFhbmkwTVB4eUVPb3BMTnhrU2lDbUFDTktWTFpnWmtDRkxHQ0RUQ3JMYkg1TEIza2xYZWZkQkN0aGNvaGlqVmM5MlBMZw?oc=5",
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTE5kU1ZJdnZld0xDWm1YVGNSQ0Z5bDFTbnd6MER3bUVuVjI3VUdhNEtLN2EyZzZRczhHbzJNRXVJZEd1R2NxNkd5aWRmUTIwR1M0ZjUzTmxRVW5oSHFXcnJTVUJuY182UERVYkU5MThpck5URXgyVGc4?oc=5",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYnNCMDhjWHRILUFSZGhtRUZNRS1pWTBmb01mTjd0U0FRRHJwRHRuQ2RXWTJmVkltNkI5OHh2VkYtcDRwbURmZ01BaVF3bjZjMDVlTE9nbnpreXdNaWFPd1V5MlZFS1JoOWFrUzZQaW94dEctdTFTWXhTamw0c1BpZ3JqdUgybTR6?oc=5"
+   ]
+  },
+  {
+   "title": "2026 stargazing: Eclipses, meteor showers and supermoons",
+   "heat": 13.0,
+   "sky": true,
+   "primary": null,
+   "outlets": 10,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "2026",
+    "2027",
+    "8",
+    "biggest",
+    "eclipse",
+    "event",
+    "including",
+    "january",
+    "major",
+    "meteor",
+    "night",
+    "rare",
+    "shower",
+    "stargazing"
+   ],
+   "newest": "2027-01-02T01:57+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQem5idlZMV1FrUjJkOXhreVVWQ0E2aVNZT0VRMmhmRk9FSGFfLUF0Nm9fZUIzRGo1LWhnY1N2em1CcHlZa3pxZjVBMUM5WDZ5UW0zdldCNXVTQWxZUE9vc1RSZjRGZDYtU1RLZG9ud05odFNsR0lhc1AwWTdzRUdHMFZRd0FRUjJDN1pTeHpFMXd3eDlfT0HSAZYBQVVfeXFMUDZyU0FuNW0tUVRYZGZlNHNMa1JZbk1qaWNfdzE1aWkwZ2dGNndBUGdmeDdYd1FzYUZaOWxhR1J3cGxlY1pPSHdIdnMtdmxESktYOEtiU3NGcUxLSGlIeHdwNXVwVjFTR2pIVU4tVzU5OElMeTJvWUhjQ2FXN1BFYnctbkd5UnhtSjNsT1YtbHNEVmNSSE5n?oc=5",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbGhWOUw2ejloRXpZZ3RKSW5PQWg5OGJZcXZVdlc4TWtabVFubVg1TDVqVlk0SVR3MHoyWUlEXzUxWXlkNXhTUFFaZzRSa0NIdFc5bGxIV3Z4RWtNNEh3N1VDZkFJZERoVV9MN2pYZ05tSzIyd1ZSNE12NUl3c3dQX3FOYXM3OERJ?oc=5",
+    "https://news.google.com/rss/articles/CBMijwJBVV95cUxQSm9pRDZ1VXNEay12cVBwN1A0ejlwRmxRdzdNNWprWkZsSlZ2b2xRUXFkaW1obGpHLXY0YjUtMEtXYUpXV2xVNVN2MFdYX2RxSFI4MzFSUTlBMjNSUnVMZ0MtMm4wSEdVZzZOYkNqVDVuU21MalJpWWplb2xGMnFjQUZJMkZBMVdyQkNkV3BkTjdzcldyX2dReVNWaVJMMVNsODRjUWI0SlBQOGF0S296MnJzVHVvUXVVOFo1eDhJRGkwZlNoMlpST05JMklMdmZqMWQyYjQ1OC0wMlNzakYtdjBiRjQ3bVdYemhZWFliM3NBLWpBMWtCUE42SFFqN2FsT01PTlJzeTgyblpRRXJr?oc=5",
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcDZFOFpucjVhNUs2Zll1VDl4VG5qTmpDSlhxSXo2dUhNd3EyNkFrNnl2dmZOeHFhUms3aTMwVzFnaGVjczBIaG9FbWh3aVk0b2I5QURDMldnSnQzU3RmVmxqZGI1Um0wY2dtQTVKTTVFSXpIbjB1eTJwZlRpdEZwM3RjbUhjYnpGY3lrYzJtN1Rqb2JVZi1SYnVncFU5Z1E?oc=5"
+   ]
+  },
+  {
+   "title": "NASA’s Webb reveals what happened inside a star just hours before it exploded",
+   "heat": 12.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 12,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "200,000",
+    "away",
+    "baby",
+    "before",
+    "cluster",
+    "exploded",
+    "glowing",
+    "happened",
+    "hidden",
+    "hour",
+    "inside",
+    "light",
+    "reveal",
+    "star"
+   ],
+   "newest": "2027-01-02T07:17+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTFBtLUg4ak10dmxoakUtQXgtdnJvN3YwZVZXb0dnanJobExUMlRVSkNSZlhpSFpGeG9fb0JETUNhNTVvRWFYS0RLZldGNWIycW92TmEtRE1HNWhZLUY0azY3Rnoyb0tfY0M2X0lxX0hNWQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1rOHZjTEpVX1J1ak4wYVVETU1oMTdEYmZqRHdwSWdKaWpSN3FJUlE3cXlJY3JZOHRqdWNpS0djakJZcmtCS0xlZm42blZzNU1SN180?oc=5",
+    "https://news.google.com/rss/articles/CBMi_wJBVV95cUxNZjFJck53dE5Qdnp5Vk9SS2RSYlF4TXE0NjV6SXRjT1BJZkdXdm9tZFh0Mm81dFdCLS1RblNYaTVXZWgwSHFKaElvQXVtQWZfV1pTWXNqVDZiS21FZFc3S21odFF0YURpZFFIU2w1NlR2Yktsc3gza3Z2RzBPMWMzdzlmVE13QVk5ZFdTNHFnN1dPbVB5ZXJ6M19jWnRsenVkOElrODJDTnFVQlNDQThNMWd2RVRVYk11X3FNa1M0bjJDeEs5VWVEWk55UENKREdwVHVKWUdhLW5aRVIyRklpcnJzNTN3T0xmZGtwaTBBUzVaRndDMFRIZHlxeUFqY1lxSmt4bE1XWGYwTnlmNVc1Zkhpa3lKWGRaVUZpWk1OaUhXZjhJYVY0d0hIUy14VGhia0dLdlM4SVpuUzh4OUdmdzVaTHBTTWtsVjQtZ2ZfQ0RicHJiSmE4azJnYmgyOFprQ3JVSW9sZ2dMUXFjM01Sb2E4Yi1GNk9BeVdvZF93Y9IBhANBVV95cUxQaHdBMTJhU0hoOEJaYUZ1cU00bHBPcWdRZm9nNHlDTUxoeFFPMEVvQkhHYzNXOFdnXzQyakU2THMtMDcxYXZIZ2p4TnJudnpiWUVXVEFBMWgyS0dQVmpJeS03aXp0VlFqWmszT1F6TGRSVWJmYjM5TXotQnRfUm55NE11TG81eHFhSmNfNmIyNjJlR0h1cFpmdFFPOTdxbnZjZzFfdVlaaFlkd0FBVzJtT3NBZkFubGRxc2lkQ1VqbkJ0dXRXMGNrZUFlMGJLc1lsUWNTZ2k2OGVYaldkbHRkYXpiaGFJSldXeW5icDF2Q3BNLXJ6a01ocWpRR1FZU1hwV1VOdGFvUHB4MTJ0dmxINWlBWkFzR3FfQmpDTC0tNXU5UlU5NEtrMFVOcmg3ZVNRVGkwUzRHMTFpeXg3UXJPMzZEYUJBM3BVX0NraE1ocWdDQVpLcTNtNFMtODBtSmdfTHk5V3oxSnh1R25MYklVUVQ1OGZHUlQ4dHdsQ2lkSlJNemVN?oc=5",
+    "https://news.google.com/rss/articles/CBMikwJBVV95cUxPX0RnbWFhcGFxbTV2enFnQUtURGZyQXpQeC1aVVAyUFUybXJNMlNhMFctRE9MUy1hUVBjaXZ6SndRUXcwWFBfRER6LVh0dGlmdnJGR1NpcUlMcWFyR0hrSUFoUUY4X0M0LUZzQWVVRGpTY2t3X0o5TmcxZmhUbUV5M0lkZnJORmxxZTZTMkRVd0FDRjRFbF9YZDdhTGJtRm1fX2lxZnUweTQyNGFuSzZKeVFOQk53Y0E5YVNuTnpQaHlpdmtabkdjNUdOUE5ha1V6MS1Ud20ydnZpNFV2YzlUNzd2LXNnbXU0RktoOWZGSnJ1MmltckdQSzBTRVczam1Nb3BlMTFCV20wTnI1QTNRc08ycw?oc=5"
+   ]
+  },
+  {
+   "title": "NASA Authorization Act Signed by Trump",
+   "heat": 11.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 11,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "26",
+    "authorization",
+    "backing",
+    "base",
+    "billion",
+    "bipartisan",
+    "extension",
+    "eyes",
+    "india",
+    "lunar",
+    "moon",
+    "sign",
+    "signed",
+    "station"
+   ],
+   "newest": "2027-01-02T11:44+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTE9zV2N5cUlQdHNSRklFVGlfeW9nWWVZb2VPeUlhMlM4NGhZVmVIMGM1VXIxN3hKM181ZU5IaFhDZzJqUkZ6ek9IVWtqYmFOTFJXeFJyZlVKUk5ocXVNOWl3Sjl3WTFzb1VDNzY4SDVDN2xWMm0wRldj?oc=5",
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQjVueWFVcmVZQmpqY2d3WlIxRDNmVTd6LW9zdFM5VHRqeUlURU9wNFpCTzFuc1dBWWZYNmhDQlo4Xy12V2tUbUVZRTUzcjZCak1zLTItN1phQ0xqRFViOElVdGNpNVczUDkydHcyNGtIaHRCdzlMb29ZZWViTExCVkV2TXVxWWg1V1hxUEZCek5teGxjYU04MlFIenBkQk1wSzQ0QnlfelVQa3dMMzZYdE5veXU3QQ?oc=5",
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUVBzUm5TbHpyT3QzU3dUanA0aWQ1YTFucGoyNkNpSzBEUlhnQXlLNW1aTnp1MVpJZm1xRVJla1o5MlFXWGktYnRtb1pjYXJaU3l0NGdPdkRfSFpKM1pCb2xJWUdjLUt0REp2OWtETDNJQ0g5ckxBWlBJSDZ4cmRveTdXN004UDVxNEtueVhfTjg2QWFRYlBTMWZOMDFwdFJqOTF5Y2h6b2dPV0dfUTI4MXpB?oc=5",
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcThXVWJWUlVnMmlMTTVsRk41QUVBYV81eWlYQmtMSTJ0RzV0STZrQUNVYlZIXy1SZmx6SXB5MTYxYmd2a2dGT3I4YllXcGd5WUFxNk5KY0piNHlpWndwdEprWkE1R21JS1JTbzhSTnZNbXYwT1ItV2hkNE9LS0Q0SWtCTklVVmZYQVJFdWdTTVA?oc=5"
+   ]
+  },
+  {
+   "title": "James Webb Telescope spots two mysterious ‘Red Eyes’ hiding in a galaxy from early universe",
+   "heat": 10.01,
+   "sky": false,
+   "primary": null,
+   "outlets": 8,
+   "signals": [
+    "news",
+    "wiki"
+   ],
+   "keywords": [
+    "black",
+    "early",
+    "eyes",
+    "galaxy",
+    "hiding",
+    "hole",
+    "jame",
+    "mysteriou",
+    "possible",
+    "spot",
+    "star",
+    "telescope",
+    "universe",
+    "webb"
+   ],
+   "newest": "2027-01-02T11:21+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTzZxUXdHQWhSYTcwS2JMb0JycFJTQVBXa1ZNQmFWQXZEcGdwQzQ4V1cySENNbXBBZ1V5eG9weWFINkZ1Q1ZMZ241Z2d1bFJwTTR1WURsOS1GTFNnVkdReVRqcm1kc1k3T3AxLU9DYnZSYnBZQ1IxaXlaWl9JU1Z5WS1GQlNCLU4tTUt5SXBwTHRRSVcwOEtNNjdpZ1EwNzZGaGw0ekcxVHZXRlctQ3lVbw?oc=5",
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYmdlMWNTeW9lVHZBRFlIX3Fyei1pZ2t0Umhva1NiUFJDY1hpcmFpMFNIb3pCOFNCVk1wYW4wamRYM0lDZFNjU3kwbkFwUm4yOXdDVTZKSExLTGFiLTliaVhFQkk0Sm5VTEVGa2FNVVVrRzlWMUJtbU9RdWh6S0FEeExHUkJWaGxNYTA5dVBPc1o2aWZIVndMMmQtZFlCTHM?oc=5",
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOUdtYjBJLUFQcHpWSm5CaE4xYktOUmNtLU1YSHdZeThuX2tUWi1RUUEyVzROSW0xcncySnJDdjBsRmxOZzFjUUFIR1hpYW9waXBLTGZwZHZWV0FxVnh2UVRuNUM5RFBMcGNpdTFhQ3VxUldQZWJ1V2JwTVQ2ZHlMaFppeWpuNmVmTkE?oc=5",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxPOVFqYVJ4X1FwMjR1MkJxd0lyQWtQRW95TUh2eHR6Vlg4Y1psdXlfamxqTnAwYUk1TlFRNzNHZVdOWGE2Z3gzYWpfUTBDVmVQNWpJbGdRYmo4aThfdDFTVEFOVG9fU2MzdnJxdThhOW9vOXl3bXYzVWtOWVljd1B0SlRCR21zQlBHZ3ZXaE5JSHhodjhabnE5V1FnMVl6dw?oc=5"
+   ]
+  },
+  {
+   "title": "NASA's Hubble sees star's magnetic field siphon exoplanet's atmosphere",
+   "heat": 7.51,
+   "sky": false,
+   "primary": null,
+   "outlets": 6,
+   "signals": [
+    "news",
+    "wiki"
+   ],
+   "keywords": [
+    "atmosphere",
+    "between",
+    "cluster",
+    "emerge",
+    "exoplanet",
+    "faster",
+    "field",
+    "find",
+    "hubble",
+    "link",
+    "magnetic",
+    "massive",
+    "planet",
+    "sees"
+   ],
+   "newest": "2027-01-02T10:47+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DdVNqTC1aVDFCNVpLMmlvNGNuZ1NaRWhXY29LWmwteXNUOEdtdEhBd0p0ZEE4ZkdJOG9pX0RXVjNZZmI4dlhWQU5TalMxckZNZllGVVd6STJQaG9SZ2owb2RsOGUybzdDZEJjQXRVVUpRY3d0d01JOTFSTC1BOG8?oc=5",
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWlozRFVHNWl3MU1kdG42RUlsdnBocnIwa1FfVHJBLU11RjhjN2tUUDRtWUZrOGJZbHNQUXRqTFM5V1loLURNQkdHcTZvd1lPSWZNclZVMHJiaHFnMV9DYkctc0E5bTlTRjBCUHBhUXFyY3VtS1dWTllyNkZfcHdKUWhOOVpmTjdxbmgzbUxiODJzOEU4YzZHRUtSQzU5RV9rUWdCUEpvWjE2UjBNN2lWQ2w1bVZiZ3lRbS01Rg?oc=5",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMWxNVG1aRmd5cjV4VnRPYm1yaGNGX2NBMTRsZFVIXzdNdzFNWTZCTkdJemJ5dTJpaGltQ3puczQ4OTFFRnphUFNTazdrcHJYVE5kdUw1VU9WQi1pd3FwUlNSY0tWeF8zVWhSYlVTaV9fcmNjcl9ZX1hvX1pLaUU3TmY3eHVmRzY5UENrTi00OU40Y1JHNTNCOVlucnd3U2djWVRGdDRBREdzWVIyRmRyMkMzTDA3SlJYclc0?oc=5",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYkthYVd1eE5MVzJFSVQ4b2NoWXR2SWY1NjA0a0dBWjNBdlFFeEF0SGQ1ekJIQk43QW04Sy1DRDNEOHJXOHRaZi1zQl9ZNlMxTUlwNUVYNWlnNTBVNDlYcmppZi1iVFhRU0dYUTZsT3UwY0NoMzBXRkZCbnNaZEI0TmxQRG04aUhOVmhiTlR5ckFIbHFBTFViYy1CdUVPbGo1M0F1b0RTcW93MWM3?oc=5"
+   ]
+  },
+  {
+   "title": "NASA’s Curiosity Breaks Record for Longest-Operating Mission on Mars",
+   "heat": 7.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 7,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "break",
+    "curiosity",
+    "ends",
+    "longest",
+    "longevity",
+    "mars",
+    "milestone",
+    "mission",
+    "odyssey",
+    "operating",
+    "opportunity",
+    "record",
+    "rover",
+    "sets"
+   ],
+   "newest": "2027-01-02T08:00+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaG9XSkxHVFJIOTBoX1IySkd3RFkwd01MdGhGampBeG1TVzNCcTFjWUkwbHhhNmY3czFvdjN0b1l4Nkg0TUNoWXdjZ0R5alUwRWJsaXZsbXhBLVZtLVEzMzdKNzFfeUtjNW15T2RCeHZnTkRwcm93TXRYTGpGa1VSVjhleEppTEFQM1pKZHNqdURxN2JXaFo2OFN5VzBNZ0VaM1NjZ0MtOUdiMEVORUhLMUhxaw?oc=5",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTjd4S01ndmQ4M3plQjJFMW14TlIwRXdaeFE5LXMyZUMzRnN6VmVSaE9CQ2NINnlWN19taXhMTENzZ2lWdWFGQ1VVLTYzVkxaX25yX1VRb09oR2lwdmpTWlQzbElkUXVuenNza1U3YnVzemhnNWZYY081bkZlUGdrV3RudXhnbUFveEJF?oc=5",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZUc4MmJIbEJfYjJhUXU0eDJSYzQ2emtYdndvT2hxakNDcWJoR05iNlU3MVJ4SmhvX1N3ZTFDc1dKOHBQckFJOWZQVnVSSXd0YU5xS1BGbzM2M01WOXV4RTBUMjlBSWlNNGRPdnBLU2w3SE4tWXhFLXlFUWhnaDI1UkVSSjZRNnBqX2t6WjFiRG5mbTIwelFpbDAzdC1TZXg5?oc=5",
+    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPenlHRGNtQXdBWk5Bc0hXSGRDaGxPaDFLOThyenNxUjhGQTNldzRMbHBfVGNBeWhqWUxCejBGZGt5QVNFaVBYWEI2Y3VaNjNUWElHV2hqclJYX3paMkRJRml2V2w2cUlKcXlGaXpaQXBQYW1peVdoSkNobzFLaUxJRXd6SG5pUzFXRU9vaXJQV0xQcENIQVZDTmpxR3FVQlFaR1RpTFhJUFJvOGVkaHVDZGE1aFV1WTdrTWZfOVFuTUdXRHpmY2cxMk13QzZXQTZaZDc3ckNXRERJRzh5?oc=5"
+   ]
+  },
+  {
+   "title": "Webb telescope releases NGC 602 image from Small Magellanic Cloud",
+   "heat": 6.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 6,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "602",
+    "baby",
+    "cloud",
+    "deep",
+    "forming",
+    "galaxy",
+    "jwst",
+    "magellanic",
+    "neighboring",
+    "nursery",
+    "peer",
+    "release",
+    "reveal",
+    "small"
+   ],
+   "newest": "2027-01-02T06:55+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOHk2QlM2dXdUOWRDaWVrNlVUNWNremdoT2E0ejB4TFNQaG1VSWZBR0xSZ1JqU1NVQnN5Z3EzWlYxbzkwaU1GVUdwSGJCSE9yQUM0aU1EOU9xeEFRanZhSDlDMExNeE5CR2tMSEY1MzdFUXg2UEhrbHpEUF9WYVJkYldzNTVfX2V2aUF0MWRjMjBMVVBERHNubzIzZkdVR1ZsTkRoN3JEbzFjeGdWQTJ1cmV3?oc=5",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa01xY0pXalVReVJJeGhEZTRZbG9RZlg1ODFQdFZnR1dKX3R2TWYtVlBzYzd5SHlxSDFSanZYZWVPcWM0ZmxwNk1NVXVLU1Zia0VWOEkyWno4cExaUS1Uc0RiZnNvRF9YVnlkNnFDcWk1Nnh3aS1ZMml1RDRFRUJYZnVDSzFtNUstU05NRXVIWXdZaEQ4WG5z?oc=5",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNmFTNzJLNVRLWDBwWFVUckR3dWRsZmFldE1tMlo5WVoteEdVX2RqcmhZeElQaWxzRkRVMlk4Uy10MmVsZHRPWkE4VERrczFsWGdaNUpZSmZZYmJNaUVWRnh1RXA2S2JMdTlaLTJieWlKcTlGbk4zZ1JqWGppQU5RcjF6OUg1UXlzVVptY2xVMXVfT0JYNkJmdEZabnBRR0U4UWllQTNQa1dXb0JZ?oc=5",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYm9jaFFpV3RfWWNGMnFnd01HbE9WZVBxY0xoRmNKWDQ1U3lxcU5ZcUF4ZUxxYTRqVTh4VE9kTEswZEpfVy1QalM3RlRvQnpHVEFjSFZ1ZnVrSWJObFFER2EyVFdMX0RzRnV3cGtzdjlGRlh3cWs5MHJaR1RGaFVHTUQ3ZDR3SDJjZzZFWENtd0lESndDU2hsNDIzVTl3eFhZQVBLSF9ySlNmUUhTbFljZDJyTE8?oc=5"
+   ]
+  },
+  {
+   "title": "NASA Astronaut Anil Menon Rings In 2027 With View Of India From Space",
+   "heat": 5.2,
+   "sky": true,
+   "primary": null,
+   "outlets": 4,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "2027",
+    "anil",
+    "astronaut",
+    "beautiful",
+    "devendra",
+    "fadnavi",
+    "goes",
+    "india",
+    "menon",
+    "mumbai",
+    "react",
+    "ring",
+    "view",
+    "viral"
+   ],
+   "newest": "2027-01-02T12:00+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPczFVN0tuT3FXS0FkTjU3ODhTUnROV2pySEIyMzI0UDJNU3FwQ3M1Zjg0d0hLR3dBZmI1TFV1TmlmTDk1RXI0V0RKNHBxMFB4dXdCdllyMU83RXgtREdKcHdIeloyWGNZZTR2ZFdqaVIxanFBSElSbDJ1eFhrYVU1bTRzR0VrRXoyeEpZeFNUZU9hRzRleFZEQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVVpjZE9IZWpzcWJJVktYNVZrNFVKTW9IdC1LSWNSM2Q4dHdqUjFlZXZLV1R5dXNnR19hQjNfOFZUbFM5aEIyRWVzMXowYmt6WjJyclRUZDBFdU03a1BOTDYtLTNIN2ttdTVFVU05YXlKcXZfTGh5bTFkblpUUTZQUE5sUmJ5UG5JU1J1eF9CSU9JTlVIQVg0dm5nV1czNmhkYVIwcEVlMVRzX1pBN1VPYU5yVmVvRTEzam5jUHRpRDNJMWRQaDJuVA?oc=5",
+    "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOcVhEaFM4TC13bGhvTWxNN2xuTmozOXhxSFZJSGRQTlBrUkxtcjVscWtaRXZPR1FqNndUNEtSWnN0bHZhNW9oVzBTOFRYbzR2b1hjblZJbU94cjdTaFZKLWRVa3dnejdmMkJGejN0dHJRX2tTOTNEcTNZNk1lM21la1IxRHM5VFZOeGRWd1B3TThvMXgxM1V6SDBfQVRtZ3dUV1ZmOHJqVmxGUlNqaTVZcWcxWnkyclQwUUhzR08yblU2TXREOEluWFE4UU1QajJLakVfTlhQSWxNbUE4ejNXM0R4SjFjY05W0gHuAUFVX3lxTE9qdlJPU1g5azlEakduOTQwZzlBR1NFSEtURUJIY2F4azNZVjFZYzJDVDdUa3h1NE81NW9BRHFBMDhyckRwTS1ONjFFNUIxSHJTOUtERTgzQkJWel80dDRldnp0OGE4Y09YdHkycWpvXzNrTFVtZzdTUUtmaDZhbUp4aDc3MlEyRlRqeFMyYVBYX1d0VVMyQWY4bkxzdTRIcnVzLU5ieFRyMnBDQmdlX1NaamtaeUk5VjRxSUN1eTh1U2k3MXpWYkVmYXoxc3NQRktyMlRsNUI4bHNrSDVZY2hOUmNXMVFGeklNdVVEMmc?oc=5",
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYll5eDlhQ2phNk1CcGVySGVfTGNXMWROZTRWanotcDBwY09sbl9PdmhoTDFlMDFORXVqdmNkTUpzUWhXRFE5d2lSMldNaldJZjZxcHFsYlVmX1lOWTBwUnotSXJ3UmFjU2hESWNnZGZ4am5ZQllSVWs5azIyOFo3dzVKRHp5Ujh2Vi05ci1kMmtORHlIa04teFdXanVxTTA5THJzY04zQXE3Yks2enRqb0lOanV6N0JLa3dOczNVc0ZORTlzYmNMVGh3TUxnY25aZDA4?oc=5"
+   ]
+  },
+  {
+   "title": "Most Notable 2027 Astronomical Events: Your Yearlong Guide to the Night Sky",
+   "heat": 5.2,
+   "sky": true,
+   "primary": null,
+   "outlets": 4,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "2027",
+    "anticipated",
+    "arizona",
+    "astronomical",
+    "biggest",
+    "event",
+    "guide",
+    "most",
+    "night",
+    "notable",
+    "tonight",
+    "week",
+    "yearlong"
+   ],
+   "newest": "2027-01-02T10:14+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVFhKTDYtbWlpRXFsQm5tZDI5amNNWUp3ZHRZT01aYmNndEZPTzNmVXFBVTZSd0xWZDlfSGNISnpCa044Tmotb3R6Wjl1Q2NNLTJYMUFqU2VpNUJmaFE3cjROM3o0WTVPYW5jU0xka3FsdG1jaXo2Q0tINmxrXzJGUjFWczktcWFmRzBYeGxBZzRoU3J5VjNnb2Rybnhnc0thbTVCR2t3NlNjUnRsYkh3VUpHNWI1eE9WRDBzQzFSQ2Q4MTA1d1pnOQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1yU0cxdEpqSmFpSElLek41Q2tILVZVaTBJUHJ1ZGNXSVJlYnk3VmZJbHhja29hN2ZsYlJHSWtzbzE3VFpjY3MtRWt5QkpZNTh1Y1FIeVNEME9sU1h5?oc=5",
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxOODhfWjVQR1JiOTVjZjg0U3lLX0p5MF9LTlNnd3E4aXR0UWh5QlVRMGJXc2dlam5EOXZfMlJTVTlXQkw3ZTBhXzAybEEwMXF6Yy1mS1VfUDZ0VkRiYmJwYl9UX1c4ZlRsRjR6bEFVdDNIVk85dTluRU9uUXFxTjd6NlEzcW1oTlJTaXZ4MENQRjRLRjRKTnhkTXVEYlBmd3dqbDZBVWNzTFU2U2JRRVZINWRJU0JFNkMwa0dmbA?oc=5",
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE5GZVpsM09SM3A4UVloUGpFZ3N3NllaRldxZ21JOG16Q2JrR0w4dDNIOFk3VjkzYUlNVjhETnAwQXYzOG1PaXhEeEdOSy1KQWQ5UExsVzI3bjhLdWJpQ2VyNTJKeTkwMndtcnkwWGd5Wnc1ajVp?oc=5"
+   ]
+  },
+  {
+   "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+   "heat": 5.2,
+   "sky": true,
+   "primary": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+   "outlets": 3,
+   "signals": [
+    "agency",
+    "news"
+   ],
+   "keywords": [
+    "2027",
+    "feature",
+    "january",
+    "laboratory",
+    "only",
+    "perihelion",
+    "propulsion",
+    "quadrantid",
+    "skywatching",
+    "supermoon",
+    "tips"
+   ],
+   "newest": "2027-01-01T09:03+00:00",
+   "links": [
+    "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWnBESmlhUDdXQ2lKY0pQTC1RVXA3T1hVOGs2d1EwVHYzR2szTjZfTDFPRnJfLVF5b05vOUtiRE1qQWtEbnN3eGwyZG1nYVhabDRDdnJSN21YY2kwLXNURlo5NDVuT05zYXdLVnZONERVSzZ1MU1ya0dWVjBzRkEwY0RLeWlJc2Iz?oc=5",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZkhRcjU0UjB4ei1lVTVFMVRlVm1Dd1JPRGJXemdQNTNYRjNod3BsMm45ZlZoMmNnRjBPN0swLTNkTEtNdVZHejJYVFhiZVloVEc0SDNZbFVDT2cyWThHaDlwbnBReGZfZEtYVEs2UEF1QzdyUUZ5RGhCU1Z1WGZweGJKQTdXSzFHeS04UA?oc=5",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeGtjY2ZXbTBKTXltXzJjektTYlYyaHhITlE4X2ptQ0RHSXhrejdOY0JVMmxkS1hxMnNVbTNDblBNVHY4bGd6dUV5WHpiaG5kZXZFd293WDRXRWM0SnBfZXV3ZWdncGhqMFZfQW5FLUw5Zm10UHNQakI5RGYxQ2RrWW8yNzhPS3lhQkpFWWRoQm1DM1h3WlRDbg?oc=5"
+   ]
+  },
+  {
+   "title": "Trump signs NASA-Taiwan cooperation act into law",
+   "heat": 5.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 5,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "authorisation",
+    "beijing",
+    "bill",
+    "china",
+    "closer",
+    "condemn",
+    "cooperation",
+    "expand",
+    "move",
+    "paving",
+    "sign",
+    "taipei",
+    "taiwan",
+    "targeting"
+   ],
+   "newest": "2027-01-02T05:39+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTFBSZXJNS1JPYTBrT2Eza2hLR3A0a1FsT2xEQ2Q0MGh1dGNWbnoxZk9CUnJHS1J0aUNEaVRQalFNdEs1aWpnQldPbFAtQndtVHBiR01ESFJDZ0FsN05raU40OTI2TFpUUll2cElmTDhzaUFFUzMzeXhvYw?oc=5",
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxOS29SQzREZ3B3cElQMEpYeUUwb2hoM0htM1JvaHh5cGxKblpXRDktRHVHXy1EZUZGVVNMUWxXZEY5TkJNZmR1Q0hIb1gwNkR1VF9ERnEyTmVlckNHZnQ5NU5qUWVJVjJvaDhHVGgzcHl6R3lpZ3Izam40UjI4b0RhemNhWWJVLWQxeUtFNUE1Z2hpd21iUDkzOTY1a1luVjBYVnB4aWxBMmxiczUtNkl3S1Ryb2Q1ODdqZ1NhMDBQZ3RncnNlQTZ3bTAzONIBywFBVV95cUxOYWpkU3d6bVV5b1oxVnZ5UFpTUWtVUndQc0NJbHpMN2dfS2VaNk9PcWVQYzVZQnJBOUdYTU93aG1BempoRXgtTnN6dFRYZjh1VHpWMk1nc2Y2THVNQVdZZHdMcjRjbm5HX2hEOExBNHE4RHlxYjNCMmpWVDhwMHpOZXExdFhhY3doV01sTGVYSUh3U0NrdHg0QnlBNzd1STV6VkRJcHY2ZUpZX3hrbGtNcVBCUFloalpqcDB3NlgzTEg5cjNMdUNucEpxdw?oc=5",
+    "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9lOTJqNWZEcm5qalFNR2l0NnF6V2cyVW9FVVRMSGlkMHBhbTZHQzNBWnhOYlNNTXFEc213c2lmczJOeEhId3RaSWd0cF9qZzVuNTRMazlXOA?oc=5",
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPM2RHbklLSTNMcVhNV3V6RmpRM1hjMmM4QUtJWk1DWjN0N3l0OVg3a0lxaW0xSFN2VFVlVmVQNnNzTU5mc3lkbkNBbTZ0dUFBd3RrVExGY0dWUXZOdE5oc1RKanhFQWZyVndSeS0yc01tX2owQ2lpZU5BUlQ4UDBudGtVdXNJUDJLcXVrYzRGcDR0bnc1OUlTa1FxTTVXcVJzcDg0azMzN1N2SEZ1T2pfLVpRdFNpdXdkc2ZIRE82WHo2SFAwN0ZWQUxfNWQ4Q2paNE9Z?oc=5"
+   ]
+  },
+  {
+   "title": "Six Years After Hope, UAE Engineers Are Leading A 5-Billion-Km Asteroid Mission Khaleej Times",
+   "heat": 5.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 5,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "5",
+    "asteroid",
+    "back",
+    "billion",
+    "earth",
+    "engineer",
+    "historic",
+    "hope",
+    "khaleej",
+    "leading",
+    "mission",
+    "moon",
+    "taught",
+    "time"
+   ],
+   "newest": "2027-01-01T09:25+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxNXzFRT3dlOE1vb1dXQXJYUGFyRU9VRlY1cFowWWR2TmpjbUJRTU9ITUFSVUxaSTRCVkFoU2lud2pZcVo0cEx5VG50WmIzWFh2bU50cXpNRXpFUDBJek9DQTdYRXQ2aWVJX0ZqSE5wTVJOMlVRMDRhLTZRWUVMRnFHTDNyblBKdmhfY1l1bDZNWEpSc2VFWUZRYnY3LVRQMGp0Rm9JTXRhWmdnbi1vaVZiZF9oNzZfYm1odnNrSGRZWQ?oc=5",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hQnJ6U3I3TE1nRDBOSGpfX3M4YjNVMG5ucV9hZGxsQVo2ZGhRX0FQS1ZMazg3anF4aE1RaUdkUlIwcWVtUW11Q0JqZ3NNdGJmY2N0XzNGb1JCeXI2dUpCV29maWxrLVN4cVFIVHdyVGM3OFE?oc=5",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRlhKQjhVQnVvOVhtZ1BXMWMxTTNKY2dlZWhHUVVTWE5NMHNPeF9aNnBaWXNFVEMtMGZLeEhFWWZYRUVyYkZSZ0tzUFpBRGo0U0pqbXo5eEVOQmtfcU1ibktRLVB3V1pTNGpsLTY2MDdHZDRqczNvbDhVYWFzb0ZkYk9CY2tqbW9uenFnSHhCVUVJT0pQU0p6SkJ1TQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE9KTXhvM0ZybS1VcklwOUFGaFZVQXJtak0tTXRwU3dPVE1TYU90U1RhdGo0dXdKOC1aM3FoV21JdlZJWFh6RXhVOTNvUE1sTUQ0TWtFTEhfRFo5aDVrNlpORnB2VURaZ3hFRTdPUERkT3FtVGtscTJvcDl3?oc=5"
+   ]
+  },
+  {
+   "title": "NASA, William Shatner, Pierce Brosnan, Jordin Sparks and other celebs team up for Global Creativity Week",
+   "heat": 4.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 1,
+   "signals": [
+    "news",
+    "trends"
+   ],
+   "keywords": [
+    "brosnan",
+    "celeb",
+    "creativity",
+    "global",
+    "jordin",
+    "other",
+    "pierce",
+    "shatner",
+    "spark",
+    "team",
+    "week",
+    "william"
+   ],
+   "newest": "2027-01-02T05:00-08:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VWWR2cnJfQWlvQndvWWFZa3RSSUU1R2NVYl9QVEo4WE15RmRNaHJfd25nUW1zOW1qU3ZTNG9Xbi1RU3d5YVVQY3Jvc1h6WTRPa2xjU2FKZFk0SVZlajhlbVpDNGI5SUR3WmlRemh4WWxyZXQ3dVHSAXtBVV95cUxQaGFreXY0aFVrSV85THlhUW9uQ2ZWRk10UmFmMFgzYzRqTkM4TFlkOEV3V3ZnVDdsUzRJRHl4UEtkT0FPWl9oVTM1Y2FfMmtrWktDNkYzZlZPTl93NmU5QVhNXzhidmFrcHRwY0dPMTItd21jNU5HU2o0Skk?oc=5",
+    "https://trends.google.com/trending/rss?geo=US"
+   ]
+  },
+  {
+   "title": "Artemis III SLS Short Stack Rolls Out",
+   "heat": 4.0,
+   "sky": false,
+   "primary": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+   "outlets": 3,
+   "signals": [
+    "agency",
+    "news"
+   ],
+   "keywords": [
+    "1",
+    "advance",
+    "artemi",
+    "begin",
+    "boeing",
+    "fueling",
+    "january",
+    "launch",
+    "pushe",
+    "rocket",
+    "roll",
+    "short",
+    "stack",
+    "starliner"
+   ],
+   "newest": "2026-12-31T20:45+00:00",
+   "links": [
+    "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE1YV2E1dnhlblBlTEhqQnFWUldkNE9JZ1c1YUZ2MzYxdm9XUXVwOW04eEJVZy1FbFVaaC1ENE5HajlqYXk4MEFSWFIwSzY3UzJUUHllMUZQSG1lWHhGYVRhcHNBQjFUVzd5WGtsUjE1Q1lzYWtESDNscXdpNzBxZw?oc=5",
+    "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOQkhDVjN4ZDNiU0lRejJnMUZpeVRCbHZtXzNxV1pwYWRha2pLV00zN0JKQ1QwVEQ3RTlKY1dILTMyRzYzakJaUWRVMHJoY1ZibWpUcHlNWHM5c2xTMGdSc2xTTklBWEZhWktBWHV0TklQazY1RkFPUnVnb1ZPUmlUV3NrOUhOTnZ3aUZVYXZmOXp6WFIzTWR3RnUtUkdGQkk5MkMxQVFWRW1QelcwR3h5a21hYXktNzNDdDd3TllkdHh4aEJIcVhmTjRsbFlKNW5TUE5VOFlpOWNpR21hcWRxNl9WSGxFQ2dJdldzWjlYWl9fTDA5d0U0dVZEQmI?oc=5",
+    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTmVOS0o1UXRlS0RSdU8zcXFMZFdMTjRRSTlyRm40b1RaWU9hbzdqNEE5UUlNQTRDRTdpUEhkcWMyYVQtaWtydTdlanZlUkU3NTQ1RjRzbXl6STI5Z1pWZHhobnVNa1oybmJwR1hDcTI0aVZRVDlaZFpJMGpyOU9fTkFHRnd5blNZdUExWlU3c29RM2sxZ3kwOVNBUmhLaWtUSUpjV0NLb1pCdzVxVGdnWUhTdmpMMV9jWUV4c2owRmxjYVVOVlRSQ0FFTjBka3VWYzR6OFpsanZzRFFkSVlGMg?oc=5"
+   ]
+  },
+  {
+   "title": "APOD: 2027 January 2 – Galaxies in Space",
+   "heat": 4.0,
+   "sky": false,
+   "primary": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/",
+   "outlets": 3,
+   "signals": [
+    "agency",
+    "news"
+   ],
+   "keywords": [
+    "2",
+    "2027",
+    "apod",
+    "forward",
+    "january",
+    "like",
+    "look",
+    "mission",
+    "moon",
+    "phase"
+   ],
+   "newest": "2027-01-02T12:10+00:00",
+   "links": [
+    "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZUGdEMDdYRG91eHNieVJsUVJ5OGlNc3U0SU53Q1RESy1aU21lYU1qMEVYb2dEWjd4TkRLenhKa3lwT3FMQ01LMFR5cVFEbjdBVmdidHUzLWJlcTDSAWBBVV95cUxQSF9pLWQ2UlpsV1NSS3hiN1JmUmhlX2VfbWIyM3NiY1FURkdUOFVvUjJVeXlqYl9zcjhSX2FtVnc0RWdmcUJaM1lyY2lhOFZmOWRQRkVDXzQ4VWhTMVYwYUk?oc=5",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMnRVMEk3ZmZWRktpUEZoTkFja0tqUEt3aURMVlFhMTdTYzg2enVVMTY0T3hHS1ExTEc0cHlVMXQ4RjB5Y0xncUpqSkRJa21xSUIzdC1scldzZGJWV3NPakEyY0QzRjdfUHJvU1UwQmlFaHNXTHVqeFNudzlZOFpuZVJXWHFSQVdXRUc5R0Z2QnVTLU1CblhOQ2lvQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yS2tkUTVxaURsRk15bkxuVnZaZ082YkRtcno5QTFNNXJKU2Q1SHFmLUdLTExPbDRITUdRSUJ6OWN5TlhfUVFEZEhvM0dNY0MzWURQVnZ2VFZNcGNUbUx0Zi1EbXUyTzg?oc=5"
+   ]
+  },
+  {
+   "title": "David Ndii put on spotlight over claims on 2017 NASA tallying centre",
+   "heat": 4.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 1,
+   "signals": [
+    "news",
+    "trends"
+   ],
+   "keywords": [
+    "2017",
+    "centre",
+    "claim",
+    "david",
+    "ndii",
+    "spotlight",
+    "tallying"
+   ],
+   "newest": "2027-01-02T04:40-08:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdXZpSzktM0Vsb0x4aVo0cTVJbUFTbW44ckQtLVc2UVdNTHNwa1A0cUVFT21xY2ZuQktXSUpSYUd6aWIyZVh6TmF2Si03MTNLLXM1SUxlQzVoMENWb1l2UnZvcDJ2eWcyNy0taGZaLWh0eV84N3E4WVRfdnFIcmdORXp6YkFZX1p6YnZhOS1XWU56SzczamhaZlROSnZUUFpQMWo0VnJidnJKbVhBOFJuS2tn?oc=5",
+    "https://trends.google.com/trending/rss?geo=GB"
+   ]
+  },
+  {
+   "title": "Space Telescopes and Historic Discoveries Mark 2026 Milestones",
+   "heat": 4.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 4,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "2026",
+    "across",
+    "astronomy",
+    "deliver",
+    "discoverie",
+    "historic",
+    "major",
+    "mark",
+    "milestone",
+    "telescope",
+    "transform",
+    "universe"
+   ],
+   "newest": "2027-01-01T18:07+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE80QS1HT1JnR0JoZ3RyVHZqUFR3cjd2VU52LVVEZlAtbDdqVG1CUG1JTkZJaVRrMnV2dTYxV2FEb3FwR0MtSHZ4QzVQdms1MkxJV3hTLWJTclM4TUJaYU1PbjBoc0liOTZZVTRXcA?oc=5",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE5HMV9US2F5RXFsd1QtZjZ5NXRycjl1Q0R2eXAyMk52NXZZWWoybG9lMkgzOE5kUEhqdTRpR2VfMnFLaFJ2SUJfT0x3aXBUdmJtSVppQ3V3R1lDUHJHM1VPUEo4V09KNl9YRU1uSUI2Z3VWUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE1nOTd3djBDblhGRUhzclJYY2Z1d2dkNGQwa1lrSDJpbVFYajNLc2lUQmJFWUl1RzJZMXJ3ekhBSGxlN2M3Y0NEQV9HTmNBUk9VRngxcUtHRkxUOHJCVTZjVjNnekRVU0lQdG1xLUJBRi1qNlR4?oc=5",
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aNjI3R1ZIZEJBN2JrNnM1SEltUlJfaUJ3eUJHUzJhZEgwRWZkUEFQOGdWRWJOdWJLR3RMWDNZc2VVcGxQcFB1ZXB6N21vWXRaS2hSQU1iVUdrUTlBWE9Od1lsNVREYk9ROXBCbVJn?oc=5"
+   ]
+  },
+  {
+   "title": "US and Israel launch new joint strikes against Iran, in photos",
+   "heat": 4.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 4,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "against",
+    "campaign",
+    "iran",
+    "israel",
+    "joint",
+    "latest",
+    "launch",
+    "launched",
+    "strike"
+   ],
+   "newest": "2027-01-02T02:49+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZENLUC1EX0l0UmkxU2ZyR1FDRkVzaU9QQzdKelh4TFd6T29oZ2Z6MVZ2Zk54WEs4dnpmZ2d6TmQwNXhpQ2FBTldmSVZaMjFoaWE4WFAtYzBwQUFzZkVKN0Ywa1lJdjc0T0Q4THBFdTIxbkV6UnNfdjFSa0pCY09JSHZxdVMxMkJUNzZWZExYRnB4SHNicTZPTk5zUHp5T19PLThsbFB0VEpRNGYwY21nZll4eDVTc3Z3NjdrMTUxd0tJQkl4cXpuRk9wSy1FZHlTUkVoTFlzTUpyZ1dZenV2bzZDcDJtNmVfTjJMSTIyVEVCUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSW5xQkk1bXJESWVMTkRrLXhRdWItRDUxSjkxOVNrOTZSQVd1bGVuT0pvcmtVT04tVEtGZjZwdXJrSFdYeXpDZkZFMUZlWURhaDFNbVZfaUJVbUdBT1NnMlJDZHRyNVFzT0gxYlNhd0RKOC1WT2dTVXVjZExGWTd2T2NGVVk1OTRlNHdKdXNpOGk3NFBZNWd0SXE5RnRxODA4eVV2bw?oc=5",
+    "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNWExMeERlR2x2a0VMbUhlc0hfdGxMTmZ3U1haelFqc250RnM2cDJnVGtzajJWSldHYlN0b1hhaXcyb01ZcE1pcXFGRUFkeE1BaW5kNldUWDRMeUN0R1oxbnJveXFNTTdUcm00TERDS1ZFajFadXdPdlJIckJXQk12SnctZkhRMWlqVUVXSzBsTE5GSFlzQ1hCbHM1NHQ0U01VaG1VbUNacjVoRVhZMU40d3dYbnZtU3ZWR09feTl5dzhJZUt5OTBKb2dSQzR3VG55QjJQdmJoQXhKM2dKZmtMa29wdjYzVDVCWW84dUNmNFBMeTA?oc=5",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUm1UQjZyUHhGQ3RKbmdCMURBU25TVmZhbnYwdzh2cmZyeVlxTkVBNThyMGQtWVhZT2FSb195VTM2UElWOGFSNmhDRW12eGdkaEc1M1BQR1pNYmZrYlJyRXRGanpINDNqWG44SWxTamQwUElVYkxlWFhqQXRrWl9DODRFRktIY0h2Z241TVBPR29aTWk2dXVv0gGcAUFVX3lxTE85RE1mYklKWmtZdXpwSzlZY0FNUGVtVkNVZDNXbnVUdUlraGp6VUxWUkJmQlVfZ1JVYktoenh0RXRjWW9yWE94aUw5Z3YtV1M5R3JPZHdpUXpFdzVwNmRhVXoxekdMVjFVQWppMlRpMXo1My1BWWtyNXRmczJyOHFoMEFRZ0RabUNNR2pwUGZQeVVtWUgyWjZTbTkwMg?oc=5"
+   ]
+  },
+  {
+   "title": "Edelman Fossil Park & Museum to celebrate NYE with Asteroid Drop",
+   "heat": 4.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 4,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "66",
+    "asteroid",
+    "bash",
+    "celebrate",
+    "drop",
+    "edelman",
+    "fossil",
+    "giant",
+    "mantua",
+    "million",
+    "museum",
+    "park",
+    "plan",
+    "quarry"
+   ],
+   "newest": "2026-12-31T20:47+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9HNnd3UkI2a09iU01RMEdCNDUxeGhrNmlLV1RLZ09IT1BMWGloZENxY1daTTVOMVk4N3djZXNKcERHdE5qY3pIbHdKZFE?oc=5",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaGUybTRyeTZSNmdWNzlGQzBnNWNCZHFWQUluVjlDUTdqS0RSOFJHYk9FbGRvRzBZeXRtSmlCd0xleVNhdHd4bVRiQW1kN01fTzZSaUZwLVVCNUE3bldNVDhpU1R3elpjU3ZWZDdCYU9DNzlZRWhQaUEwbW12cXVCdjU1Nmgxckpsb3lTNWc5aFZfODZXdTE2ay16SE1nUjZyVDAzU0ZtTnlZaUJo0gGyAUFVX3lxTE8xXzFpRG1NUURaN1ZORU1QTWNud3BCbzM3MkVTYl9ueEhfeUFFN2k5Tm4xYWJ4dEpNaVZ2Wk5ySUhzUVhyRXE5NWZmTmxWUWdXdEtvQ1ZvaDZLMTQ1dkQ3S3UxZ0Vfb1lNZVRlQThQN2d3aktNRWEwcEpSNGJCVmY4S0prZ01NWXpyNnRUQ1N5Rkc3Wmhxb19BT3NMWjNiemx1YmtSeS10Rm1DUnptVU1GRUE?oc=5",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSVhFbTJDWm8wV0N3MHFuWEk2alBpTjEwWEg2YUNEeEViZHNoYmduX1QtVlJONm5EcVQ5TlAzZGdHczcyeGJHZ0s2WUFXVXQtUk50ODVXaHRWZTVoNzVnbU5qSFVEUWRsZDJMN0VEZ0daeWtSaDE5QXAxS0laUUtnZ1dMYnRqNTc1Z2p2UWYtY245VEhRRDlmNjJfdkRxY1hMd05RWWp4OTJ5aW8xX3NNRU40dEo1ekNTbkZr?oc=5",
+    "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRXZJSHpvV2pZbEl2Z0Y2NVBnYnpCdHdPTkEzYnVaMTlHWDdqWmxubEdsTUYyN3JuS25CV2phRnFGUUlleWJsSHVZbS1jRlJIYlBHampfUjRvb0tsZzhXdS1RNnloNDZVVkZpcUYzR29zVHVITVJYSGRKXzRMRUZNeW9oZzhfa0NCVUJQZkVTNWxwWGpJWHQydDZId3NKTXBjQkk3TkdjM1RvQ3dIVkpCQTZIMEZPd0VzaW1vZDJzMFNNZkZRbm95RXVXbVNSbVk?oc=5"
+   ]
+  },
+  {
+   "title": "OSIRIS-APEX Studies Earth Like a Distant Planet",
+   "heat": 3.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 3,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "apex",
+    "distant",
+    "earth",
+    "habitable",
+    "hunting",
+    "like",
+    "ocean",
+    "osiri",
+    "planet",
+    "pointed",
+    "practice",
+    "probe",
+    "spacecraft",
+    "spotting"
+   ],
+   "newest": "2027-01-02T11:00+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRmRDdkt5WHZPOFoyaHBxQUNrMTNYQ0hKNGdSZ3VPWFMwY2RpLWZuX0gtbTdFVGJDeDF2SGNXeDFfNkVselV6cUQ4dURBa0hSdy1lNGp4QkhQdW1uQ2dpdTNyNjExZ0JTVFQtbFAybXhmd2V1WnQ1WjFsLXE2aWdubmVnREUwUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxOM3hCZjRlSHRiM3pKcXhsM1JDYkJoeVNwclVPRDZWMVN4SUtEQXhSbmhVWW4tRDZ1bHk1Y0JtR0o5WXBxaERuUUx3MXVVSndzaVpsV1Z1VXl5a29ROEhjWjdOZWltcjMyMGV2MTd6a05ZaFpNcVFFM3htNnhBUjhTbUhudWxiejVZVUtva2ZjbUxJR1N0eTBUT3V2OFNmUXZPOG5hZWYyZVA4dWgwQTFGM1pRTThXQlhzLVAzM1ZpTHdjV2JxNDBz?oc=5",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxOLTRVbjY5cGhlbW9rM1Z0cmhMeU04a29PREVlVUZsQXllZ2NBVXFNS2N5WmwzMElJX014NnpkblRVWW01ZmhQUXQ1NWtQeXozU3pONWZWblRXUEs5MUtndENBMnp4Q0xubDh3OWRPejdDT1Z0R1p6TFNnQmJnb3F0QVpmRTRQWnpSX1RTSUE0TUkzNjdjczZtUHYzcjlobjl3cUpWVGxKUllZdzBDQjBZ?oc=5"
+   ]
+  },
+  {
+   "title": "NASA and ESA prioritise outer planet missions",
+   "heat": 3.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 3,
+   "signals": [
+    "news"
+   ],
+   "keywords": [
+    "1",
+    "1801",
+    "asteroid",
+    "astronomer",
+    "belt",
+    "cere",
+    "crash",
+    "daring",
+    "discover",
+    "dwarf",
+    "giuseppe",
+    "know",
+    "largest",
+    "mission"
+   ],
+   "newest": "2027-01-02T01:23+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX1JWeFY0bEVwakI4ZjZ3T1lXeVkzdjh5MXJ2Um51UWpOWldNY21JTWhjRDJiZUFNT0w2bFkxVk1KZ1BELW1kaG9ZVmNhZXlXNHp4VlhOTTdrTkJtaExEZjZWR0x4NzF3VVZLZ2hXZFVtekJJN1JYYzR5UEhzRk5nZE5HTnNxSFp1cEMzRlNObEM5N3d3Q0JSMjZwbmRMeEpOMWNFeDVwLUFLdkE?oc=5",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxNNmhrSWNtdnhxVU9YbnN1dEd0QWxXNE5LdnlZMWU3QTdjdHMxWDY4UFhiSmE1bDloZmE0Q2xOY1djOWpoUXF3VnoxSWxxeHROMjFOYmdMdXd6RkRORHFYNHNXU0xyOVUwSWRZaUJxRTlrVGtfaG9Kb3Z1SlZXSFQ1eXlfS0pLTHgzVzJ5TlBtRUQwU0VNNmk1ZTdCYUhRQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcS1DSUstME5abVY0bmhlNXFyVDJaVG1xeHJUNFFvV0lDR3pJZW9JRlZBeU1LOWo5U1lMbzMwUzE2YU44ZjVsYnEySXk1Qks1bjI3ZUFfeTRoQXc4QXphQ3BQazRTdWVZaVMtc3RLOWJTS0hQeGd4eVdSd2lNZ1FkTg?oc=5"
+   ]
+  },
+  {
+   "title": "SpaceX Wants To Sunset Dragon Capsule - What If NASA Takes It Over?",
+   "heat": 3.0,
+   "sky": false,
+   "primary": null,
+   "outlets": 1,
+   "signals": [
+    "news",
+    "wiki"
+   ],
+   "keywords": [
+    "capsule",
+    "dragon",
+    "spacex",
+    "sunset",
+    "want"
+   ],
+   "newest": "2027-01-01T13:19+00:00",
+   "links": [
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWVlDNUE4ak5Wd1hHTnpORlE1UzZ1aGlVOGJfR3pacHcxcExpWmsxcmdoT0JGTUc4Y1R5bmJUMWwtSUZsa1NhRjFSRU9WNkJDWktBbE0xRGtHdDhFNmUzMVVZU3N1VWdNbG50cUJJd2hEWmtpZTdYQzkxM1lyenhZMktIN2NNMXd0dmFMUTVXN3c2RzE4NHRJSkp2MmlCQkxJNHU1RnNvU0xzck5JZTNDYXZjamVaT19uX1dubHhB?oc=5",
+    "https://en.wikipedia.org/wiki/Selling_Sunset"
+   ]
+  }
+ ]
+}

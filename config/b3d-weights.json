@@ -1,13 +1,13 @@
 {
- "updated": "2027-01-01",
- "use_p": 0.8,
- "verdict": "3D meglio (1.51 vs 1.08): pi\u00f9 scene 3D",
+ "updated": "2027-01-02",
+ "use_p": 0.9,
+ "verdict": "3D meglio (1.52 vs 1.04): pi\u00f9 scene 3D",
  "n_with": 5,
- "n_without": 12,
+ "n_without": 13,
  "styles": {
   "realistic": {
    "n": 1,
-   "mean": 0.917
+   "mean": 0.92
   },
   "toon": {
    "n": 2,
@@ -15,17 +15,17 @@
   },
   "neon": {
    "n": 1,
-   "mean": 0.927
+   "mean": 0.93
   },
   "clay": {
    "n": 1,
-   "mean": 0.867
+   "mean": 0.87
   }
  },
  "clips": {
   "galaxy-any-realistic-dutch_push-p-767": {
    "n": 1,
-   "mean": 0.75
+   "mean": 0.76
   },
   "planet-jupiter-toon-whip_settle-p-124": {
    "n": 1,
@@ -33,11 +33,11 @@
   },
   "planet-jupiter-neon-crane-p-446": {
    "n": 1,
-   "mean": 0.78
+   "mean": 0.79
   },
   "planet-earth-clay-crane-p-623": {
    "n": 1,
-   "mean": 0.6
+   "mean": 0.61
   },
   "planet-neptune-toon-pullback-p-986": {
    "n": 1,

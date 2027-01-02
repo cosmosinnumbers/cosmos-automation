@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01",
- "items": 79,
- "posts": 182,
+ "updated": "2027-01-02",
+ "items": 75,
+ "posts": 184,
  "channels": {
   "youtube:short": {
-   "posts": 59,
-   "median_views": 128
+   "posts": 60,
+   "median_views": 128.0
   },
   "youtube:long": {
    "posts": 3,
@@ -13,11 +13,11 @@
   },
   "instagram:reel": {
    "posts": 34,
-   "median_views": 110.5
+   "median_views": 110.0
   },
   "facebook:reel": {
-   "posts": 49,
-   "median_views": 1
+   "posts": 50,
+   "median_views": 0.0
   },
   "threads:video": {
    "posts": 37,
@@ -26,8 +26,38 @@
  },
  "top": [
   {
+   "title": "A 6-Minute Solar Eclipse Will Not Return for 90 Years",
+   "score": 3.438,
+   "views": 440,
+   "channels": {
+    "youtube": 3.44
+   },
+   "themes": [],
+   "themes_en": [],
+   "published": "2026-12-31",
+   "hour": 21
+  },
+  {
+   "title": "Two Supermassive Black Holes Orbit 570 Light-Years Apart Full video on YouTub",
+   "score": 3.306,
+   "views": 239,
+   "channels": {
+    "instagram": 3.31
+   },
+   "themes": [
+    "Luce, distanze e anni luce",
+    "Galassie, nebulose, stelle"
+   ],
+   "themes_en": [
+    "light, distances and light-years",
+    "galaxies, nebulae, stars"
+   ],
+   "published": "2026-12-12",
+   "hour": 20
+  },
+  {
    "title": "Is the Moon really 14 percent bigger?",
-   "score": 3.278,
+   "score": 3.282,
    "views": 737,
    "channels": {
     "youtube": 3.28
@@ -44,36 +74,24 @@
    "hour": 16
   },
   {
-   "title": "A 6-Minute Solar Eclipse Will Not Return for 90 Years",
-   "score": 3.148,
-   "views": 403,
+   "title": "Pleiades light is 445 years old",
+   "score": 3.108,
+   "views": 608,
    "channels": {
-    "youtube": 3.15
+    "youtube": 3.11
    },
-   "themes": [],
-   "themes_en": [],
-   "published": "2026-12-31",
+   "themes": [
+    "Luce, distanze e anni luce"
+   ],
+   "themes_en": [
+    "light, distances and light-years"
+   ],
+   "published": "2026-12-02",
    "hour": 21
   },
   {
-   "title": "The Sun's Atmosphere Hits 2 Million Degrees",
-   "score": 3.0,
-   "views": 3,
-   "channels": {
-    "facebook": 3.0
-   },
-   "themes": [
-    "Estremi (temperatura, velocità)"
-   ],
-   "themes_en": [
-    "extremes (temperature, speed)"
-   ],
-   "published": "2026-12-16",
-   "hour": null
-  },
-  {
    "title": "Apollo 17 Returned 110 Kilograms of Moon Rocks",
-   "score": 2.955,
+   "score": 2.958,
    "views": 986,
    "channels": {
     "youtube": 3.56,
@@ -89,27 +107,8 @@
    "hour": 21
   },
   {
-   "title": "Two Supermassive Black Holes Orbit 570 Light-Years Apart Full video on YouTub",
-   "score": 2.711,
-   "views": 240,
-   "channels": {
-    "instagram": 3.28,
-    "facebook": 1.0
-   },
-   "themes": [
-    "Luce, distanze e anni luce",
-    "Galassie, nebulose, stelle"
-   ],
-   "themes_en": [
-    "light, distances and light-years",
-    "galaxies, nebulae, stars"
-   ],
-   "published": "2026-12-12",
-   "hour": 20
-  },
-  {
    "title": "The Milky Way Holds 13 Billion Years of Dust",
-   "score": 2.506,
+   "score": 2.511,
    "views": 456,
    "channels": {
     "youtube": 2.51
@@ -122,23 +121,11 @@
  ],
  "bottom": [
   {
-   "title": "This Space Image Took Almost 400 Hours",
-   "score": 0.0,
-   "views": 0,
-   "channels": {
-    "facebook": 0.0
-   },
-   "themes": [],
-   "themes_en": [],
-   "published": "2026-12-23",
-   "hour": null
-  },
-  {
    "title": "Webb Telescope Captures 9 Moons of Uranus",
-   "score": 0.293,
-   "views": 23,
+   "score": 0.303,
+   "views": 25,
    "channels": {
-    "youtube": 0.29
+    "youtube": 0.3
    },
    "themes": [
     "Pianeti e lune",
@@ -153,12 +140,11 @@
   },
   {
    "title": "These Young Stars Are 1 Million Years Old",
-   "score": 0.312,
+   "score": 0.383,
    "views": 14,
    "channels": {
     "threads": 0.38,
-    "instagram": 0.38,
-    "facebook": 0.0
+    "instagram": 0.39
    },
    "themes": [
     "Luce, distanze e anni luce",
@@ -172,174 +158,190 @@
    "hour": 21
   },
   {
-   "title": "This Barred Galaxy Sits 60 Million Light-Years Away",
-   "score": 0.375,
-   "views": 5,
+   "title": "Rewind: How long does our Sun have left?",
+   "score": 0.395,
+   "views": 67,
    "channels": {
-    "threads": 0.62,
-    "facebook": 0.0
+    "youtube": 0.26,
+    "threads": 0.38,
+    "instagram": 0.54
+   },
+   "themes": [],
+   "themes_en": [],
+   "published": "2026-12-17",
+   "hour": 21
+  },
+  {
+   "title": "A 22-Degree Halo Circles the Moon in Manitoba",
+   "score": 0.466,
+   "views": 59,
+   "channels": {
+    "youtube": 0.47
    },
    "themes": [
-    "Luce, distanze e anni luce",
-    "Galassie, nebulose, stelle"
+    "Pianeti e lune"
    ],
    "themes_en": [
-    "light, distances and light-years",
-    "galaxies, nebulae, stars"
+    "planets and moons"
    ],
-   "published": "2026-12-21",
-   "hour": null
+   "published": "2026-12-28",
+   "hour": 15
   }
  ],
  "features": {
   "theme": {
-   "extremes": {
-    "mean": 1.491,
-    "n": 2,
-    "lift": 0.246
-   },
    "records_missions": {
-    "mean": 1.333,
-    "n": 16,
-    "lift": 0.133
-   },
-   "planets": {
-    "mean": 1.271,
-    "n": 34,
-    "lift": 0.092
+    "mean": 1.418,
+    "n": 14,
+    "lift": 0.17
    },
    "light_distance": {
-    "mean": 1.166,
-    "n": 14,
-    "lift": -0.045
+    "mean": 1.333,
+    "n": 13,
+    "lift": 0.08
    },
-   "scale_size": {
-    "mean": 1.136,
-    "n": 4,
-    "lift": -0.067
+   "planets": {
+    "mean": 1.287,
+    "n": 35,
+    "lift": 0.052
    },
    "news": {
-    "mean": 1.08,
+    "mean": 1.218,
     "n": 4,
-    "lift": -0.115
+    "lift": -0.03
+   },
+   "scale_size": {
+    "mean": 1.187,
+    "n": 4,
+    "lift": -0.057
    },
    "deep_sky": {
-    "mean": 1.044,
-    "n": 15,
-    "lift": -0.167
+    "mean": 1.075,
+    "n": 14,
+    "lift": -0.172
    },
    "explainer": {
-    "mean": 1.002,
-    "n": 8,
-    "lift": -0.192
+    "mean": 1.035,
+    "n": 9,
+    "lift": -0.197
+   },
+   "extremes": {
+    "mean": 0.885,
+    "n": 2,
+    "lift": -0.305
    },
    "telescopes": {
-    "mean": 0.776,
+    "mean": 0.778,
     "n": 5,
-    "lift": -0.379
+    "lift": -0.401
    }
   },
   "format": {
    "survive_x": {
-    "mean": 1.674,
+    "mean": 1.714,
     "n": 5,
-    "lift": 0.433
+    "lift": 0.418
    },
    "scale_zoom": {
-    "mean": 1.476,
+    "mean": 1.602,
     "n": 7,
-    "lift": 0.252
+    "lift": 0.326
    },
    "sky_tonight": {
-    "mean": 1.407,
+    "mean": 1.449,
     "n": 5,
-    "lift": 0.18
+    "lift": 0.174
    },
    "audience_question": {
-    "mean": 1.089,
+    "mean": 1.122,
     "n": 9,
-    "lift": -0.114
-   },
-   "mission_glitch": {
-    "mean": 1.075,
-    "n": 4,
     "lift": -0.12
    },
+   "quiz_guess": {
+    "mean": 1.064,
+    "n": 1,
+    "lift": -0.156
+   },
    "myth_number": {
-    "mean": 0.949,
+    "mean": 0.946,
     "n": 2,
-    "lift": -0.225
+    "lift": -0.255
    },
    "news_angle": {
     "mean": 0.902,
     "n": 3,
-    "lift": -0.267
+    "lift": -0.294
+   },
+   "mission_glitch": {
+    "mean": 0.848,
+    "n": 3,
+    "lift": -0.338
    }
   },
   "hook": {
    "extreme_number": {
-    "mean": 1.241,
-    "n": 55,
-    "lift": 0.084
+    "mean": 1.309,
+    "n": 52,
+    "lift": 0.156
    },
    "comparison": {
-    "mean": 0.998,
+    "mean": 0.999,
     "n": 1,
-    "lift": -0.181
+    "lift": -0.209
    },
    "question": {
-    "mean": 0.949,
+    "mean": 0.967,
     "n": 11,
-    "lift": -0.247
+    "lift": -0.262
    },
    "paradox": {
-    "mean": 0.939,
+    "mean": 0.923,
     "n": 3,
-    "lift": -0.235
+    "lift": -0.277
    },
    "you": {
-    "mean": 0.893,
+    "mean": 0.895,
     "n": 1,
-    "lift": -0.27
+    "lift": -0.294
    }
   },
   "hour": {
    "16": {
-    "mean": 1.562,
+    "mean": 1.561,
     "n": 3,
-    "lift": 0.315
+    "lift": 0.266
    },
    "20": {
-    "mean": 1.229,
-    "n": 11,
-    "lift": 0.018
+    "mean": 1.249,
+    "n": 10,
+    "lift": -0.004
    },
    "21": {
-    "mean": 1.211,
+    "mean": 1.232,
     "n": 42,
-    "lift": 0.001
+    "lift": -0.038
    },
    "15": {
-    "mean": 1.086,
-    "n": 16,
-    "lift": -0.128
+    "mean": 1.15,
+    "n": 17,
+    "lift": -0.106
    },
    "22": {
-    "mean": 0.913,
-    "n": 1,
-    "lift": -0.253
+    "mean": 0.984,
+    "n": 2,
+    "lift": -0.224
    }
   },
   "short_headline": {
    "no": {
     "mean": 1.279,
-    "n": 37,
-    "lift": 0.112
+    "n": 36,
+    "lift": 0.041
    },
    "yes": {
-    "mean": 1.151,
-    "n": 42,
-    "lift": -0.1
+    "mean": 1.229,
+    "n": 39,
+    "lift": -0.039
    }
   }
  },
@@ -348,7 +350,7 @@
    "dim": "format",
    "value": "survive_x",
    "label": "Cosa ti succederebbe su X",
-   "lift": 0.433,
+   "lift": 0.418,
    "n": 5,
    "do": true
   },
@@ -356,23 +358,15 @@
    "dim": "theme",
    "value": "telescopes",
    "label": "Telescopi",
-   "lift": -0.379,
+   "lift": -0.401,
    "n": 5,
    "do": false
   },
   {
-   "dim": "hour",
-   "value": "16",
-   "label": "ore 16",
-   "lift": 0.315,
-   "n": 3,
-   "do": true
-  },
-  {
    "dim": "format",
-   "value": "news_angle",
-   "label": "Notizia con un numero forte",
-   "lift": -0.267,
+   "value": "mission_glitch",
+   "label": "Missione + intoppo concreto",
+   "lift": -0.338,
    "n": 3,
    "do": false
   },
@@ -380,42 +374,58 @@
    "dim": "format",
    "value": "scale_zoom",
    "label": "Confronto di scala",
-   "lift": 0.252,
+   "lift": 0.326,
    "n": 7,
    "do": true
   },
   {
-   "dim": "hook",
-   "value": "question",
-   "label": "Domanda",
-   "lift": -0.247,
-   "n": 11,
+   "dim": "format",
+   "value": "news_angle",
+   "label": "Notizia con un numero forte",
+   "lift": -0.294,
+   "n": 3,
    "do": false
   },
   {
    "dim": "hook",
    "value": "paradox",
    "label": "Paradosso",
-   "lift": -0.235,
+   "lift": -0.277,
    "n": 3,
+   "do": false
+  },
+  {
+   "dim": "hour",
+   "value": "16",
+   "label": "ore 16",
+   "lift": 0.266,
+   "n": 3,
+   "do": true
+  },
+  {
+   "dim": "hook",
+   "value": "question",
+   "label": "Domanda",
+   "lift": -0.262,
+   "n": 11,
    "do": false
   }
  ],
  "prefer": [
-  "Estremi (temperatura, velocità)",
   "Record e missioni",
-  "Pianeti e lune",
   "Luce, distanze e anni luce",
+  "Pianeti e lune",
+  "Notizia del giorno",
   "Scala e dimensioni"
  ],
  "avoid": [
   "Telescopi"
  ],
  "prefer_en": [
-  "extremes (temperature, speed)",
   "records and missions",
-  "planets and moons",
   "light, distances and light-years",
+  "planets and moons",
+  "news of the day",
   "scale and size comparisons"
  ],
  "avoid_en": [
@@ -423,11 +433,11 @@
  ],
  "next_long": {
   "from": "A 6-Minute Solar Eclipse Will Not Return for 90 Years",
-  "score": 3.148,
+  "score": 3.438,
   "channels": {
-   "youtube": 3.15
+   "youtube": 3.44
   },
   "themes": [],
-  "hint": "Our clip 'A 6-Minute Solar Eclipse Will Not Return for 90 Years' was a hit (3.148x our median across channels: youtube 3.15x). Make the next long video in the same vein (same angle): a question with a surprising, measurable answer, explained step by step with animated numbers, built so every chapter works as a 30-50 s clip on its own. New topic and NEW measured numbers, never the same facts."
+  "hint": "Our clip 'A 6-Minute Solar Eclipse Will Not Return for 90 Years' was a hit (3.438x our median across channels: youtube 3.44x). Make the next long video in the same vein (same angle): a question with a surprising, measurable answer, explained step by step with animated numbers, built so every chapter works as a 30-50 s clip on its own. New topic and NEW measured numbers, never the same facts."
  }
 }

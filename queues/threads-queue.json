@@ -2310,5 +2310,38 @@
    "Source: What’s Up: January 2027 Skywatching Tips from NASA: https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/"
   ],
   "short": "a0101-venus-47-degrees-elongation"
+ },
+ {
+  "ref": "th-data-0102-saturn-length-day",
+  "at": "2027-01-02 12:00",
+  "tag": "Saturn",
+  "text": "🕰️ Saturn's day is only 45% of Earth's.\n\nNASA lists 10.7 hours for Saturn and 24.0 hours for Earth. Measured from one sunrise to the next.\n\nData: NASA Planetary Fact Sheet.\nhttps://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+  "replies": []
+ },
+ {
+  "ref": "th-quiz-0102-gravity-max",
+  "at": "2027-01-02 16:00",
+  "tag": "Science",
+  "poll": [
+   "Jupiter",
+   "Venus",
+   "Earth"
+  ],
+  "text": "Yesterday's answer: Uranus, 97.8 degrees of tilt (NASA Planetary Fact Sheet).\n\nToday's quiz 🏋️ Which of these planets has the strongest surface gravity?\n\nAnswer tomorrow.",
+  "replies": [
+   "Data: NASA Planetary Fact Sheet, https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+  ],
+  "quiz": "Gravity-0",
+  "answer": "Jupiter, 23.1 m/s² at the surface (NASA Planetary Fact Sheet)"
+ },
+ {
+  "ref": "th-a0102-venus-western-elongation",
+  "at": "2027-01-02 21:00",
+  "tag": "Moon",
+  "text": "Venus Reaches a Distance of 47 Degrees on January 3 (NASA data)\n\nVenus reaches a distance of about 47 degrees from the Sun on January 3rd. That is its greatest western elongation for the year 2027. Look southeast in the morning sky around six a.m. before sunrise. You will find brilliant Venus shining near the crescent Moon.\n\nSource: NASA.\nNarration: synthetic voice; script AI-assisted, checked by a human. Full videos on YouTube: @CosmosinNumbers",
+  "replies": [
+   "Source: What’s Up: January 2027 Skywatching Tips from NASA: https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/"
+  ],
+  "short": "a0102-venus-western-elongation"
  }
 ]
